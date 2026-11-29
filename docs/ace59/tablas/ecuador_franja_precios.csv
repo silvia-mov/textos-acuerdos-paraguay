@@ -1,0 +1,298 @@
+﻿SUBPARTIDA_10,COMPLEMENTARIO,SUPLEMENTARIO,SA6,DESCRIPCION,FRANJA,TIPO,DESDE,NORMA
+0203110000,0000,0000,020311,--- - En canales o medias canales,CARNE DE CERDO,VINCULADO,01/09/2023,VII ENMIENDA
+0203120000,0000,0000,020312,"--- - Piernas, paletas, y sus trozos, sin deshuesar",CARNE DE CERDO,VINCULADO,01/09/2023,VII ENMIENDA
+0203191000,0000,0000,020319,---- - - Carne deshuesada,CARNE DE CERDO,VINCULADO,01/09/2023,VII ENMIENDA
+0203192000,0000,0000,020319,"---- - - Chuletas, costillas",CARNE DE CERDO,VINCULADO,01/09/2023,VII ENMIENDA
+0203193000,0000,0000,020319,---- - - Tocino con partes magras,CARNE DE CERDO,VINCULADO,01/09/2023,VII ENMIENDA
+0203199000,0000,0000,020319,---- - - Las demás,CARNE DE CERDO,VINCULADO,01/09/2023,VII ENMIENDA
+0203210000,0000,0000,020321,--- - En canales o medias canales,CARNE DE CERDO,VINCULADO,01/09/2023,VII ENMIENDA
+0203220000,0000,0000,020322,"--- - Piernas, paletas, y sus trozos, sin deshuesar",CARNE DE CERDO,VINCULADO,01/09/2023,VII ENMIENDA
+0203291000,0000,0000,020329,---- - - Carne deshuesada,CARNE DE CERDO,MARCADOR,01/09/2023,VII ENMIENDA
+0203292000,0000,0000,020329,"---- - - Chuletas, costillas",CARNE DE CERDO,MARCADOR,01/09/2023,VII ENMIENDA
+0203293000,0000,0000,020329,---- - - Tocino con partes magras,CARNE DE CERDO,MARCADOR,01/09/2023,VII ENMIENDA
+0203299000,0000,0000,020329,---- - - Las demás,CARNE DE CERDO,MARCADOR,01/09/2023,VII ENMIENDA
+0207110000,0000,0000,020711,"--- - Sin trocear, frescos o refrigerados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207120000,0000,0000,020712,"--- - Sin trocear, congelados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207130000,0000,0000,020713,"--- - Trozos y despojos, frescos o refrigerados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207140010,0000,0000,020714,---Hígados,TROZOS DE POLLO,MARCADOR,21/09/2022,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+0207140010,0000,0001,020714,---Hígados. Solo para contingente de la OMC,TROZOS DE POLLO,MARCADOR,21/09/2022,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+0207140090,0000,0000,020714,---Los demás,TROZOS DE POLLO,MARCADOR,21/09/2022,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+0207140090,0000,0001,020714,---Los demás. Solo para contingente de la OMC,TROZOS DE POLLO,MARCADOR,21/09/2022,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+0207240000,0000,0000,020724,"--Sin trocear, frescos o refrigerados",MAIZ AMARILLO,VINCULADO,01/09/2017,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+0207240000,0000,0001,020724,"--Sin trocear, frescos o refrigerados - Solo para contingente de la OMC",MAIZ AMARILLO,VINCULADO,29/07/2019,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+0207250000,0000,0000,020725,"--- - Sin trocear, congelados",MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207260000,0000,0000,020726,"--- - Trozos y despojos, frescos o refrigerados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207270010,0000,0000,020727,---- - - Hígados,TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207270090,0000,0000,020727,---- - - Los demás,TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207410000,0000,0000,020741,"--- - Sin trocear, frescos o refrigerados",MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207420000,0000,0000,020742,"--- - Sin trocear, congelados",MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207430000,0000,0000,020743,"--- - Hígados grasos, frescos o refrigerados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207440000,0000,0000,020744,"--- - Los demás, frescos o refrigerados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207450000,0000,0000,020745,"--- - Los demás, congelados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207510000,0000,0000,020751,"--- - Sin trocear, frescos o refrigerados",MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207520000,0000,0000,020752,"--- - Sin trocear, congelados",MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207530000,0000,0000,020753,"--- - Hígados grasos, frescos o refrigerados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207540000,0000,0000,020754,"--- - Los demás, frescos o refrigerados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207550000,0000,0000,020755,"--- - Los demás, congelados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207600010,0000,0000,020760,"--- - Sin trocear, frescos o refrigerados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207600020,0000,0000,020760,"--- - Sin trocear, congelados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207600030,0000,0000,020760,"--- - Hígados grasos, frescos o refrigerados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207600040,0000,0000,020760,"--- - Los demás, frescos o refrigerados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0207600050,0000,0000,020760,"--- - Los demás, congelados",TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+0210120000,0000,0000,021012,--Tocino entreverado de panza (panceta) y sus trozos,CARNE DE CERDO,VINCULADO,01/09/2017,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+0210120000,0000,0002,021012,"--TOCINO ENTREVERADO DE PANZA (PANCETA) Y SUS TROZOS, Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte",CARNE DE CERDO,VINCULADO,24/11/2022,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+0210190000,0000,0000,021019,--Las demás,CARNE DE CERDO,VINCULADO,01/09/2017,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+0210190000,0000,0001,021019,"--LAS DEMAS, Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte",CARNE DE CERDO,VINCULADO,24/11/2022,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+0401100000,0000,0000,040110,-- Con un contenido de materias grasas inferior o igual al 1 % en peso,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0401200000,0000,0000,040120,"-- Con un contenido de materias grasas superior al 1 % pero inferior o igual al 6 %, en peso",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0401400000,0000,0000,040140,"-- Con un contenido de materias grasas superior al 6 % pero inferior o igual al 10 %, en peso",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0401500000,0000,0000,040150,-- Con un contenido de materias grasas superior al 10 % en peso,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402101000,0000,0000,040210,"----EN ENVASES DE CONTENIDO NETO INFERIOR O IGUAL A 2,5 KG",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402101000,0000,0001,040210,"----En envases de contenido neto inferior o igual a 2,5 Kg. Solo para contingentes de la OMC.",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402101000,0000,0002,040210,"----En envases de contenido neto inferior o igual a 2,5 kg. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402109000,0000,0000,040210,----Los demás,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402109000,0000,0001,040210,----Los demás. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402109000,0000,0002,040210,----Los demás. Solo para contingentes de la OMC.,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402211100,0000,0000,040221,"--------En envases de contenido neto inferior o igual a 2,5 Kg",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402211100,0000,0001,040221,"--------En envases de contenido neto inferior o igual a 2,5 Kg. Solo para contingentes de la OMC",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402211100,0000,0002,040221,"--------En envases de contenido neto inferior o igual a 2,5 kg. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402211900,0000,0000,040221,--------Los demás,LECHE,MARCADOR,01/09/2023,VII ENMIENDA
+0402211900,0000,0001,040221,--------Los demás. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,LECHE,MARCADOR,01/09/2023,VII ENMIENDA
+0402211900,0000,0002,040221,--------Los demás. Solo para contingentes de la OMC.,LECHE,MARCADOR,01/09/2023,VII ENMIENDA
+0402219100,0000,0000,040221,"--------En envases de contenido neto inferior o igual a 2,5 Kg",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402219100,0000,0001,040221,"--------En envases de contenido neto inferior o igual a 2,5 Kg. Solo para contingentes de la OMC",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402219100,0000,0002,040221,"--------En envases de contenido neto inferior o igual a 2,5 kg. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402219900,0000,0000,040221,--------Los demás,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402219900,0000,0001,040221,--------Los demás. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402219900,0000,0002,040221,--------Los demás. Solo para contingentes de la OMC.,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402291100,0000,0000,040229,"--------En envases de contenido neto inferior o igual a 2,5 Kg",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402291100,0000,0001,040229,"--------En envases de contenido neto inferior o igual a 2,5 Kg. Solo para contingentes de la OMC",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402291100,0000,0002,040229,"--------En envases de contenido neto inferior o igual a 2,5 kg. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402291900,0000,0000,040229,--------Los demás,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402291900,0000,0001,040229,--------Los demás. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402291900,0000,0002,040229,--------Los demás. Solo para contingentes de la OMC,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402299100,0000,0000,040229,"--------En envases de contenido neto inferior o igual a 2,5 kg",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402299100,0000,0001,040229,"--------En envases de contenido neto inferior o igual a 2,5 Kg. Solo para contingentes de la OMC.",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402299100,0000,0002,040229,"--------En envases de contenido neto inferior o igual a 2,5 kg. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402299900,0000,0000,040229,--------Los demás,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402299900,0000,0001,040229,--------Los demás. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402299900,0000,0002,040229,--------Los demás. Solo para contingentes de la OMC,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402911000,0000,0000,040291,---- - - Leche evaporada,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402911000,0000,0001,040291,---- - - Leche evaporada. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402919000,0000,0000,040291,---- - - Las demás,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402919000,0000,0001,040291,------Las demás. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402999000,0000,0000,040299,---- - - Las demás,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0402999000,0000,0001,040299,------Las demás. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0404109000,0000,0000,040410,--- - Los demás,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0404109000,0000,0001,040410,----Las demás. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0404900000,0000,0000,040490,-- Los demás,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0404900000,0000,0001,040490,--Las demás. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0405100000,0000,0000,040510,-- Mantequilla (manteca),LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0405200000,0000,0000,040520,-- Pastas lácteas para untar,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0405200000,0000,0001,040520,-- Pastas lácteas para untar. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0405902000,0000,0000,040590,--- - Grasa láctea anhidra («butteroil»),LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0405902000,0000,0001,040590,--- - Grasa láctea anhidra («butteroil»). Para alimentos procesados de uso y consumo humano con fines de venta directa al consumidor final o Para alimentos de uso y consumo humano sin fines de venta directa al consumidor final (materia prima),LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0405909000,0000,0000,040590,--- - Las demás,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406300000,0000,0000,040630,"--Queso fundido, excepto el rallado o en polvo",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406300000,0000,0001,040630,"--Queso fundido, excepto el rallado o en polvo. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Asociación Europea de Libre Comercio.",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406300000,0000,0002,040630,"--Queso fundido, excepto el rallado o en polvo. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406904000,0000,0000,040690,"----Con un contenido de humedad inferior al 50 % en peso, calculado sobre una base totalmente desgrasada.",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406904000,0000,0001,040690,"----Con un contenido de humedad inferior al 50 % en peso, calculado sobre una base totalmente desgrasada. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte.",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406904000,0000,0002,040690,"----Con un contenido de humedad inferior al 50 % en peso, calculado sobre una base totalmente desgrasada. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Asociación Europea de Libre Comercio.",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406905000,0000,0000,040690,"----Con un contenido de humedad superior o igual al 50 % pero inferior al 56 %, en peso, calculado sobre una base totalmente desgrasada.",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406905000,0000,0001,040690,"----Con un contenido de humedad superior o igual al 50 % pero inferior al 56 %, en peso, calculado sobre una base totalmente desgrasada. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte.",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406905000,0000,0002,040690,"----Con un contenido de humedad superior o igual al 50 % pero inferior al 56 %, en peso, calculado sobre una base totalmente desgrasada. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Asociación Europea de Libre Comercio.",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406906000,0000,0000,040690,"----Con un contenido de humedad superior o igual al 56 % pero inferior al 69 %, en peso, calculado sobre una base totalmente desgrasada.",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406906000,0000,0001,040690,"----Solamente para importaciones provenientes bajo contingente. Arancel 0 %. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte. Aplica para productos con un contenido de humedad superior o igual al 56 % pero inferior o igual al 63,5 %, en peso, calculado sobre una base totalmente desgrasada.",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406906000,0000,0002,040690,"----Solamente para importaciones provenientes bajo contingente. Arancel 0 %. Acuerdo Multipartes con Unión Europea y Acuerdo Comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte. Aplica para productos con un contenido de humedad superior al 63,5 % pero inferior o igual al 69 %, en peso, calculado sobre una base totalmente desgrasada.",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406906000,0000,0003,040690,"----Aplica para productos con un contenido de humedad superior o igual al 56 % pero inferior o igual al 63,5 %, en peso, calculado sobre una base totalmente desgrasada. Provenientes de la Unión Europea, solo cuando exceda el cupo preestablecido en el Acuerdo Multipartes con Unión Europea.",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406906000,0000,0004,040690,"----Con un contenido de humedad superior o igual al 56 % pero inferior al 69 %, en peso, calculado sobre una base totalmente desgrasada. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Asociación Europea de Libre Comercio.",LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406909000,0000,0000,040690,----Los demás,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406909000,0000,0001,040690,----Los demás. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+0406909000,0000,0002,040690,----Los demás. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Asociación Europea de Libre Comercio.,LECHE,VINCULADO,01/09/2023,VII ENMIENDA
+1001190000,0000,0000,100119,--- - Los demás,TRIGO,MARCADOR,01/09/2023,VII ENMIENDA
+1001190000,0000,0001,100119,----Los demás. Solo para contingente de la OMC,TRIGO,MARCADOR,01/09/2023,VII ENMIENDA
+1001991000,0000,0000,100199,------ Los demás trigos,TRIGO,VINCULADO,01/01/2025,VII ENMIENDA
+1001991000,0000,0001,100199,------Los demás trigos. Solo para contingente de la OMC,TRIGO,VINCULADO,01/09/2023,VII ENMIENDA
+1001992000,0000,0000,100199,---Morcajo (tranquillón),TRIGO,VINCULADO,01/09/2017,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1001992000,0000,0001,100199,---Morcajo (tranquillón) - Solo para contingente de la OMC,TRIGO,VINCULADO,29/07/2019,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1003900010,0000,0000,100390,--- - Para malteado o elaboración de cerveza,CEBADA # 2,MARCADOR,01/09/2023,VII ENMIENDA
+1003900010,0000,0001,100390,----Para malteado o elaboración de cerveza - Solo para contingente de la OMC,CEBADA # 2,MARCADOR,01/09/2023,VII ENMIENDA
+1003900090,0000,0000,100390,--- - Las demás,CEBADA # 2,MARCADOR,01/09/2023,VII ENMIENDA
+1003900090,0000,0001,100390,----Las demás - Solo para contingente de la OMC,CEBADA # 2,MARCADOR,01/09/2023,VII ENMIENDA
+1005901100,0000,0000,100590,---- - - Amarillo,MAIZ AMARILLO,MARCADOR,01/09/2023,VII ENMIENDA
+1005901100,0000,0001,100590,------Amarillo - Solo para contingente de la OMC,MAIZ AMARILLO,MARCADOR,01/09/2023,VII ENMIENDA
+1005901200,0000,0000,100590,---Blanco,MAIZ BLANCO,MARCADOR,01/09/2017,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1005901200,0000,0001,100590,---Blanco - Solo para contingente de la OMC,MAIZ BLANCO,MARCADOR,29/07/2019,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1005901900,0000,0000,100590,---LOS DEMAS,MAIZ AMARILLO,VINCULADO,01/09/2017,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1005901900,0000,0001,100590,---LOS DEMAS - Solo para contingente de la OMC,MAIZ AMARILLO,VINCULADO,29/07/2019,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1005903000,0000,0000,100590,--- - Blanco gigante (Zea mays amilacea cv. gigante),MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+1005904000,0000,0000,100590,--- - Morado (Zea mays amilacea cv. morado),MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+1005909000,0000,0000,100590,--- - Los demás,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+1006109000,0000,0000,100610,--Los demás,ARROZ 10 % PARTIDO,VINCULADO,01/09/2017,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1006200000,0000,0000,100620,-- Arroz descascarillado (arroz cargo o arroz pardo),ARROZ 10 % PARTIDO,VINCULADO,01/09/2023,VII ENMIENDA
+1006200000,0000,0001,100620,--Arroz descascarillado de grano grande. Solo para exportaciones según resolución No. 009-2015 del Comité Ejecutivo del COMEX.,ARROZ 10 % PARTIDO,VINCULADO,01/09/2023,VII ENMIENDA
+1006300000,0000,0000,100630,"-Arroz semiblanqueado o blanqueado, incluso pulido o glaseado",ARROZ 10 % PARTIDO,MARCADOR,01/09/2017,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1006400000,0000,0000,100640,-- Arroz partido,ARROZ 10 % PARTIDO,VINCULADO,01/09/2023,VII ENMIENDA
+1007900000,0000,0000,100790,-Los demás,MAIZ AMARILLO,VINCULADO,01/09/2017,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1007900000,0000,0001,100790,-Los demás - Solo para contingente de la OMC,MAIZ AMARILLO,VINCULADO,29/07/2019,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1101000000,0000,0000,110100,Harina de trigo o de morcajo (tranquillón).,TRIGO,VINCULADO,01/09/2023,VII ENMIENDA
+1101000000,0000,0001,110100,Harina de trigo o de morcajo (tranquillon). Solo para exportaciones según resolución No. 009-2015 del Comité Ejecutivo del COMEX.,TRIGO,VINCULADO,01/09/2023,VII ENMIENDA
+1102200000,0000,0000,110220,-- Harina de maíz,MAIZ BLANCO,VINCULADO,01/09/2023,VII ENMIENDA
+1103110000,0000,0000,110311,--- - De trigo,TRIGO,VINCULADO,26/06/2025,VII ENMIENDA
+1107100000,0000,0000,110710,-Sin tostar,CEBADA # 2,VINCULADO,01/09/2017,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1107100000,0000,0001,110710,-Sin tostar - Solo para contingente de la OMC,CEBADA # 2,VINCULADO,29/07/2019,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1107200000,0000,0000,110720,-- Tostada,CEBADA # 2,VINCULADO,01/09/2023,VII ENMIENDA
+1108110000,0000,0000,110811,--Almidón de trigo,TRIGO,VINCULADO,01/09/2017,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1108110000,0000,0001,110811,--Almidón de trigo - Solo para contingente de la OMC,TRIGO,VINCULADO,29/07/2019,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1108120000,0000,0000,110812,--Almidón de maíz,MAIZ AMARILLO,VINCULADO,01/09/2017,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1108120000,0000,0001,110812,--Almidón de maíz - Solo para contingente de la OMC,MAIZ AMARILLO,VINCULADO,29/07/2019,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1108190000,0000,0000,110819,--- - Los demás almidones y féculas,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+1201900000,0000,0000,120190,-- Las demás,SOYA EN GRANO,MARCADOR,01/09/2023,VII ENMIENDA
+1202300000,0000,0000,120230,-- Para siembra,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1202410000,0000,0000,120241,--- - Con cáscara,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1202420000,0000,0000,120242,"--- - Sin cáscara, incluso quebrantados",SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1205109000,0000,0000,120510,--- - Las demás,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1205909000,0000,0000,120590,--- - Las demás,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1206009000,0000,0000,120600,-- Las demás,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1207109000,0000,0000,120710,--- - Las demás,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1207309000,0000,0000,120730,--- - Las demás,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1207409000,0000,0000,120740,--- - Las demás,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1207609000,0000,0000,120760,--- - Las demás,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1207709000,0000,0000,120770,--- - Las demás,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1207999100,0000,0000,120799,----- - - - Semillas de Karité,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1207999900,0000,0000,120799,----- - - - Los demás,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1208100000,0000,0000,120810,"-- De habas (porotos, frijoles, fréjoles) de soja (soya)",SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1208900010,0000,0000,120890,--- - De camelina,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1208900020,0000,0000,120890,--- - De colza,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1208900090,0000,0000,120890,--- - Las demás,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+1501100000,0000,0000,150110,-- Manteca de cerdo,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1501200000,0000,0000,150120,-- Las demás grasas de cerdo,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1501900000,0000,0000,150190,-- Las demás,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1502101000,0000,0000,150210,--- - Desnaturalizado,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1502109000,0000,0000,150210,--- - Los demás,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1502901000,0000,0000,150290,--- - Desnaturalizadas,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1502909000,0000,0000,150290,--- - Los demás,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1503000000,0000,0000,150300,"Estearina solar, aceite de manteca de cerdo, oleoestearina, oleomargarina y aceite de sebo, sin emulsionar, mezclar ni preparar de otro modo.",ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1506001000,0000,0000,150600,-- Aceite de pie de buey,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1506009000,0000,0000,150600,-- Los demás,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1507100000,0000,0000,150710,"-- Aceite en bruto, incluso desgomado",ACEITE DE SOYA,MARCADOR,01/09/2023,VII ENMIENDA
+1507901000,0000,0000,150790,--- - Con adición de sustancias desnaturalizantes en una proporción inferior o igual al 1 %,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1507909000,0000,0000,150790,--- - Los demás,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1508100000,0000,0000,150810,-- Aceite en bruto,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1508900000,0000,0000,150890,-- Los demás,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1511100000,0000,0000,151110,-- Aceite en bruto,ACEITE DE PALMA,MARCADOR,01/09/2023,VII ENMIENDA
+1511900000,0000,0000,151190,-- Los demás,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1512111000,0000,0000,151211,---- - - De girasol,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1512112000,0000,0000,151211,---- - - De cártamo,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1512191000,0000,0000,151219,---- - - De girasol,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1512192000,0000,0000,151219,---- - - De cártamo,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1512210000,0000,0000,151221,"--- - Aceite en bruto, incluso sin gosipol",ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1512290000,0000,0000,151229,--- - Los demás,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1513110000,0000,0000,151311,--- - Aceite en bruto,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1513190000,0000,0000,151319,--- - Los demás,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1513211000,0000,0000,151321,---- - - De almendra de palma (palmiste),ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1513291000,0000,0000,151329,---- - - De almendra de palma (palmiste),ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1514110000,0000,0000,151411,--- - Aceites en bruto,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1514190000,0000,0000,151419,--- - Los demás,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1514910000,0000,0000,151491,--- - Aceites en bruto,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1514990000,0000,0000,151499,--- - Los demás,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1515210000,0000,0000,151521,--- - Aceite en bruto,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1515290000,0000,0000,151529,--- - Los demás,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1515300000,0000,0000,151530,-- Aceite de ricino y sus fracciones,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1515500000,0000,0000,151550,-- Aceite de sésamo (ajonjolí) y sus fracciones,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1515600000,0000,0000,151560,"-- Grasas y aceites, de origen microbiano, y sus fracciones",ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1515900010,0000,0000,151590,--- - Aceite de jojoba,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1515900090,0000,0000,151590,--- - Los demás,ACEITE DE SOYA,VINCULADO,01/09/2023,VII ENMIENDA
+1516200000,0000,0000,151620,"-- Grasas y aceites, vegetales, y sus fracciones",ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1516300000,0000,0000,151630,"-- Grasas y aceites, de origen microbiano, y sus fracciones",ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1517100000,0000,0000,151710,"-Margarina, excepto la margarina líquida",ACEITE DE PALMA,VINCULADO,01/09/2017,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1517100000,0000,0001,151710,"-Margarina, excepto la margarina líquida. SOLO PARA EXPORTACIONES SEGUN RESOLUCION NO. 009-2015 DEL COMITE EJECUTIVO DEL COMEX.",ACEITE DE PALMA,VINCULADO,01/09/2017,RESOLUCION N°020-2017 EL PLENO DEL COMEX
+1517900000,0000,0000,151790,-- Las demás,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1518001000,0000,0000,151800,-- Linoxina,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1518009010,0000,0000,151800,--- - Aceite epoxidado de soya,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1518009090,0000,0000,151800,--- - Los demás,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+1601000090,0000,0000,160100,-- Los demás,CARNE DE CERDO,VINCULADO,01/09/2023,VII ENMIENDA
+1601000090,0000,0001,160100,-- Los demás. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,CARNE DE CERDO,VINCULADO,01/09/2023,VII ENMIENDA
+1602311000,0000,0000,160231,---- - - En trozos sazonados y congelados,TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+1602321000,0000,0000,160232,---- - - En trozos sazonados y congelados,TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+1602391000,0000,0000,160239,---- - - En trozos sazonados y congelados,TROZOS DE POLLO,VINCULADO,01/09/2023,VII ENMIENDA
+1602410000,0000,0000,160241,--- - Jamones y trozos de jamón,CARNE DE CERDO,VINCULADO,01/09/2023,VII ENMIENDA
+1602410000,0000,0001,160241,--- - Jamones y trozos de jamón. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,CARNE DE CERDO,VINCULADO,01/09/2023,VII ENMIENDA
+1602420000,0000,0000,160242,--- - Paletas y trozos de paleta,CARNE DE CERDO,VINCULADO,01/09/2023,VII ENMIENDA
+1602420000,0000,0002,160242,--- - Paletas y trozos de paleta. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,CARNE DE CERDO,VINCULADO,01/09/2023,VII ENMIENDA
+1701120000,0000,0000,170112,--- - De remolacha,AZUCAR CRUDA,VINCULADO,01/09/2023,VII ENMIENDA
+1701140000,0000,0000,170114,--- - Los demás azúcares de caña,AZUCAR CRUDA,MARCADOR,01/09/2023,VII ENMIENDA
+1701910000,0000,0000,170191,--- - Con adición de aromatizante o colorante,AZUCAR BLANCA,VINCULADO,01/09/2023,VII ENMIENDA
+1701991000,0000,0000,170199,---- - - Sacarosa químicamente pura,AZUCAR BLANCA,VINCULADO,01/09/2023,VII ENMIENDA
+1701999010,0000,0000,170199,----- - - - Orgánico certificado,AZUCAR BLANCA,MARCADOR,01/09/2023,VII ENMIENDA
+1701999090,0000,0000,170199,----- - - - Los demás. Para alimentos procesados de uso y consumo humano con fines de venta directa al consumidor final o Para alimentos de uso y consumo humano sin fines de venta directa al consumidor final (materia prima),AZUCAR BLANCA,MARCADOR,01/09/2023,VII ENMIENDA
+1701999090,0000,0003,170199,----- - - - Los demás. No INEN para los que cumplan con el numeral 2.2 del Campo de Aplicación del RTE INEN 160 (Resolución N°025-2017 COMEX),AZUCAR BLANCA,MARCADOR,01/09/2023,VII ENMIENDA
+1702302000,0000,0000,170230,--- - Jarabe de glucosa,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+1702309000,0000,0000,170230,--- - Las demás. Para alimentos procesados de uso y consumo humano con fines de venta directa al consumidor final o Para alimentos de uso y consumo humano sin fines de venta directa al consumidor final (materia prima),MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+1702309000,0000,0001,170230,--- - Las demás. Solo para contingente de la OMC,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+1702401000,0000,0000,170240,--- - Glucosa,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+1702401000,0000,0001,170240,--- - Glucosa. Solo para contingente de la OMC,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+1702402000,0000,0000,170240,--- - Jarabe de glucosa. Para alimentos procesados de uso y consumo humano con fines de venta directa al consumidor final o Para alimentos de uso y consumo humano sin fines de venta directa al consumidor final (materia prima),MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+1702402000,0000,0001,170240,--- - Jarabe de glucosa. Solo para contingente de la OMC,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+1702600000,0000,0000,170260,"-- Las demás fructosas y jarabe de fructosa, con un contenido de fructosa sobre producto seco superior al 50 % en peso, excepto el azúcar invertido",AZUCAR BLANCA,VINCULADO,01/09/2023,VII ENMIENDA
+1702902000,0000,0000,170290,--- - Azúcar y melaza caramelizados,AZUCAR BLANCA,VINCULADO,01/09/2023,VII ENMIENDA
+1702903000,0000,0000,170290,--- - Azúcares con adición de aromatizante o colorante,AZUCAR BLANCA,VINCULADO,01/09/2023,VII ENMIENDA
+1702904000,0000,0000,170290,--- - Los demás jarabes,AZUCAR BLANCA,VINCULADO,01/09/2023,VII ENMIENDA
+1702909000,0000,0000,170290,--- - Los demás,AZUCAR BLANCA,VINCULADO,01/09/2023,VII ENMIENDA
+1703100000,0000,0000,170310,-- Melaza de caña,AZUCAR BLANCA,VINCULADO,01/09/2023,VII ENMIENDA
+1703900000,0000,0000,170390,-- Las demás,AZUCAR BLANCA,VINCULADO,01/09/2023,VII ENMIENDA
+1902190000,0000,0000,190219,--- - Las demás,TRIGO,VINCULADO,01/09/2023,VII ENMIENDA
+2301201110,0000,0000,230120,----- - - - Elaborados a partir de pescado entero,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+2301201190,0000,0000,230120,----- - - - Los demás,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+2301201910,0000,0000,230120,----- - - - Elaborados a partir de pescado entero,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+2301201990,0000,0000,230120,----- - - - Los demás,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+2302100000,0000,0000,230210,-- De maíz,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2302300010,0000,0000,230230,"--- - Semita de trigo, semita de buckwheat, afrechillo de trigo",MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2302300090,0000,0000,230230,--- - Los demás,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2302400000,0000,0000,230240,-- De los demás cereales,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2304000000,0000,0000,230400,"Tortas y demás residuos sólidos de la extracción del aceite de soja (soya), incluso molidos o en «pellets».",SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+2304000000,0000,0003,230400,"Tortas y demás residuos sólidos de la extracción del aceite de soja (soya), incluso molidos o en «pellets». Solo para contingente de la OMC",SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+2306100000,0000,0000,230610,-- De semillas de algodón,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+2306300000,0000,0000,230630,-- De semillas de girasol,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+2306900010,0000,0000,230690,--- - Pasta de sésamo,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+2306900020,0000,0000,230690,--- - Pasta de cáñamo,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+2306900090,0000,0000,230690,--- - Los demás,SOYA EN GRANO,VINCULADO,01/09/2023,VII ENMIENDA
+2308009000,0000,0000,230800,-- Las demás,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309109010,0000,0000,230910,"---- - - Presentados en envases herméticos, con un contenido de humedad que sea inferior o igual al 14 %",MAIZ AMARILLO,VINCULADO,08/05/2026,VII ENMIENDA
+2309109010,0000,0001,230910,"---- - - Presentados en envases herméticos, con un contenido de humedad que sea inferior o igual al 14 %. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte",MAIZ AMARILLO,VINCULADO,08/05/2026,VII ENMIENDA
+2309109090,0000,0000,230910,---- - - Los demás,MAIZ AMARILLO,VINCULADO,08/05/2026,VII ENMIENDA
+2309109090,0000,0001,230910,---- - - Los demás. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,MAIZ AMARILLO,VINCULADO,08/05/2026,VII ENMIENDA
+2309901000,0000,0000,230990,--- - Preparaciones forrajeras con adición de melazas o de azúcar,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309901000,0000,0001,230990,--- - Preparaciones forrajeras con adición de melazas o de azúcar. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909011,0000,0004,230990,----- - - - Para uso acuícola en forma de hojuelas,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909011,0000,0010,230990,----- - - - Para uso acuícola en forma de hojuelas. (Los demás alimentos para animales que contengan leche o derivados de leche no comprendidos en ninguna otra parte excepto los demás que contengan más del 10 % en peso de sólidos de leche (sustitutos de la leche). SOLO PARA EXPORTACIONES SEGUN RESOLUCION NO. 006-2014 DEL COMITE EJECUTIVO DEL COMEX.),MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909011,0000,0012,230990,----- - - - Para uso acuícola en forma de hojuelas. Suspensión de la aplicación del sistema andino de franja de precios exclusivamente para productos que no contengan maíz,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909011,0000,0021,230990,----- - - - Para uso acuícola en forma de hojuelas. Suspensión de la aplicación del sistema andino de franja de precios exclusivamente para productos que no contengan maíz (Los demás alimentos para animales que contengan leche o derivados de leche no comprendidos en ninguna otra parte excepto los demás que contengan más del 10 % en peso de sólidos de leche (sustitutos de la leche). SOLO PARA EXPORTACIONES SEGUN RESOLUCION NO. 006-2014 DEL COMITE EJECUTIVO DEL COMEX.),MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909011,0000,0025,230990,----- - - - Para uso acuícola en forma de hojuelas. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte Se excluye del cupo a productos con contenidos de arroz y maíz.,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909013,0000,0000,230990,----- - - - Para uso acuícola cuya partícula tenga una dimensión de hasta 1.200 micras de diámetro,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909013,0000,0002,230990,----- - - - Para uso acuícola cuya partícula tenga una dimensión de hasta 1.200 micras de diámetro. Los demás alimentos para animales que contengan leche o derivados de leche no comprendidos en ninguna otra parte excepto los demás que contengan más del 10 % en peso de sólidos de leche (sustitutos de la leche). Solo para exportaciones según Resolución No. 006-2014 del comité ejecutivo del COMEX),MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909013,0000,0003,230990,----- - - - Para uso acuícola cuya partícula tenga una dimensión de hasta 1.200 micras de diámetro. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte Se excluye del cupo a productos con contenidos de arroz y maíz.,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909013,0000,0004,230990,"----- - - - Para uso acuícola cuya partícula tenga una dimensión de hasta 1.200 micras de diámetro. Suspensión de la aplicación del Sistema de Franja de Precios exclusivamente para
+productos que no contengan maíz y/o subproductos de maíz y que sirvan como alimento iniciador obtenidos mediante microextrusión o aglomerado para camarones con peso de hasta 2 gramos.",MAIZ AMARILLO,VINCULADO,05/01/2024,VII ENMIENDA
+2309909013,0000,0005,230990,----- - - - Para uso acuícola cuya partícula tenga una dimensión de hasta 1.200 micras de diámetro. Solamente para importaciones provenientes bajo contingente Arancel 0% Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte Se excluye del cupo a productos con contenidos de arroz y maíz. Suspensión de la aplicación del Sistema Andino de Franja de Precios exclusivamente para productos que no contengan maíz y/o subproductos de maíz y que sirvan como alimento iniciador obtenidos mediante micro extrusión o aglomerado para camarones con peso de hasta 2 gramos.,MAIZ AMARILLO,VINCULADO,05/01/2024,VII ENMIENDA
+2309909018,0000,0000,230990,----- - - - Las demás para uso acuícola,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909018,0000,0002,230990,----- - - - Las demás para uso acuícola. (Los demás alimentos para animales que contengan leche o derivados de leche no comprendidos en ninguna otra parte excepto los demás que contengan más del 10 % en peso de sólidos de leche (sustitutos de la leche). Solo para exportaciones según Resolución No. 006-2014 del comité ejecutivo del COMEX),MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909018,0000,0003,230990,----- - - - Las demás para uso acuícola. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte Se excluye del cupo a productos con contenidos de arroz y maíz),MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909019,0000,0000,230990,----- - - - Los demás,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909019,0000,0010,230990,----- - - - Los demás. (Los demás alimentos para animales que contengan leche o derivados de leche no comprendidos en ninguna otra parte excepto los demás que contengan más del 10 % en peso de sólidos de leche (sustitutos de la leche). SOLO PARA EXPORTACIONES SEGUN RESOLUCION NO. 006-2014 DEL COMITE EJECUTIVO DEL COMEX.),MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909019,0000,0011,230990,----- - - - Los demás. Para productos veterinarios registrados en AGROCALIDAD) Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte Se excluye del cupo a productos con contenidos de arroz y maíz.,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909091,0000,0000,230990,----- - - - Alimentos para perros o gatos acondicionados a la venta al por mayor,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909091,0000,0010,230990,----- - - - Alimentos para perros o gatos acondicionados a la venta al por mayor. (Los demás alimentos para animales que contengan leche o derivados de leche no comprendidos en ninguna otra parte excepto los demás que contengan más del 10 % en peso de sólidos de leche (sustitutos de la leche). SOLO PARA EXPORTACIONES SEGUN RESOLUCION NO. 006-2014 DEL COMITE EJECUTIVO DEL COMEX.),MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909091,0000,0011,230990,----- - - - Alimentos para perros o gatos acondicionados a la venta al por mayor. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte Se excluye del cupo a productos con contenidos de arroz y maíz.,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909099,0000,0000,230990,----- - - - Los demás,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909099,0000,0003,230990,"----- - - - Los demás. REQUIERE MAGAP. Sólo para mercancías que no estén prohibidas por el ACUERDO No. 043 MAGAP (SE DECLARA COMO MEDIDA PRIMORDIAL, LA VIGILANCIA EPIDEMIOLÓGICA EN LA REPRODUCCIÓN Y CULTIVO DE CAMARÓN; ASÍ COMO DE LOS PRODUCTOS E INSUMOS PARA LA ACUACULTURA, AL HABERSE PRESENTADO CASOS DEL SÍNDROME DE MORTALIDAD TEMPRANA SÍNDROME DE LA NECROSIS HEPATOPANCREÁTICA AGUDA EMS/AHPNS); ni tampoco por prohibiciones del extindo SESA resoluciones 1 y 4.",MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909099,0000,0004,230990,"----- - - - Los demás. Para productos veterinarios registrados en AGROCALIDAD)Sólo para mercancías que no estén prohibidas por el ACUERDO No. 043 MAGAP(SE DECLARA COMO MEDIDA PRIMORDIAL, LA VIGILANCIA EPIDEMIOLÓGICA EN LA REPRODUCCIÓN Y CULTIVO DE CAMARÓN; ASÍ COMO DE LOS PRODUCTOS E INSUMOS PARA LA ACUACULTURA, AL HABERSE PRESENTADO CASOS DEL SÍNDROME DE MORTALIDAD TEMPRANA SÍNDROME DE LA NECROSIS HEPATOPANCREÁTICA AGUDA EMS/AHPNS); ni tampoco por prohibiciones del extindo SESA resoluciones 1 y 4.",MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909099,0000,0010,230990,----- - - - Los demás. (Los demás alimentos para animales que contengan leche o derivados de leche no comprendidos en ninguna otra parte excepto los demás que contengan más del 10 % en peso de sólidos de leche (sustitutos de la leche). SOLO PARA EXPORTACIONES SEGUN RESOLUCION NO. 006-2014 DEL COMITE EJECUTIVO DEL COMEX.),MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+2309909099,0000,0011,230990,----- - - - Los demás. Solamente para importaciones provenientes bajo contingente. Arancel 0%. Acuerdo Multipartes con Unión Europea y Acuerdo comercial entre Reino Unido de Gran Bretaña e Irlanda del Norte Se excluye del cupo a productos con contenidos de arroz y maíz.,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+3505100000,0000,0000,350510,-- Dextrina y demás almidones y féculas modificados,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+3505200000,0000,0000,350520,-- Colas,MAIZ AMARILLO,VINCULADO,01/09/2023,VII ENMIENDA
+3823110000,0000,0000,382311,--- - Ácido esteárico,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+3823120000,0000,0000,382312,--- - Ácido oleico,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+3823190000,0000,0000,382319,--- - Los demás,ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
+3823190000,0000,0001,382319,"--- - Los demás ácidos grasos monocarboxílicos industriales; aceites ácidos de la refinación no comprendidos en otra parte, excepto de coco, palma y palmiste. SOLO PARA EXPORTACIONES SEGUN RESOLUCION NO. 009-2015 DEL COMITE EJECUTIVO DEL COMEX.",ACEITE DE PALMA,VINCULADO,01/09/2023,VII ENMIENDA
