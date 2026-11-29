@@ -46,3 +46,22 @@
   if (mq.addEventListener) mq.addEventListener("change", aplicar);
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", aplicar); else aplicar();
 })();
+
+/* Cifras en anillos: cada tarjeta .kpi pasa a un anillo (si es un porcentaje, se llena según el valor) */
+(function () {
+  function armar() {
+    document.querySelectorAll(".kpi").forEach(function (k) {
+      var v = k.querySelector(".v");
+      if (!v || k.classList.contains("anillo-kpi")) return;
+      var t = v.textContent.trim(), m = t.match(/^(\d{1,3}(?:,\d+)?)\s?%$/);
+      var a = document.createElement("div");
+      a.className = "anillo" + (m ? "" : " linea");
+      if (m) a.style.setProperty("--p", Math.min(100, parseFloat(m[1].replace(",", "."))));
+      v.style.fontSize = t.length <= 6 ? "30px" : t.length <= 9 ? "23px" : "18px";
+      k.insertBefore(a, v); a.appendChild(v);
+      k.classList.add("anillo-kpi");
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", armar); else armar();
+  window.armarAnillos = armar;   // para las cifras que se dibujan después (por ejemplo, en «Consultá un dato»)
+})();

@@ -111,3 +111,21 @@ small { font-size: max(12px, .75em); }
 /* Gráficos de Datawrapper: interactivos en pantalla */
 .dw-embed { display: block; }
 @media print { .dw-embed { display: none !important; } }
+
+/* Cifras en anillos: el porcentaje llena el anillo; las demás cifras van en un círculo de línea fina */
+.kpi.anillo-kpi { background: none !important; border: none !important; box-shadow: none !important; padding: 6px 4px !important;
+  display: flex; flex-direction: column; align-items: center; text-align: center; }
+.kpi.anillo-kpi::before, .kpi.anillo-kpi::after { display: none !important; }
+.anillo { position: relative; width: 136px; height: 136px; display: grid; place-items: center; flex: 0 0 auto; }
+.anillo::before { content: ""; position: absolute; inset: 0; border-radius: 50%;
+  background: conic-gradient(var(--anillo-color, #774d78) calc(var(--p, 0) * 1%), var(--anillo-pista, rgba(119,77,120,.16)) 0);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 12px), #000 calc(100% - 11px));
+          mask: radial-gradient(farthest-side, transparent calc(100% - 12px), #000 calc(100% - 11px)); }
+.anillo.linea::before { background: var(--anillo-linea, rgba(119,77,120,.35));
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px));
+          mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px)); }
+.anillo .v { position: relative; margin: 0 !important; line-height: 1.05 !important; padding: 0 16px; }
+.kpi.anillo-kpi .l { margin-top: 10px; max-width: 220px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .anillo { --anillo-color: #c9a6cb; --anillo-pista: rgba(201,166,203,.18); --anillo-linea: rgba(201,166,203,.45); } }
+:root[data-theme="dark"] .anillo { --anillo-color: #c9a6cb; --anillo-pista: rgba(201,166,203,.18); --anillo-linea: rgba(201,166,203,.45); }
+@media print { .anillo::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
