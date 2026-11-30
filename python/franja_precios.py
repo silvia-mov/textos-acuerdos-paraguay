@@ -57,12 +57,40 @@ def arancel_ecuador():
             "ecuador_franja_precios")
 
 
+MESES = {m: i for i, m in enumerate(["ENERO", "FEBRERO", "MARZO", "ABRIL", "MAYO", "JUNIO", "JULIO", "AGOSTO", "SEPTIEMBRE",
+                                      "OCTUBRE", "NOVIEMBRE", "DICIEMBRE"], 1)}
+MESES["SETIEMBRE"] = 9
+# Circulares con la tabla escaneada como imagen: valores leídos de la imagen (producto marcador: derecho variable, arancel total,
+# precio de referencia).
+LECTURA_MANUAL = {
+    692: ("2024-01-16", {"Carne de cerdo": (0, 20, 2443), "Trozos de pollo": (164, 184, 1059), "Leche entera": (31, 51, 3144),
+                         "Trigo": (0, 15, 312), "Cebada": (11, 26, 226), "Maíz amarillo": (15, 30, 230), "Maíz blanco": (4, 19, 278),
+                         "Arroz blanco": (-20, 0, 701), "Soya en grano": (0, 15, 537), "Aceite crudo de soya": (4, 24, 899),
+                         "Aceite crudo de palma": (0, 20, 987), "Azúcar crudo": (-10, 10, 487), "Azúcar blanco": (-16, 4, 631)}),
+    749: ("2026-06-01", {"Carne de cerdo": (0, 20, 2887), "Trozos de pollo": (155, 175, 1370), "Leche entera": (20, 40, 3589),
+                         "Trigo": (2, 17, 326), "Cebada": (-9, 6, 279), "Maíz amarillo": (23, 38, 243), "Maíz blanco": (22, 37, 261),
+                         "Arroz blanco": (17, 37, 459), "Soya en grano": (9, 24, 498), "Aceite crudo de soya": (0, 20, 1206),
+                         "Aceite crudo de palma": (-3, 17, 1476), "Azúcar crudo": (48, 68, 357), "Azúcar blanco": (39, 59, 469)}),
+}
+
+
+def vigencia_pdf(t):
+    """Fecha de inicio de la quincena según el propio comunicado («... ENTRE EL 1 Y EL 15 DE JUNIO DE 2026»). La fecha que
+    publica el sitio de la CAN tiene errores en algunas circulares (otro mes); la del PDF es la correcta."""
+    m = re.search(r"ENTRE EL\s+(\d+)\s+Y\s+(?:EL\s+)?\d+\s+DE\s+([A-ZÁÉÍÓÚ]+)\s+DE\s+(\d{4})", t.upper())
+    if not m or m.group(2) not in MESES:
+        return None
+    dia = 16 if int(m.group(1)) >= 15 else 1
+    return f"{m.group(3)}-{MESES[m.group(2)]:02d}-{dia:02d}"
+
+
 def leer_circular(pdf):
     """Tabla «Precios de referencia, rebajas arancelarias, derechos adicionales y arancel total» del producto marcador."""
     t = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True).stdout
     i = t.find("REBAJAS ARANCELARIAS")
     if i < 0:
         return []
+    desde = vigencia_pdf(t[i:i + 600])
     filas = []
     for linea in t[i:i + 6000].splitlines():
         for p in PRODUCTOS:
@@ -71,8 +99,10 @@ def leer_circular(pdf):
                 pct = re.findall(r"-?\d+%", resto)
                 num = [n for n in re.findall(r"-?\d[\d,\.]*%?", resto) if not n.endswith("%")]
                 if len(pct) >= 2:
-                    filas.append({"PRODUCTO": p, "PRECIO_REFERENCIA_USD_T": float(num[1].replace(",", "")) if len(num) > 1 else None,
-                                  "DERECHO_VARIABLE_PCT": float(pct[0][:-1]), "ARANCEL_TOTAL_NMF_PCT": float(pct[1][:-1])})
+                    filas.append({"VIGENCIA_DESDE": desde, "PRODUCTO": p,
+                                  "PRECIO_REFERENCIA_USD_T": float(num[1].replace(",", "")) if len(num) > 1 else None,
+                                  "DERECHO_VARIABLE_PCT": float(pct[0][:-1]), "ARANCEL_TOTAL_NMF_PCT": float(pct[1][:-1]),
+                                  "LECTURA": "texto del PDF"})
     return filas
 
 
@@ -99,9 +129,20 @@ def circulares_can(cache):
                 continue
             pdf.write_bytes(r.content)
             time.sleep(0.5)
-        for f in leer_circular(pdf):
+        leidas = leer_circular(pdf)
+        if not leidas and int(cod) in LECTURA_MANUAL:
+            desde, vals = LECTURA_MANUAL[int(cod)]
+            leidas = [{"VIGENCIA_DESDE": desde, "PRODUCTO": k, "PRECIO_REFERENCIA_USD_T": v[2], "DERECHO_VARIABLE_PCT": v[0],
+                       "ARANCEL_TOTAL_NMF_PCT": v[1], "LECTURA": "imagen escaneada, leída a mano"} for k, v in vals.items()]
+        sitio = vigencia_pdf(str(c.get("duration") or ""))
+        for f in leidas:
+            # control: si la fecha del PDF queda a más de 60 días de la publicación (p. ej. la circular 657 dice 2025 y es de
+            # 2022), se usa la del sitio
+            if f["VIGENCIA_DESDE"] and c.get("publish_date") and sitio and \
+                    abs((pd.Timestamp(f["VIGENCIA_DESDE"]) - pd.Timestamp(c["publish_date"])).days) > 60:
+                f = {**f, "VIGENCIA_DESDE": sitio, "LECTURA": f["LECTURA"] + " (fecha corregida con la del sitio)"}
             filas.append({"CIRCULAR": int(cod), "VIGENCIA": c.get("duration"), "PUBLICADA": c.get("publish_date"), **f})
-    d = pd.DataFrame(filas).sort_values(["PUBLICADA", "PRODUCTO"])
+    d = pd.DataFrame(filas).sort_values(["VIGENCIA_DESDE", "PRODUCTO"])
     guardar(d, "can_franja_precios_quincenal")
 
 
