@@ -146,6 +146,13 @@ def circulares_can(cache):
     guardar(d, "can_franja_precios_quincenal")
 
 
+# Ítems con cupo cuyo texto reconocido sale cortado: preferencia fija FUERA del cupo, leída en la imagen del Apéndice 3.7
+# (páginas 3 a 13 del documento).
+LECTURA_MANUAL_AP37 = {"02062100": 25, "02062200": 25, "02062910": 25, "04022110": 0, "04022120": 0, "04022910": 0,
+                       "04022920": 0, "04029110": 0, "04029120": 0, "04029910": 0, "04029920": 0, "04031090": 10,
+                       "04039010": 10, "04039090": 10, "04052000": 20, "04059090": 0, "04061090": 0}
+
+
 def preferencias_congeladas():
     """Apéndice 3.7 (texto reconocido de la imagen): ítem por ítem, si no se desgrava (artículo 24 o «no se desgrava») y
     cuál es su preferencia fija (punto inicial de desgravación, o la de fuera del cupo cuando hay cupo)."""
@@ -156,12 +163,16 @@ def preferencias_congeladas():
         b = re.sub(r"\s+", " ", t[p:pos[i + 1][0] if i + 1 < len(pos) else p + 700][:700])
         if not re.search(r"Art[íi]culo 2[4A]|no se desgrava|no sujeto", b, re.I):
             continue
-        fuera = re.search(r"[Ff]uera de\S? [Cc]upo:? ?(\d+) ?%", b)
+        fuera = (re.search(r"permanece con una\s*\S*\s*preferencia (?:fija )?de ?(\d+) ?%", b, re.I)
+                 or re.search(r"[Ff]uera de\S? [Cc]upo:? ?(\d+) ?%", b))
         inicial = re.search(r"Punto\s*\S*\s*\S*de\s*desgravaci\S*:? ?(\d+) ?%", b, re.I)
         fija = re.search(r"preferencia fija de ?(\d+) ?%", b, re.I)
         pref = int(fuera.group(1)) if fuera else int(inicial.group(1)) if inicial else int(fija.group(1)) if fija else None
-        filas.append({"NALADISA96": cod, "SA6_APROX": cod[:6], "PREFERENCIA_FIJA_PCT": pref,
-                      "CON_CUPO": bool(re.search(r"CUPO", b)), "NOTA": b[:240]})
+        lectura = "texto reconocido"
+        if pref is None and cod in LECTURA_MANUAL_AP37:
+            pref, lectura = LECTURA_MANUAL_AP37[cod], "imagen escaneada, leída a mano"
+        filas.append({"NALADISA96": cod, "SA6_APROX": cod[:6], "PREFERENCIA_FIJA_PCT": pref, "LECTURA": lectura,
+                      "CON_CUPO": bool(re.search(r"cupo", b, re.I)), "NOTA": b[:240]})
     d = pd.DataFrame(filas).drop_duplicates("NALADISA96")
     guardar(d, "ecuador_a_paraguay_preferencias_congeladas")
 
