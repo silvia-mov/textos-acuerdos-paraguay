@@ -1,29 +1,40 @@
 # Textos de los acuerdos comerciales de Paraguay
 
-Los textos de los acuerdos comerciales de Paraguay, reunidos, sin duplicados, pasados a texto y buscables.
+Los textos de los acuerdos comerciales de Paraguay, reunidos, sin duplicados, pasados a texto y buscables, con las
+preferencias producto por producto y lo que cada acuerdo tiene de especial para Paraguay.
 
 **Página:** https://silvia-mov.github.io/textos-acuerdos-paraguay/
 
-## Primer acuerdo: ACE 72, MERCOSUR–Colombia
+## Acuerdos incluidos
 
-- `docs/ace72/textos/`: un archivo de texto por documento (Acuerdo, 9 anexos y sus apéndices, Acta de Rectificación,
-  4 protocolos adicionales, entendimientos y contingentes). Versión elegida: la de la ALADI, depositario oficial.
-- `docs/ace72/catalogo.csv` (y `.xlsx`): los 155 archivos reunidos, con su estado (texto elegido, copia de otra
-  versión, referencia o aparte) y el md5 de cada uno.
-- `docs/ace72/tablas/`: las listas de preferencias pasadas a tablas (CSV y Excel). La principal es
-  `preferencias_paraguay_colombia.csv`: una fila por código NALADISA 96, con la categoría que da Colombia a Paraguay,
-  la que da Paraguay a Colombia, el detalle de los productos con contingentes o preferencias fijas y el requisito
-  específico de origen bilateral.
+Por ahora, los acuerdos del MERCOSUR con países de la ALADI. Se irán sumando los demás acuerdos de Paraguay.
+
+| Acuerdo | Socios | Carpeta |
+|---|---|---|
+| [ACE 35](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace35/) | MERCOSUR–Chile | `docs/ace35/` |
+| [ACE 36](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace36/) | MERCOSUR–Bolivia | `docs/ace36/` |
+| [ACE 58](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace58/) | MERCOSUR–Perú | `docs/ace58/` |
+| [ACE 59](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace59/) | MERCOSUR–Colombia, Ecuador y Venezuela | `docs/ace59/` |
+| [ACE 72](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace72/) | MERCOSUR–Colombia | `docs/ace72/` |
+
+En cada carpeta:
+
+- `textos/`: un archivo de texto por documento (acuerdo, anexos, apéndices, protocolos adicionales, actas).
+  Versión elegida: la de la ALADI, depositario oficial.
+- `catalogo.csv` (y `.xlsx`): todos los archivos reunidos, con su estado (texto elegido, copia de otra versión,
+  referencia o aparte) y el md5 de cada uno.
+- `tablas/`: listas de preferencias, acuerdos bilaterales de Paraguay y aranceles del socio en la OMC, en CSV y Excel.
+- `LEEME.md` (donde lo hay): detalles propios de ese acuerdo.
 
 ## Cómo se arma
 
 ```
-python python/ace72_armar.py <carpeta>
+python python/aceXX_armar.py <carpeta>
 ```
 
 La carpeta tiene `inventario.tsv` y `txt/<md5>.txt` con el texto de cada PDF (`pdftotext -layout`, o OCR con
-`tesseract -l spa` si el PDF era una imagen). Los PDF originales no se publican aquí. El catálogo a mano de cada
-archivo está en `python/ace72_catalogo_fuente.py`; la lectura de las listas, en `python/ace72_preferencias.py`.
+`tesseract -l spa` si el PDF era una imagen). Los PDF originales no se publican aquí. Las partes comunes a todos los
+acuerdos están en `python/armar_comun.py` y las páginas se generan con `python/paginas.py`.
 
 Las tablas salen de leer los PDF con un programa: ante cualquier duda, vale el texto original.
 
