@@ -1,0 +1,29 @@
+{
+  "title": "Textos de los acuerdos comerciales de Paraguay",
+  "upload_type": "dataset",
+  "description": "<p>Los textos completos de los acuerdos comerciales de Paraguay, reunidos sin duplicados y pasados a texto buscable, con las preferencias arancelarias producto por producto en CSV y Excel y lo que cada acuerdo tiene de especial para Paraguay. Primera versión: los acuerdos del MERCOSUR en la ALADI con Chile (ACE 35), Bolivia (ACE 36), Perú (ACE 58), Colombia, Ecuador y Venezuela (ACE 59) y Colombia (ACE 72). Página: https://silvia-mov.github.io/textos-acuerdos-paraguay/.</p><p>Fuente: ALADI (depositario oficial). Ante cualquier diferencia, vale el texto oficial.</p>",
+  "creators": [
+    {
+      "name": "Ortiz Valenzano, Silvia Mercedes",
+      "orcid": "0009-0003-2557-7826"
+    }
+  ],
+  "license": "mit",
+  "language": "spa",
+  "keywords": [
+    "acuerdos comerciales",
+    "ALADI",
+    "MERCOSUR",
+    "preferencias arancelarias",
+    "integración regional",
+    "Paraguay",
+    "datos abiertos"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://silvia-mov.github.io/textos-acuerdos-paraguay/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
