@@ -1,5 +1,7 @@
 # Textos de los acuerdos comerciales de Paraguay
 
+[![DOI](https://zenodo.org/badge/github/1472315292.svg)](https://doi.org/10.5281/zenodo.24783044)
+
 Los textos de los acuerdos comerciales de Paraguay, reunidos, sin duplicados, pasados a texto y buscables, con las
 preferencias producto por producto y lo que cada acuerdo tiene de especial para Paraguay.
 
@@ -40,3 +42,9 @@ Las tablas salen de leer los PDF con un programa: ante cualquier duda, vale el t
 
 Proyecto independiente de datos abiertos. No representa ni cuenta con el respaldo de la ALADI, del MERCOSUR ni de
 ningún gobierno. Código con licencia MIT.
+
+## Cómo citar
+
+> Ortiz Valenzano, S. M. (2026). *Textos de los acuerdos comerciales de Paraguay* [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.24783044
+
+El DOI lleva siempre a la última versión archivada en Zenodo.
