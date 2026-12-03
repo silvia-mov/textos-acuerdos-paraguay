@@ -85,7 +85,7 @@ def ventaja_real(carpeta_dnit):
              "source-name": "OMC (arancel NMF aplicado 2026) y DNIT (exportaciones 2023–2025), cálculo propio",
              "source-url": "https://silvia-mov.github.io/textos-acuerdos-paraguay/", "number-format": "0.[0]", "number-append": "%"},
             {"range-extent": "custom", "custom-range": ["0", "100"], "x-grid-format": "0%", "show-color-key": True,
-             "range-value-labels": "both", "label-first-range": True, "base-color": "#774d78", "thick": True},
+             "range-value-labels": "both", "label-first-range": True, "base-color": "#a4546b", "thick": True},
             "Productos a 6 dígitos del Sistema Armonizado. Lo que vende Paraguay: exportaciones de origen paraguayo, ponderadas por "
             "su valor FOB. Con Chile casi todo paga 6%, así que el acuerdo vale en todo. Con Perú, más de la mitad de lo que vende "
             "Paraguay entraría libre igual.")
@@ -114,7 +114,7 @@ def desgravacion_peru():
                       + "La línea sube de golpe en 2006, 2012 y 2017, cuando vencían los cronogramas.",
              "source-name": "ACE 58, Anexo II-B (ALADI), leído con OCR; cálculo propio",
              "source-url": "https://silvia-mov.github.io/textos-acuerdos-paraguay/ace58/", "number-format": "0.[0]"},
-            {"custom-colors": {"Lo que Perú le abrió a Paraguay": "#774d78", "Lo que Paraguay le abrió a Perú": "#5e8f88"},
+            {"custom-colors": {"Lo que Perú le abrió a Paraguay": "#284b63", "Lo que Paraguay le abrió a Perú": "#3c6e71"},
              "lines": {k: {"width": "style2"} for k in ("Lo que Perú le abrió a Paraguay", "Lo que Paraguay le abrió a Perú")},
              "interpolation": "step-after", "labeling": "right", "label-colors": True, "label-margin": 170,
              "custom-range-y": ["0", "100"], "y-grid-format": "0%", "tooltip-number-format": "0.[0]%",
