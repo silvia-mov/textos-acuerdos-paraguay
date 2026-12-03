@@ -1,11 +1,11 @@
 
-:root { --bg:#fdfaf3; --panel:#ffffff; --text:#1d1a1c; --text2:#5c5459; --line:#e9e1d3; --accent:#3f6b65; --link:#3f6b65;
-  --s1:#5e8f88; --s2:#c7b0c8; --s3:#774d78; --s4:#8db2ac; --hero1:#b7d0cc; --hero2:#e6dae7; --code:#f7f1e6; --pink:#774d78; }
+:root { --bg:#fcf9f9; --panel:#ffffff; --text:#3a3536; --text2:#615a5b; --line:#e8dfe0; --accent:#a4546b; --link:#a4546b;
+  --s1:#3c6e71; --s2:#d8a7b1; --s3:#284b63; --s4:#d8a7b1; --hero1:#f6f1f1; --hero2:#efe7e8; --code:#efe7e8; --pink:#284b63; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg:#161314; --panel:#201b1d; --text:#f5eef1; --text2:#bfb3b8; --line:#3a2f33; --accent:#8db2ac; --link:#8db2ac;
-  --s1:#5e8f88; --s2:#6a546d; --s3:#af8eb1; --s4:#b7d0cc; --hero1:#24403c; --hero2:#3a2a3b; --code:#2a2225; --pink:#af8eb1; } }
-:root[data-theme="dark"] { --bg:#161314; --panel:#201b1d; --text:#f5eef1; --text2:#bfb3b8; --line:#3a2f33; --accent:#8db2ac; --link:#8db2ac;
-  --s1:#5e8f88; --s2:#6a546d; --s3:#af8eb1; --s4:#b7d0cc; --hero1:#24403c; --hero2:#3a2a3b; --code:#2a2225; --pink:#af8eb1; }
+  --bg:#1d1a1b; --panel:#282425; --text:#f6f1f1; --text2:#bdb4b5; --line:#3d3738; --accent:#e0a3b0; --link:#e0a3b0;
+  --s1:#5e9497; --s2:#e0a3b0; --s3:#9bb4c9; --s4:#e0a3b0; --hero1:#252122; --hero2:#2d2829; --code:#332e2f; --pink:#9bb4c9; } }
+:root[data-theme="dark"] { --bg:#1d1a1b; --panel:#282425; --text:#f6f1f1; --text2:#bdb4b5; --line:#3d3738; --accent:#e0a3b0; --link:#e0a3b0;
+  --s1:#5e9497; --s2:#e0a3b0; --s3:#9bb4c9; --s4:#e0a3b0; --hero1:#252122; --hero2:#2d2829; --code:#332e2f; --pink:#9bb4c9; }
 * { box-sizing: border-box; }
 body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
 a { color:var(--link); }
@@ -99,7 +99,7 @@ h1, h2, h3, .kpi .v, .disp .v, .muestra .v { font-family: "Public Sans", system-
 /* Párrafos justificados, con separación en sílabas */
 p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 /* Revisión de diseño: contraste de botones, tamaño de toque y letra mínima */
-.boton { background: #679891 !important; }
+.boton { background: #3a3536 !important; }
 .todo, .flujo p { margin-left: auto; margin-right: auto; }
 small { font-size: max(12px, .75em); }
 @media (max-width: 700px) {
@@ -118,14 +118,14 @@ small { font-size: max(12px, .75em); }
 .kpi.anillo-kpi::before, .kpi.anillo-kpi::after { display: none !important; }
 .anillo { position: relative; width: 136px; height: 136px; display: grid; place-items: center; flex: 0 0 auto; }
 .anillo::before { content: ""; position: absolute; inset: 0; border-radius: 50%;
-  background: conic-gradient(var(--anillo-color, #774d78) calc(var(--p, 0) * 1%), var(--anillo-pista, rgba(119,77,120,.16)) 0);
+  background: conic-gradient(var(--anillo-color, #3c6e71) calc(var(--p, 0) * 1%), var(--anillo-pista, rgba(60,110,113,.16)) 0);
   -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 12px), #000 calc(100% - 11px));
           mask: radial-gradient(farthest-side, transparent calc(100% - 12px), #000 calc(100% - 11px)); }
-.anillo.linea::before { background: var(--anillo-linea, rgba(119,77,120,.35));
+.anillo.linea::before { background: var(--anillo-linea, rgba(60,110,113,.35));
   -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px));
           mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px)); }
 .anillo .v { position: relative; margin: 0 !important; line-height: 1.05 !important; padding: 0 16px; }
 .kpi.anillo-kpi .l { margin-top: 10px; max-width: 220px; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .anillo { --anillo-color: #c9a6cb; --anillo-pista: rgba(201,166,203,.18); --anillo-linea: rgba(201,166,203,.45); } }
-:root[data-theme="dark"] .anillo { --anillo-color: #c9a6cb; --anillo-pista: rgba(201,166,203,.18); --anillo-linea: rgba(201,166,203,.45); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .anillo { --anillo-color: #e0a3b0; --anillo-pista: rgba(224,163,176,.18); --anillo-linea: rgba(224,163,176,.45); } }
+:root[data-theme="dark"] .anillo { --anillo-color: #e0a3b0; --anillo-pista: rgba(224,163,176,.18); --anillo-linea: rgba(224,163,176,.45); }
 @media print { .anillo::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
