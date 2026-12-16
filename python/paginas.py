@@ -2,7 +2,7 @@
 
 El contenido que Google tiene que leer (resumen, fechas, disposiciones para Paraguay, lista de documentos) se escribe
 en el HTML; los buscadores (texto y productos) cargan los JSON de cada carpeta.
-Uso: python3 python/paginas.py   (la página del ACE 72 es aparte: docs/ace72/index.html)
+Uso: python3 python/paginas.py   (las páginas del ACE 72 y del SGP son aparte: docs/ace72/index.html y docs/sgp/index.html)
 """
 import html
 import json
@@ -411,6 +411,8 @@ def portada():
 <main class="wrap">
 <h2>Los acuerdos</h2>
 <div class="acuerdos">{cards}</div>
+<h2>Preferencias sin acuerdo</h2>
+<div class="acuerdos"><a class="card" href="sgp/"><div class="n">SGP</div><h3>Sistema Generalizado de Preferencias</h3><p>Qué países le bajan aranceles a Paraguay por decisión propia, cuáles dejaron de hacerlo y cuánto se usó.</p><span class="est">Situación y uso</span></a></div>
 <h2>Cuánto vale de verdad cada acuerdo</h2>
 <p>Una preferencia solo le da ventaja a Paraguay si el socio cobra arancel a los demás países, y llega de a poco, según el cronograma de cada acuerdo.</p>
 {dw("6bAo8", "Ventaja real del acuerdo por socio", 420)}
@@ -574,7 +576,7 @@ def main():
     for a in ACUERDOS:
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")

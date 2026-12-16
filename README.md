@@ -19,7 +19,10 @@ Por ahora, los acuerdos del MERCOSUR con países de la ALADI. Se irán sumando l
 | [ACE 59](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace59/) | MERCOSUR–Colombia, Ecuador y Venezuela | `docs/ace59/` |
 | [ACE 72](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace72/) | MERCOSUR–Colombia | `docs/ace72/` |
 
-En cada carpeta:
+Aparte, sin ser un acuerdo: [SGP](https://silvia-mov.github.io/textos-acuerdos-paraguay/sgp/) (`docs/sgp/`), las preferencias
+unilaterales que otros países le dan a Paraguay.
+
+En cada carpeta de acuerdo:
 
 - `textos/`: un archivo de texto por documento (acuerdo, anexos, apéndices, protocolos adicionales, actas).
   Versión elegida: la de la ALADI, depositario oficial.
