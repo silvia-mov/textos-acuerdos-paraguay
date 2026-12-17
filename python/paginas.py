@@ -6,6 +6,7 @@ Uso: python3 python/paginas.py   (las páginas del ACE 72 y del SGP son aparte: 
 """
 import html
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -57,7 +58,9 @@ def lista_documentos(carpeta, orden):
 
 def pagina(a):
     carpeta = a["carpeta"]
-    kpis = "".join(f'<div class="kpi"><div class="v">{v}</div><div class="l">{l}</div></div>' for v, l in a["kpis"])
+    # las fechas ya están en la línea de tiempo: no se repiten en los círculos
+    datos = [(v, l) for v, l in a["kpis"] if not (a.get("linea") and re.fullmatch(r"\d{1,2}/\d{1,2}/\d{4}|\d{4}", v))]
+    kpis = "".join(f'<div class="kpi"><div class="v">{v}</div><div class="l">{l}</div></div>' for v, l in datos)
     tl = "".join(f'<li{" class=\"py\"" if py else ""}><div class="f">{f}</div>{t}</li>' for f, t, py in a["linea"])
     disp = "".join(f'<div class="card"><div class="v">{v}</div><h3>{h}</h3><p>{p}</p><div class="src">{s}</div></div>'
                    for v, h, p, s in a["disposiciones"])
@@ -272,7 +275,7 @@ window.PRODUCTOS = {archivo: "origen.json", columnas: ["Código", "Producto", "L
         lead="El texto del Acuerdo de 2005, sus 10 anexos y los 6 protocolos adicionales, tomados de la ALADI y pasados a texto. "
              "Y un buscador para ver, producto por producto, cuándo llegó al 100% la preferencia entre Paraguay y Perú.",
         kpis=[("30/11/2005", "firmado en Montevideo"), ("6.522", "productos en las listas Paraguay–Perú"),
-              ("2012 y 2017", "años en que casi todo llegó al 100%"), kpi_uso("PE", "Perú")],
+              kpi_uso("PE", "Perú")],
         linea=[("30/11/2005", "Firma del Acuerdo; se protocoliza en la ALADI el 7/12/2005. Reemplaza al AAP.R N° 20.", False),
                ("Inicio", "Desgravación inmediata para los productos de categoría A.", False),
                ("2007", "Protocolo 4: Perú confirma a Paraguay 95% de preferencia para el maíz amarillo duro, con cupo anual de 60.000 toneladas.", True),
