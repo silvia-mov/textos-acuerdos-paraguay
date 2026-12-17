@@ -48,7 +48,8 @@ def lista_documentos(carpeta, orden):
                 li.append(f'<li><span>{e(r.TITULO)}</span><span class="m">no transcripta</span></li>')
                 continue
             sin = f'<div class="det">{e(r.SINTESIS)}</div>' if r.SINTESIS else ""
-            li.append(f'<li><span><a href="textos/{r.ID}.txt">{e(r.TITULO)}</a>{sin}</span><span class="m">{e(meta)}</span></li>')
+            destino = r.ENLACE if "ENLACE" in cat.columns and r.ENLACE else f"textos/{r.ID}.txt"
+            li.append(f'<li><span><a href="{destino}">{e(r.TITULO)}</a>{sin}</span><span class="m">{e(meta)}</span></li>')
         abierto = " open" if g == orden[0] else ""
         out.append(f'<details{abierto}><summary>{e(g)} ({len(ds)})</summary><ul class="docs">' + "".join(li) + "</ul></details>")
     return "\n".join(out)
@@ -432,6 +433,44 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "se tomaron de la página de la ley en la BACN, que lo trae como texto, sin OCR.</p>"
              "<p>La fecha de entrada en vigor (28/02/2018) y la de la Decisión N° 8 (05/07/2025) son las que publica el Ministerio de Economía de Taiwán. "
              "El texto de la Decisión N° 8 todavía no está en esta página. Los códigos de la lista de Taiwán son los de su arancel de 2017; uno figura con 7 dígitos en la ley (2309100).</p>"),
+    dict(
+        carpeta="egipto", sigla="Ley N° 5.563/2016", nombre="MERCOSUR–Egipto", socio="Egipto",
+        uso=uso.seccion("EG", "Egipto", 2017, texto_extra=" El Tratado rige desde el 1/9/2017; antes no había preferencias con Egipto."),
+        titulo="Tratado de Libre Comercio MERCOSUR–Egipto: texto completo y listas",
+        descripcion="El Tratado de Libre Comercio entre el MERCOSUR y Egipto en español, tal como lo aprobó Paraguay por la Ley N° 5.563/2016, "
+                    "con las listas de desgravación de ambas partes y la categoría que corresponde a Paraguay en cada producto.",
+        h1="El tratado del MERCOSUR con <em>Egipto</em>, completo y en un solo lugar",
+        lead="El texto del Tratado de Libre Comercio, tomado de la Ley N° 5.563/2016 de Paraguay (Gaceta Oficial) y pasado a texto, "
+             "y las listas de desgravación de la Decisión CMC N° 26/10, con la categoría que rige para Paraguay en cada producto.",
+        kpis=[("02/08/2010", "firmado en San Juan (Argentina)"), ("01/09/2017", "entra en vigor para los cuatro Estados Partes del MERCOSUR"),
+              ("27", "líneas en las que Egipto da a Paraguay un trato especial y diferenciado (yerba mate, jugos, despojos y sebo bovinos, entre otras)"),
+              kpi_uso("EG", "Egipto")],
+        linea=[("07/07/2004", "Acuerdo Marco entre el MERCOSUR y Egipto, antecedente del Tratado.", False),
+               ("02/08/2010", "Firma del Tratado en San Juan (Argentina); la Decisión CMC N° 26/10 aprueba su suscripción.", False),
+               ("03/06/2016", "La Gaceta Oficial publica la Ley N° 5.563, con la que Paraguay lo aprueba.", True),
+               ("01/09/2017", "Entra en vigor: los productos de categoría A quedan libres y empiezan a bajar los de B, C y D.", False),
+               ("01/09/2020", "Categoría B al 100% (4.ª etapa).", False),
+               ("01/09/2024", "Categoría C al 100% (8.ª etapa).", False),
+               ("01/09/2026", "Categoría D al 100% (10.ª etapa). Quedan sin rebaja los productos de categoría E.", False)],
+        disposiciones=[
+            ("A a E", "cinco categorías de desgravación", "A: libre al entrar en vigor; B, C y D: en 4, 8 y 10 etapas anuales iguales; E: lo que decida el Comité Conjunto.", "Capítulo I, Artículo 11"),
+            ("55%", "regla de origen más flexible para Paraguay", "Si el producto no cambia de partida, los materiales no originarios pueden llegar al 55% del precio ex-fábrica en Paraguay (45% para los demás).", "Capítulo II, Artículo 5, inciso 1 a) ii)"),
+            ("500 t", "cupo de pollo entero para Paraguay", "Egipto da a Paraguay un cupo de 500 toneladas de pollo entero, fresco o congelado, con el 30% del arancel NMF.", "Anexo I.2, partidas 0207.11 y 0207.12"),
+            ("Depositario", "Paraguay guarda el Tratado", "El Gobierno de Paraguay es el depositario: recibe las ratificaciones y comunica la entrada en vigor y los retiros.", "Capítulo V, Artículo 6")],
+        ejemplo="Por ejemplo: certificado de origen, salvaguardia, Comité Conjunto, árbitros",
+        grupos=["Ley paraguaya", "Tratado", "Listas de desgravación"],
+        descargas=[("Anexo I.1: lo que el MERCOSUR otorga a Egipto (9.810 líneas NCM, con la categoría de Paraguay)", "tablas/anexo_1_1_mercosur_otorga_a_egipto"),
+                   ("Anexo I.2: lo que Egipto otorga al MERCOSUR (con la categoría para Paraguay)", "tablas/anexo_1_2_egipto_otorga_al_mercosur")],
+        nota_docs="El texto se tomó de la Ley N° 5.563/2016 publicada en la Gaceta Oficial, escaneada y leída con OCR: puede tener errores de lectura. Ante cualquier duda, vale el original.",
+        nota_pdf="El PDF de la Gaceta Oficial no se publica aquí. No lo encontré en la Biblioteca y Archivo Central del Congreso (BACN).",
+        fuente_pie="Ley N° 5.563/2016, Gaceta Oficial de la República del Paraguay (3/6/2016); listas: Decisión CMC N° 26/10 (MERCOSUR); fecha de vigencia: SICE (OEA)",
+        como="<p>Se usó la <b>Ley N° 5.563/2016</b>, publicada en la Gaceta Oficial del 3/6/2016: 39 páginas escaneadas con el texto del Tratado en español, "
+             "leídas con OCR (<code>tesseract</code>) y separadas por capítulos. La copia termina con las firmas del Tratado: no trae el artículo final de la ley "
+             "ni los anexos II.1 a II.4 (certificado de origen, declaración del exportador, nota explicativa y requisitos específicos de origen) ni IV.1 y IV.2 (árbitros).</p>"
+             "<p>Las listas de desgravación (Anexos I.1 y I.2) se tomaron de los anexos oficiales de la <b>Decisión CMC N° 26/10</b>, que están en inglés "
+             "(el Tratado dice que, en caso de divergencia, prevalece el inglés). La columna <code>CATEGORIA_PARAGUAY</code> toma, en este orden, el trato especial "
+             "y diferenciado para Paraguay, la columna propia de Paraguay y la categoría común del MERCOSUR. Las fechas de la línea de tiempo para B, C y D "
+             "se calcularon con el Artículo 11 a partir de la entrada en vigor.</p>"),
 ]
 
 
@@ -441,6 +480,7 @@ def portada():
                 ("ace58", "ACE 58", "MERCOSUR–Perú", "Texto y cronograma de cada producto entre Paraguay y Perú.", "Texto y preferencias"),
                 ("ace36", "ACE 36", "MERCOSUR–Bolivia", "Texto, anexos y 34 protocolos.", "Texto"),
                 ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto"),
+                ("egipto", "Egipto", "MERCOSUR–Egipto", "Texto del Tratado en español y las listas de desgravación con la categoría de Paraguay.", "Texto y listas"),
                 ("taiwan", "Taiwán", "Paraguay–Taiwán", "Texto, la lista de 54 productos con arancel cero en Taiwán y las reglas de origen.", "Texto y listas"),
                 ("sacu", "SACU", "MERCOSUR–Unión Aduanera de África del Sur", "Texto y 7 anexos en español, de la Ley N° 4.560/2012.", "Texto")]
     cards = "".join(f'<a class="card" href="{c}/"><div class="n">{n}</div><h3>{t}</h3><p>{d}</p><span class="est">{s}</span></a>'
@@ -642,7 +682,7 @@ def main():
     for a in ACUERDOS:
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "egipto", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")
