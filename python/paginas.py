@@ -117,19 +117,19 @@ def pagina(a):
 <div id="r-txt" class="res"></div>
 
 <h2>Los documentos</h2>
-<p class="chica">Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.</p>
+<p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
 {lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
-<p class="note">Catálogo: <a href="catalogo.csv" download>CSV</a> · <a href="catalogo.xlsx" download>Excel</a>. Código en <a href="https://github.com/silvia-mov/textos-acuerdos-paraguay">GitHub</a>. Los PDF originales no se publican aquí: están en la ALADI ({e(a["sigla"])}).</p>
+<p class="note">Catálogo: <a href="catalogo.csv" download>CSV</a> · <a href="catalogo.xlsx" download>Excel</a>. Código en <a href="https://github.com/silvia-mov/textos-acuerdos-paraguay">GitHub</a>. {a.get("nota_pdf", f'Los PDF originales no se publican aquí: están en la ALADI ({e(a["sigla"])}).')}</p>
 </div>
 
 <h2>Descargas</h2>
 <ul>{descargas}<li>Catálogo de documentos: <a href="catalogo.csv" download>CSV</a> · <a href="catalogo.xlsx" download>Excel</a></li></ul>
 </main>
 <footer>
-  <div class="wrap">Fuente: ALADI (textos oficiales, {e(a["sigla"])}). Código con licencia MIT en <a href="https://github.com/silvia-mov/textos-acuerdos-paraguay">GitHub</a>. Proyecto independiente: no representa ni cuenta con el respaldo de la ALADI, del MERCOSUR ni de ningún gobierno. Más proyectos en <a href="https://silvia-mov.github.io/">silvia-mov.github.io</a>.</div>
+  <div class="wrap">Fuente: {a.get("fuente_pie", f'ALADI (textos oficiales, {e(a["sigla"])})')}. Código con licencia MIT en <a href="https://github.com/silvia-mov/textos-acuerdos-paraguay">GitHub</a>. Proyecto independiente: no representa ni cuenta con el respaldo de la ALADI, del MERCOSUR ni de ningún gobierno. Más proyectos en <a href="https://silvia-mov.github.io/">silvia-mov.github.io</a>.</div>
 </footer>
 {a.get("script", "")}
 <script src="../acuerdo.js"></script>
@@ -368,6 +368,39 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
         descargas=[],
         como="<p>Se tomaron los 65 archivos que publica la <b>ALADI</b> para el ACE 59. Se pasaron a texto el Acuerdo, sus anexos, los protocolos y todas las listas en las que participa Paraguay (24 con OCR, 1.695 páginas). Las 30 listas entre otros países (por ejemplo, Colombia–Argentina) figuran en el catálogo como «no transcriptas».</p>"
              "<p>Las listas quedan como texto: todavía no se pasaron a tablas.</p>"),
+    dict(
+        carpeta="sacu", sigla="Ley N° 4.560/2012", nombre="MERCOSUR–SACU", socio="la SACU",
+        uso=uso.seccion("ZA", "Sudáfrica", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011. Botsuana, Lesoto, Namibia y Esuatini no figuran en estos datos."),
+        titulo="Acuerdo MERCOSUR–SACU: texto completo y anexos en español",
+        descripcion="El Acuerdo Preferencial de Comercio entre el MERCOSUR y la Unión Aduanera de África del Sur (Sudáfrica, "
+                    "Botsuana, Lesoto, Namibia y Esuatini), con sus 7 anexos, tal como lo aprobó Paraguay por la Ley N° 4.560/2012.",
+        h1="El acuerdo del MERCOSUR con la <em>Unión Aduanera de África del Sur</em>, completo y en un solo lugar",
+        lead="El texto del Acuerdo y sus 7 anexos, tomados de la Ley N° 4.560/2012 de Paraguay (Biblioteca y Archivo Central del Congreso) y pasados a texto. "
+             "La SACU reúne a Sudáfrica, Botsuana, Lesoto, Namibia y Esuatini (antes Suazilandia).",
+        kpis=[("15/12/2008", "firmado por el MERCOSUR en Salvador (Brasil); la SACU firmó en Maseru (Lesoto) el 3/4/2009"),
+              ("23/01/2012", "promulgada la Ley N° 4.560, que lo aprueba en Paraguay"),
+              ("2016", "entra en vigor"), kpi_uso("ZA", "Sudáfrica")],
+        linea=[("16/12/2004", "Entendimiento de Belo Horizonte entre la SACU y el MERCOSUR sobre la conclusión del Acuerdo.", False),
+               ("15/12/2008", "Firma del MERCOSUR en Salvador (Brasil).", False),
+               ("3/4/2009", "Firma de la SACU en Maseru (Lesoto).", False),
+               ("6/12/2011", "El Congreso paraguayo sanciona la ley que lo aprueba.", True),
+               ("23/01/2012", "Se promulga la Ley N° 4.560 (publicada el 25/01/2012).", True),
+               ("2016", "Entra en vigor.", False),
+               ("2026", "Primeras ventas de Paraguay a Sudáfrica con la preferencia según la DNIT.", True)],
+        disposiciones=[
+            ("Depositario", "Paraguay guarda el Acuerdo por el MERCOSUR", "El Gobierno de Paraguay es el depositario por el MERCOSUR y, con la Secretaría de la SACU, notifica la fecha de entrada en vigor.", "Acuerdo, Artículos 40 y 41"),
+            ("Industrias nacientes", "consultas si afectan a Paraguay", "Botsuana, Lesoto, Namibia y Esuatini pueden aplicar derechos para proteger industrias nacientes; si afectan las exportaciones preferenciales de Paraguay o Uruguay, deben notificar y abrir consultas.", "Acuerdo, Artículo 6, inciso e)"),
+            ("MIC", "emite los certificados de origen", "En Paraguay, la autoridad para los certificados de origen del Acuerdo es el Ministerio de Industria y Comercio.", "Anexo III, Artículo 1"),
+            ("Inglés", "el texto que prevalece", "El Acuerdo se firmó en español, portugués e inglés; en caso de duda, prevalece el inglés.", "Acuerdo, cierre")],
+        ejemplo="Por ejemplo: salvaguardia, certificado de origen, zonas francas, industrias nacientes",
+        grupos=["Acuerdo", "Ley paraguaya", "Listas de preferencias", "Régimen de origen", "Otros anexos"],
+        descargas=[],
+        nota_docs="El Acuerdo y la ley se tomaron del texto que publica la BACN; los anexos, del PDF escaneado, con OCR: su texto puede tener errores de lectura. Ante cualquier duda, vale el original.",
+        nota_pdf='El PDF original no se publica aquí: está en la <a href="https://www.bacn.gov.py/leyes-paraguayas/3858/">Biblioteca y Archivo Central del Congreso (BACN)</a>.',
+        fuente_pie="Ley N° 4.560/2012, Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
+        como="<p>Se usó la <b>Ley N° 4.560/2012</b>, con la que Paraguay aprobó el Acuerdo: 121 páginas en español con el texto y los 7 anexos. "
+             "El Acuerdo y la ley se tomaron del texto de la página de la BACN; los anexos, del PDF escaneado, leído con OCR (<code>tesseract</code>).</p>"
+             "<p>Las listas de preferencias (Anexos I y II) están en inglés y el OCR no las lee bien: por ahora no se transcriben.</p>"),
 ]
 
 
@@ -376,7 +409,8 @@ def portada():
                 ("ace35", "ACE 35", "MERCOSUR–Chile", "Texto, 69 protocolos y el régimen de origen con la lista especial de Paraguay.", "Texto y origen"),
                 ("ace58", "ACE 58", "MERCOSUR–Perú", "Texto y cronograma de cada producto entre Paraguay y Perú.", "Texto y preferencias"),
                 ("ace36", "ACE 36", "MERCOSUR–Bolivia", "Texto, anexos y 34 protocolos.", "Texto"),
-                ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto")]
+                ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto"),
+                ("sacu", "SACU", "MERCOSUR–Unión Aduanera de África del Sur", "Texto y 7 anexos en español, de la Ley N° 4.560/2012.", "Texto")]
     cards = "".join(f'<a class="card" href="{c}/"><div class="n">{n}</div><h3>{t}</h3><p>{d}</p><span class="est">{s}</span></a>'
                     for c, n, t, d, s in tarjetas)
     return f"""<!doctype html>
@@ -576,7 +610,7 @@ def main():
     for a in ACUERDOS:
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")

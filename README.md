@@ -9,7 +9,7 @@ preferencias producto por producto y lo que cada acuerdo tiene de especial para 
 
 ## Acuerdos incluidos
 
-Por ahora, los acuerdos del MERCOSUR con países de la ALADI. Se irán sumando los demás acuerdos de Paraguay.
+Los acuerdos del MERCOSUR con países de la ALADI y, desde diciembre de 2026, los acuerdos con países de fuera de la ALADI. Se irán sumando los demás acuerdos de Paraguay.
 
 | Acuerdo | Socios | Carpeta |
 |---|---|---|
@@ -18,6 +18,7 @@ Por ahora, los acuerdos del MERCOSUR con países de la ALADI. Se irán sumando l
 | [ACE 58](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace58/) | MERCOSUR–Perú | `docs/ace58/` |
 | [ACE 59](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace59/) | MERCOSUR–Colombia, Ecuador y Venezuela | `docs/ace59/` |
 | [ACE 72](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace72/) | MERCOSUR–Colombia | `docs/ace72/` |
+| [SACU](https://silvia-mov.github.io/textos-acuerdos-paraguay/sacu/) | MERCOSUR–Unión Aduanera de África del Sur (texto de la Ley N° 4.560/2012) | `docs/sacu/` |
 
 Aparte, sin ser un acuerdo: [SGP](https://silvia-mov.github.io/textos-acuerdos-paraguay/sgp/) (`docs/sgp/`), las preferencias
 unilaterales que otros países le dan a Paraguay.

@@ -1,0 +1,78 @@
+E€ Bi » ñ pa J
+Hicentenario de la Independencia Naciona: 1511 - 2011
+Pág. N* 27/121
+PODER LEGISLATIVO
+LEY N* 4560
+NCM/HS ds .
+Description Margin of preference Explanatory notes
+84439912 Printing mechanisms by means of thermal 100
+system or “laser”, for fac-simile machine
+SAG88010 |Friction welding machines 0 AO
+34689020 [OF friction welding machines 00]
+84714900 [Others, entered in the form of systems AA O
+84795000 Industrial robots, not elsewhere specified or 40
+included
+84798110 Sheet feed and output tension differentiators for 100
+galvanization plant
+34798992 [Steering apparatus IO
+Of an output exceeding 7 500 kW but not
+15320 10
+950198 exceeding 30 000 kW |
+Fly-back transformers, with an output voltage
+85043191 lexceeding 18 kV and a horizontal sweep 100
+frequency of 32 kHz or greater
+850431902 Fl transformers, for detection, relays, smoothing 40 |
+and tocusing
+> 85171222” |Fixed, without proper Source df energy IET
+85171232 [Fixed, without proper source of energy IIA CA
+Digital, operating in band C, Ku, Lor $ DENOTA AN
+85176111 |Base stations, of a transmission rate not exceed] 100 |
+85176120 | Tranking A
+85176130 [Of cellular telephony IN
+85176141 Ground master fixed station, without antenna- 400
+reflector set
+85176142 VSAT (Very Small Terminal Aperture”), without 100
+set antenna-reflector
+85176143 |Digital, operating in band C, Ku, Lor S DUO [CI
+85176192 [Digital, oftrequency exceeding 2362 109 YA]
+85176214 Subscriber line concentrator (central office 10
+terminal or remote terminal)
+8s176219 lothers 100 For Digital (DCME, digital circuits
+multiplication equipment)
+85176229 lOthers 100 onty for Public, electromagnetic,
+including transit exchange
+Automaíic switch central offices, system of
+package transmission, with a trunk speed
+85176231 [fexceeding 72kbits/s and switch exceeding 100
+3,600 packages per second, without
+| deterministc multiplexation
+system kind
+85176239 [Others onty tor Automatic telex exchange
+Others, of a speed senal interface exceeding 4
+85176248 ¡Mbits/s. of a kind used for local interconnection 100
+network with distinct protocols Y
+851760249 lothers | 100 only for Cross connect type with
+a granularity of 2 Mbits/s or more
+85176252 Terminals of optical fiber lines, with a speed 100
+transmission exceeding 2,5Gbits/s :
+Text terminals of a kind that operates with
+Baudot transmission code, provided with S
+85176253 : ]
+alphanumeric keyboard and a display, whether] 100
+or not ir.corporating a telephone
+85176059 lOthers 05 / ¡only for Automatic transmission
+| and reception apparatus (telex)
+Portable bidirectional system terminals of ]
+85176271 [radiomessage, of a rate not exceeding 100
+112kbite/s
+85176277 [Others, of ia frequency not exceeding 15GHz For Radio modem
+Of a frequency exceeding 15GHZz, but not o e y
+85176278 jexceeding 23 GHz and a transmission rate not FO For Radio modem,“
+exceeding 8 Mbits/s eS
+85176279 [Others
+84433299 lOthers 95 only fo Automatic transmission
+and feception apparatus (telex)
+: Antennas, of a kind used ferpórtable celluta A
+UN 85177021 7 ;
+¿ ¡ 3 : ; aciíe ls ¡ On
+1 MU8s1i81010 Piezoelectric of a kind_1see + honic 100
