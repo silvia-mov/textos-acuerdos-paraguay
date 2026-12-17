@@ -540,6 +540,40 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
         como="<p>Se usó la <b>Ley N° 3.317/2007</b>, con la que Paraguay aprobó el Acuerdo, tomada de la página de la ley en la BACN, que la trae como texto, sin OCR.</p>"
              "<p>La ley aprueba el Acuerdo firmado en 2004. Sus cinco anexos (listas de preferencias, reglas de origen, salvaguardias y solución de controversias) "
              "se firmaron después y no figuran en ella; todavía no están en esta página. La fecha de entrada en vigor es la del SICE.</p>"),
+    dict(
+        carpeta="efta", sigla="AELC (EFTA)", nombre="MERCOSUR–EFTA", socio="Islandia, Liechtenstein, Noruega y Suiza",
+        titulo_linea="De la firma a la entrada en vigor",
+        titulo="Acuerdo de Libre Comercio MERCOSUR–EFTA: texto completo en español",
+        descripcion="El Acuerdo de Libre Comercio entre el MERCOSUR y los Estados de la AELC (Islandia, Liechtenstein, Noruega y Suiza), "
+                    "firmado en 2025, en la traducción oficial al español: 16 capítulos, anexos y listas.",
+        h1="El acuerdo del MERCOSUR con la <em>EFTA</em>, completo y en un solo lugar",
+        lead="El texto del Acuerdo de Libre Comercio con Islandia, Liechtenstein, Noruega y Suiza, en la traducción oficial al español que publica la Cancillería argentina. "
+             "Para Paraguay todavía no está vigente: no encontré la ley que lo aprueba en la Biblioteca y Archivo Central del Congreso (BACN).",
+        kpis=[("65", "documentos: 16 capítulos, 19 anexos con sus apéndices y 2 actas de entendimiento"),
+              ("34", "indicaciones geográficas de Paraguay protegidas en Suiza y Liechtenstein"),
+              ("Pendiente", "la entrada en vigor para Paraguay")],
+        linea=[("02/07/2025", "Terminan las negociaciones.", False),
+               ("16/09/2025", "Firma del Acuerdo en Río de Janeiro.", False),
+               ("01/10/2026", "Entra en vigor entre Brasil e Islandia.", False),
+               ("01/11/2026", "Entra en vigor entre Uruguay y Noruega.", False)],
+        disposiciones=[
+            ("Paraguay", "guarda un original y coordina al MERCOSUR", "Noruega es el depositario. El otro ejemplar original se archiva en Paraguay, que coordina las acciones de los Estados del MERCOSUR.", "Capítulo 16, Artículo 16.6"),
+            ("País por país", "cómo entra en vigor", "Rige desde el primer día del tercer mes después de que al menos un Estado de la AELC y uno del MERCOSUR depositen su ratificación; para los demás, desde el tercer mes después de su propio depósito. También se puede aplicar de forma provisional.", "Capítulo 16, Artículo 16.5"),
+            ("34", "indicaciones geográficas de Paraguay", "Suiza y Liechtenstein protegen 34 nombres paraguayos, entre ellos Ñanduti de Itaugua, Caña Paraguaya, Chipa de Coronel Bogado, Carne del Paraguay y Melaza de Caña Paraguaya.", "Anexo XVII, Apéndice, Adjunto I, sección C"),
+            ("El más bajo", "arancel que se cobra", "Al importar, el MERCOSUR aplica el más bajo entre el arancel de nación más favorecida y el de la lista del Acuerdo.", "Anexo II, Artículo 1, párrafo 4")],
+        ejemplo="Por ejemplo: certificado de origen, acumulación, indicaciones geográficas, contratación pública",
+        grupos=["Acuerdo", "Reglas de origen", "Listas arancelarias", "Otros anexos", "Servicios", "Inversiones", "Actas de entendimiento"],
+        descargas=[],
+        nota_docs="Textos leídos con OCR de los PDF escaneados de la Cancillería argentina; pueden tener errores de lectura. Ante cualquier duda, vale el original. "
+                  "Las cuatro listas arancelarias no se pasaron a texto: el enlace lleva al PDF.",
+        nota_pdf='Los PDF están en la <a href="https://www.cancilleria.gob.ar/es/politica-exterior/acuerdos-preferenciales-y-de-libre-comercio/tratado-de-libre-comercio-mercosur-efta">Cancillería argentina</a>. '
+                 'El texto auténtico está en inglés, en la <a href="https://www.efta.int/trade-relations/free-trade-network/mercosur">AELC (EFTA)</a>.',
+        fuente_pie="Traducción oficial al español, Cancillería argentina; fechas: AELC (EFTA)",
+        como="<p>El Acuerdo se firmó en dos originales en inglés; cada país prepara su traducción oficial para aprobarlo. "
+             "Se usó la traducción oficial al español que publica la <b>Cancillería argentina</b>: 65 PDF escaneados con capa de texto, "
+             "pasados a texto con <code>pdftotext</code>, sin los restos de los sellos. Puede haber errores de lectura (por ejemplo, «(e)» en lugar de «(c)»).</p>"
+             "<p>Las listas arancelarias (Anexos II a V, de 149 a 340 páginas) todavía no se pasaron a tablas. "
+             "Las fechas de la línea de tiempo y el estado de vigencia son los que publica la AELC (EFTA).</p>"),
 ]
 
 
@@ -549,6 +583,7 @@ def portada():
                 ("ace58", "ACE 58", "MERCOSUR–Perú", "Texto y cronograma de cada producto entre Paraguay y Perú.", "Texto y preferencias"),
                 ("ace36", "ACE 36", "MERCOSUR–Bolivia", "Texto, anexos y 34 protocolos.", "Texto"),
                 ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto"),
+                ("efta", "EFTA", "MERCOSUR–EFTA", "Texto completo en español del acuerdo con Islandia, Liechtenstein, Noruega y Suiza (firmado en 2025, sin vigencia para Paraguay).", "Texto"),
                 ("india", "India", "MERCOSUR–India", "Texto del Acuerdo de Comercio Preferencial, de la Ley N° 3.317/2007.", "Texto"),
                 ("israel", "Israel", "MERCOSUR–Israel", "Texto completo en español, las listas de concesiones y los cupos propios de Paraguay.", "Texto y listas"),
                 ("egipto", "Egipto", "MERCOSUR–Egipto", "Texto del Tratado en español y las listas de desgravación con la categoría de Paraguay.", "Texto y listas"),
@@ -753,7 +788,7 @@ def main():
     for a in ACUERDOS:
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "egipto", "israel", "india", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "egipto", "israel", "india", "efta", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")

@@ -23,6 +23,7 @@ Los acuerdos del MERCOSUR con países de la ALADI y, desde diciembre de 2026, lo
 | [Egipto](https://silvia-mov.github.io/textos-acuerdos-paraguay/egipto/) | MERCOSUR–Egipto (texto de la Ley N° 5.563/2016 y listas de la Decisión CMC N° 26/10) | `docs/egipto/` |
 | [Israel](https://silvia-mov.github.io/textos-acuerdos-paraguay/israel/) | MERCOSUR–Israel (texto de la Ley N° 3.857 y listas de concesiones en inglés) | `docs/israel/` |
 | [India](https://silvia-mov.github.io/textos-acuerdos-paraguay/india/) | MERCOSUR–India (texto de la Ley N° 3.317/2007) | `docs/india/` |
+| [EFTA](https://silvia-mov.github.io/textos-acuerdos-paraguay/efta/) | MERCOSUR–EFTA (traducción oficial al español, Cancillería argentina; sin vigencia para Paraguay) | `docs/efta/` |
 
 Aparte, sin ser un acuerdo: [SGP](https://silvia-mov.github.io/textos-acuerdos-paraguay/sgp/) (`docs/sgp/`), las preferencias
 unilaterales que otros países le dan a Paraguay.

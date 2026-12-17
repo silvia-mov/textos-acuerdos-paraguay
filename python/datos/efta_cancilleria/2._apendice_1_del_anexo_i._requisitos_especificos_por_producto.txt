@@ -1,0 +1,3706 @@
+                             APÉNDICE 1 DEL ANEXO I
+
+                   REQUISITOS ESPECÍFICOS POR PRODUCTO
+
+
+
+                                      SECCIÓN!
+
+                            NOTAS INTERPRETATIVAS
+
+l.     Las normas específicas por producto (NEP) del presente Apéndice se basan en el
+Sistema Armonizado (SA) 2022. La primera columna de la lista contiene el código del
+SA y la descripción, de corresponder. Las reglas se especifican en la segunda columna.
+
+2.     Las NEP podrán cumplirse mediante operaciones realizadas en más de una
+empresa, dentro de un Estado de la AELC o del MERCOSUR, siempre que dichas
+operaciones, en conjunto, satisfagan los requisitos del Anexo I (Reglas de Origen).
+
+3.     Cada NEP establecida en el presente Apéndice representa el nivel mínimo de
+elaboración o procesamiento que debe efectuarse sobre materiales no originarios para
+que el producto fmal adquiera el carácter originario. La existencia de un grado de
+elaboración o procesamiento mayor al requerido por la regla también conferirá carácter
+ongmano.
+
+4.     Toda referencia al peso en una NEP se entiende como peso neto, es decir, el
+peso de un material o producto sin incluir el peso del envase.
+
+5.     Si una NEP de la lista establece que un producto puede fabricarse a partir de más
+de un material no originario, podrán utilizarse uno o más de dichos materiales. No se
+exige que se utilicen todos ellos.
+
+6.     Si una NEP de la lista establece que un producto debe fabricarse a partir de un
+material determinado, ello no impide la utilización adicional de otros materiales no
+ongmanos.
+
+7.      Si una NEP excluye materiales no ongmarios clasificados en determinados
+capítulos, partidas o subpartidas, dichos materiales deberán ser originarios para que los
+productos se consideren originarios.
+
+8.     Si un producto que ha adquirido carácter originario por haber cumplido las
+condiciones establecidas en la lista se utiliza como material en la fabricación de otro
+producto, las condiciones aplicables al producto final no se aplicarán a dicho material.
+No se tendrán en cuenta los componentes no originarios de ese material.
+
+9.      "Fabricación a partir de materiales no originarios de cualquier partida" significa
+que pueden utilizarse materiales no originarios de cualquier partida, incluso materiales
+no originarios de la misma descripción y partida que el producto fmal, con sujeción a
+las eventuales limitaciones específicas que establezca la NEP.
+
+
+
+
+                                          - 1-
+10.    A los efectos de las NEP, se utilizarán las siguientes abreviaturas: 1
+
+       (a)    "CC" significa fabricación a partir de materiales no originarios de
+              cualquier capítulo, excepto el del producto; por lo tanto, todos los
+              materiales no originarios que se utilicen en la fabricación del
+              producto deben experimentar un cambio de clasificación arancelaria
+              al nivel de dos dígitos (es decir, un cambio de capítulo) del SA.
+       (b)    "CP" significa fabricación a partir de materiales no originarios de
+              cualquier partida, excepto la del producto; por lo tanto, todos los
+              materiales no originarios que se utilicen en la fabricación del
+              producto deben experimentar un cambio de clasificación arancelaria
+              al nivel de cuatro dígitos (es decir, un cambio de partida) del SA.
+       (e)    "CSP" significa fabricación a partir de materiales no originarios de
+              cualquier subpartida, excepto la del producto; por lo tanto, todos los
+              materiales no originarios que se utilicen en la fabricación del
+              producto deben experimentar un cambio de clasificación arancelaria
+              al nivel de seis dígitos (es decir, un cambio de subpartida) del SA.
+
+11.    Con sujeción a lo dispuesto en los Anexos 11, 111, IV y V (Listas de
+Compromisos Arancelarios relativos a Bienes), los productos mencionados en la lista
+tendrán trato preferencial.
+                                     SECCIÓNII
+
+             NOTA RELATIVA A LOS PRODUCTOS AGRÍCOLAS
+
+Los productos agrícolas comprendidos en los capítulos 6, 7, 8, 9, 10 y 12 y en la partida
+2401 que se cultiven o cosechen en el territorio de un Estado de la AELC o del
+MERCOSUR, se considerarán originarios del territorio de dicho país, aun cuando se
+hayan cultivado a partir de semillas, bulbos, portainjertos, esquejes, injertos, brotes,
+yemas u otras partes vivas de plantas importadas de otro país.
+
+
+
+
+                                          - 3-
+                                  SECCIÓNIII
+
+              NOTAS RELATIVAS A LOS CAPÍTULOS 27 A 39
+
+l.   A los efectos de las NEP de origen:
+
+     (a)    "Proceso biotecnológico" significa:
+            (i)    cultivo biológico o biotecnológico (incluido el cultivo celular),
+                   hibridación o modificación genética de microorganismos
+                   (bacterias, virus -incluidos fagos-, etc.) o células humanas,
+                   animales o vegetales; y
+            (ii)   producción, aislamiento o purificación de estructuras celulares o
+                   intercelulares (tales como genes aislados, fragmentos de genes y
+                   plásmidos) o fermentación.
+     (b)   "Cambio de tamaño de partícula" significa, a los efectos de los capítulos
+           30 a 32, el cambio deliberado y controlado en el tamaño de partícula de
+           un producto, que no sea simplemente triturado o prensado, que da como
+           resultado un producto con un tamaño de partícula definido, una
+           distribución de tamaño de partícula definida o un área de superficie
+           definida, que es relevante para los fmes del producto resultante y con
+           características físicas o químicas diferentes de las materias primas no
+           ongmanas.
+     (e)   "Reacción química" significa un proceso (incluido el procesamiento
+           bioquímico) que da como resultado una molécula con una nueva
+           estructura, rompiendo enlaces intramoleculares y formando nuevos
+           enlaces intramoleculares o cambiando la disposición espacial de la
+           molécula. También puede expresarse mediante un cambio en el "número
+           CAS". Esto no significa:
+           (i)     la disolución en agua u otros disolventes;
+           (ii)    la eliminación de disolventes, incluida el agua disolvente; ni
+           (iii)   la adición o eliminación de agua de cristalización.
+     (d)   "Separación isomérica" significa, a los efectos de los capítulos 28 a 32 y
+           del capítulo 35, el aislamiento o separación de isómeros de una mezcla de
+           isómeros.
+     (e)    "Producción de materiales estandarizados" significa, a los efectos de los
+           capítulos 28 a 32, del capítulo 35 y del capítulo 38, la producción de una
+           preparación adecuada para usos analíticos, de calibración o de referencia
+           con grados precisos de pureza o proporciones certificados por el
+           fabricante.
+     (f)   "Purificación" significa:
+un producto adecuado para uno o más de los siguientes usos:
+
+ (aa) sustancias farmacéuticas, médicas, cosméticas, veterinarias o
+      de calidad alimentaria;
+ (bb) productos qmm1cos y reactivos           para   uso      analítico,
+      diagnóstico o de laboratorio;
+ (ce) elementos y componentes para uso en microelementos;
+ (dd) usos ópticos especializados;
+ (ee) usos no tóxicos vinculados con la salud y la seguridad;
+ (ff)   uso biotécnico;
+ (gg) soportes utilizados en un proceso de separación; o
+ (hh) usos de grado nuclear.
+
+
+
+
+                          - 5-
+                                      SECCIÓN IV
+
+                 NOTAS RELATIVAS A LOS CAPÍTULOS 50 A 63
+
+                                       Definiciones
+
+l.      "Fibras sintéticas o artificiales discontinuas" significa cables de filamentos,
+fibras discontinuas o desperdicios sintéticos o artificiales, de las partidas 55.01 a 55.07.
+
+2.      "Fibras naturales" significa crin de caballo de la partida 05.03; seda de las
+partidas 50.02 y 50.03; fibras de lana y pelo fino u ordinario de animal de las partidas
+51.01 a 51.05; fibras de algodón de las partidas 52.01 a 52.03; y demás fibras vegetales
+de las partidas 53.01 a 53.05.
+
+3.     "Fibras naturales" significa fibras distintas de las fibras sintéticas o artificiales.
+Se limita a las etapas anteriores a la hilatura, incluye los desperdicios y, salvo
+disposición en contrario, incluye fibras cardadas, peinadas o sometidas a otros procesos,
+pero no hiladas.
+
+4.     "Estampado" significa una técnica mediante la cual se confiere a un sustrato
+textil una función objetivamente evaluable, como un color, un diseño o una
+característica técnica, con carácter permanente, utilizando técnicas de serigrafía, rodillo,
+impresión digital o transferencia.
+
+5.      "Estampado (como operación autónoma)" significa una técnica mediante la cual
+se confiere a un sustrato textil una función objetivamente evaluable, como un color, un
+diseño o una característica técnica, con carácter permanente, utilizando técnicas de
+serigrafía, rodillo, impresión digital o transferencia, combinada con al menos dos
+operaciones preparatorias o de acabado (tales como descrude, blanqueo, mercerizado,
+termofijado, perchado, calandrado, tratamiento contra el encogimiento, acabado
+permanente, decatizado, impregnado, reparación o desmotado), siempre que el valor de
+todos los materiales no originarios utilizados no supere el 50 % del precio franco fábrica
+(EXW) del producto.
+
+
+
+6.      "Pulpa textil", "materiales químicos" y "materiales para fabricación de papel"
+significa los materiales no originarios no clasificados en los capítulos 50 a 63 que
+pueden utilizarse para producir fibras o hilados artificiales, sintéticos o de papel.
+
+ Tolerancias aplicables a los productos que contengan dos o más materias textiles
+                                      básicas
+
+l.     Las condiciones establecidas en la segunda columna no se aplicarán a las
+materias textiles básicas no originarias (excepto hilados elastoméricos) que se utilicen
+en la fabricación de los productos de los capítulos 50 a 63 y que, en conjunto,
+representen hasta un 1O % del peso total de todas las materias textiles básicas utilizadas.
+
+2.     Sin embargo, la tolerancia mencionada en el párrafo 1 solo podrá aplicarse a
+productos mixtos elaborados a partir de dos o más materias textiles básicas.
+
+
+
+
+                                            -6-
+Las siguientes materias se consideran materias textiles básicas:
+
+       seda,
+       lana,
+       pelo ordinario de animal,
+       pelo fmo de animal,
+       crin de caballo,
+       algodón,
+       materiales para fabricación de papel y papel,
+       lino,
+       cáñamo,
+       yute y demás fibras textiles del líber,
+       sisal y otras fibras textiles del género Agave,
+       coco, abacá, ramio y demás fibras textiles vegetales,
+       filamentos sintéticos,
+       filamentos artificiales,
+       filamentos conductores,
+       fibras sintéticas discontinuas de polipropileno,
+       fibras sintéticas discontinuas de poliéster,
+       fibras sintéticas discontinuas de poliamida,
+       fibras sintéticas discontinuas de poliacrilonitrilo,
+       fibras sintéticas discontinuas de poliimida,
+       fibras sintéticas discontinuas de politetrafluoroetileno,
+       fibras sintéticas discontinuas de sulfuro de polifenileno,
+       fibras sintéticas discontinuas de policloruro de vinilo,
+       demás fibras sintéticas discontinuas,
+       fibras artificiales discontinuas de viscosa,
+       demás fibras artificiales discontinuas,
+       hilados de poliuretano segmentado con segmentos flexibles de poliéter,
+       entorchados o no,
+       hilados de poliuretano segmentado con segmentos flexibles de poliéster,
+       entorchados o no,
+       productos de la partida 56.05 (hilados metalizados) que incluyan tiras
+       constituidas por un núcleo de hojas de aluminio o un núcleo de película plástica,
+       revestido o no de polvo de aluminio, de un ancho no superior a 5 mm,
+       intercalado entre dos capas de película plástica mediante un adhesivo
+       transparente o coloreado,
+       demás productos de la partida 56.05.
+
+Ejemplo:
+
+Un hilado de la partida 52.05 elaborado con fibras de algodón de la partida 52.03 y
+fibras sintéticas discontinuas de la partida 55.06 es un hilado mixto. Por lo tanto, pueden
+utilizarse fibras sintéticas discontinuas no originarias que no cumplan las reglas de
+origen, siempre que su peso total no supere ellO % del peso del hilado.
+
+Ejemplo:
+
+Un tejido de lana de la partida 51.12 elaborado con hilado de lana de la partida 51.07 e
+hilado sintético de fibras discontinuas de la partida 55.09 es un tejido mixto. Por lo
+tanto, puede utilizarse hilado sintético que no cumpla las reglas de origen, hilado de lana
+
+
+                                           - 7-
+que no cumpla las reglas de origen o una combinación de ambos, siempre que su peso
+total no supere ellO% del peso del tejido.
+
+
+
+
+Ejemplo:
+
+Un tejido textil con mechón insertado de la partida 58.02 elaborado con hilado de
+algodón de la partida 52.05 y tejido de algodón de la partida 52.10 es un producto mixto
+únicamente si el tejido de algodón es, a su vez, un tejido mixto elaborado con hilados
+clasificados en dos partidas distintas o si los hilados de algodón utilizados son mezclas.
+
+Ejemplo:
+
+Si el tejido textil con mechón insertado en cuestión fue elaborado con hilado de algodón
+de la partida 52.05 y tejido sintético de la partida 54.07, está claro que los hilados
+utilizados son dos materias textiles básicas distintas y, en consecuencia, el tejido textil
+con mechón insertado es un producto mixto.
+
+3.      En el caso de productos de los capítulos 50 a 63 que incluyan "hilados de
+poliuretano segmentado con segmentos flexibles de poliéter, entorchados o no", la
+tolerancia para dichos hilados será del 20 %.
+
+4.      En el caso de productos de los capítulos 50 a 63 que incluyan "tiras constituidas
+por un núcleo de hojas de aluminio o un núcleo de película plástica, revestido o no de
+polvo de aluminio, de un ancho no superior a 5 mm, intercalado entre dos capas de
+película plástica mediante un adhesivo transparente o coloreado", la tolerancia para
+dichas tiras será del 30 %.
+
+                Otras tolerancias aplicables a determinados productos textiles
+
+
+
+l.      Las materias textiles (con excepción de forros y entretelas, hilados elastoméricos
+e hilos de coser) que no cumplan la regla establecida en la lista de la segunda columna
+del producto confeccionado correspondiente, podrán utilizarse siempre que estén
+clasificadas en una partida distinta de la del producto y que su valor no supere el 8 %
+del EXW del producto.
+
+2.      Sin perjuicio de lo establecido en el párrafo siguiente, pueden utilizarse
+libremente materiales no originarios que no estén clasificados en los capítulos 50 a 63
+en la fabricación de productos textiles, contengan o no componentes textiles.
+
+Ejemplo:
+
+Si una regla de la lista establece que, para un artículo textil determinado (como un
+pantalón), debe utilizarse hilado, ello no impide el uso de artículos metálicos, como
+botones, porque los botones no están clasificados en los capítulos 50 a 63. Por el mismo
+motivo, tampoco impide el uso de cierres, aun cuando, en general, los cierres contienen~~~...
+componentes textiles.                                                                  &l'i)t.í\ElACto,r~
+                                                                                                   --=-
+                                                                                          ~~ ~~'f~ _)'
+                                                                                           ~$ J.:.>c-">:.;~. ~\
+                                                                                                              -r, \
+
+
+                                             -8-
+                                                                                            ~;.,    "'""
+                                                                                             ·~::?-<J.
+3.      En el caso de que sea de aplicación una regla porcentual, deberá computarse el
+valor de los materiales no originarios que no estén clasificados en los capítulos 50 a 63
+en el cálculo del valor de los materiales no originarios incorporados.
+
+
+
+
+                                         -9-
+                       REGLAS ESPECÍFICAS POR PRODUCTO
+
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                 Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+SECCIÓNI               ANIMALES VIVOS Y PRODUCTOS DEL REINO ANIMAL
+
+Capítulo 1             Animales vivos
+
+01.01 - 01.06          Todos los animales del capítulo 1 son totalmente obtenidos.
+
+Capítulo 2             Carne y despojos comestibles
+
+02.01 - 02.10          Fabricación en la cual todos los materiales de los capítulos 1 y 2 utilizados son
+                       totalmente obtenidos.
+
+Capítulo 3             Pescados y crustáceos, moluscos y demás invertebrados acuáticos
+
+03.01 - 03.09          Fabricación en la cual todos los materiales del capítulo 3 utilizados son
+                       totalmente obtenidos.
+
+Capítulo 4             Leche y productos lácteos; huevos de ave; miel natural; productos
+                       comestibles de origen animal, no expresados ni comprendidos en otra parte
+
+0401.10 - 0402.91      Fabricación en la cual todos los materiales del capítulo 4 utilizados son
+                       totalmente obtenidos.
+
+0402 .99               Fabricación en la cual todos los materiales del capítulo 4 utilizados son
+                       totalmente obtenidos y el peso total de los materiales no originarios de las
+                       partidas 17.01 y 17.02 utilizados no supera el15% del peso del producto.
+
+04.03-04.10            Fabricación en la cual todos los materiales del capítulo 4 utilizados son
+                       totalmente obtenidos.
+
+Capítulo 5             Los demás productos de                origen     animal     no    expresados      ni
+                       comprendidos en otra parte
+
+0501.00-0511.10        Fabricación a partir de materiales no originarios de cualquier partida.
+
+0511.91
+
+- Huevos y huevas de   CP
+pescado impropios
+para la alimentación
+humana
+
+-Los demás             Fabricación a partir de materiales no originarios de cualquier partida.
+
+0511.99                Fabricación a partir de materiales no originarios de cualquier partida.
+
+SECCIÓN 11             PRODUCTOS DEL REINO VEGETAL
+
+Capítulo 6             Plantas vivas y productos de la floricultura
+                                                                                                  ~:.
+                                                                                                  Y,;;.,'o)J'~.r~
+                                                                                                 ~~       ... .... ~::.
+
+
+
+                                                 - 10-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+06.01 - 06.04         Fabricación en la cual todos los materiales del capítulo 6 utilizados son
+                      totalmente obtenidos.
+
+Capítulo 7            Hortalizas, plantas, raíces y tubérculos alimenticios
+
+07.01-07.14           Fabricación en la cual todos los materiales del capítulo 7 utilizados son
+                      totalmente obtenidos.
+
+Capítulo 8            Frutas y frutos comestibles; cortezas de agrios (cítricos), melones o sandías
+
+08.01 - 08.10         Fabricación en la cual todas las frutas, frutos y cortezas de agrios (cítricos),
+                      melones o sandías del capítulo 8 utilizados son totalmente obtenidos.
+
+
+08.11                 Fabricación en la cual:
+                      - todas las frutas, frutos y cortezas de agrios (cítricos), melones o sandías del
+                      capítulo 8 utilizados son totalmente obtenidos y el peso total de los materiales no
+                      originarios de las partidas 17.01 y 17.02 utilizados no supera el 15% del peso del
+                      producto.
+
+08.12 - 08.14         Fabricación en la cual todas las frutas, frutos y cortezas de agrios (cítricos),
+                      melones o sandías del capítulo 8 utilizados son totalmente obtenidos.
+
+Capítulo 9            Café, té, yerba mate y especias
+
+090 1.11 - 090 1.12   Fabricación en la cual todos los materiales del capítulo 9 utilizados son
+                      totalmente obtenidos.
+0901.21 y 0901.22
+
+- Café, tostado, no
+descafeinado      y   Fabricación en la cual el peso de los materiales no originarios del capítulo 9
+descafeinado          utilizados no supera el 60 % del peso del producto.
+
+- Cápsulas de café    Fabricación en la cual el peso de los materiales no originarios del capítulo 9
+                      utilizados no supera el 70 % del peso del producto.
+
+0901.90 - 0909.62     Fabricación en la cual todos los materiales del capítulo 9 utilizados son
+                      totalmente obtenidos.
+
+09.10                 Fabricación a partir de materiales no originarios de cualquier partida.
+
+Capítulo 10           Cereales
+
+10.01 - 10.08         Fabricación en la cual todos los materiales del capítulo 10 utilizados son
+                      totalmente obtenidos.
+
+Capítulo 11           Productos de la molinería; malta; almidón y fécula; inulina; gluten de trigo
+
+11.01 - 11.04         Fabricación en la cual todos los materiales de los capítulos 10 y 11, partidas
+                      07.01 y 23 .03 y subpartida 0710.1 Outilizados son totalmente obtenidos.
+                                                                                                        ~
+                                                                                                    ;f.<:;
+11.05                 Fabricación a partir de materiales no originarios de cualquier otro capítulo /~j .>
+
+
+
+                                                - 11 -
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                 Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+                     excepción del capítulo 7.
+
+11.06 - 11.07        Fabricación en la cual todos los materiales de los capítulos 10 y 11, partidas
+                     07 .O 1 y 23 .03 y subpartida 0710.1 Outilizados son totalmente obtenidos.
+
+11.08                Fabricación en la cual todos los materiales del capítulo 11, partidas 07 .O 1, 07 .14,
+                     10.01, 10.05, 10.06 y subpartida 0710.10 utilizados son totalmente obtenidos.
+
+11.09                Fabricación en la cual todos los materiales de los capítulos 1O y 11, partidas
+                     07.01 y 23.03 y subpartida 0710.1Outilizados son totalmente obtenidos.
+
+Capítulo 12          Semillas y frutos oleaginosos; semillas y frutos diversos; plantas industriales
+                     o medicinales; paja y forraje
+
+12.01 - 12.14        Fabricación en la cual todos los materiales del capítulo 12 utilizados son
+                     totalmente obtenidos.
+
+Capítulo 13          Gomas, resinas y demás jugos y extractos vegetales
+
+13.01                Fabricación en la cual el valor de todos los materiales no originarios de la partida
+                     13.01 utilizados no supera el 50% del EXW del producto.
+
+13.02                Fabricación a partir de materiales no originarios de cualquier partida.
+
+Capítulo 14          Materias trenzables y demás productos de origen vegetal, no expresados ni
+                     comprendidos en otra parte
+
+14.01- 14.04         Fabricación en la cual todos los materiales del capítulo 14 utilizados son
+                     totalmente obtenidos.
+
+SECCIÓNIII           GRASAS Y ACEITES, ANIMALES, VEGETALES O DE ORIGEN
+                     MICROBIANO, Y PRODUCTOS DE SU DESDOBLAMIENTO; GRASAS
+                     ALIMENTICIAS ELABORADAS; CERAS DE ORIGEN ANIMAL O
+                     VEGETAL
+
+Capítulo 15          Grasas y aceites, animales, vegetales o de origen microbiano, y productos de
+                     su desdoblamiento; grasas alimenticias elaboradas; ceras de origen animal o
+                     vegetal
+
+15.01- 15.03         CP
+
+15.04                Fabricación a partir de materiales no originarios de cualquier partida.
+
+15.05 - 15.06        CP
+
+15.07                Fabricación en la cual todos los materiales de las partidas 12.01 y 15.07
+                     utilizados son totalmente obtenidos.
+
+15.08                Fabricación en la cual todos los materiales del capítulo 15 utilizados son
+                     totalmente obtenidos y todos los materiales del capítulo 12 son originarios¿:f.7'7·~
+                                                                                                ~\) \.~._. ~~· -1 ... "Cl!~
+
+15.09- 15.10         Fabricación en la cual todas las materias vegetales utilizadas son - S?J~hp.entt;?., · ::-
+
+
+
+                                                 - 12 -
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+                      obtenidas.
+
+15.11                 Fabricación en la cual todos los materiales del capítulo 15 utilizados son
+                      totalmente obtenidos y todos los materiales del capítulo 12 son originarios.
+
+1512.11 - 1512.19
+
+- Aceite de girasol   Fabricación en la cual todos los materiales de las partidas 12.06 y 15.12
+                      utilizados son totalmente obtenidos.
+
+-Aceite de cártamo    CP
+
+1512 .21 y 1512.29
+
+- Aceite de algodón   Fabricación en la cual todos los materiales del capítulo 15 utilizados son
+                      totalmente obtenidos y todos los materiales del capítulo 12 son originarios.
+
+15.13                 Fabricación en la cual todos los materiales del capítulo 15 utilizados son
+                      totalmente obtenidos y todos los materiales del capítulo 12 son originarios.
+
+15 .14
+
+- Aceite de colza     Fabricación en la cual todos los materiales de las partidas 12.05 y 15.14
+                      utilizados son totalmente obtenidos.
+
+- Aceite de mostaza   CP
+
+1515. 11 - 1515. 19   CP
+
+1515 .21 - 1515.29    Fabricación en la cual:
+                      - todos los materiales del capítulo 15 utilizados son totalmente obtenidos y
+                      -todos los materiales de los capítulos 10 y 12 utilizados son originarios.
+
+1515.30 - 1522.00     CP
+
+SECCIÓN IV            PRODUCTOS DE LAS INDUSTRIAS ALIMENTARIAS; BEBIDAS,
+                      LÍQUIDOS ALCOHÓLICOS Y VINAGRE; TABACO Y SUCEDÁNEOS
+                      DEL TABACO ELABORADOS; PRODUCTOS, INCLUSO CON
+                      NICOTINA,  DESTINADOS   PARA    LA   INHALACIÓN    SIN
+                      COMBUSTIÓN; OTROS PRODUCTOS QUE CONTENGAN NICOTINA
+                      DESTINADOS PARA LA ABSORCIÓN DE NICOTINA EN EL CUERPO
+                      HUMANO
+
+Capítulo 16           Preparaciones de carne, pescado,             crustáceos,   moluscos     o      demás
+                      invertebrados acuáticos, o de insectos
+
+16.01 - 16.05         ce en el cual todos los materiales de los capítulos 2 y 3 utilizados son totalmente
+                      obtenidos.
+
+Capítulo 17           Azúcares y artículos de confitería
+
+17.01                 CP
+
+
+
+                                               - 13-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                               Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+17.02
+
+ - Maltosa            CP
+químicamente pura y
+fructosa
+químicamente pura
+
+-Los demás            CC a excepción de los materiales no originarios de los Capítulos 11 y 23.
+
+17.03                 Fabricación en la cual todos los materiales del Capítulo 17 utilizados son
+                      totalmente obtenidos.
+
+17.04                 Fabricación en la cual:
+                      - todos los materiales del capítulo 4 utilizados son originarios y
+                      - el peso de los materiales no originarios de las partidas 17.01 y 17.02 utilizados
+                      no supera el40 % del peso total del producto.
+
+Capítulo 18           Cacao y sus preparaciones
+
+18.01                 CP
+
+18.02                 CP a excepción de los materiales no originarios de la partida 18.01.
+
+18.03- 18.05          Fabricación en la cual el peso de los materiales no originarios del capítulo 18
+                      utilizados no supera el 40 % del peso del producto final.
+
+18.06                 Fabricación en la cual:
+                      - todos los materiales del capítulo 4 utilizados son totalmente obtenidos y
+                      - el peso total de los materiales no originarios de las partidas 17.01 y 17.02
+                      utilizados no supera el 40 % del peso del producto.
+
+Capítulo 19           Preparaciones a base de cereales, harina, almidón, fécula o leche; productos
+                      de pastelería
+
+19.01                 ce siempre que:
+                      - todos los materiales del capítulo 4 utilizados sean totalmente obtenidos;
+                      - el peso total de los materiales no originarios de las partidas 10.06 y 11.01 a
+                      11.08 utilizados no supere el20% del peso del producto, y
+                      - el peso total de los materiales no originarios de las partidas 17.01 y 17.02
+                      utilizados no supere el 20 % del peso del producto.
+
+19.02- 19.03          ce siempre que:
+                      - todos los materiales de los capítulos 2, 4 y 16 utilizados sean totalmente
+                      obtenidos, y
+                      - el peso total de los materiales no originarios de las partidas 1O. 06 y 11. O1 a
+                      11.08 utilizados no supere el 20 % del peso del producto.
+
+19.04 - 19.05         ce siempre que:
+                      - todos los materiales del capítulo 4 utilizados sean totalmente obtenidos;
+                      - el peso total de los materiales no originarios de las partidas 10.06 y 11.01 a
+                      11 .08 utilizados no supere el 20 % del peso del producto, y                ~ RE¿.¡,~ .
+
+
+
+                                                                                                  ~
+                                                                                                        <x-'~           v iQ:
+                                                                                                      ·' \V.    ~-,..     ":~",._
+
+                                                                                                  ~ i(i}::~~~~· ~~\
+                                               - 14-                                              """ <~:',:·-:_-,f! f/J         :?rJ
+                                                                                                   <9, \\..... ;.:_..· .:.,;/ ,..~ .l
+                                                                                                    ··e:         ~          -
+                                                                                                  "~v,
+                                                                                                   ~:¡·.o.c '~p••·"\J"
+                                                                                                                     ·'··
+                                                                                                                       ,.,y
+                                                                                                      ~7g'
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                 Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+                     - el peso total de los materiales no originarios de las partidas 17.01 y 17.02
+                     utilizados no supere el20 % del peso del producto.
+
+Capítulo 20          Preparaciones de hortalizas, frutas u otros frutos o demás partes de plantas
+
+20.01 - 20.03        Fabricación en la cual todas las frutas, frutos u hortalizas utilizados son
+                     totalmente obtenidos.
+
+20.04- 20.05         CP
+
+20.06                CP
+
+20.07- 20.09         CP siempre que:
+                     - todos los materiales del capítulo 8 sean totalmente obtenidos, y
+                     -el peso total de los materiales no originarios de las partidas 17.01 y 17.02
+                     utilizados no supere el 1O % del peso del producto.
+
+Capítulo 21          Preparaciones alimenticias diversas
+
+21.01                CP siempre que:
+                     - todos los materiales no originarios de la partida 09.01 utilizados no superen el
+                     60% del EXW del producto.
+
+21.02                CP siempre que:
+                     - todos los materiales del capítulo 4 utilizados sean originarios, y
+                     - el peso de los materiales no originarios de la partida 17.01 utilizados no supere
+                     el 20 % del peso total de los materiales originarios y no originarios de la partida
+                     17.01 utilizados.
+
+2103.10              CP siempre que:
+                     - todos los materiales de la partida 12.01 y subpartida 1208.10 utilizados sean
+                     originarios.
+
+2103.20-2105.00      CP siempre que:
+                     - todos los materiales del capítulo 4 utilizados sean originarios, y
+                     -el peso de los materiales no originarios de la partida 17.01 utilizados no supere
+                     el 20 % del peso total de los materiales originarios y no originarios de la partida
+                     17.01 utilizados.
+
+21.06                CP siempre que:
+                     - todos los materiales del capítulo 4 utilizados sean totalmente obtenidos, y
+                     - el peso total de los materiales no originarios de las partidas 17.01 y 17.02
+                     utilizados no supere el 20 % del peso del producto.
+
+Capítulo 22          Bebidas, líquidos alcohólicos y vinagre
+
+22.01                CP
+
+22.02
+
+- Bebidas de soja    CP siempre que:                                                                    ~ REL4c      -
+                     - todos los materiales del capítulo 4 y subpartidas 1201.90 y 1208.10 utilizad~J~y?>'~-.!'{~.':-"?·:- .·
+
+
+
+                                                 - 15 -
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                               Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+                     sean totalmente obtenidos, y
+                     -el peso total de los materiales no originarios de las partidas 17.01 y 17.02
+                     utilizados no supere el 20 % del peso del producto.
+
+- Las demás          CP siempre que:
+                     - todos los materiales del capítulo 4 utilizados sean totalmente obtenidos, y
+                     - el peso total de los materiales no originarios de las partidas 17 .O 1 y 17.02
+                     utilizados no supere el 15% del peso del producto.
+
+22.03                CP
+
+22.04 - 22.05        CP siempre que:
+                     - todas las uvas o los materiales derivados de las uvas utilizados sean totalmente
+                     obtenidos.
+
+22.06                CP
+
+22.07 - 22.08        CP a excepción de los materiales no originarios de las partidas 22.07 o 22.08,
+                     siempre que:
+                     - todas las uvas, caña, maíz o los materiales derivados de estos materiales
+                     utilizados sean originarios.
+
+22.09                CP siempre que:
+                     - todas las uvas o los materiales derivados de las uvas utilizados sean totalmente
+                     obtenidos.
+
+Capítulo 23          Residuos y desperdicios de las industrias alimentarias; alimentos preparados
+                     para animales
+
+23.01 - 23.09        CP siempre que:
+                     - todos los materiales de los capítulos 2, 7, 10, 11 , 12, 15 y 17 utilizados sean
+                     originarios, y
+                     - todos los materiales del capítulo 4 utilizados sean totalmente obtenidos.
+
+Capítulo 24          Tabaco y sucedáneos del tabaco elaborados; productos, incluso con nicotina,
+                     destinados para la inhalación sin combustión; otros productos que
+                     contengan nicotina destinados para la absorción de nicotina en el cuerpo
+                     humano
+
+24.01                CP
+
+2402.10 - 2402.20    Fabricación en la cual el peso de los materiales no originarios de la partida 24.01
+                     utilizados no supera el 50 % del peso del producto.
+
+2402.90              CP
+
+24.03                Fabricación en la cual el peso de los materiales no originarios de la partida 24.01
+                     utilizados no supera el 80 % del peso del producto.
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                               Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+Capítulo 25          Sal; azufre; tierras y piedras; yesos, cales y cementos
+
+25 .01-25.30         CPo
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+Capítulo 26          Minerales metalíferos, escorias y cenizas
+
+26.01 - 26.21        CP
+
+Capítulo 27          Combustibles minerales, aceites minerales y productos de su destilación;
+                     materias bituminosas; ceras minerales
+
+27.01 - 27.09        Fabricación a partir de materiales no originarios de cualquier partida.
+
+27.10                Operaciones de refmado y/o uno o más procesos específicos; o
+
+                     CP. Sin embargo, pueden utilizarse materiales no originarios de la misma partida
+                     que la del producto, siempre que su valor total no supere el 50 % del EXW del
+                     producto.
+
+27.11 - 27.15        Fabricación a partir de materiales no originarios de cualquier partida.
+
+SECCIÓN VI           PRODUCTOS DE LAS                  INDUSTRIAS        QUÍMICAS          O   DE   LAS
+                     INDUSTRIAS CONEXAS
+
+                     Nota de sección: Las definiciones correspondientes a las reglas horizontales de
+                     transformación de esta Sección se encuentran en la Nota 8 del Anexo 1 (Notas
+                     introductorias).
+
+Capítulo 28
+
+28.01 - 28.53        CSP;o
+
+                     Fabricación en la cual se realice una reacción química [Sección III -Notas
+                     interpretativas]; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+Capítulo 29          Productos químicos orgánicos
+
+2901.10 - 2905.42    CSP;o
+
+                     Fabricación en la cual se realice:
+                     - una reacción química,
+                     - una separación isomérica o
+                     - un proceso biotecnológico [Sección III- Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+
+
+
+                                               - 17-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                               Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+2905.45-2942.00      CSP; o
+
+                     Fabricación en la cual se realice:
+                     - una reacción química,
+                     - una separación isomérica o
+                     - un proceso biotecnológico [Sección III - Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+Capítulo 30          Productos farmacéuticos
+
+30.01 - 30.03        CSP; o
+
+                     Fabricación en la cual se realice:
+                     - una reacción química,
+                     - purificación,
+                     - una separación isomérica,
+                     - un cambio de tamaño de partícula,
+                     - producción de materiales estandarizados o
+                     - un proceso biotecnológico
+                     (1) [Sección III - Notas interpretativas] ; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+30.04                CP
+
+3005 .10-3006.92     CSP;o
+
+                     Fabricación en la cual se realice:
+                     - una reacción química,
+                     - purificación,
+                     - una separación isomérica,
+                     - un cambio de tamaño de partícula,
+                     - producción de materiales estandarizados o
+                     - un proceso biotecnológico
+                     (1) [Sección III - Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+3006.93              Máximo de materiales no originarios 50 % (EXW).
+
+Capítulo 31          Abonos
+
+31.01 - 31.04        CP. Sin embargo, pueden utilizarse materiales no originarios de la misma partida
+                     que la del producto, siempre que su valor total no supere el 20 % del EXW del
+                     producto; o
+
+                     Máximo de materiales no originarios 40% (EXW).
+   Clasificación del
+        Sistema
+  Armonizado (2022),
+                                                      Regla específica por producto
+      incluida la
+     descripción
+       específica
+
+  - Nitrato de sodio       CP. Sin embargo, pueden utilizarse materiales no originarios de la partida 31.05,
+  - Cianamida cálcica      siempre que su valor total no supere el20 % del EXW del producto; o
+  - Sulfato de potasio
+  - Sulfato de             Máximo de materiales no originarios 40% (EXW).
+  magnesio y potasio
+
+  -Los demás               CP y máximo de materiales no originarios 50 % (EXW). Sin embargo, pueden
+                           utilizarse materiales no originarios de la partida 31 .05, siempre que su valor total
+                           no supere el20 % del EXW del producto; o
+
+                           Máximo de materiales no originarios 40% (EXW).
+
+  Capítulo 32              Extractos curtientes o tintóreos; taninos y sus derivados; pigmentos y demás
+                           materias colorantes; pinturas y barnices; mástiques; tintas
+
+  32.01 - 32.05            CSP;o
+
+                           Fabricación en la cual se realice:
+                           - una reacción química o
+                           - un proceso biotecnológico
+                           (1) [Sección III - Notas interpretativas]; o
+
+                           Máximo de materiales no originarios 50% (EXW).
+
+  32.06                    CP. Sin embargo, pueden utilizarse materiales no originarios de la misma partida
+                           que la del producto, siempre que su valor total no supere el20 % del EXW del
+                           producto; o máximo de materiales no originarios 40 % (EXW) .
+
+  32.07 - 32.1 5           CSP; o
+
+                           Fabricación en la cual se realice:
+                           - una reacción química o
+                           - un proceso biotecnológico
+                           (1) [Sección III - Notas interpretativas]; o
+
+                           Máximo de materiales no originarios 50% (EXW).
+
+ Capítulo 33               Aceites esenciales y resinoides; preparaciones de perfumería, de tocador o de
+                           cosmética
+
+ 3301.1 2 - 3301.30        CSP; o
+
+                           Fabricación en la cual se realice :
+                           - una reacción química o
+                           - un proceso biotecnológico
+                           (1) [Sección III - Notas interpretativas]; o
+
+                           Máximo de materiales no originarios 50% (EXW).
+
+ 3301.90                   CSP;o                                                                                    ~~.
+                                                                                                                /¡ ~~\) v ~ ' ' "~ ' •·ft;,.~
+
+                                                                                                               fíf':~r{;T~'?{\ \~.
+                           Máximo de materiales no originarios 50% (EXW).
+' - - - - - - - - - - - - - - - ' - - - - - - - - - - - - ' " ' - - - - - ---'-- - - ' - - - - - - - - - - - --7t.\~
+                                                                                                                 t--="~ -·,'Bf~'
+                                                                                                                          ~~             .11
+                                                      - 19-                                                      ~OErr;.t.,-           ·~
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                               Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+3302.10              CP. Sin embargo, pueden utilizarse materiales no originarios de la subpartida
+                     3302.10, siempre que su valor total no supere el20% del EXW del producto; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+3302.90              CSP;o
+
+                     Fabricación en la cual se realice
+                     - una reacción química o
+                     - un proceso biotecnológico
+                     (1) [Sección III - Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+33 .03               CSP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+
+33.04 - 33.07        CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+Capítulo 34          Jabón, agentes de superficie orgánicos, preparaciones para lavar,
+                     preparaciones lubricantes, ceras artificiales, ceras preparadas, productos de
+                     limpieza, velas y artículos similares, pastas para modelar, «ceras para
+                     odontología» y preparaciones para odontología a base de yeso fraguable
+
+3401.11 - 3401.30    CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+34.02- 34.07         CSP; o
+
+                     Realización de una reacción química o un proceso biotecnológico (1) [Sección III
+                     - Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+Capítulo 35          Materias albuminoideas; productos a base de almidón o de fécula
+                     modificados; colas; enzimas
+
+3501.1 o- 3502.20    CP y máximo de materiales no originarios 50% (EXW).
+
+3502.90 - 3504.00    CSP;o
+
+                     Realización de una reacción química o un proceso biotecnológico (1) [Sección III
+                     - Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+
+
+
+                                               - 20-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                               Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+35.05                CP y máximo de materiales no originarios 50 % (EXW).
+
+35.06-35.07          CSP; o
+
+                     Realización de una reacción química o un proceso biotecnológico (1) [Sección III
+                     -Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+Capítulo 36          Pólvora y explosivos; artículos de pirotecnia; fósforos (cerillas); aleaciones
+                     pirofóricas; materias inflamables
+
+36.01-36.06          CSP;o
+
+                     Realización de una reacción química o un proceso biotecnológico (1) [Sección III
+                     -Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+Capítulo 37          Productos fotográficos o cinematográficos
+
+37.01 - 37.07        CSP;o
+
+                     Realización de una reacción química o un proceso biotecnológico (1) [Sección III
+                     -Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+Capítulo 38          Productos diversos de las industrias químicas
+
+38.01 - 38.07        CSP; o
+
+                     Realización de una reacción química o un proceso biotecnológico (1) [Sección III
+                     -Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50 % (EXW) .
+
+38.08                Máximo de materiales no originarios 50% (EXW).
+
+38.09                Fabricación a partir de materiales no originarios de cualquier partida, excepto la
+                     del producto, y materiales no originarios de la partida 11.08.
+
+38.10 - 38.22        CSP; o
+
+                     Realización de una reacción química o un proceso biotecnológico (1) [Sección III
+                     - Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+38.23                CP. Sin embargo, pueden utilizarse materiales no originarios de la misma partida      .,..,..,
+                     que la del producto, siempre que su valor total no supere el20% del EXW del ¿, ~<é-1\ELAt;;iQ:}
+                     producto; o                                                                   /[<$ ~ , ;-o-, '<,p
+
+                                                                                                      ~ ~i!g ·.
+                                               -21 -
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                              Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+                     Máximo de materiales no originarios 40% (EXW).
+
+3824.10-3824.50      CSP;o
+
+                     Realización de una reacción química o un proceso biotecnológico (1) [Sección III
+                     -Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+3824.60              CP a excepción de los materiales no originarios de la subpartida 2905.44.
+
+3824.81-3825.90      CSP;o
+
+                     Realización de una reacción química o un proceso biotecnológico (1) [Sección III
+                     - Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+38.26                Fabricación en la cual se obtiene biodiésel por transesterificación y/o
+                     esterificación o por hidrotratamiento.
+
+38.27                CSP; o
+
+                     Realización de una reacción química o un proceso biotecnológico (1) [Sección III
+                     -Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+SECCIÓN VII          PLÁSTICO Y   SUS              MANUFACTURAS;             CAUCHO         Y    SUS
+                     MANUFACTURAS
+
+                     Nota de sección: Las definiciones correspondientes a las reglas horizontales de
+                     transfonnación de esta Sección se encuentran en la Nota 8 del Anexo 1 (Notas
+                     introductorias).
+
+Capítulo 39          Plástico y sus manufacturas
+
+39.01 - 39.06        CP;o
+
+                     Realización de una reacción química o un proceso biotecnológico (1) [Sección III
+                     -Notas interpretativas] ; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+3907.10              CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+3907 .21 - 3907.30   CC;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+
+
+                                              - 22-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                              Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+3907.40 - 3907.50    CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+3907.61 -3907.69     CC; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+3907.70              CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+3907.91              CC;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+3907.99 - 3908.90    CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+39.09 -39.15         CP; o
+
+                     Realización de una reacción química o un proceso biotecnológico (1) [Sección III
+                     -Notas interpretativas]; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+3916.1 0 - 3923.29   CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+3923.30              CC;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+3923.40-3926.90      CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+Capítulo 40          Caucho y sus manufacturas
+
+40.01 - 40.04        CP ; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+40.05                Fabricación en la cual el valor de todos los materiales no originarios utilizados,
+                     excepto el caucho natural, no supera el 50% del EXW del producto.
+
+40.06- 40.11         CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+
+
+                                              -23-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                              Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+4012.11-4012.20      Fabricación a partir de materiales no originarios de cualquier partida, excepto la
+                     del producto y la partida 40.11.
+
+4012.90-4017.00      CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+SECCIÓN VIII         PIELES, CUEROS, PELETERÍA Y MANUFACTURAS DE ESTAS
+                     MATERIAS; ARTÍCULOS DE TALABARTERÍA O GUARNICIONERÍA;
+                     ARTÍCULOS DE VIAJE, BOLSOS DE MANO (CARTERAS) Y
+                     CONTINENTES SIMILARES; MANUFACTURAS DE TRIPA
+
+Capítulo 41          Pieles (excepto la peletería) y cueros
+
+41.01-41.03          CSP
+
+41.04-41.15          CP
+
+Capítulo 42          Manufacturas de cuero; artículos de talabartería o guarnicionería; artículos
+                     de viaje, bolsos de mano (carteras) y continentes similares; manufacturas de
+                     tripa
+
+42.01 - 42.06        CP
+
+Capítulo 43          Peletería y confecciones de peletería; peletería facticia o artificial
+
+43.01 -43.04         CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+SECCIÓN IX           MADERA, CARBÓN VEGETAL Y MANUFACTURAS DE MADERA;
+                     CORCHO Y SUS MANUFACTURAS;     MANUFACTURAS DE
+                     ESPARTERÍA O CESTERÍA
+
+Capítulo 44          Madera, carbón vegetal y manufacturas de madera
+
+44.01-44.21          CP
+
+Capítulo 45          Corcho y sus manufacturas
+
+45.01 - 45.04        CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+Capítulo 46          Manufacturas de espartería o cestería
+
+46.01 - 46.02        CP
+
+SECCIÓN X            PASTA DE MADERA O DE LAS DEMÁS
+                     CELULÓSICAS;   PAPEL  O   CARTÓN
+                     (DESPERDICIOS Y DESECHOS); PAPEL
+
+
+
+                                              -24-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+                     APLICACIONES
+
+Capítulo 47          Pasta de madera o de las demás materias fibrosas celulósicas; papel o cartón
+                     para reciclar {desperdicios y desechos)
+
+47.01 - 47.07        CP
+
+Capítulo 48          Papel y cartón; manufacturas de pasta de celulosa, de papel o cartón
+
+48.01 -48.07         CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+4808.10              CP y máximo de materiales no originarios 50 % (EXW).
+
+4808.40 - 4811.49    CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+4811.51              CP
+
+4811.59 - 4816.90    CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+48.1 7               CP y máximo de materiales no originarios 50 % (EXW).
+
+4818.10 - 4818.20    CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+4818.30              CP y máximo de materiales no originarios 50% (EXW).
+
+4818.50 - 4818.90    CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+48.19 - 48.21        CP y máximo de materiales no originarios 50 % (EXW).
+
+4822.10-4823 .20     CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+4823.40              CP y máximo de materiales no originarios 50% (EXW).
+
+4823.61 - 4823 .70   CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+4823.90              CP y máximo de materiales no originarios 50 % (EXW).
+
+Capítulo 49          Productos   editoriales,    de    la   prensa   y   de   las   demás
+
+
+
+                                                -25-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                  Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+                        gráficas; textos manuscritos o mecanografiados y planos
+
+49.01-49.11             CP
+
+SECCIÓN XI              MATERIAS TEXTILES Y SUS MANUFACTURAS
+
+                        Nota de sección: Para la aplicación de las tolerancias previstas en esta Sección,
+                        ver las Notas 6 y 7 del Anexo I (Notas introductorias).
+
+Capítulo 50             Seda
+
+50.01 -50.02            CP
+
+50.03
+
+- Cardada o peinada     Cardado o peinado de desperdicios de seda
+
+- Las demás             CP
+
+50.04- 50.05            Hilatura de fibras naturales;
+
+                        Extrusión de filamento continuo sintético o artificial combinada con hilatura;
+
+                        Extrusión de filamento continuo sintético o artificial combinada con torsión; o
+
+                        Torsión combinada con cualquier operación mecánica.
+
+50.06
+
+- Hilados de seda e     Hilatura de fibras naturales;
+hilados            de
+desperdicios de seda    Extrusión de filamento continuo sintético o artificial combinada con hilatura;
+
+                        Extrusión de filamento continuo sintético o artificial combinada con torsión; o
+
+                        Torsión combinada con cualquier operación mecánica.
+
+- Tripa de gusano de    CP
+seda
+
+50.07                   Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                        con tej ido;
+
+                        Extrusión de hilado de filamento sintético o artificial combinada con tejido;
+
+                        Torsión o cualquier operación mecánica combinada con tejido;
+
+                        Tejido combinado con teñido;
+
+                        Teñido de hilados combinado con tejido; o
+
+                        Tejido combinado con estampado.
+
+
+
+                                                  -26-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+Capítulo 51          Lana y pelo fino u ordinario; hilados y tejidos de crin
+
+51.01-51.05          CP
+
+51.06-51.10          Hilatura de fibras naturales;
+
+                     Extrusión de fibras sintéticas o artificiales combinada con hilatura; o
+
+                     Torsión combinada con cualquier operación mecánica.
+
+51.11 - 51.13        Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                     con tejido;
+
+                     Extrusión de hilado de filamento sintético o artificial combinada con tejido;
+
+                     Torsión o cualquier operación mecánica combinada con tejido;
+
+                     Tejido combinado con teñido;
+
+                     Teñido de hilados combinado con tejido; o
+
+                     Tejido combinado con estampado.
+
+Capítulo 52          Algodón
+
+52.01 - 52.03        CP
+
+52.04                Hilatura de fibras naturales;
+
+                     Extrusión de fibras sintéticas o artificiales combinada con hilatura;
+
+                     Torsión combinada con cualquier operación mecánica; o
+
+                     Teñido combinado con cualquier operación mecánica.
+
+52.05- 52.07         Hilatura de fibras naturales;
+
+                     Extrusión de fibras sintéticas o artificiales combinada con hilatura; o
+
+                     Torsión combinada con cualquier operación mecánica.
+
+52.08 - 52.12        Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                     con tejido;
+
+                     Extrusión de hilado de filamento sintético o artificial combinada con tejido;
+
+                     Torsión o cualquier operación mecánica combinada con tejido;
+
+                     Tejido combinado con teñido;
+
+                     Teñido de hilados combinado con tejido; o
+
+
+                                               -27-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+                     Tejido combinado con estampado.
+
+Capítulo 53          Las demás fibras textiles vegetales; hilados de papel y tejidos de hilados de
+                     papel
+
+53.01 - 53 .05       CP
+
+53.06 - 53.08        Hilatura de fibras naturales;
+
+                     Extrusión de fibras sintéticas o artificiales combinada con hilatura; o
+
+                     Torsión combinada con cualquier operación mecánica.
+
+53.09                Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                     con tejido;
+
+                     Extrusión de hilado de filamento sintético o artificial combinada con tejido;
+
+                     Torsión o cualquier operación mecánica combinada con tejido;
+
+                     Tejido combinado con teñido;
+
+                     Teñido de hilados combinado con tejido; o
+
+                     Tejido combinado con estampado.
+
+53.1 0               Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                     con tej ido; o
+
+                     Extrusión de hilado de filamento sintético o artificial combinada con tejido .
+
+53.11                Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                     con tejido;
+
+                     Extrusión de hilado de filamento sintético o artificial combinada con tejido;
+
+                     Torsión o cualquier operación mecánica combinada con tejido;
+
+                     Tejido combinado con teñido;
+
+                     Teñido de hilados combinado con tejido; o
+
+                     Tejido combinado con estampado.
+
+Capítulo 54          Filamentos sintéticos o artificiales; tiras y formas similares de materia textil
+                     sintética o artificial
+
+54.01                Hilatura de fibras naturales;
+
+                     Extrusión de fibras sintéticas o artificiales combinada con hilatura;
+
+
+
+
+                                               -28-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+                     Torsión combinada con cualquier operación mecánica; o
+
+                     Teñido combinado con cualquier operación mecánica.
+
+54.02 - 54.06        Hilatura de fibras naturales; o
+
+                     Extrusión de fibras sintéticas o artificiales combinada con hilatura.
+
+54.07- 54.08         Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                     con tejido;
+
+                     Extrusión de hilado de filamento sintético o artificial combinada con tejido;
+
+                     Torsión o cualquier operación mecánica combinada con tejido;
+
+                     Tejido combinado con teñido;
+
+                     Teñido de hilados combinado con tejido; o
+
+                     Tejido combinado con estampado.
+
+Capítulo 55          Fibras sintéticas o artificiales discontinuas
+
+5501.11 - 5503 .19   Extrusión de fibras sintéticas o artificiales.
+
+5503 .20             Fabricación a partir de materiales químicos o pulpa textil, excepto los de los
+                     materiales no originarios de las partidas 39.07 a 39.12.
+
+5503 .30 - 5507.00   Extrusión de fibras sintéticas o artificiales.
+
+55.08                Hilatura de fibras naturales;
+
+                     Extrusión de fibras sintéticas o artificiales combinada con hilatura;
+
+                     Torsión combinada con cualquier operación mecánica; o
+
+                     Teñido combinado con cualquier operación mecánica.
+
+55.09-55.11          Hilatura de fibras naturales;
+
+                     Extrusión de fibras sintéticas o artificiales combinada con hilatura; o
+
+                     Torsión combinada con cualquier operación mecánica.
+
+55.12 - 55.16        Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                     con tejido;
+
+                     Extrusión de hilado de filamento sintético o artificial combinada con tejido;
+
+                     Torsión o cualquier operación mecánica combinada con tejido;
+
+                     Tejido combinado con teñido;
+
+
+
+                                                -29-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+                     Teñido de hilados combinado con tejido; o
+
+                     Tejido combinado con estampado.
+
+Capítulo 56          Guata, fieltro y tela sin tejer; hilados especiales; cordeles, cuerdas y
+                     cordajes; artículos de cordelería
+
+56.01                Hilatura de fibras naturales;
+
+                     Extrusión de fibras sintéticas o artificiales combinada con hilatura;
+
+                     Flocado combinado con teñido o estampado; o
+
+                     Revestimiento, flocado, estratificado o metalizado combinados con al menos
+                     otras dos operaciones principales preparatorias o de acabado (tales como
+                     calandrado, tratamientos contra el encogimiento, termofijado y acabado
+                     permanente) y máximo de materiales no originarios 50% (EXW).
+
+56.02- 56.03         Fabricación a partir de fibras naturales o sintéticas o artificiales o de polímeros,
+                     seguida de su unión para formar una formación textil.
+
+5604.10              Fabricación a partir de hilo o cordón de caucho, sin recubrimiento textil.
+
+5604.90              Hilatura de fibras naturales; o
+
+                     Extrusión de fibras sintéticas o artificiales combinada con hilatura.
+
+56.05                Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales;
+
+                     Extrusión de fibras sintéticas o artificiales combinada con hilatura; o
+
+                     Torsión combinada con cualquier operación mecánica.
+
+56.06                Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales; o
+
+                     Extrusión de fibras sintéticas o artificiales combinada con hilatura.
+
+56.07 - 56.09        Hilatura de fibras naturales; o
+
+                     Extrusión de fibras sintéticas o artificiales combinada con hilatura.
+
+Capítulo 57          Alfombras y demás revestimientos para el suelo, de materia textil
+
+57.01-57.05          Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                     con tejido o con el insertado de mechones;
+
+                     Extrusión de hilado de filamento sintético o artificial combinada con tejido o con
+                     el insertado de mechones;
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                  Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+                     Extrusión de fibras sintéticas o artificiales combinada con técnicas de tela sin
+                     tejer, incluida la punción con agujas.
+
+Capítulo 58          Tejidos especiales; superficies textiles con mechón insertado; encajes;
+                     tapicería; pasamanería; bordados
+
+58.01 - 58.04        Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                     con tejido o con el insertado de mechones;
+
+                     Extrusión de hilado de filamento sintético o artificial combinada con tejido o con
+                     el insertado de mechones;
+
+                     Tejido combinado con teñido, flocado, revestimiento, estratificado o metalizado;
+
+                     Insertado de mechones combinado con teñido o estampado;
+
+                     Flocado combinado con teñido o estampado;
+
+                     Teñido de hilados combinado con tejido; o
+                     Tejido combinado con estampado.
+
+                     CP
+
+58.05
+
+58.06 - 58.09        Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                     con tejido o con el insertado de mechones;
+
+                     Extrusión de hilado de filamento sintético o artificial combinada con tejido o con
+                     el insertado de mechones;
+
+                     Tejido combinado con teñido, flocado, revestimiento, estratificado o metalizado;
+
+                     Insertado de mechones combinado con teñido o estampado;
+
+                     Flocado combinado con teñido o estampado;
+
+                     Teñido de hilados combinado con tejido; o
+
+                     Tejido combinado con estampado.
+
+58.10                Bordado en el cual el valor de todos los materiales no originarios de cualquier
+                     partida, excepto la del producto, utilizados no supera el 50 % del EXW del
+                     producto.
+
+58.11                Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                     con tejido o con el insertado de mechones;
+
+                     Ex_trusión de hilado de filamento sintético o artificial combinada con tejido o c~,~
+                                                                                                        on ~~~"
+                     el msertado de mechones;                                                             ,. :. \\)\'-·~,:.,_e
+                                                                                                              J;.}'-'
+                                                                                                             ti!  . _\ .·'·J.-:~   -~·    -
+                                                                                                                                    . : e:~~-......
+                                                                                                                 ~:.         .....   ·..: . .:: .
+
+
+
+
+                                                  - 31 -
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                   Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+                     Tejido combinado con teñido, flocado, revestimiento, estratificado o metalizado;
+
+                     Insertado de mechones combinado con teñido o estampado;
+
+                     Flocado combinado con teñido o estampado;
+
+                     Teñido de hilados combinado con tejido; o
+
+                     Tejido combinado con estampado.
+
+Capítulo 59          Telas impregnadas, recubiertas, revestidas o estratíficadas; artículos
+                     técnicos de materia textil
+
+59.01                Tejido combinado con teñido, flocado, revestimiento, estratificado o metalizado;
+                     o
+
+                     Flocado combinado con teñido o estampado.
+
+59.02                Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                     con tejido; o
+
+                     Extrusión de hilado de filamento sintético o artificial combinada con tejido.
+
+59.03                Tejido combinado con impregnado, revestimiento, recubrimiento, estratificado o
+                     metalizado;
+
+                     Tejido combinado con estampado; o
+
+                     Estampado (como operación autónoma).
+
+59.04                Tejido o calandrado combinado con teñido, revestimiento, estratificado o
+                     metalizado.
+
+59.05                Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                     con tejido;
+
+                     Extrusión de hilado de filamento sintético o artificial combinada con tejido;
+
+                     Tejido, tejido de punto o formación de telas sin tejer combinados con
+                     impregnado, revestimiento, recubrimiento, estratificado o metalizado;
+
+                     Tejido combinado con estampado; o
+
+                     Estampado (como operación autónoma).
+59.06
+
+
+- Tejidos de punto   Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                     con tejidos de punto;
+
+                     Extrusión de hilado de filamento sintético o artificial combinada con tej ~
+                                                                                               ·do -,~1 f:Ef.J-:-
+                                                                                                                           1
+                     punto ·                                                                        ~s                  '<-1,.-,
+                           '                                                                      $f / -.-'!...:::::-.~ "'t.?..\
+                                                                                                -J.  ,·-! :. . _, ... ¿ ~~     ''(-A ~
+
+
+                                                                                                               ~         11\,f ·-!·;;\ ~~
+                                                                                                                                        -¡
+                                                                                                             1'¿:\
+                                                                                                                0        \~X.\:r~:. . -. .;
+                                                                                                                                          r: ..-'.¡       ~
+                                                                                                                                                    ,--! ;~
+                                                                                                                                                  . '/    -
+                                                                                                                ~ ~~/                              ~
+                                                   - 32-                                                         ~<',
+                                                                                                                         1
+                                                                                                                     ·    -\'~iilDJ ''
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+                      Tejidos de punto combinados con cauchutado; o
+
+                      Cauchutado combinado con al menos otras dos operaciones principales
+                      preparatorias o de acabado (tales como calandrado, tratamientos contra el
+                      encogimiento, termofijado y acabado permanente) y máximo de materiales no
+                      originarios 50 % (EXW).
+
+- Los demás tejidos   Extrusión de fibras sintéticas o artificiales combinada con tejido.
+de filamentos
+sintéticos, que
+contengan más del
+90 % en peso de
+materias textiles
+
+- Los demás           Tejido, tejido de punto o proceso de tela sin tejer combinados con teñido o con
+                      revestimiento o cauchutado;
+
+                      Teñido de hilados combinado con tejido, tejido de punto o proceso de tela sin
+                      tejer; o
+
+                      Cauchutado combinado con al menos otras dos operaciones principales
+                      preparatorias o de acabado (tales como calandrado, tratamientos contra el
+                      encogimiento, termofijado y acabado permanente) y máximo de materiales no
+                      originarios 50% (EXW).
+
+59.07                 Tejido, tejido de punto o formación de telas sin tejer combinados con teñido,
+                      estampado, revestimiento, impregnado o recubrimiento;
+
+                      Flocado combinado con teñido o estampado; o
+
+                      Estampado (como operación autónoma).
+
+59.08
+
+- Manguitos de        Fabricación a partir de tejido de punto tubular no originario para manguitos de
+incandescencia,       incandescencia.
+impregnados
+
+- Los demás           CP
+59.09 - 59.10         Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                      con tejido;
+
+                      Extrusión de fibras sintéticas o artificiales combinada con tejido;
+
+                      Tejido combinado con teñido, revestimiento o estratificado; o
+
+                      Revestimiento, flocado, estratificado o metalizado combinados con al menos
+                      otras dos operaciones principales preparatorias o de acabado (tales c~   mo. ~"'
+                      calandrado, tratamientos contra el encogimiento, termofijado y acab . g_...¿ ,,     -~ 1c:Q.;z
+                      permanente) y máximo de materiales no originarios 50% (EXW).           ,¡j¡ ;}:~~"~~\ ··{:;\
+                                                                                                           1
+                                                                                            1;, (f· ~.~ .. ~~;; ¡:¡:) l
+                                                                                            1     \   ~    •'¡   ·:~, ~.~   • •- .· ••   '"J'   =:J '
+                                                                                                      ,% ':QY~~
+                                                                                                          ~0
+                                                - 33-                                                          <"rRATA'J0~
+                                                                                                                                         IJ'
+  Clasificación del
+       Sistema
+ Armonizado (2022),
+                                                     Regla específica por producto
+     incluida la
+    descripción
+      específica
+
+
+ 59.11                     Fabricación a partir de hilados, desperdicios de tejidos o trapos no originarios de
+                           la partida 63.10.
+- Discos o anillos
+para pulir excepto
+los defieltro de la
+partida 59.11              Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                           con tejido;
+ - Tejidos, de los tipos
+generalmente               Extrusión de fibras sintéticas o artificiales combinada con tejido; o
+ utilizados para la
+fabricación de papel       Tejido combinado con teñido, revestimiento o estratificado.
+y para otros usos
+ técnicos, afieltrados
+o no, incluso
+ impregnados o
+recubiertos,
+tubulares o sin fin ,
+con urdimbre y/o
+trama simples o
+múltiples, o tejidos
+planos con urdimbre
+y/o trama múltiples,       Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+de la partida 59.11        con tejido;
+
+- Los demás                Extrusión de fibras sintéticas o artificiales combinada con tejido;
+
+                           Tejido combinado con teñido, revestimiento o estratificado; o
+
+                           Revestimiento, flocado, estratificado o metalizado combinados con al menos
+                           otras dos operaciones principales preparatorias o de acabado (tales como
+                           calandrado, tratamientos contra el encogimiento, termofijado y acabado
+                           permanente) y máximo de materiales no originarios 50% (EXW).
+
+Capítulo 60                Tejidos de punto
+
+60.01 - 60.06              Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                           con tejido; o
+
+                           Extrusión de hilado de filamento sintético o artificial combinada con tejido.
+
+Capítulo 61                Prendas y complementos (accesorios), de vestir, de punto
+
+6101.20-6 103.39
+
+ -Obtenidos                Tejido de punto combinado con confección, incluido el corte de tejido.
+ mediante la costura
+ u otro tipo de unión
+ de dos o más tejidos
+de punto que hayan
+sido cortados con
+forma u obtenidos
+
+
+
+                                                     -34-
+  Clasificación del
+       Sistema
+ Armonizado (2022),
+                                                  Regla específica por producto
+     incluida la
+    descripción
+      específica
+
+directamente con
+forma
+
+-Los demás              Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                        con tejidos de punto;
+
+                        Extrusión de hilado de filamento sintético o artificial combinada con tejidos de
+                        punto; o
+
+                        Tejido de punto y confección en una sola operación.
+
+6103.41 - 6103.49
+
+            Obtenidos   Tejido de punto combinado con confección, incluido el corte de tejido.
+ mediante la costura
+ u otro tipo de unión
+ de dos o más tejidos
+ de punto que hayan
+sido cortados con
+forma u obtenidos
+directamente      con
+forma
+
+- Tejidos con forma     Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales y/o extrusión
+o     sin   costuras    de hilado de filamento sintético o artificial, combinados con tejido de punto y
+únicamente              confección en una sola operación.
+
+
+6104.13 - 6104.59
+
+            Obtenidos   Tejido de punto combinado con confección, incluido el corte de tejido.
+ mediante la costura
+ u otro tipo de unión
+ de dos o más tejidos
+ de punto que hayan
+ sido cortados con
+forma u obtenidos
+ directamente     con
+forma
+
+-Los demás              Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                        con tejidos de punto;
+
+                        Extrusión de hilado de filamento sintético o artificial combinada con tejidos de
+                        punto; o
+
+                        Tejido de punto y confección en una sola operación.
+6104.61 - 6104.69
+
+           Obtenidos    Tejido de punto combinado con confección, incluido el corte de tejido.
+mediante la costura
+u otro tipo de unión
+
+
+
+                                                  - 35 -
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                  Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+ de dos o más tejidos
+ de punto que hayan
+sido cortados con
+forma u obtenidos
+directamente      con
+forma
+
+- Tejidos con forma     Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales y/o extrusión
+o sin costuras          de hilado de filamento sintético o artificial, combinados con tejido de punto y
+                        confección en una sola operación.
+
+61.05 - 61.06
+
+            Obtenidos   Tejido de punto combinado con confección, incluido el corte de tejido.
+ mediante la costura
+ u otro tipo de unión
+de dos o más tejidos
+de punto que hayan
+sido cortados con
+forma u obtenidos
+directamente      con
+forma
+
+- Los demás             Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                        con tejidos de punto;
+
+                        Extrusión de hilado de filamento sintético o artificial combinada con tejidos de
+                        punto; o
+
+                        Tejido de punto y confección en una sola operación.
+
+6107.11
+
+            Obtenidos   Tejido de punto combinado con confección, incluido el corte de tejido.
+ mediante la costura
+ u otro tipo de unión
+ de dos o más tejidos
+ de punto que hayan
+sido cortados con
+forma u obtenidos
+directamente      con
+forma
+
+- Tejidos con forma     Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales y/o extrusión
+o sin costuras          de hilado de filamento sintético o artificial, combinados con tejido de punto y
+                        confección en una sola operación.
+
+6107. 12 - 6108. 19
+
+           Obtenidos
+mediante la costura
+u otro tipo de unión
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                  Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+de dos o más tejidos
+de punto que hayan
+sido cortados con
+forma u obtenidos
+directamente     con
+forma
+
+-Los demás              Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                        con tejidos de punto;
+
+                        Extrusión de hilado de filamento sintético o artificial combinada con tejidos de
+                        punto; o
+
+                        Tejido de punto y confección en una sola operación.
+
+6108.21-6108.29
+
+            Obtenidos   Tejido de punto combinado con confección, incluido el corte de tejido.
+ mediante la costura
+ u otro tipo de unión
+ de dos o más tejidos
+ de punto que hayan
+sido cortados con
+forma u obtenidos
+directamente      con
+forma
+
+- Tejidos con forma     Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales y/o extrusión
+o sin costuras          de hilado de filamento sintético o artificial, combinados con tejido de punto y
+                        confección en una sola operación.
+
+6108.31 - 6110.20
+
+            Obtenidos   Tejido de punto combinado con confección, incluido el corte de tejido.
+ mediante la costura
+ u otro tipo de unión
+ de dos o más tejidos
+ de punto que hayan
+sido cortados con
+forma u obtenidos
+directamente      con
+forma
+
+-Los demás              Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                        con tejidos de punto;
+
+                        Extrusión de hilado de filamento sintético o artificial combinada con tejidos de
+                        punto; o
+
+                        Tejido de punto y confección en una sola operación.
+
+6110.30
+
+
+
+                                                  - 37-
+  Clasificación del
+       Sistema
+ Armonizado (2022),
+                                                    Regla específica por producto
+     incluida la
+    descripción
+      específica
+
+
+            Obtenidos   Tejido de punto combinado con confección, incluido el corte de tejido.
+ mediante la costura
+ u otro tipo de unión
+ de dos o más tejidos
+ de punto que hayan
+sido cortados con
+forma u obtenidos
+directamente      con
+forma
+
+- Tejidos con forma     Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales y/o extrusión
+o sin costuras          de hilado de filamento sintético o artificial, combinados con tejido de punto y
+                        confección en una sola operación.
+
+6110.90 - 6114.90
+
+            Obtenidos   Tejido de punto combinado con confección, incluido el corte de tejido.
+ mediante la costura
+ u otro tipo de unión
+ de dos o más tejidos
+ de punto que hayan
+ sido cortados con
+forma u obtenidos
+ directamente     con
+forma
+
+-Los demás              Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                        con tejidos de punto;
+
+                        Extrusión de hilado de filamento sintético o artificial combinada con tejidos de
+                        punto; o
+
+                        Tejido de punto y confección en una sola operación.
+61.15
+
+            Obtenidos
+ mediante la costura    Tejido de punto combinado con confección, incluido el corte de tejido.
+ u otro tipo de unión
+ de dos o más tejidos
+ de punto que hayan
+sido cortados con
+forma u obtenidos
+ directamente     con
+forma
+
+- Tejidos con forma
+o sin costuras (no      Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales y/o extrusión
+incluye artículos de    de hilado de filamento sintético o artificial, combinados con tejido de punto y
+calcetería        de    confección en una sola operación.                                        . ~'flJ:-'f..\0 ~~ F!, ~
+compresión)
+                                                                                                              rf> .,.., ·r<~\
+                                                                                                    tf"'"· -.~~-".'                ~
+                                                                                                   ~ ~-             ...,·--.:; _\ ~ )
+                                                                                                   ·i ~    ii ;~': :: :.~ t; ~   ~
+
+                                                                                                    ~:(.}~
+                                                                                                                 .
+                                                                                                    ~% \,<·~ :·:·~--~~1
+                                                                                                               ··~:.;;.:__7
+                                                                                                              SS j
+                                                                                                                            §
+                                                                                                     '~<:', S"~
+                                                    -38-                                              ~ ~~~~
+                                                                                                             ~~ ~
+  Clasificación del
+       Sistema
+ Armonizado (2022),
+                                                   Regla específica por producto
+     incluida la
+    descripción
+      específica
+
+ 61.16-61.17
+
+             Obtenidos   Tejido de punto combinado con confección, incluido el corte de tejido.
+  mediante la costura
+  u otro tipo de unión
+ de dos o más tejidos
+  de punto que hayan
+ sido cortados con
+ forma u obtenidos
+ directamente      con
+ forma
+
+ -Los demás              Hilatura de fibras discontinuas naturales y/o sintéticas o artificiales combinada
+                         con tejidos de punto;
+
+                         Extrusión de hilado de filamento sintético o artificial combinada con tejidos de
+                         punto; o
+
+                         Tejido de punto y confección en una sola operación.
+
+ Capítulo 62             Prendas y complementos (accesorios), de vestir, excepto los de punto
+
+ 62.01                   Tejido combinado con confección, incluido el corte de tejido.
+
+ 62.02
+
+ -Bordados               Tejido combinado con confección, incluido el corte de tejido; o
+                         Fabricación a partir de tejido sin bordar, siempre que el valor del tejido sin bordar
+                         no originario utilizado no supere el 40 % del EXW del producto.
+
+
+ -Los demás              Tejido combinado con confección, incluido el corte de tejido.
+
+ 62.03                   Tejido combinado con confección, incluido el corte de tejido.
+
+ 6204.11 - 6204.59
+
+ -Bordados               Tejido combinado con confección, incluido el corte de tejido; o
+                         Fabricación a partir de tejido sin bordar, siempre que el valor del tejido sin bordar
+                         no originario utilizado no supere el 40 % del EXW del producto.
+
+
+ - Los demás             Tejido combinado con confección, incluido el corte de tejido.
+
+ 6204.61-6205.90         Tejido combinado con confección, incluido el corte de tejido.
+
+ 62.06
+
+ -Bordados               Tejido combinado con confección, incluido el corte de tejido; o                              _
+                         Fabricación a partir de tejido sin bordar, siempre que el valor del tejido sin bo~
+                                                                                                          d     <v'é. HEL4C;,
+                         no originario utilizado no supere el40% del EXW del producto.                      '<<f --~--. q~>",.
+L.__ _ _ _ _ _ _ _...J...__ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _                     *""'
+                                                                                                           ;:;;~~::~:·=.~-'>.:.. . ~X·
+                                                                                                        1 ::, ;11>' :. /; '\; ~"i ¡~.·
+                                                                                                           ~- 'i'<~;:>-   :'Y
+                                                                                                         \.\"t'b .-,__.. ' l.
+                                                                                                                                   rf:h
+                                                   -39-                                                   ~ C7t¡ .       _ . -.~~ ,
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                 Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+-Los demás             Tejido combinado con confección, incluido el corte de tejido.
+
+62.07- 62.08           Tejido combinado con confección, incluido el corte de tejido.
+
+62.09
+
+- Bordados             Tejido combinado con confección, incluido el corte de tejido; o
+                       Fabricación a partir de tejido sin bordar, siempre que el valor del tejido sin bordar
+                       no originario utilizado no supere el 40 % del EXW del producto.
+
+
+- Los demás            Tejido combinado con confección, incluido el corte de tejido.
+
+62.10
+
+- Equipos ignífugos    Tejido combinado con confección, incluido el corte de tejido; o
+de tejido recubierto
+con lámina de          Revestimiento o estratificado, siempre que el valor del tejido sin revestir o sin
+poliéster              estratificar no originario utilizado no supere el 40 % del EXW del producto,
+aluminizado            combinado con confección, incluido el corte de tejido.
+
+
+-Los demás             Tejido combinado con confección, incluido el corte de tejido.
+
+62.11
+
+-Bordados              Tejido combinado con confección, incluido el corte de tejido; o
+                       Fabricación a partir de tejido sin bordar, siempre que el valor del tejido sin bordar
+                       no originario utilizado no supere el 40 % del EXW del producto.
+
+
+-Los demás             Tejido combinado con confección, incluido el corte de tejido.
+
+62.12                  Tejido de punto o tejido combinado con confección, incluido el corte de tejido.
+
+62.13 - 62.14
+
+-Bordados              Tejido combinado con confección, incluido el corte de tejido; o
+                       Fabricación a partir de tejido sin bordar, siempre que el valor del tejido sin bordar
+                       no originario utilizado no supere el40% del EXW del producto.
+
+
+- Los demás            Tejido combinado con confección, incluido el corte de tejido.
+
+62.15                  Tejido combinado con confección, incluido el corte de tejido.
+
+62.16
+
+- Equipos ignífugos
+de tejido recubierto
+con lámina de
+   Clasificación del
+        Sistema
+  Armonizado (2022),
+                                                      Regla específica por producto
+      incluida la
+     descripción
+       específica
+
+ poliéster                  estratificar no originario utilizado no supere el 40 % del EXW del producto,
+ aluminizado                combinado con confección, incluido el corte de tejido.
+
+
+ - Los demás                Tejido combinado con confección, incluido el corte de tejido.
+
+ 62.17
+
+ -Bordados                  Tejido combinado con confección, incluido el corte de tejido; o
+                            Fabricación a partir de tejido sin bordar, siempre que el valor del tejido sin bordar
+                            no originario utilizado no supere el40% del EXW del producto.
+
+
+ - Equipos ignífugos        Tejido combinado con confección, incluido el corte de tejido; o
+ de tejido recubierto       Revestimiento o estratificado, siempre que el valor del tejido sin revestir o sin
+ con lámina de              estratificar no originario utilizado no supere el 40 % del EXW del producto,
+ poliéster                  combinado con confección, incluido el corte de tejido.
+ aluminizado
+
+
+ - Entretelas para          Formación de tejido combinada con confección, incluido el corte de tejido.
+ cuellos y puños,
+ recortadas
+
+ -Los demás                 Tejido combinado con confección, incluido el corte de tejido.
+
+ Capítulo 63                Los demás artículos textiles confeccionados; juegos; prendería y trapos
+
+ 63.01 - 63 .04
+
+ - Fieltro,      tela sin   Formación de tela sin tejer combinada con confección, incluido el corte de tejido.
+ tejer
+
+
+ -Los demás
+
+  --bordados                Tejido combinado con confección, incluido el corte de tejido; o
+                            Fabricación a partir de tejido sin bordar, siempre que el valor del tejido sin bordar
+                            no originario utilizado no supere el 40 % del EXW del producto.
+  -- los demás
+
+                            Tejido o tejido de punto combinados con confección, incluido el corte de tejido.
+
+ 63.05
+
+
+ 63.06
+
+ - Tela sin tejer
+
+                            Formación de tela sin tejer combinada con confección, incluido el corte de ~
+                                                                                                       e· 9<;.~ÜI:L4C~
+c__ _ _ _ _ _ _ _...L.__ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _-!.+._
+                                                                                   ~~.:-?'--ff
+                                                                                             ~
+                                                                                                           ...~   . b=:"
+                                                                                              r::.,.. !l. "'"~ ..~~'
+                                                                                                                           ·$,
+                                                                                                                            ,
+
+
+
+
+                                                      -41-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                              Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+- Las demás          Tejido combinado con confección, incluido el corte de tejido.
+
+
+63.07                CP y máximo de materiales no originarios 40% (EXW).
+
+63.08                Cada artículo del juego deberá cumplir la regla que le seria aplicable si no
+                     estuviera comprendido en el juego. No obstante, podrán incorporarse artículos no
+                     originarios, siempre que su valor total no supere ellO% del EXW del juego.
+
+                     CP
+
+63.09 - 63.10
+SECCIONXII           CALZADO, SOMBREROS Y DEMÁS TOCADOS, PARAGUAS,
+                     QillTASOLES, BASTONES, LÁTIGOS, FUSTAS Y SUS PARTES;
+                     PLUMAS PREPARADAS Y ARTÍCULOS DE PLUMAS; FLORES
+                     ARTIFICIALES; MANUFACTURAS DE CABELLO
+
+Capítulo 64          Calzado, polainas y artículos análogos; partes de estos artículos
+
+64.01 - 64.05        Fabricación a partir de materiales no originarios de cualquier partida a excepción
+                     de los materiales no originarios de la subpartida 6406.1 Oy máximo de materiales
+                     no originarios 50% (EXW).
+
+64.06                CP
+
+Capítulo 65          Sombreros, demás tocados y sus partes
+
+65.01 - 65.07        CP
+
+Capítulo 66          Paraguas, sombrillas, quitasoles, bastones, bastones asiento, látigos, fustas y
+                     sus partes
+
+66.01 - 66.03        CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+Capítulo 67          Plumas y plumón preparados y articulos de plumas o plumón; flores
+                     artificiales; manufacturas de cabello
+
+67.01 - 67.04        CP
+
+SECCIÓN XIII         MANUFACTURAS DE PIEDRA, YESO FRAGUARLE, CEMENTO,
+                     AMIANTO   (ASBESTO), MICA    O   MATERIAS  ANÁLOGAS;
+                     PRODUCTOS CERÁMICOS; VIDRIO Y SUS MANUFACTURAS
+
+Capítulo 68          Manufacturas de piedra, yeso fraguable, cemento, amianto (asbesto), mica o
+                     materias análogas
+
+68.01 - 68.15        CP
+
+Capítulo 69          Productos cerámicos
+
+
+
+
+                                              -42-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                   Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+69.01-69.14              CP
+
+Capítulo 70              Vidrio y sus manufacturas
+
+70.01 - 70.05            CP; o
+
+                         Máximo de materiales no originarios 50% (EXW).
+
+70.06 - 70.09            CP a excepción de los materiales no originarios de la partida 70.05.
+
+70.10                    CP
+
+70.11                    CP; o
+
+                         Máximo de materiales no originarios 50% (EXW).
+
+70.13                    CP a excepción de los materiales no originarios de la partida 70.10.
+
+70.14-70.20              CP; o
+
+                         Máximo de materiales no originarios 50% (EXW).
+
+SECCIÓN XIV              PERLAS FINAS (NATURALES)* O CULTIVADAS, PIEDRAS
+                         PRECIOSAS O SEMIPRECIOSAS, METALES PRECIOSOS, CHAPADOS
+                         DE METAL PRECIOSO (PLAQUÉ) Y MANUFACTURAS DE ESTAS
+                         MATERIAS; BISUTERÍA; MONEDAS
+
+Capítulo 71              Perlas finas (naturales)* o cultivadas, piedras preciosas o semipreciosas,
+                         metales preciosos, chapados de metal precioso (plaqué) y manufacturas de
+                         estas materias; bisutería; monedas
+71.01
+
+       Perlas  finas     Máximo de materiales no originarios 50 % (EXW).
+ (naturales) *     o
+ cultivadas,
+ clasificadas      y
+ ensartadas
+ temporalmente para
+facilitar         el
+ transporte
+
+- Las demás              CP;o
+
+                         Máximo de materiales no originarios 55 % (EXW).
+
+71.02
+
+- Piedras preciosas o    Fabricación a partir de piedras preciosas o semipreciosas en bruto no originarias.
+semipreciosas
+trabajadas
+(naturales, sintéticas
+o reconstituidas)
+
+
+
+                                                   - 43-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                   Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+- Las demás              CP;o
+
+                         Máximo de materiales no originarios 55 % (EXW).
+
+71.03
+
+- Piedras preciosas o    Fabricación a partir de piedras preciosas o sernipreciosas en bruto no originarias.
+semipreciosas
+trabajadas
+(naturales, sintéticas
+o reconstituidas)
+
+-Las demás               CP;o
+
+                         Máximo de materiales no originarios 55 % (EXW).
+
+71.04
+
+-Piedras preciosas o     Fabricación a partir de piedras preciosas o sernipreciosas en bruto no originarias.
+semipreciosas
+trabajadas
+(naturales, sintéticas
+o reconstituidas)
+
+-Las demás               CP; o
+
+                         Máximo de materiales no originarios 55 % (EXW).
+
+71.05                    CP;o
+
+                         Máximo de materiales no originarios 55 % (EXW).
+
+71.06
+
+- En bruto               CP a excepción de los materiales no originarios de las partidas 71.06, 71.08 y
+                         71.10;
+
+                         Separación electrolítica, térmica o química de metales preciosos de las partidas
+                         71.06, 71.08 o 71.10; o
+                         Aleación de metales preciosos de las partidas 71.06, 71.08 o 71.1 O entre sí o con
+                         metales comunes.
+
+- Semilabrada o en       Fabricación a partir de metales preciosos en bruto no originarios.
+polvo
+
+71.07
+
+- Chapado (plaqué)
+de metales preciosos
+sobre         metal,
+semilabrado
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                                 Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+- Los demás            CP;o
+
+                       Máximo de materiales no originarios 55 % (EXW).
+
+71.08
+
+-En bruto              CP a excepción de los materiales no originarios de las partidas 71.06, 71.08 y
+                       71.10;
+
+                       Separación electrolítica, térmica o química de metales preciosos de las partidas
+                       71.06, 71.08 o 71.10; o
+                       Aleación de metales preciosos de las partidas 71.06, 71.08 o 71.10 entre sí o con
+                       metales comunes.
+
+- Semilabrada o en     Fabricación a partir de metales preciosos en bruto no originarios.
+polvo
+
+71.09
+
+- Chapado (plaqué)     Fabricación a partir de chapado (plaqué) de metales preciosos sobre metal en
+de metales preciosos   bruto no originario.
+sobre         metal,
+semilabrado
+
+- Los demás            CP;o
+
+                       Máximo de materiales no originarios 55% (EXW).
+
+71.10
+
+- En bruto             CP a excepción de los materiales no originarios de las partidas 71.06, 71.08 y
+                       71.10;
+
+                       Separación electrolítica, térmica o química de metales preciosos de las partidas
+                       71.06, 71.08 o 71.10; o
+                       Aleación de metales preciosos de las partidas 71.06, 71.08 o 71.10 entre sí o con
+                       metales comunes.
+
+- Semilabrada o en     Fabricación a partir de metales preciosos en bruto no originarios.
+polvo
+
+71.11
+
+- Chapado (plaqué)     Fabricación a partir de chapado (plaqué) de metales preciosos sobre metal en
+de metales preciosos   bruto no originario.
+sobre         metal,
+semilabrado
+
+- Los demás            CP;o
+
+                       Máximo de materiales no originarios 55% (EXW).
+
+
+
+                                                -45-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                               Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+71.12 - 71.15        CP; o
+
+                     Máximo de materiales no originarios 55 % (EXW).
+
+71.16                Máximo de materiales no originarios 50 % (EXW).
+
+71.17                CP;o
+                     Fabricación a partir de partes de metal común, no revestido ni chapado de metal
+                     precioso y máximo de materiales no originarios 50%.
+
+71.18                CP;o
+
+                     Máximo de materiales no originarios 55 % (EXW).
+
+SECCIÓN XV           METALES COMUNES Y MANUFACTURAS DE ESTOS METALES
+
+Capítulo 72          Fundición, hierro y acero
+
+72.01 - 72.06        CP
+72.07 - 72.17        CP a excepción de los materiales no originarios de las partidas 72.06 a 72.17.
+
+72.18                CP
+72.19 - 72.23        CP a excepción de los materiales no originarios de las partidas 72.18 a 72.23.
+72.24                CP
+72.25- 72.29         CP a excepción de los materiales no originarios de las partidas 72.24 a 72.29.
+
+Capítulo 73          Manufacturas de fundición, hierro o acero
+
+73.01                Fabricación a partir de materiales no originarios de la partida 72.06.
+
+73 .02               Fabricación a partir de materiales no originarios de la partida 72.06.
+
+73.03 - 73.07        ce a excepción de los materiales no originarios de las partidas 72.06 a 72.29.
+73.08                CP y máximo de materiales no originarios 40 % (EXW).
+
+73.09 - 73.11        Máximo de materiales no originarios 40 % (EXW).
+
+73.12 - 73.14        ce a excepción de los materiales no originarios de las partidas 72.06 a 72.29.
+73.15                Máximo de materiales no originarios 40 % (EXW).
+
+73.16                CP                                                                               .....,.._
+73.17-73.19
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                              Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+73.20 - 73 .26       CP
+
+Capítulo 74          Cobre y sus manufacturas
+
+74.01 - 74.02        CP
+
+74.03                Fabricación a partir de materiales no originarios de cualquier partida.
+
+74.04- 74.09         CP
+
+74.10                Máximo de materiales no originarios 50% (EXW).
+
+74.11 - 74.19        CP
+
+Capítulo 75          Níquel y sus manufacturas
+
+75.01 - 75.08        CP
+
+Capítulo 76          Aluminio y sus manufacturas
+
+76.01 - 76.16        CP y máximo de materiales no originarios 50 % (EXW).
+
+Capítulo 78          Plomo y sus manufacturas
+
+78.01 - 78.06        CP
+
+Capítulo 79          Cinc y sus manufacturas
+
+79.01 - 79.07        CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+Capítulo 80          Estaño y sus manufacturas
+
+80.01 - 80.07        CP
+
+Capítulo 81          Los demás metales comunes; cermets; manufacturas de estas materias
+
+81.01 - 81.13        CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+Capítulo 82          Herramientas y útiles, artículos de cuchillería y cubiertos de mesa, de metal
+                     común; partes de estos artículos, de metal común
+
+8201.10- 8205.70     CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+8205.90                                                                                                           -
+                     CP. Sin embargo, pueden incorporarse al juego herramientas no originarias de la ~(. ¡:.,ELA C~
+                     prutid• 82.05, ,;'"'P'e que •u v•loc to"l no •upece el !5 % del EXW del juego.   n~~~;/".~~;~'~
+                                                                                                      ,~ .. \~--<~= :.' } ~¡
+                                                                                                        1, ~:.:...;:¡/- ."".IJ
+                                                                                                                         .
+                                              - 47 -                                                      ¡:>C:"[¡i' DE   l>''i?s
+                                                                                                                   lp
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                               Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+82.06                CP a excepción de los materiales no originarios de las partidas 82.02 a 82.05. Sin
+                     embargo, pueden incorporarse al juego herramientas no originarias de las partidas
+                     82.02 a 82.05, siempre que su valor total no supere el15% del EXW del juego.
+
+8207.13 - 8207.20    CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+8207.30              Máximo de materiales no originarios 45% (EXW).
+
+8207.40- 8215.99     CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+Capítulo 83          Manufacturas diversas de metal común
+
+83.01 - 83.11        CP
+
+SECCIÓN XVI          MÁQUINAS Y APARATOS, MATERIAL ELÉCTRICO Y SUS PARTES;
+                     APARATOS DE GRABACIÓN O REPRODUCCIÓN DE SONIDO,
+                     APARATOS DE GRABACIÓN O REPRODUCCIÓN DE IMAGEN Y
+                     SONIDO EN TELEVISIÓN, Y LAS PARTES Y ACCESORIOS DE ESTOS
+                     APARATOS
+
+Capítulo 84          Reactores nucleares, calderas, máquinas, aparatos y artefactos mecánicos;
+                     partes de estas máquinas o aparatos
+
+84.01                Máximo de materiales no originarios 50% (EXW).
+
+84.02                CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+84.03                Máximo de materiales no originarios 50 % (EXW).
+
+84.04 - 84.06        CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+84.07- 84.08         Máximo de materiales no originarios 50 % (EXW).
+
+8409.10              CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+8409.91 - 8409.99    CP;
+
+                     Máximo de materiales no originarios 50% (EXW); o
+
+                     I. Montaje y soldadura de todos los componentes en la tarjeta de circ~ - RE!.AC:t;:,-.
+                                                                                                           -
+                     impresos que cumpla la función de procesamiento central (tarjeta princip~«f. .!· (';_·.':;:> ('"~
+                                                                                                                    ·-g,l
+                     Integración de la tarjeta de circuitos impresos montada conforme al punt1 f d.\f?~· .. , .>,:::.,
+
+                                                                                                  \ ~ '\if:/) '
+                                               - 48 -                                               ~q,.:;;p
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                               Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración fmal del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento.
+
+8410.11 - 8411.82    CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+8411.91- 8411.99     CP; o
+
+                     Máximo de materiales no originarios 45% (EXW).
+
+84.12-84.14          Máximo de materiales no originarios 50 % (EXW).
+
+8415 .10             CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW); o
+
+                     I. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto 1, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento.
+
+8415 .20 - 8415.90   Máximo de materiales no originarios 50 % (EXW).
+
+84.16                CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+84.17                Máximo de materiales no originarios 45 % (EXW).
+
+84.18 - 84.20        CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+84.21                Máximo de materiales no originarios 50 % (EXW).
+
+84.22                CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+84.23                Máximo de materiales no originarios 45 % (EXW).,
+
+84.24                Máximo de materiales no originarios 50 % (EXW).
+
+84.25 - 84.26        CP a excepción de los materiales no originarios de la partida 84.31; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+
+
+                                              -49 -
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                              Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+84.27                Máximo de materiales no originarios 50% (EXW).
+
+84.28 - 84.30        CP a excepción de los materiales no originarios de la partida 84.31; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+84.31                CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+84.32                Máximo de materiales no originarios 45 % (EXW).
+
+84.33 - 84.35        Máximo de materiales no originarios 50 % (EXW).
+
+84.36                CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+84.37                Máximo de materiales no originarios 50% (EXW).
+
+84.38                CP; o
+
+                     Máximo de materiales no originarios 45 % (EXW).
+
+84.39- 84.41         CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+84.42                CP; o
+
+                     Máximo de materiales no originarios 45 % (EXW).
+
+8443.11 - 8443.19    Máximo de materiales no originarios 50 % (EXW).
+
+8443.31 - 8443.32    CP;o
+
+                     Máximo de materiales no originarios 50% (EXW); o
+
+                     I. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tatjeta principal); 11.
+                     Integración de la tatjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tatjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final ; y
+                     III. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento.
+
+8443.39 - 8443.91    Máximo de materiales no originarios 50% (EXW).
+
+8443.99              CP; o                                                                              --
+                     Máximo de materiales no originarios 50 % (EXW); o
+
+
+
+                                              -50-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                              Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+                     l. Montaje y soldadura de todos los componentes en la tmjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto 1, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento.
+
+84.44 - 84.47        CP a excepción de los materiales no originarios de la partida 84.48; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+84.48                CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+84.49 - 84.50        Máximo de materiales no originarios 50% (EXW).
+
+84.51                CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+84.52- 84.53         Máximo de materiales no originarios 50% (EXW).
+
+84.54                CP;o
+
+                     Máximo de materiales no originarios 45% (EXW).
+
+84.55                CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+84.56- 84.66         Máximo de materiales no originarios 50% (EXW).
+
+84.67                CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+84.68                Máximo de materiales no originarios 50 % (EXW).
+
+8470.10 - 8470.30    CP a excepción de los materiales no originarios de la partida 84.73; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+8470.50              CP;
+
+                     Máximo de materiales no originarios 50% (EXW); o
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                              Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento.
+
+8470.90              CP a excepción de los materiales no originarios de la partida 84.73; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+84.71                CP;o
+
+                     Máximo de materiales no originarios 50% (EXW); o
+
+                     l. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); 11.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     111. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento .
+
+84.72                Máximo de materiales no originarios 50% (EXW).
+
+8473.21              Máximo de materiales no originarios 45% (EXW).
+
+8473.29- 8473 .50    CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW); o
+
+                     l. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración fmal del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento .
+
+84.74                CP; o
+
+                     Máximo de materiales no originarios 45 % (EXW).
+
+84.75                CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+84.76                Máximo de materiales no originarios 50 % (EXW).
+
+84.77 - 84.79        CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+84.80                Máximo de materiales no originarios 50 % (EXW).
+
+
+
+                                              -52-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                              Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+84.81                CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+84.82                Máximo de materiales no originarios 45% (EXW).
+
+84.83 - 84.85        Máximo de materiales no originarios 50 % (EXW).
+
+84.86                CP; o
+
+                     Máximo de materiales no originarios 45 % (EXW).
+
+84.87                Máximo de materiales no originarios 50 % (EXW).
+
+Capítulo 85          Máquinas, aparatos y material eléctrico, y sus partes; aparatos de grabación
+                     o reproducción de sonido, aparatos de grabación o reproducción de imagen y
+                     sonido en televisión, y las partes y accesorios de estos aparatos
+
+85.01                Máximo de materiales no originarios 50% (EXW).
+
+85.02                CP a excepción de los materiales no originarios de la partida 85.03; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+85.03                CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+8504.1 0-8504.34     Máximo de materiales no originarios 50% (EXW).
+
+8504.40              CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+8504.50 - 8505.90    Máximo de materiales no originarios 50% (EXW).
+
+85.06                CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+85 .07               Máximo de materiales no originarios 50% (EXW).
+
+85 .08- 85 .09       CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+85.10 - 85.11        Máximo de materiales no originarios 50% (EXW).
+
+85.12 - 85.13        CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+
+
+                                              -53-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                               Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+85 .14               Máximo de materiales no originarios 50% (EXW).
+
+85.15                CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+8516.10 - 8516.40    CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+8516.50              CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW); o
+
+                     l. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento.
+
+8516.60 - 8516.90    CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+8517.11              Máximo de materiales no originarios 50 % (EXW).
+
+8517.13 - 8517.14    CP;o
+
+                     Máximo de materiales no originarios 50% (EXW); o
+
+                     l. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento.
+
+8517.18              Máximo de materiales no originarios 50 % (EXW).
+
+8517.61 - 8517.79    CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW); o
+
+                     l. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de _
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás pa~y.s;-pr. gEI.AC¡r,.,
+                     eléctricas y mecánicas y subconjuntos en la formación del producto fina}~:Y\J .. --=.,... e, <'J.
+                                                                                                       ,1/(:;;¿v, /..'.·
+                                                                                                                   ,;_.,,,,o.~-      ~
+                                                                                                                   ·'r.·•"·.';. '··
+                                                                                                                                 '"l '-rn
+                                                                                                                                       ""'
+                                                                                                               \,:{{_~ >~;·~f ~
+                                                                                                                 ~y                  ~
+                                               -54-                                                           ":'~   *
+                                                                                                               ~¡,\l'
+
+
+                                                                                                   '
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                              Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+                     III. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento .
+
+85.18                CP o máximo de materiales no originarios 50% (EXW).
+
+85.19                Máximo de materiales no originarios 50% (EXW).
+
+85.21                CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW); o
+
+                     I. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento.
+
+8522.10 - 8523.51    Máximo de materiales no originarios 50% (EXW).
+
+8523.52 - 8523.59    CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW); o
+
+                     I. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); 11.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento .
+
+8523.80 - 8524.99    Máximo de materiales no originarios 50% (EXW).
+
+85 .25               CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW); o
+
+                     I. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); 11.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto 1, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración fmal del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento .
+
+85.26                Máximo de materiales no originarios 50% (EXW).
+
+85.27 - 87.28        CP;o
+
+                     Máximo de materiales no originarios 50% (EXW); o
+
+
+
+                                             -55-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                             Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+                     l. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto fmal; y
+                     m. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento.
+
+8529.10              Máximo de materiales no originarios 50 % (EXW).
+
+8529.90              CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW); o
+
+                     l. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento.
+
+8530.1 o- 8530.80    CP; o
+
+                     Máximo de materiales no originarios 50% (EXW); o
+
+                     l. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     m. Configuración fmal del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento .
+
+8530.90-8531.10      CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+8531.20              CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW); o
+
+                     l. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento .
+8531.80 - 8531.90    CP; o
+
+
+
+
+                                              -56-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                               Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+85 .32 - 85.34       Máximo de materiales no originarios 50% (EXW).
+
+85.35 - 85.36        CP a excepción de los materiales no originarios de la partida 85.38; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+8537.10              CP; o
+
+                     Máximo de materiales no originarios 50% (EXW); o
+
+                     L Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento .
+
+8537.20              CP a excepción de los materiales no originarios de la partida 85.38; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+8538.10              CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+8538.90              CP;o
+
+                     Máximo de materiales no originarios 50% (EXW); o
+
+                     L Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento.
+
+85.39- 85.42         CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+8543.10 - 8543.40    Máximo de materiales no originarios 50% (EXW).
+
+8543.70              CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW); o
+
+                     L Montaje y soldadura de todos los componentes en la tarjeta de circuito~l~_r. v: RE01c/
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); ,rfi~v _.-.-~.~ '~-:-
+                                                                                                    {(~1 ·t?~:·· ~:·~~fl ~ ¡\
+                                                                                                    \\ ~ ~~ .._<.;-:  ·:u: J&}'l
+                                                                                                                   ;, :
+
+                                               -57-                                                  ~~c.'<::..~'                  ,
+                                                                                                      ~Ofl; ATf..CC~ -· .
+                                                                                                                 . ,.,_...,;;:('
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                             Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración final del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento.
+
+8543 .90- 8549.99    Máximo de materiales no originarios 50 % (EXW).
+
+SECCIÓN XVII         MATERIAL DE TRANSPORTE
+
+Capítulo 86          Vehículos y material para vías férreas o similares y sus partes; aparatos
+                     mecánicos (incluso electromecánicos) de señalización para vías de
+                     comunicación
+
+86.01- 86.09         Máximo de materiales no originarios 50% (EXW).
+
+Capítulo 87          Vehículos automóviles, tractores, velocípedos y demás vehículos terrestres;
+                     sus partes y accesorios
+
+87.01- 87.07         Máximo de materiales no originarios 40 % (EXW).
+
+87.08                Máximo de materiales no originarios 50% (EXW).
+
+87.09-87.10          Máximo de materiales no originarios 40 % (EXW).
+
+87.11-87.16          Máximo de materiales no originarios 45% (EXW).
+
+Capítulo 88          Aeronaves, vehículos espaciales y sus partes
+
+88.01 - 88.07        CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+Capítulo 89          Barcos y demás artefactos flotantes
+
+89.01 - 89.08        CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+SECCIÓN XVIII        INSTRUMENTOS Y APARATOS DE ÓPTICA, FOTOGRAFÍA O
+                     CINEMATOGRAFÍA, DE MEDIDA, CONTROL O PRECISIÓN;
+                     INSTRUMENTOS Y APARATOS MEDICOQUIRÚRGICOS; APARATOS
+                     DE RELOJERÍA; INSTRUMENTOS MUSICALES; PARTES Y
+                     ACCESORIOS DE ESTOS INSTRUMENTOS O APARATOS
+
+Capítulo 90          Instrumentos y aparatos de óptica, fotografía o cinematografía, de medida,
+                     control o precisión; instrumentos y aparatos medicoquirúrgicos; partes y
+                     accesorios de estos instrumentos o aparatos
+
+9001.10              Máximo de materiales no originarios 50 % (EXW).
+
+9001.20-9010.90      CP; o
+
+
+
+                                             -58-
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                              Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+90.11 - 90.15        Máximo de materiales no originarios 50% (EXW).
+
+90.16                Máximo de materiales no originarios 45% (EXW).
+
+90.17                Máximo de materiales no originarios 50% (EXW).
+
+90.18 - 90.21        CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+90.22                Máximo de materiales no originarios 50% (EXW).
+
+90.23                CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+90.24 - 90.25        Máximo de materiales no originarios 45 % (EXW).
+
+90.26                Máximo de materiales no originarios 50% (EXW).
+
+90.27                CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+90.28                Máximo de materiales no originarios 45% (EXW).
+
+90.29                Máximo de materiales no originarios 50% (EXW).
+
+9030.1 0             CP; o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+9030.20              CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW); o
+
+                     I. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                     impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                     Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                     las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                     eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                     III. Configuración fmal del producto, instalación del software (cuando
+                     corresponda) y pruebas de funcionamiento .
+
+9030.31 - 9030.32    CP; o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+9030.33 - 9030.89    CP; o
+
+
+
+                                             -59-
+   Clasificación del
+        Sistema
+  Armonizado (2022),
+                                                                  Regla específica por producto
+      incluida la
+     descripción
+       específica
+
+
+                                 Máximo de materiales no originarios 50% (EXW); o
+
+                                 I. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                                 impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                                 Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                                 las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                                 eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                                 III. Configuración final del producto, instalación del software (cuando
+                                 corresponda) y pruebas de funcionamiento .
+
+  9030.90                        CP;o
+
+                                 Máximo de materiales no originarios 50 % (EXW).
+
+  9031.1 O- 9031.49              CP; o
+
+                                 Máximo de materiales no originarios 50% (EXW).
+
+  9031 .80                       CP;
+
+                                 Máximo de materiales no originarios 50 % (EXW); o
+
+                                 I. Montaj e y soldadura de todos los componentes en la tarjeta de circuitos
+                                 impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                                 Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                                 las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                                 eléctricas y mecánicas y subconjuntos en la formación del producto final; y
+                                 III. Configuración final del producto, instalación del software (cuando
+                                 corresponda) y pruebas de funcionamiento.
+
+  9031 .90                       CP;o
+
+                                 Máximo de materiales no originarios 50% (EXW).
+
+  9032.10-9032.81                CP; o
+
+                                 Máximo de materiales no originarios 50 % (EXW).
+
+ 9032.89- 9032.90                CP; o
+
+                                 Máximo de materiales no originarios 50 % (EXW); o
+
+                                 I. Montaje y soldadura de todos los componentes en la tarjeta de circuitos
+                                 impresos que cumpla la función de procesamiento central (tarjeta principal); II.
+                                 Integración de la tarjeta de circuitos impresos montada conforme al punto I, de
+                                 las demás tarjetas de circuitos impresos, si las hubiera, y de las demás partes
+                                 eléctricas y mecánicas y subconjuntos en la formación del producto final ; y
+                                 III. Configuración final del producto, instalación del software (cuando
+                                 corresponda) y pruebas de funcionamiento .
+
+ 90.33                           Máximo de materiales no originarios 45 % (EXW).
+L..:....:..:.=-=-------...L...:C..:=:..::..-=..::.-====:..::..-=..::.~=::..::.....c.:.'--'-..:....>=.:..::..c.__L___ _ _ _ _ffi
+                                                                                                                            ~
+                                                                                                                                   .§~
+                                                                                                                                --· '-'----:;!
+                                                                                                                                            ~-- -
+
+
+
+
+                                                                  -60-
+                                                                                                                                 Ji ig;~;~lj
+                                                                                                                                 ;~       ~:~--:J~ z
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                              Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+Capítulo 91          Aparatos de relojería y sus partes
+
+91.01-91.14          Máximo de materiales no originarios 40% (EXW).
+
+Capítulo 92          Instrumentos musicales; sus partes y accesorios
+
+92.01- 92.09         Máximo de materiales no originarios 50 % (EXW).
+
+
+SECCIONXIX           ARMAS, MUNICIONES Y SUS PARTES Y ACCESORIOS
+
+Capítulo 93          Armas, municiones y sus partes y accesorios
+
+93.01 - 93.07        Máximo de materiales no originarios 50 % (EXW).
+
+SECCIÓN XX           BIENES Y PRODUCTOS DIVERSOS
+
+Capítulo 94          Muebles; mobiliario medicoquirúrgico; artículos de cama y similares;
+                     luminarias y aparatos de alumbrado no expresados ni comprendidos en otra
+                     parte; anuncios, letreros y placas indicadoras, luminosos y artículos
+                     similares; construcciones prefabricadas
+
+9401.10 - 9404.30    CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+9404.40 - 9404.90    Tejido o tejido de punto combinados con confección, incluido el corte de tejido.
+
+
+94.05                CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+94.06                Máximo de materiales no originarios 50 % (EXW).
+
+Capítulo 95          Juguetes, juegos y artículos para recreo o deporte; sus partes y accesorios
+
+9503.00-9504.20      CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+9504.30              Máximo de materiales no originarios 45% (EXW).
+
+9504.40-9506.70      CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+9506.91              Máximo de materiales no originarios 45 % (EXW).
+
+9506.99- 9508.40     CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+
+                                              - 61 -
+ Clasificación del
+      Sistema
+Armonizado (2022),
+                                             Regla específica por producto
+    incluida la
+   descripción
+     específica
+
+
+Capítulo 96          Manufacturas diversas
+
+96.01 - 96.04        CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+96.05                Cada artículo del juego deberá cumplir la regla que le seria aplicable si no
+                     estuviera comprendido en el juego. No obstante, podrán incorporarse artículos no
+                     originarios, siempre que su valor total no supere el 15 % del EXW del juego.
+
+96.06- 96.07         CP y máximo de materiales no originarios 50 % (EXW).
+
+96.08 - 96.20        CP;o
+
+                     Máximo de materiales no originarios 50% (EXW).
+
+SECCIÓN XXI          OBJETOS DE ARTE O COLECCIÓN Y ANTIGÜEDADES
+
+Capítulo 97          Objetos de arte o colección y antigüedades
+97.01 - 97.06        CP;o
+
+                     Máximo de materiales no originarios 50 % (EXW).
+
+
+
+
+                                             -62-
+
