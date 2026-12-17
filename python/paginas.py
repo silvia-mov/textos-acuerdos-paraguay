@@ -574,6 +574,42 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "pasados a texto con <code>pdftotext</code>, sin los restos de los sellos. Puede haber errores de lectura (por ejemplo, «(e)» en lugar de «(c)»).</p>"
              "<p>Las listas arancelarias (Anexos II a V, de 149 a 340 páginas) todavía no se pasaron a tablas. "
              "Las fechas de la línea de tiempo y el estado de vigencia son los que publica la AELC (EFTA).</p>"),
+    dict(
+        carpeta="ue", sigla="Ley N° 7.634/2026", nombre="MERCOSUR–Unión Europea", socio="Unión Europea",
+        titulo_linea="De la firma a la aplicación",
+        titulo="Acuerdo Interino de Comercio MERCOSUR–Unión Europea: texto completo y cronogramas",
+        descripcion="El Acuerdo Interino de Comercio entre el MERCOSUR y la Unión Europea en español, aprobado por Paraguay por la Ley N° 7.634/2026, "
+                    "con los cronogramas de desgravación de ambas partes en tablas.",
+        h1="El acuerdo del MERCOSUR con la <em>Unión Europea</em>, completo y en un solo lugar",
+        lead="El texto del Acuerdo Interino de Comercio, sus anexos y los cronogramas de desgravación de la Unión Europea y del MERCOSUR, "
+             "este último con el arancel de partida de Paraguay. El español es una de sus lenguas auténticas. Paraguay es uno de los dos depositarios.",
+        kpis=[("71", "documentos: el preámbulo, 23 capítulos, 45 anexos y 2 cronogramas en tablas"),
+              ("2.880", "líneas en las que el arancel de partida de Paraguay es menor que el de Brasil"),
+              ("10.000 t", "de azúcar para refinar que Paraguay puede vender a la Unión Europea sin arancel")],
+        linea=[("17/01/2026", "Firma del Acuerdo en Asunción.", False),
+               ("30/03/2026", "Se promulga y publica la Ley N° 7.634, que lo aprueba en Paraguay.", True),
+               ("13/04/2026", "El Grupo Mercado Común regula la gestión de los cupos (Resolución GMC N° 03/26).", False),
+               ("01/05/2026", "Empieza la aplicación provisional.", True)],
+        disposiciones=[
+            ("10.000 t", "de azúcar para refinar", "El azúcar de Paraguay para refinar entra libre de arancel hasta 10.000 toneladas por año desde el inicio del Acuerdo.", "Anexo 2-A, sección B, punto 12, letra d)"),
+            ("50.000 t", "de biodiésel", "El biodiésel de Paraguay entra libre de arancel hasta 50.000 toneladas por año.", "Anexo 2-A, sección B, punto 23"),
+            ("1.500 t", "de carne de cerdo", "Además del cupo del MERCOSUR, Paraguay tiene 1.500 toneladas por año libres de arancel.", "Anexo 2-A, sección B, punto 4, letra b)"),
+            ("2 años", "sin subas para 4 líneas", "La Unión Europea no sube los aranceles de 2017 a cuatro productos de Paraguay, entre ellos las preparaciones a base de yerba mate.", "Artículo 2.4, apartado 5"),
+            ("10 años", "para eliminar las tasas consulares", "Las formalidades consulares se eliminan en 3 años; Paraguay tiene 10.", "Artículo 2.6, apartado 3 y nota"),
+            ("3 años", "para activar las compras públicas", "La cobertura de Paraguay en contratación pública se aplica solo si Paraguay notifica su consentimiento a la Unión Europea en un plazo de 3 años.", "Anexo 12-D, nota")],
+        ejemplo="Por ejemplo: cupo, yerba mate, prueba de origen, salvaguardia, indicación geográfica",
+        grupos=["Acuerdo", "Comercio de mercancías", "Listas arancelarias", "Reglas de origen", "Servicios y establecimiento",
+                "Contratación pública", "Propiedad intelectual", "Otros anexos"],
+        descargas=[("Apéndice 2-A-1: cronograma de la Unión Europea (9.376 líneas, NC 2013)", "tablas/apendice_2_A_1_cronograma_ue"),
+                   ("Apéndice 2-A-2: cronograma del MERCOSUR con el tipo básico de cada país (10.029 líneas, NCM 2012)", "tablas/apendice_2_A_2_cronograma_mercosur")],
+        nota_docs="Textos tomados de la versión en español del Acuerdo, con texto digital (sin OCR). Ante cualquier duda, vale el original.",
+        nota_pdf="Los PDF originales no se publican aquí. La fecha de promulgación es la de la Biblioteca y Archivo Central del Congreso (BACN).",
+        fuente_pie="Acuerdo Interino de Comercio, versión en español (EU/MERCOSUR/ITA/es); Ley N° 7.634/2026 (BACN); Resolución GMC N° 03/26",
+        como="<p>Se usó la versión en español del Acuerdo (documentos EU/MERCOSUR/ITA/es), una de sus lenguas auténticas: 14 PDF con texto digital, "
+             "pasados a texto con <code>pdftotext</code> y separados por capítulos y anexos.</p>"
+             "<p>Los cronogramas de desgravación (Apéndices 2-A-1 y 2-A-2, unas 2.200 páginas) se pasaron a tablas leyendo cada columna por su posición. "
+             "En el cronograma del MERCOSUR, cada país tiene su propio tipo básico (el arancel desde el que se desgrava) y una categoría común. "
+             "Las fechas de firma y de aplicación provisional son las de la Resolución GMC N° 03/26.</p>"),
 ]
 
 
@@ -583,6 +619,7 @@ def portada():
                 ("ace58", "ACE 58", "MERCOSUR–Perú", "Texto y cronograma de cada producto entre Paraguay y Perú.", "Texto y preferencias"),
                 ("ace36", "ACE 36", "MERCOSUR–Bolivia", "Texto, anexos y 34 protocolos.", "Texto"),
                 ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto"),
+                ("ue", "Unión Europea", "MERCOSUR–Unión Europea", "Acuerdo Interino de Comercio: texto completo y los cronogramas de desgravación en tablas, con el arancel de partida de Paraguay.", "Texto y listas"),
                 ("efta", "EFTA", "MERCOSUR–EFTA", "Texto completo en español del acuerdo con Islandia, Liechtenstein, Noruega y Suiza (firmado en 2025, sin vigencia para Paraguay).", "Texto"),
                 ("india", "India", "MERCOSUR–India", "Texto del Acuerdo de Comercio Preferencial, de la Ley N° 3.317/2007.", "Texto"),
                 ("israel", "Israel", "MERCOSUR–Israel", "Texto completo en español, las listas de concesiones y los cupos propios de Paraguay.", "Texto y listas"),
@@ -788,7 +825,7 @@ def main():
     for a in ACUERDOS:
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "egipto", "israel", "india", "efta", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "egipto", "israel", "india", "efta", "ue", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")
