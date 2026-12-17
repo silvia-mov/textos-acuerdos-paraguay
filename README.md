@@ -21,6 +21,7 @@ Los acuerdos del MERCOSUR con países de la ALADI y, desde diciembre de 2026, lo
 | [SACU](https://silvia-mov.github.io/textos-acuerdos-paraguay/sacu/) | MERCOSUR–Unión Aduanera de África del Sur (texto de la Ley N° 4.560/2012) | `docs/sacu/` |
 | [Taiwán](https://silvia-mov.github.io/textos-acuerdos-paraguay/taiwan/) | Paraguay–Taiwán (texto de la Ley N° 5.932/2017) | `docs/taiwan/` |
 | [Egipto](https://silvia-mov.github.io/textos-acuerdos-paraguay/egipto/) | MERCOSUR–Egipto (texto de la Ley N° 5.563/2016 y listas de la Decisión CMC N° 26/10) | `docs/egipto/` |
+| [Israel](https://silvia-mov.github.io/textos-acuerdos-paraguay/israel/) | MERCOSUR–Israel (texto de la Ley N° 3.857 y listas de concesiones en inglés) | `docs/israel/` |
 
 Aparte, sin ser un acuerdo: [SGP](https://silvia-mov.github.io/textos-acuerdos-paraguay/sgp/) (`docs/sgp/`), las preferencias
 unilaterales que otros países le dan a Paraguay.

@@ -471,6 +471,44 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "(el Tratado dice que, en caso de divergencia, prevalece el inglés). La columna <code>CATEGORIA_PARAGUAY</code> toma, en este orden, el trato especial "
              "y diferenciado para Paraguay, la columna propia de Paraguay y la categoría común del MERCOSUR. Las fechas de la línea de tiempo para B, C y D "
              "se calcularon con el Artículo 11 a partir de la entrada en vigor.</p>"),
+    dict(
+        carpeta="israel", sigla="Ley N° 3.857", nombre="MERCOSUR–Israel", socio="Israel",
+        uso=uso.seccion("IL", "Israel", 2011, texto_extra=" El Tratado rige para Paraguay desde el 24/3/2010; los datos de la DNIT empiezan en 2011."),
+        titulo="Tratado de Libre Comercio MERCOSUR–Israel: texto completo y listas",
+        descripcion="El Tratado de Libre Comercio entre el MERCOSUR e Israel en español, tal como lo aprobó Paraguay por la Ley N° 3.857, "
+                    "con las listas de concesiones de ambas partes y los cupos y condiciones propios de Paraguay.",
+        h1="El tratado del MERCOSUR con <em>Israel</em>, completo y en un solo lugar",
+        lead="El texto del Tratado de Libre Comercio y sus anexos, tomado de la Ley N° 3.857 de Paraguay, y las listas de concesiones "
+             "(en inglés, la única versión que encontré), con los cupos y condiciones que Israel da solo a Paraguay.",
+        kpis=[("18/12/2007", "firmado en Montevideo"), ("24/03/2010", "entra en vigor entre Paraguay e Israel"),
+              ("20", "líneas en las que Israel da a Paraguay un cupo o una condición propia (carne bovina kosher, aceites, tortas de soja y girasol, miel, entre otras)"),
+              kpi_uso("IL", "Israel")],
+        linea=[("18/12/2007", "Firma del Tratado en Montevideo.", False),
+               ("16/06/2009", "El Senado paraguayo aprueba el proyecto de ley.", True),
+               ("15/09/2009", "La Cámara de Diputados lo sanciona (Ley N° 3.857).", True),
+               ("23/12/2009", "Entra en vigor entre Uruguay e Israel.", False),
+               ("24/03/2010", "Entra en vigor entre Paraguay e Israel.", True),
+               ("03/04/2010", "Entra en vigor entre Brasil e Israel.", False),
+               ("09/09/2011", "Entra en vigor entre Argentina e Israel.", False)],
+        disposiciones=[
+            ("60%", "regla de origen más flexible para Paraguay", "Si el producto no cambia de partida, los materiales no originarios pueden llegar al 60% del precio ex-fábrica en Paraguay (50% para los demás).", "Capítulo IV, Artículo 5, párrafo 1 b)"),
+            ("10%", "tolerancia en el cambio de partida", "Solo en el comercio de Paraguay y de Uruguay con Israel se admite hasta 10% de materiales que no cambian de partida (no en textiles, capítulos 50 a 63).", "Capítulo IV, Artículo 5, párrafos 2 y 3"),
+            ("600 t", "cupo de carne bovina para Paraguay", "Israel da a Paraguay un cupo de 600 toneladas libres de arancel en carne bovina fresca o refrigerada, con requisitos kosher.", "Anexo II del Capítulo III, líneas 02011090, 02012090 y 02013090"),
+            ("Depositario", "Paraguay guarda el Tratado", "El Gobierno de Paraguay es el depositario: recibe las ratificaciones y comunica la entrada en vigor y los retiros.", "Capítulo XIII, Artículo 6")],
+        ejemplo="Por ejemplo: certificado de origen, kosher, salvaguardia, asistencia aduanera",
+        grupos=["Ley paraguaya", "Tratado", "Anexos del Tratado", "Listas de concesiones"],
+        descargas=[("Condiciones y cupos que Israel da a Paraguay (20 líneas)", "tablas/israel_condiciones_para_paraguay"),
+                   ("Anexo I: lista de concesiones del MERCOSUR (9.424 líneas, en inglés)", "tablas/anexo_I_concesiones_del_mercosur"),
+                   ("Anexo II: lista de concesiones de Israel (8.000 líneas, en inglés)", "tablas/anexo_II_concesiones_de_israel")],
+        nota_docs="El texto se tomó de una copia en Word de la Ley N° 3.857, sin OCR. Ante cualquier duda, vale el original.",
+        nota_pdf='Las listas de concesiones también están en el <a href="http://www.sice.oas.org/Trade/MER_ISR/Index_s.asp">SICE (OEA)</a>. No encontré la Ley N° 3.857 en la Biblioteca y Archivo Central del Congreso (BACN).',
+        fuente_pie="Ley N° 3.857; listas de concesiones y fechas de vigencia: SICE (OEA)",
+        como="<p>Se usó una copia en Word de la <b>Ley N° 3.857</b>, con la que Paraguay aprobó el Tratado: el texto en español de los 13 capítulos y sus anexos, "
+             "pasado a texto con LibreOffice y separado por capítulos. La copia trae la sanción (15/9/2009) pero no la fecha de promulgación.</p>"
+             "<p>Las listas de concesiones (Anexos I y II del Capítulo III) no están en la ley. Se usó la versión en inglés, la única que encontré, "
+             "la misma que publica el SICE. El Tratado dice que, en caso de divergencia, prevalece el inglés. "
+             "La tabla de condiciones para Paraguay reúne las líneas de la lista de Israel que nombran a Paraguay.</p>"
+             "<p>Las fechas de entrada en vigor de cada país son las del SICE.</p>"),
 ]
 
 
@@ -480,6 +518,7 @@ def portada():
                 ("ace58", "ACE 58", "MERCOSUR–Perú", "Texto y cronograma de cada producto entre Paraguay y Perú.", "Texto y preferencias"),
                 ("ace36", "ACE 36", "MERCOSUR–Bolivia", "Texto, anexos y 34 protocolos.", "Texto"),
                 ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto"),
+                ("israel", "Israel", "MERCOSUR–Israel", "Texto completo en español, las listas de concesiones y los cupos propios de Paraguay.", "Texto y listas"),
                 ("egipto", "Egipto", "MERCOSUR–Egipto", "Texto del Tratado en español y las listas de desgravación con la categoría de Paraguay.", "Texto y listas"),
                 ("taiwan", "Taiwán", "Paraguay–Taiwán", "Texto, la lista de 54 productos con arancel cero en Taiwán y las reglas de origen.", "Texto y listas"),
                 ("sacu", "SACU", "MERCOSUR–Unión Aduanera de África del Sur", "Texto y 7 anexos en español, de la Ley N° 4.560/2012.", "Texto")]
@@ -682,7 +721,7 @@ def main():
     for a in ACUERDOS:
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "egipto", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "egipto", "israel", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")
