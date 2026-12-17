@@ -101,7 +101,7 @@ def pagina(a):
 </header>
 <main class="wrap">
 {a.get("antes", "")}
-<h2>De la firma al libre comercio</h2>
+<h2>{a.get("titulo_linea", "De la firma al libre comercio")}</h2>
 <ul class="tl">{tl}</ul>
 
 <h2>Disposiciones especiales para Paraguay</h2>
@@ -509,6 +509,34 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "la misma que publica el SICE. El Tratado dice que, en caso de divergencia, prevalece el inglés. "
              "La tabla de condiciones para Paraguay reúne las líneas de la lista de Israel que nombran a Paraguay.</p>"
              "<p>Las fechas de entrada en vigor de cada país son las del SICE.</p>"),
+    dict(
+        carpeta="india", sigla="Ley N° 3.317/2007", nombre="MERCOSUR–India", socio="India", titulo_linea="De la firma a la entrada en vigor",
+        uso=uso.seccion("IN", "India", 2011, texto_extra=" El Acuerdo rige desde el 1/6/2009; los datos de la DNIT empiezan en 2011."),
+        titulo="Acuerdo de Comercio Preferencial MERCOSUR–India: texto completo",
+        descripcion="El Acuerdo de Comercio Preferencial entre el MERCOSUR y la India en español, tal como lo aprobó Paraguay por la Ley N° 3.317/2007.",
+        h1="El acuerdo del MERCOSUR con la <em>India</em>, completo y en un solo lugar",
+        lead="El texto del Acuerdo de Comercio Preferencial, tomado de la Ley N° 3.317/2007 de Paraguay (Biblioteca y Archivo Central del Congreso). "
+             "Es un acuerdo de preferencias fijas sobre una lista limitada de productos, pensado como primer paso hacia el libre comercio.",
+        kpis=[("25/01/2004", "firmado en Nueva Delhi"), ("20/09/2007", "promulgada la Ley N° 3.317, que lo aprueba en Paraguay"),
+              ("01/06/2009", "entra en vigor"), kpi_uso("IN", "India")],
+        linea=[("25/01/2004", "Firma del Acuerdo en Nueva Delhi.", False),
+               ("13/09/2007", "El Congreso paraguayo sanciona la ley que lo aprueba.", True),
+               ("20/09/2007", "Se promulga la Ley N° 3.317 (publicada el 03/10/2007).", True),
+               ("01/06/2009", "Entra en vigor.", False)],
+        disposiciones=[
+            ("Primer paso", "hacia un área de libre comercio", "Las preferencias son fijas y solo para los productos de los Anexos I y II; el Acuerdo rige hasta que entre en vigor un área de libre comercio.", "Artículos 2, 3 y 31"),
+            ("Todos los derechos", "sobre los que se aplica la preferencia", "La preferencia se descuenta de todos los derechos aduaneros vigentes al momento de importar.", "Artículo 5"),
+            ("Depositario", "Paraguay guarda el Acuerdo por el MERCOSUR", "El Gobierno de Paraguay es el depositario por el MERCOSUR y notifica a los demás la fecha de entrada en vigor.", "Artículos 33 y 34"),
+            ("Inglés", "el texto que prevalece", "El Acuerdo se firmó en español, portugués e inglés; en caso de duda, prevalece el inglés.", "Cierre del Acuerdo")],
+        ejemplo="Por ejemplo: salvaguardia, reglas de origen, Comité Conjunto, antidumping",
+        grupos=["Acuerdo", "Ley paraguaya"],
+        descargas=[],
+        nota_docs="Textos tomados de la página de la ley en la BACN. Ante cualquier duda, vale el original.",
+        nota_pdf='El PDF original no se publica aquí: está en la <a href="https://www.bacn.gov.py/leyes-paraguayas/3367/">Biblioteca y Archivo Central del Congreso (BACN)</a>.',
+        fuente_pie="Ley N° 3.317/2007, Biblioteca y Archivo Central del Congreso de la Nación (BACN); fecha de vigencia: SICE (OEA)",
+        como="<p>Se usó la <b>Ley N° 3.317/2007</b>, con la que Paraguay aprobó el Acuerdo, tomada de la página de la ley en la BACN, que la trae como texto, sin OCR.</p>"
+             "<p>La ley aprueba el Acuerdo firmado en 2004. Sus cinco anexos (listas de preferencias, reglas de origen, salvaguardias y solución de controversias) "
+             "se firmaron después y no figuran en ella; todavía no están en esta página. La fecha de entrada en vigor es la del SICE.</p>"),
 ]
 
 
@@ -518,6 +546,7 @@ def portada():
                 ("ace58", "ACE 58", "MERCOSUR–Perú", "Texto y cronograma de cada producto entre Paraguay y Perú.", "Texto y preferencias"),
                 ("ace36", "ACE 36", "MERCOSUR–Bolivia", "Texto, anexos y 34 protocolos.", "Texto"),
                 ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto"),
+                ("india", "India", "MERCOSUR–India", "Texto del Acuerdo de Comercio Preferencial, de la Ley N° 3.317/2007.", "Texto"),
                 ("israel", "Israel", "MERCOSUR–Israel", "Texto completo en español, las listas de concesiones y los cupos propios de Paraguay.", "Texto y listas"),
                 ("egipto", "Egipto", "MERCOSUR–Egipto", "Texto del Tratado en español y las listas de desgravación con la categoría de Paraguay.", "Texto y listas"),
                 ("taiwan", "Taiwán", "Paraguay–Taiwán", "Texto, la lista de 54 productos con arancel cero en Taiwán y las reglas de origen.", "Texto y listas"),
@@ -721,7 +750,7 @@ def main():
     for a in ACUERDOS:
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "egipto", "israel", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "egipto", "israel", "india", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")
