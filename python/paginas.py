@@ -106,7 +106,7 @@ def pagina(a):
 <h2>Disposiciones especiales para Paraguay</h2>
 <div class="disp">{disp}</div>
 {a.get("uso", "")}
-<p class="note">{uso.NOTA}</p>
+{f'<p class="note">{uso.NOTA}</p>' if a.get("uso") else ""}
 {a.get("despues_uso", "")}
 {a.get("aranceles", "")}
 {a.get("productos", "")}
@@ -401,6 +401,37 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
         como="<p>Se usó la <b>Ley N° 4.560/2012</b>, con la que Paraguay aprobó el Acuerdo: 121 páginas en español con el texto y los 7 anexos. "
              "El Acuerdo y la ley se tomaron del texto de la página de la BACN; los anexos, del PDF escaneado, leído con OCR (<code>tesseract</code>).</p>"
              "<p>Las listas de preferencias (Anexos I y II) están en inglés y el OCR no las lee bien: por ahora no se transcriben.</p>"),
+    dict(
+        carpeta="taiwan", sigla="Ley N° 5.932/2017", nombre="Paraguay–Taiwán", socio="Taiwán",
+        titulo="Acuerdo de Cooperación Económica Paraguay–Taiwán: texto completo y listas",
+        descripcion="El Acuerdo de Cooperación Económica entre Paraguay y la República de China (Taiwán), con la lista de "
+                    "54 productos paraguayos que Taiwán libera de aranceles y las reglas de origen, tal como lo aprobó la Ley N° 5.932/2017.",
+        h1="El acuerdo de Paraguay con <em>Taiwán</em>, completo y en un solo lugar",
+        lead="El texto del Acuerdo de Cooperación Económica, sus listas de productos y las reglas de origen, tomados de la Ley N° 5.932/2017 "
+             "(Biblioteca y Archivo Central del Congreso). Es un acuerdo bilateral de Paraguay, fuera de la ALADI y del MERCOSUR.",
+        kpis=[("12/07/2017", "firmado en Taipéi"), ("28/02/2018", "entra en vigor, según el Ministerio de Economía de Taiwán"),
+              ("54", "productos paraguayos que Taiwán libera de aranceles"), ("0", "rebajas de Paraguay: mantiene su arancel general (NMF)")],
+        linea=[("12/07/2017", "Firma del Acuerdo en Taipéi.", False),
+               ("4/10/2017", "El Congreso paraguayo sanciona la ley que lo aprueba.", True),
+               ("23/10/2017", "Se promulga la Ley N° 5.932 (publicada el 26/10/2017).", True),
+               ("28/02/2018", "Entra en vigor: Taiwán elimina el arancel a 38 productos y empieza a bajar el de otros 16 en 5 o 6 etapas anuales.", False),
+               ("05/07/2025", "Entra en vigor la Decisión N° 8 del Comité Conjunto, con nuevas rebajas de Taiwán (harina de trigo, alcohol etílico, botellas de plástico, prendas, entre otros).", False)],
+        disposiciones=[
+            ("54", "productos con arancel cero en Taiwán", "Taiwán elimina los derechos de importación de los productos de su lista: carne bovina, leche en polvo, madera contrachapada, calzado y otros.", "Acuerdo, Artículo 6, y Anexo I"),
+            ("NMF", "Paraguay no da rebajas", "Para los 19 productos de su lista, Paraguay solo se compromete a mantener el arancel que aplica a todos los miembros de la OMC.", "Acuerdo, Artículo 6"),
+            ("Carne", "enteramente paraguaya", "La carne bovina de la lista tiene que ser enteramente obtenida en Paraguay para tener la preferencia.", "Anexo I, Nota 1, y Anexo II, Artículo 3 a)"),
+            ("Comité Conjunto", "revisa y amplía la lista", "Debe actualizar el Anexo I a los 6 meses de la entrada en vigor y después, como máximo, cada 12 meses.", "Acuerdo, Artículos 6 y 23")],
+        ejemplo="Por ejemplo: certificado de origen, carne, cooperación, Comité Conjunto",
+        grupos=["Acuerdo", "Ley paraguaya", "Anexo I: listas de productos", "Reglas de origen"],
+        descargas=[("Lista de productos de Taiwán (54, con cronogramas)", "tablas/lista_productos_taiwan"),
+                   ("Lista de productos de Paraguay (19)", "tablas/lista_productos_paraguay")],
+        nota_docs="Textos tomados de la página de la ley en la BACN. Ante cualquier duda, vale el original.",
+        nota_pdf='El PDF original no se publica aquí: está en la <a href="https://www.bacn.gov.py/leyes-paraguayas/9829/">Biblioteca y Archivo Central del Congreso (BACN)</a>. El Ministerio de Industria y Comercio publica también el <a href="https://www.mic.gov.py/acuerdo-taiwan-py/">texto firmado</a>.',
+        fuente_pie="Ley N° 5.932/2017, Biblioteca y Archivo Central del Congreso de la Nación (BACN); fechas de vigencia: Ministerio de Economía de Taiwán",
+        como="<p>Se usó la <b>Ley N° 5.932/2017</b>, con la que Paraguay aprobó el Acuerdo. El texto, las dos listas del Anexo I y las reglas de origen (Anexo II) "
+             "se tomaron de la página de la ley en la BACN, que lo trae como texto, sin OCR.</p>"
+             "<p>La fecha de entrada en vigor (28/02/2018) y la de la Decisión N° 8 (05/07/2025) son las que publica el Ministerio de Economía de Taiwán. "
+             "El texto de la Decisión N° 8 todavía no está en esta página. Los códigos de la lista de Taiwán son los de su arancel de 2017; uno figura con 7 dígitos en la ley (2309100).</p>"),
 ]
 
 
@@ -410,6 +441,7 @@ def portada():
                 ("ace58", "ACE 58", "MERCOSUR–Perú", "Texto y cronograma de cada producto entre Paraguay y Perú.", "Texto y preferencias"),
                 ("ace36", "ACE 36", "MERCOSUR–Bolivia", "Texto, anexos y 34 protocolos.", "Texto"),
                 ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto"),
+                ("taiwan", "Taiwán", "Paraguay–Taiwán", "Texto, la lista de 54 productos con arancel cero en Taiwán y las reglas de origen.", "Texto y listas"),
                 ("sacu", "SACU", "MERCOSUR–Unión Aduanera de África del Sur", "Texto y 7 anexos en español, de la Ley N° 4.560/2012.", "Texto")]
     cards = "".join(f'<a class="card" href="{c}/"><div class="n">{n}</div><h3>{t}</h3><p>{d}</p><span class="est">{s}</span></a>'
                     for c, n, t, d, s in tarjetas)
@@ -610,7 +642,7 @@ def main():
     for a in ACUERDOS:
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")
