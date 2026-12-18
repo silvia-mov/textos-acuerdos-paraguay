@@ -1,0 +1,89 @@
++
++ ++
+
++
++
++
+TDT
+a MERCOSUR
+
+Manufactura en la cual el valor de todos los materiales no originarios utilizados no exceda el
+3808.91 45% del precio del producto final.
+
+Manufactura en la cual el valor de todos los materiales no originarios utilizados no exceda el
+3808.92 45% del precio del producto final.
+
+Manufactura en la cual el valor de todos los materiales no originarios utilizados no exceda el
+3808.93 45% del precio del producto final.
+
+3808.99 Manufactura en la cual el valor de todos los materiales no originarios utilizados no exceda el
+
+45% del precio del producto final.
+Manufactura a partir de materiales de cualquier partida, excepto de la del producto, y en la cual
+
+3904.10 el valor de todos los materiales no originarios utilizados no exceda el 45% del precio del
+producto.
+
+4808.10 Manufactura a partir de materiales de cualquier partida, excepto de la del producto.
+Manufactura a partir de materiales de cualquier partida, excepto de la del producto, y en la cual
+
+4817.10 el valor de todos los materiales no originarios utilizados no exceda el 45% del precio del
+producto.
+
+4818.30
+
+4819.10
+
+Manufactura a partir de materialés del Capítulo 47.
+Manufactura a partir de materiales de cualquier partida, excepto de la del producto, y en la cual
+el valor de todos los materiales 10 originarios utilizados no exceda el 45% del precio del
+producto.
+
+Manufactura a partir.de materiales de cualquier partida, excepto de la del producto, y en la cual
+el valor de todos los materiales no originarios utilizados no exceda el 45% del precio del
+producto.
+
+4819.20
+
+Manufactura a partir de materiales de cualquier partida, excepto de la del producto, y en la cual
+4819.30 el valor de todos los materiales no originarios utilizados no exceda el 45% del precio del
+producto,
+
+Manufactura a partir de materiales de cualquier partida, excepto de la del producto, y en la cual
+4820.20 el valor de todos los materiales no originarios utilizados no exceda el 45% del precio del
+producto,
+
+4820.40 Manufactura en la cual el valor de todos los materiales no originarios utilizados no exceda el
+" 45% del precio del producto final.
+
+4820.90 Manufactura en la cual el valor de todos los materiales no originarios utilizados no exceda el
+E 45% del precio del producto final.
+
+4821.10 Manufactura a partir de materiales de cualquier partida, excepto de la del producto.
+4821.90 Manufactura a partir de materiales de cualquier partida, excepto de la del producto,
+4823.90 Manufactura a partir de materiales del Capítulo 47.
+
+Manufactura a partir de materiales de cualquier partida, excepto de la del producto, y en la cual
+el valor de todos los materiales no originarios utilizados no exceda el 45% del precio del
+producto.
+
+4911.10
+
+Manufactura a partir de materiales de cualquier partida, excepto de la del producto, y en la cual
+$102.11 el valor de todos los materiales no originarios utilizados no exceda el 45% del precio del
+producto.
+
+Manufactura a partir de materiales de cualquier partida, excepto de la del producto, y en la cual
+5105.29 el valor de todos los materiales no originarios utilizados no exceda el 45% del precio del
+producto.
+
+Manufactura a partir de materiales de cualquier partida, excepto de la del producto, y en la cual
+el valor de todos los materiales no originarios utilizados no exceda el 45% del precio del
+producto.
+
+5111.11
+
+Manufactura a partir de materiales de cualquier partida, excepto de la del producto, y en la cual
+5111.19 el valor de todos los materiales no originarios utilizados no exceda el 45% del precio del
+producto.
+
