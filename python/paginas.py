@@ -383,13 +383,13 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "La SACU reúne a Sudáfrica, Botsuana, Lesoto, Namibia y Esuatini (antes Suazilandia).",
         kpis=[("15/12/2008", "firmado por el MERCOSUR en Salvador (Brasil); la SACU firmó en Maseru (Lesoto) el 3/4/2009"),
               ("23/01/2012", "promulgada la Ley N° 4.560, que lo aprueba en Paraguay"),
-              ("2016", "entra en vigor"), kpi_uso("ZA", "Sudáfrica")],
+              ("01/04/2016", "entra en vigor, según el MRE de Paraguay y la Cancillería argentina"), kpi_uso("ZA", "Sudáfrica")],
         linea=[("16/12/2004", "Entendimiento de Belo Horizonte entre la SACU y el MERCOSUR sobre la conclusión del Acuerdo.", False),
                ("15/12/2008", "Firma del MERCOSUR en Salvador (Brasil).", False),
                ("3/4/2009", "Firma de la SACU en Maseru (Lesoto).", False),
                ("6/12/2011", "El Congreso paraguayo sanciona la ley que lo aprueba.", True),
                ("23/01/2012", "Se promulga la Ley N° 4.560 (publicada el 25/01/2012).", True),
-               ("2016", "Entra en vigor.", False),
+               ("01/04/2016", "Entra en vigor: 30 días después de la última notificación de ratificación (Artículo 36).", False),
                ("2026", "Primeras ventas de Paraguay a Sudáfrica con la preferencia según la DNIT.", True)],
         disposiciones=[
             ("Depositario", "Paraguay guarda el Acuerdo por el MERCOSUR", "El Gobierno de Paraguay es el depositario por el MERCOSUR y, con la Secretaría de la SACU, notifica la fecha de entrada en vigor.", "Acuerdo, Artículos 40 y 41"),
@@ -401,8 +401,9 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
         descargas=[],
         nota_docs="El Acuerdo y la ley se tomaron del texto que publica la BACN; los anexos, del PDF escaneado, con OCR: su texto puede tener errores de lectura. Ante cualquier duda, vale el original.",
         nota_pdf='El PDF original no se publica aquí: está en la <a href="https://www.bacn.gov.py/leyes-paraguayas/3858/">Biblioteca y Archivo Central del Congreso (BACN)</a>.',
-        fuente_pie="Ley N° 4.560/2012, Biblioteca y Archivo Central del Congreso de la Nación (BACN)",
-        como="<p>Se usó la <b>Ley N° 4.560/2012</b>, con la que Paraguay aprobó el Acuerdo: 121 páginas en español con el texto y los 7 anexos. "
+        fuente_pie="Ley N° 4.560/2012, Biblioteca y Archivo Central del Congreso de la Nación (BACN); fecha de vigencia: Ministerio de Relaciones Exteriores (tratado N° 1118) y Cancillería argentina",
+        como="<p>La fecha de entrada en vigor (01/04/2016) es la del Sistema de Tratados del <b>Ministerio de Relaciones Exteriores</b> (tratado N° 1118, «vigente»); coincide con la Cancillería argentina y con el Decreto 8.703/2016 de Brasil.</p>"
+             "<p>Se usó la <b>Ley N° 4.560/2012</b>, con la que Paraguay aprobó el Acuerdo: 121 páginas en español con el texto y los 7 anexos. "
              "El Acuerdo y la ley se tomaron del texto de la página de la BACN; los anexos, del PDF escaneado, leído con OCR (<code>tesseract</code>).</p>"
              "<p>Las listas de preferencias (Anexos I y II) están en inglés y el OCR no las lee bien: por ahora no se transcriben.</p>"),
     dict(
