@@ -1,0 +1,103 @@
+MERCOSUR
+
+ex 8501
+
+8501.10 -
+8501.32
+
+8501.40 -
+8501.62
+
+8501.64
+
+reproducción de imagen y
+sonido en televisión, y las
+partes y accesorios de estos
+aparatos
+
+Motores y generadores,
+eléctricos, excepto los grupos
+electrógenos
+
+8501.10 Motores de potencia
+inferior o igual a 37,5 W
+8501.20 Motores universales
+de potencia superior a 37,5 W
+8501.31 Los demás motores de
+corriente continua; generadores
+de corriente continua: De
+potencia inferior o igual a 750
+W
+
+8501.32 Los demás motores de
+corriente continua; generadores
+de corriente continua: De
+potencia superior a 750 W pero
+inferior o igual a 75 kW
+8501.40 Los demás motores de
+corriente alterna, monofásicos
+8501.51 Los demás motores de
+corriente alterna, polifásicos:
+De potencia inferior o igual a
+750 W
+
+8501.52 Los demás motores de
+corriente alterna, polifásicos:
+De potencia superior a 750 W
+pero inferior o igual a 75 kW
+8501.53 Los demás motores de
+corriente alterna, polifásicos:
+De potencia superior a 75 kW
+8501.61 Generadores de
+corriente alterna (alternadores):
+De potencia inferior o igual a
+TSKVA
+
+8501.62 Generadores de
+corriente alterna (alternadores):
+De potencia superior a 75 KVA
+pero inferior o igual a 375 kVA
+Generadores de corriente
+alterna (alternadores): De
+potencia superior a 730 KVA
+
+Manufactura en la cual el valor
+de todos los materiales
+utilizados no exceda el 50% del
+precio ex fábrica del producto.
+Manufactura a partir de
+materiales de cualquier partida,
+excepto la del producto y de la
+partida 85.03
+
+O
+
+Manufactura en la cual el valor
+de todos los materiales
+utilizados no exceda el 50% del
+
+“| precio ex fábrica del producto.
+
+Manufactura a partir de
+materiales de cualquier partida,
+excepto la del producto y de la
+partida 85.03
+
+€
+
+Manufactura en la cual el valor
+de todos los materiales
+utilizados no exceda el 50% del
+precio ex fábrica del producto.
+
+Manufactura a partir de
+materiales de cualquier partida,
+excepto la del producto y de la
+partida 85.03
+
+O
+
+Manufactura en la cual el valor
+
+MERCOSUL
+

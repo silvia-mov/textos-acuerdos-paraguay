@@ -1,0 +1,39 @@
++ + + +
+A A
+MERCOSUR MERCOSUL
+ANEXO 3-A
+
+NOTAS INTRODUCTORIAS A LA LISTA DEL ANEXO 3-B
+Nota 1 - Introducción general
+
+La lista establece las condiciones requeridas para que todos los productos se consideren
+suficientemente elaborados o procesados de acuerdo con la definición del Artículo 3.4
+
+(Elaboración o transformación suficiente).
+Nota 2 - La estructura de la lista
+
+2.1. Las dos primeras columnas de la lista describen el producto obtenido. La primera
+columna indica el número de subpartida, de partida o de capítulo utilizado en el Sistema
+Armonizado y la segunda columna, la descripción de los bienes utilizados en dicho sistema
+para esa subpartida, partida o capítulo. Para cada entrada en las dos primeras columnas, se
+especifica una regla en la columna 3. En los casos en los que la entrada de la primera columna
+vaya precedida de un "ex", esto significa que las reglas de la columna 3 solo se aplican a la
+
+parte de esa subpartida, partida o capítulo descrito en la columna 2.
+
+2.2. Cuando se agrupen vasias subpartidas o partidas en la columna 1, o se indique un número
+de capítulo, y se describan en consecuencia en términos generales los productos que figuren
+en la columna 2, las reglas correspondientes enunciadas en la columna 3 se aplicarán a todos
+los productos que, en el marco del Sistema Armonizado, estén clasificados en subpartidas o
+partidas del capítulo correspondiente o en cualquiera de las partidas o subpartidas agrupadas
+
+en la columna 1.
+
+2.3. Cuando en la lista existan diferentes reglas aplicables a distintos productos dentro de un
+código arancelario, cada guion contendrá la descripción de esa parte del código arancelario
+
+cubierto por las reglas adyacentes de la columna 3.
+
+2.4. Cuando en la columna 3 figuren dos normas alternativas, separadas por una "o", queda a
+
+elección del exportador cuál utilizar.

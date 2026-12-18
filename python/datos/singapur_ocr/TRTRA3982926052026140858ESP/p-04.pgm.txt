@@ -1,0 +1,37 @@
++ + + +
+
++ > A +
+
+MERCOSUR MERCOSUL
+ARTÍCULO 12.4
+
+Autenticación electrónica
+
+1. Salvo en las circunstancias previstas en su legislación, un Estado Parte no negará la
+validez legal de una firma únicamente sobre la base de que la firma esté en forma
+
+electrónica.
+
+2. Un Estado Parte no adoptará o mantendrá medidas sobre autenticación electrónica
+
+que pudieran:
+
+(a) prohibir a las partes de una transacción electrónica el determinar mutuamente los
+
+métodos de autenticación adecuados para dicha transacción; o
+
+(b) impedir que las partes de una transacción electrónica tengan la oportunidad de probar
+ante las autoridades judiciales o administrativas que su transacción cumple con
+
+cualquier requisito legal respecto a la autenticación.
+
+3. Sin perjuicio de lo dispuesto en el párrafo 2, un Estado Parte podrá requerir que, para
+una categoría determinada de transacciones, el método de autenticación cumpla con ciertos
+estándares de desempeño o esté certificado por una autoridad acreditada de conformidad con
+
+su legislación.
+
+4. Los Estados Partes fomentarán el uso de la autenticación electrónica interoperable y
+
+trabajarán por el reconocimiento mutuo de la autenticación electrónica.
+
