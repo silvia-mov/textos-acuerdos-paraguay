@@ -1,0 +1,42 @@
+. +
+
+MERCOSUR MERCOSUL
+
++
+
+CAPÍTULO 12
+
+COMERCIO ELECTRÓNICO
+
+ARTÍCULO 12.1
+Definiciones
+A los efectos del presente Capítulo:
+
+(a) "autenticación electrónica" significa el proceso o acción de verificar la identidad de
+una parte en una comunicación o transacción electrónica o! garantizar la integridad de
+
+una comunicación electrónica;
+
+(b) "información personal" significa cualquier información, incluyendo datos, sobre una
+
+persona física identificada o identificable;
+
+(c) "mensaje electrónico comercial" significa un mensaje electrónico que se envía con
+fines comerciales a una dirección electrónica de una persona? a través de servicios de
+telecomunicación, que comprendan al menos el correo electrónico y, en la medida
+
+prevista por la legislación nacional, otros tipos de mensajes; y
+(d) "mensaje electrónico comercial no solicitado" significa un mensaje electrónico
+
+comercial que se envía sin el consentimiento del destinatario o a pesar del rechazo
+
+explícito del destinatario.
+
+1 Se entiende que "o" incluye "y" y, por tanto, abarca situaciones en las que se realizan
+
+nm 2
+ambas o cualquiera de las funciones.
+2 Para mayor seguridad, la "dirección electrónica de una persona” no incluye las
+
+direcciones IP.
+

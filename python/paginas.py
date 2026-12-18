@@ -482,8 +482,8 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "(código de conducta de los árbitros y reglas de procedimiento) se tomaron de la copia en español del <b>Ministerio de Relaciones Exteriores</b> "
              "(74 páginas escaneadas, leídas con OCR). El Tratado no tiene Anexo III.</p>"
              "<p>Las listas de desgravación (Anexos I.1 y I.2) se tomaron de los anexos oficiales de la <b>Decisión CMC N° 26/10</b>, que están en inglés "
-             "(el Ministerio de Relaciones Exteriores tiene una copia escaneada en español, de 596 páginas, que no se pasó a tabla) "
-             "(el Tratado dice que, en caso de divergencia, prevalece el inglés). La columna <code>CATEGORIA_PARAGUAY</code> toma, en este orden, el trato especial "
+             "(el Tratado dice que, en caso de divergencia, prevalece el inglés); el Ministerio de Relaciones Exteriores tiene una copia escaneada en español, "
+             "de 596 páginas, que no se pasó a tabla. La columna <code>CATEGORIA_PARAGUAY</code> toma, en este orden, el trato especial "
              "y diferenciado para Paraguay, la columna propia de Paraguay y la categoría común del MERCOSUR. Las fechas de la línea de tiempo para B, C y D "
              "se calcularon con el Artículo 11 a partir de la entrada en vigor.</p>"),
     dict(
@@ -634,6 +634,40 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "<p>Los cronogramas de desgravación (Apéndices 2-A-1 y 2-A-2, unas 2.200 páginas) se pasaron a tablas leyendo cada columna por su posición. "
              "En el cronograma del MERCOSUR, cada país tiene su propio tipo básico (el arancel desde el que se desgrava) y una categoría común. "
              "Las fechas de firma y de aplicación provisional son las de la Resolución GMC N° 03/26.</p>"),
+    dict(
+        carpeta="singapur", sigla="Ley N° 7.522/2025", nombre="MERCOSUR–Singapur", socio="Singapur",
+        titulo="Acuerdo de Libre Comercio MERCOSUR–Singapur: texto completo en español",
+        descripcion="El Acuerdo de Libre Comercio entre el MERCOSUR y la República de Singapur, con sus capítulos y anexos en español, "
+                    "aprobado por Paraguay por la Ley N° 7.522/2025.",
+        h1="El acuerdo del MERCOSUR con <em>Singapur</em>, completo y en un solo lugar",
+        lead="Los capítulos y anexos del Acuerdo, tomados de las copias del Ministerio de Relaciones Exteriores y pasados a texto. "
+             "Es el primer acuerdo de libre comercio del MERCOSUR con un país del sudeste asiático.",
+        kpis=[("07/12/2023", "firmado en Río de Janeiro (Brasil)"),
+              ("11/09/2025", "promulgada la Ley N° 7.522, que lo aprueba en Paraguay"),
+              ("01/02/2026", "entra en vigor para Paraguay, según el MRE"),
+              ("64", "documentos; 56 pasados a texto")],
+        linea=[("07/12/2023", "Firma del Acuerdo en Río de Janeiro.", False),
+               ("04/06/2025", "El Senado lo aprueba.", True),
+               ("11/08/2025", "La Cámara de Diputados lo aprueba.", True),
+               ("11/09/2025", "Se promulga la Ley N° 7.522.", True),
+               ("15/09/2025", "La Gaceta Oficial N° 212 publica la Ley.", False),
+               ("01/02/2026", "Entra en vigor para Paraguay, según el Ministerio de Relaciones Exteriores.", False)],
+        disposiciones=[
+            ("Depositario", "Paraguay guarda el Acuerdo", "El Gobierno de la República del Paraguay actúa como depositario del Acuerdo.", "Capítulo 19"),
+            ("País por país", "cómo entra en vigor", "Entra en vigor el primer día del segundo mes después de que Singapur y al menos un Estado del MERCOSUR depositen su ratificación; para los demás, el primer día del segundo mes después de su propio depósito.", "Capítulo 19"),
+            ("Indicaciones geográficas", "nombres paraguayos protegidos", "La lista de Paraguay incluye, entre otros, Chipa de Coronel Bogado, Chipa Barrero, Palmito Paraguayo y Naranja de Itapúa; esa parte rige cuando estén protegidos en Paraguay.", "Anexo 15A-1"),
+            ("Categoría 0", "arancel cero desde el inicio", "Los bienes de la categoría «0» quedan libres de aranceles desde la entrada en vigor; las categorías 4, 8, 10 y 15 se desgravan en etapas anuales hasta el año indicado; la «X» queda excluida.", "Anexo 2-A")],
+        ejemplo="Por ejemplo: indicaciones geográficas, contratación pública, servicios, inversiones",
+        grupos=["Acuerdo", "Comercio de bienes", "Listas arancelarias", "Reglas de origen", "Inversiones", "Servicios",
+                "Contratación pública", "Propiedad intelectual", "Solución de controversias", "Otros anexos"],
+        descargas=[],
+        nota_docs="Los textos se leyeron con OCR de las copias escaneadas del Ministerio de Relaciones Exteriores: pueden tener errores de lectura. Ante cualquier duda, vale el original.",
+        nota_pdf='Los PDF originales no se publican aquí: están en la Consulta de Tratados del Ministerio de Relaciones Exteriores (tratado N° 1341) y en la Gaceta Oficial N° 212 del 15/09/2025.',
+        fuente_pie="Ley N° 7.522/2025; texto: Ministerio de Relaciones Exteriores (Consulta de Tratados, tratado N° 1341); fecha de vigencia: MRE",
+        como="<p>Se usaron los <b>64 PDF</b> del Ministerio de Relaciones Exteriores (tratado N° 1341), en el orden del Acuerdo. Son escaneos: 56 se pasaron a texto con OCR (<code>tesseract</code>).</p>"
+             "<p>Las <b>listas arancelarias</b> (Apéndices 2-A-1 y 2-A-2, 588 páginas de tablas) no se pasaron a texto; figuran en el catálogo sin texto.</p>"
+             "<p>El Acuerdo se firmó en inglés, español y portugués; en caso de divergencia, prevalece el inglés.</p>"
+             "<p>Dos documentos de la Consulta de Tratados del MRE no se pudieron abrir; comparando con la Gaceta Oficial N° 212 no falta ninguna sección.</p>"),
 ]
 
 
@@ -644,6 +678,7 @@ def portada():
                 ("ace36", "ACE 36", "MERCOSUR–Bolivia", "Texto, anexos y 34 protocolos.", "Texto"),
                 ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto"),
                 ("ue", "Unión Europea", "MERCOSUR–Unión Europea", "Acuerdo Interino de Comercio: texto completo y los cronogramas de desgravación en tablas, con el arancel de partida de Paraguay.", "Texto y listas"),
+                ("singapur", "Singapur", "MERCOSUR–Singapur", "Texto en español de la Ley N° 7.522/2025, vigente para Paraguay desde el 01/02/2026 (sin las listas arancelarias).", "Texto"),
                 ("efta", "EFTA", "MERCOSUR–EFTA", "Texto completo en español del acuerdo con Islandia, Liechtenstein, Noruega y Suiza (firmado en 2025, sin vigencia para Paraguay).", "Texto"),
                 ("india", "India", "MERCOSUR–India", "Texto del Acuerdo de Comercio Preferencial, de la Ley N° 3.317/2007.", "Texto"),
                 ("israel", "Israel", "MERCOSUR–Israel", "Texto completo en español, las listas de concesiones y los cupos propios de Paraguay.", "Texto y listas"),
@@ -849,7 +884,7 @@ def main():
     for a in ACUERDOS:
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "egipto", "israel", "india", "efta", "ue", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "egipto", "israel", "india", "efta", "ue", "singapur", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")
