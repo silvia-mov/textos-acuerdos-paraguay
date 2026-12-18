@@ -502,6 +502,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
                ("16/06/2009", "El Senado paraguayo aprueba el proyecto de ley.", True),
                ("15/09/2009", "La Cámara de Diputados lo sanciona (Ley N° 3.857).", True),
                ("23/12/2009", "Entra en vigor entre Uruguay e Israel.", False),
+               ("05/01/2010", "Se promulga la Ley N° 3.857 (publicada en la Gaceta Oficial N° 5 del 08/01/2010).", True),
                ("24/03/2010", "Entra en vigor entre Paraguay e Israel.", True),
                ("03/04/2010", "Entra en vigor entre Brasil e Israel.", False),
                ("09/09/2011", "Entra en vigor entre Argentina e Israel.", False)],
