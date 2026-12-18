@@ -572,6 +572,8 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
               ("Pendiente", "la entrada en vigor para Paraguay")],
         linea=[("02/07/2025", "Terminan las negociaciones.", False),
                ("16/09/2025", "Firma del Acuerdo en Río de Janeiro.", False),
+               ("14/08/2026", "El Poder Ejecutivo envía el Acuerdo al Senado paraguayo (Mensaje N° 406, expediente S-2603906).", True),
+               ("16/09/2026", "La Comisión de Relaciones Exteriores del Senado dictamina a favor (antes, el 25/08, la de Economía). En diciembre de 2026 sigue sin votarse en el plenario.", True),
                ("01/10/2026", "Entra en vigor entre Brasil e Islandia.", False),
                ("01/11/2026", "Entra en vigor entre Uruguay y Noruega.", False)],
         disposiciones=[
@@ -581,16 +583,20 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
             ("El más bajo", "arancel que se cobra", "Al importar, el MERCOSUR aplica el más bajo entre el arancel de nación más favorecida y el de la lista del Acuerdo.", "Anexo II, Artículo 1, párrafo 4")],
         ejemplo="Por ejemplo: certificado de origen, acumulación, indicaciones geográficas, contratación pública",
         grupos=["Acuerdo", "Reglas de origen", "Listas arancelarias", "Otros anexos", "Servicios", "Inversiones", "Actas de entendimiento"],
-        descargas=[],
+        descargas=[("Anexo II: lo que el MERCOSUR otorga a la AELC (10.504 líneas NCM 2025, con la base arancelaria de Paraguay)", "tablas/anexo_ii_mercosur_otorga_a_la_aelc"),
+                   ("Anexo III: lo que Islandia otorga al MERCOSUR (2.415 líneas)", "tablas/anexo_iii_islandia_otorga_al_mercosur"),
+                   ("Anexo IV: lo que Noruega otorga al MERCOSUR (1.722 líneas)", "tablas/anexo_iv_noruega_otorga_al_mercosur"),
+                   ("Anexo V: lo que Suiza y Liechtenstein otorgan al MERCOSUR (2.094 líneas)", "tablas/anexo_v_suiza_otorga_al_mercosur")],
         nota_docs="Textos leídos con OCR de los PDF escaneados de la Cancillería argentina; pueden tener errores de lectura. Ante cualquier duda, vale el original. "
-                  "Las cuatro listas arancelarias no se pasaron a texto: el enlace lleva al PDF.",
+                  "Las cuatro listas arancelarias no se pasaron a texto: están para descargar como tablas, más abajo.",
         nota_pdf='Los PDF están en la <a href="https://www.cancilleria.gob.ar/es/politica-exterior/acuerdos-preferenciales-y-de-libre-comercio/tratado-de-libre-comercio-mercosur-efta">Cancillería argentina</a>. '
                  'El texto auténtico está en inglés, en la <a href="https://www.efta.int/trade-relations/free-trade-network/mercosur">AELC (EFTA)</a>.',
         fuente_pie="Traducción oficial al español, Cancillería argentina; fechas: AELC (EFTA)",
         como="<p>El Acuerdo se firmó en dos originales en inglés; cada país prepara su traducción oficial para aprobarlo. "
              "Se usó la traducción oficial al español que publica la <b>Cancillería argentina</b>: 65 PDF escaneados con capa de texto, "
              "pasados a texto con <code>pdftotext</code>, sin los restos de los sellos. Puede haber errores de lectura (por ejemplo, «(e)» en lugar de «(c)»).</p>"
-             "<p>Las listas arancelarias (Anexos II a V, de 149 a 340 páginas) todavía no se pasaron a tablas. "
+             "<p>Las listas arancelarias (Anexos II a V) se tomaron de las planillas Excel en español que el Poder Ejecutivo adjuntó al proyecto de ley en el "
+             "<b>Senado paraguayo</b> (expediente S-2603906, SILpy). Las tablas guardan solo las líneas con categoría de desgravación (sin los títulos de capítulo y partida). "
              "Las fechas de la línea de tiempo y el estado de vigencia son los que publica la AELC (EFTA).</p>"),
     dict(
         carpeta="ue", sigla="Ley N° 7.634/2026", nombre="MERCOSUR–Unión Europea", socio="Unión Europea",
@@ -621,7 +627,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
         descargas=[("Apéndice 2-A-1: cronograma de la Unión Europea (9.376 líneas, NC 2013)", "tablas/apendice_2_A_1_cronograma_ue"),
                    ("Apéndice 2-A-2: cronograma del MERCOSUR con el tipo básico de cada país (10.029 líneas, NCM 2012)", "tablas/apendice_2_A_2_cronograma_mercosur")],
         nota_docs="Textos tomados de la versión en español del Acuerdo, con texto digital (sin OCR). Ante cualquier duda, vale el original.",
-        nota_pdf="Los PDF originales no se publican aquí. La fecha de promulgación es la de la Biblioteca y Archivo Central del Congreso (BACN).",
+        nota_pdf="Los PDF originales no se publican aquí. La fecha de promulgación es la de la Biblioteca y Archivo Central del Congreso (BACN). Paraguay publicó el texto completo con la Ley N° 7.634 en la Gaceta Oficial N° 77 del 30/03/2026 (cuatro partes, 3.698 páginas), que termina, igual que el Diario Oficial de la UE (L 2026/184), en el Anexo 21-C.",
         fuente_pie="Acuerdo Interino de Comercio, versión en español (EU/MERCOSUR/ITA/es); Ley N° 7.634/2026 (BACN); Resolución GMC N° 03/26",
         como="<p>Se usó la versión en español del Acuerdo (documentos EU/MERCOSUR/ITA/es), una de sus lenguas auténticas: 14 PDF con texto digital, "
              "pasados a texto con <code>pdftotext</code> y separados por capítulos y anexos.</p>"
