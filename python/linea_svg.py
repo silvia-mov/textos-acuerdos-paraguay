@@ -33,7 +33,8 @@ def fila(texto, py, socio):
 def corta(t):
     """Etiqueta breve para el gráfico; el texto completo queda en la tabla."""
     r = [(r"Terminan las negociaciones", "Fin de la negociación"), (r"Acuerdo Marco", "Acuerdo Marco"),
-         (r"Entendimiento", "Entendimiento"), (r"Acta", "Acta y anexos"), (r"Primeras ventas", "Primeras ventas"),
+         (r"Entendimiento", "Entendimiento"), (r"Acta con los Anexos", "Acta y anexos"), (r"Acta de Rectificación", "Acta de rectificación"),
+         (r"ACE 59, antecedente", "ACE 59"), (r"Protocolo Adicional|Protocolos Segundo", "Protocolos"), (r"Primeras ventas", "Primeras ventas"),
          (r"Grupo Mercado Común", "Res. GMC"), (r"Gaceta", "Gaceta"), (r"Mensaje|envía", "Mensaje al Senado"),
          (r"Senado paraguayo|El Senado|Senado lo", "Senado"), (r"Comisión", "Dictamen"), (r"Diputados", "Diputados"),
          (r"aplicación provisional", "Aplicación provisional")]
@@ -43,6 +44,9 @@ def corta(t):
     for p, s in r:
         if re.search(p, t):
             return s
+    m2 = re.search(r"Decreto N° ([\d.]+)", t)
+    if m2 and not re.search(r"vigor", t):
+        return f"Decreto {m2[1]}"
     if re.search(r"sanciona", t):
         return "Sanción"
     m = re.search(r"Decisi\w+ N° ([\d, y]+?)(?:\s|\(|$|:)", t)
@@ -53,7 +57,7 @@ def corta(t):
         return "Prot. " + m[1] + (f" y {m[2]}" if m[2] else "")
     if re.search(r"[Ff]irma", t):
         return "Firma"
-    if re.search(r"vigor|[Rr]ige|Empiezan las preferencias", t):
+    if re.search(r"vigor|\b[Rr]igen?\b|Empiezan las preferencias", t):
         return "Vigencia"
     m = re.search(r"[Cc]ategor\w+ (\w)\b.*100%", t)
     if m:
