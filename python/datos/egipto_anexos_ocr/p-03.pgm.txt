@@ -1,0 +1,40 @@
++,
+
++ +
+€. >= ,
+TT
+MERCOSUL MERCOSUR
+
+e Campo N? 9- “Criterio de origen”
+
+La manera en que los bienes obtuvieron su estado originario según el Acuerdo
+deberá detallarse de la siguiente forma:
+
+- "A" para aquellos productos que fueron totalmente obtenidos en el territorio
+de las [Partes Signatarias], según se especifica en el Artículo 4 del Capítulo 11.
+
+- "B” para aquellos productos que no fueron obtenidos en su totalidad pero
+cuyos materiales no originarios estuvieron sujetos a procesos considerados
+suficientes y fueron objeto de un cambio de partida (4 dígitos).
+
+- "C” para aquellos productos que no fueron totalmente obtenidos pero cuyos
+materiales no originarios estuvieron sujetos a procesos considerados
+suficientes y el valor de esos materiales no originarios no supere las tasas
+especificadas en el Artículo 5 del Capítulo !l.
+
+- *D" para aquellos productos que no fueron totalmente obtenidos pero que
+cumplen con el requisito específico de origen establecido en el Anexo 11.4.
+
+. CampoN? 10 - "Peso bruto"
+
+En el campo reservado para peso bruto u otra cantidad — se deberá detallar el
+peso bruto o cualquier otra unidad de medida de productos.
+
+e Campo N* 11- "Observaciones"
+
+Este campo deberá incluir las observaciones realizadas por el país exportador,
+por ejemplo, se podrá indicar "DUPLICATE", "ISSUED RETROSPECTIVELY" o
+la aclaración de que hay un tercer operador involucrado en la operación
+
+comercial. (A
+

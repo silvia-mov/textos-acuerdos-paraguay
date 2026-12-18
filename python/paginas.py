@@ -450,7 +450,8 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
               kpi_uso("EG", "Egipto")],
         linea=[("07/07/2004", "Acuerdo Marco entre el MERCOSUR y Egipto, antecedente del Tratado.", False),
                ("02/08/2010", "Firma del Tratado en San Juan (Argentina); la Decisión CMC N° 26/10 aprueba su suscripción.", False),
-               ("03/06/2016", "La Gaceta Oficial publica la Ley N° 5.563, con la que Paraguay lo aprueba.", True),
+               ("26/05/2016", "Se promulga la Ley N° 5.563, con la que Paraguay aprueba el Tratado (sancionada por el Congreso en diciembre de 2015).", True),
+               ("03/06/2016", "La Gaceta Oficial N° 106 publica la Ley N° 5.563.", False),
                ("01/09/2017", "Entra en vigor: los productos de categoría A quedan libres y empiezan a bajar los de B, C y D.", False),
                ("01/09/2020", "Categoría B al 100% (4.ª etapa).", False),
                ("01/09/2024", "Categoría C al 100% (8.ª etapa).", False),
@@ -461,16 +462,19 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
             ("500 t", "cupo de pollo entero para Paraguay", "Egipto da a Paraguay un cupo de 500 toneladas de pollo entero, fresco o congelado, con el 30% del arancel NMF.", "Anexo I.2, partidas 0207.11 y 0207.12"),
             ("Depositario", "Paraguay guarda el Tratado", "El Gobierno de Paraguay es el depositario: recibe las ratificaciones y comunica la entrada en vigor y los retiros.", "Capítulo V, Artículo 6")],
         ejemplo="Por ejemplo: certificado de origen, salvaguardia, Comité Conjunto, árbitros",
-        grupos=["Ley paraguaya", "Tratado", "Listas de desgravación"],
+        grupos=["Ley paraguaya", "Tratado", "Anexos", "Listas de desgravación"],
         descargas=[("Anexo I.1: lo que el MERCOSUR otorga a Egipto (9.810 líneas NCM, con la categoría de Paraguay)", "tablas/anexo_1_1_mercosur_otorga_a_egipto"),
                    ("Anexo I.2: lo que Egipto otorga al MERCOSUR (con la categoría para Paraguay)", "tablas/anexo_1_2_egipto_otorga_al_mercosur")],
-        nota_docs="El texto se tomó de la Ley N° 5.563/2016 publicada en la Gaceta Oficial, escaneada y leída con OCR: puede tener errores de lectura. Ante cualquier duda, vale el original.",
+        nota_docs="El texto se tomó de la Ley N° 5.563/2016 publicada en la Gaceta Oficial y los anexos, de la copia en español del Ministerio de Relaciones Exteriores; ambos están escaneados y se leyeron con OCR: pueden tener errores de lectura (sobre todo en las tablas del Anexo II.4). Ante cualquier duda, vale el original.",
         nota_pdf="El PDF de la Gaceta Oficial no se publica aquí. No lo encontré en la Biblioteca y Archivo Central del Congreso (BACN).",
         fuente_pie="Ley N° 5.563/2016, Gaceta Oficial de la República del Paraguay (3/6/2016); listas: Decisión CMC N° 26/10 (MERCOSUR); fecha de vigencia: SICE (OEA)",
         como="<p>Se usó la <b>Ley N° 5.563/2016</b>, publicada en la Gaceta Oficial del 3/6/2016: 39 páginas escaneadas con el texto del Tratado en español, "
-             "leídas con OCR (<code>tesseract</code>) y separadas por capítulos. La copia termina con las firmas del Tratado: no trae el artículo final de la ley "
-             "ni los anexos II.1 a II.4 (certificado de origen, declaración del exportador, nota explicativa y requisitos específicos de origen) ni IV.1 y IV.2 (árbitros).</p>"
+             "leídas con OCR (<code>tesseract</code>) y separadas por capítulos. Las fechas de sanción y promulgación (26/5/2016) se tomaron del ejemplar completo de esa Gaceta (pág. 712).</p>"
+             "<p>Los <b>Anexos II.1 a II.4</b> (certificado de origen, declaración del exportador, nota explicativa y requisitos específicos de origen) y <b>IV.1 y IV.2</b> "
+             "(código de conducta de los árbitros y reglas de procedimiento) se tomaron de la copia en español del <b>Ministerio de Relaciones Exteriores</b> "
+             "(74 páginas escaneadas, leídas con OCR). El Tratado no tiene Anexo III.</p>"
              "<p>Las listas de desgravación (Anexos I.1 y I.2) se tomaron de los anexos oficiales de la <b>Decisión CMC N° 26/10</b>, que están en inglés "
+             "(el Ministerio de Relaciones Exteriores tiene una copia escaneada en español, de 596 páginas, que no se pasó a tabla) "
              "(el Tratado dice que, en caso de divergencia, prevalece el inglés). La columna <code>CATEGORIA_PARAGUAY</code> toma, en este orden, el trato especial "
              "y diferenciado para Paraguay, la columna propia de Paraguay y la categoría común del MERCOSUR. Las fechas de la línea de tiempo para B, C y D "
              "se calcularon con el Artículo 11 a partir de la entrada en vigor.</p>"),

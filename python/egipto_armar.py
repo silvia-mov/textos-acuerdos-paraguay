@@ -17,6 +17,34 @@ DATOS = Path(__file__).resolve().parent / "datos"
 OCR = DATOS / "egipto_ley5563_ocr"
 XLS = DATOS / "egipto_dec26_10"
 PDF = "Ley N° 5.563/2016, Gaceta Oficial del 3/6/2016, 39 páginas"
+OCR_ANX = DATOS / "egipto_anexos_ocr"
+PDF_ANX = "MRE Paraguay, Anexos II.1 a II.4 y IV.1 a IV.2 en español (74 páginas escaneadas)"
+# id, título, página inicial, página final (del PDF de 74 páginas del MRE)
+ANEXOS = [
+    ("anexo_2_1", "Anexo II.1 – Certificado de origen MERCOSUR–Egipto e instrucciones", 1, 4),
+    ("anexo_2_2", "Anexo II.2 – Declaración del exportador", 5, 5),
+    ("anexo_2_3", "Anexo II.3 – Nota explicativa del Artículo 21 (Capítulo II)", 6, 6),
+    ("anexo_2_4", "Anexo II.4 – Requisitos específicos de origen", 7, 65),
+    ("anexo_4_1", "Anexo IV.1 – Código de conducta para los árbitros del Tribunal Arbitral", 66, 68),
+    ("anexo_4_2", "Anexo IV.2 – Reglas de procedimiento del Tribunal Arbitral", 69, 74),
+]
+
+
+def pagina_anexo(n):
+    """Una página del PDF de anexos: quita el sello y el logo del MERCOSUR de arriba y las líneas sin palabras."""
+    lineas = (OCR_ANX / f"p-{n:02d}.pgm.txt").read_text(encoding="utf-8").splitlines()
+    anexo = [i for i, l in enumerate(lineas[:20]) if re.match(r"\s*ANEXO", l)]
+    logo = [i for i, l in enumerate(lineas[:20]) if re.search(r"MERCOSU[LR]", l) and "EGIPTO" not in l.upper()]
+    if anexo:               # todo lo que está antes del título del anexo (o del logo) es el sello
+        lineas = lineas[anexo[0]:]
+    elif logo:
+        lineas = lineas[logo[0] + 1:]
+    elif n == 69:           # el logo de esta página no se leyó: el texto empieza en el título
+        lineas = lineas[next(i for i, l in enumerate(lineas) if "ANEXO" in l or "REGLAS" in l):]
+    out = [l for l in lineas if not l.strip() or any(c.isalpha() for c in l) or re.search(r"\d{4}\.\d{2}", l)]
+    t = "\n".join(out)
+    t = re.sub(r"ANEXO [lI1][lI1]\. ?(\d)", r"ANEXO II.\1", t)
+    return re.sub(r"ANEXO [lI1]V\. ?(\d)", r"ANEXO IV.\1", t)
 
 # id, título, grupo, (página, marca de inicio), (página, marca de fin o None = hasta el final)
 DOCS = [
@@ -101,13 +129,20 @@ def main():
     for id_, tit, grupo, ini, fin in DOCS:
         bruto, npag = tramo(ini, fin)
         if id_ == "ley_5563":
-            bruto = (bruto.strip() + "\n\n[...texto del Tratado...]\n\nLa copia de la Gaceta Oficial usada (39 páginas) termina con las firmas "
-                     "del Tratado; el artículo final de la ley y las fechas de sanción y promulgación no figuran en ella.")
+            bruto = (bruto.strip() + "\n\n[...texto del Tratado...]\n\nSanción: Cámara de Senadores, 10/12/2015; Cámara de Diputados, 16/12/2015. "
+                     "Promulgación: Asunción, 26 de mayo de 2016 («Téngase por Ley de la República, publíquese e insértese en el Registro Oficial»). "
+                     "Publicada en la Gaceta Oficial N° 106, Registro Oficial, del 3/6/2016 (pág. 712 del ejemplar completo).")
         t = limpiar(depurar(bruto), False)
         (sal / "textos" / f"{id_}.txt").write_text(t, encoding="utf-8")
         ref = f"{PDF}, págs. {ini[0]}–{fin[0]}" if ini[0] != fin[0] else f"{PDF}, pág. {ini[0]}"
         filas.append(dict(ID=id_, TITULO=tit, SINTESIS="", GRUPO=grupo, FECHA="", ARCHIVO_ALADI=ref, PAGINAS=npag, LECTURA="OCR", LISTA="", ENLACE=""))
         textos.append(dict(id=id_, titulo=tit, sintesis="", grupo=grupo, fecha="", paginas=npag, lectura="OCR", tabla=False, texto=t))
+    for id_, tit, p0, p1 in ANEXOS:
+        t = limpiar("\n".join(pagina_anexo(n) for n in range(p0, p1 + 1)), False)
+        (sal / "textos" / f"{id_}.txt").write_text(t, encoding="utf-8")
+        ref = f"{PDF_ANX}, págs. {p0}–{p1}" if p0 != p1 else f"{PDF_ANX}, pág. {p0}"
+        filas.append(dict(ID=id_, TITULO=tit, SINTESIS="", GRUPO="Anexos", FECHA="", ARCHIVO_ALADI=ref, PAGINAS=p1 - p0 + 1, LECTURA="OCR", LISTA="", ENLACE=""))
+        textos.append(dict(id=id_, titulo=tit, sintesis="", grupo="Anexos", fecha="", paginas=p1 - p0 + 1, lectura="OCR", tabla=False, texto=t))
     m, e = lista_mercosur(), lista_egipto()
     m.to_csv(sal / "tablas" / "anexo_1_1_mercosur_otorga_a_egipto.csv", index=False, encoding="utf-8-sig")
     e.to_csv(sal / "tablas" / "anexo_1_2_egipto_otorga_al_mercosur.csv", index=False, encoding="utf-8-sig")
