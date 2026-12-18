@@ -57,12 +57,19 @@ summary { cursor:pointer; font-weight:600; }
 .gr .num { font-size:13.5px; color:var(--text2); white-space:nowrap; margin-left:8px; }
 .gr .fila { display:flex; align-items:center; }
 @media (max-width:600px) { .gr { grid-template-columns:1fr; gap:2px; } }
-.tl { list-style:none; margin:10px 0 0; padding:0 0 0 22px; border-left:2px solid var(--line); }
-.tl li { position:relative; padding:0 0 14px 6px; }
-.tl li::before { content:""; position:absolute; left:-30px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--s4); border:2px solid var(--bg); }
-.tl li.py::before { background:var(--s3); }
-.tl .f { font-weight:700; font-size:14.5px; }
-.tl .py .f { color:var(--pink); }
+.tlx { overflow-x:auto; margin:12px 0 4px; -webkit-overflow-scrolling:touch; }
+.tlx svg { display:block; width:100%; min-width:720px; height:auto; font-family:inherit; }
+.tlx .pa { font-size:13.5px; font-weight:600; fill:var(--s3); } .tlx .pa.py { fill:var(--accent); }
+.tlx .tr { fill:var(--line); } .tlx .vg { fill:var(--s1); opacity:.75; } .tlx .vg.py { fill:var(--accent); opacity:.6; }
+.tlx .mk { stroke:var(--s3); stroke-width:2; } .tlx .mk.py { stroke:var(--accent); }
+.tlx .lb { font-size:11.5px; fill:var(--text); paint-order:stroke; stroke:var(--bg); stroke-width:4px; } .tlx .lb.py { fill:var(--accent); }
+.tlx .ej { stroke:var(--text2); } .tlx .ax { font-size:11px; fill:var(--text2); }
+.tlt summary { cursor:pointer; font-size:14.5px; color:var(--link); margin:6px 0; }
+.tlt table { border-collapse:collapse; width:100%; font-size:14.5px; margin:6px 0 10px; }
+.tlt th { text-align:left; border-bottom:2px solid var(--text); padding:6px 12px 6px 0; }
+.tlt td { border-bottom:1px solid var(--line); padding:7px 12px 7px 0; vertical-align:top; }
+.tlt td:first-child { white-space:nowrap; font-variant-numeric:tabular-nums; font-weight:600; }
+.tlt tr.py td:first-child { color:var(--accent); }
 .disp { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin-top:12px; }
 .disp .card { margin:0; }
 .disp .v { font-size:26px; font-weight:800; line-height:1.1; color:var(--pink); }

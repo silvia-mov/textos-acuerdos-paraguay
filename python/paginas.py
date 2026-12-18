@@ -12,6 +12,7 @@ from pathlib import Path
 import pandas as pd
 
 import uso
+import linea_svg
 import aranceles
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -61,7 +62,7 @@ def pagina(a):
     # las fechas ya están en la línea de tiempo: no se repiten en los círculos
     datos = [(v, l) for v, l in a["kpis"] if not (a.get("linea") and re.fullmatch(r"\d{1,2}/\d{1,2}/\d{4}|\d{4}", v))]
     kpis = "".join(f'<div class="kpi"><div class="v">{v}</div><div class="l">{l}</div></div>' for v, l in datos)
-    tl = "".join(f'<li{" class=\"py\"" if py else ""}><div class="f">{f}</div>{t}</li>' for f, t, py in a["linea"])
+    tl = linea_svg.svg(a["linea"], a.get("socio", "")) + linea_svg.tabla(a["linea"])
     disp = "".join(f'<div class="card"><div class="v">{v}</div><h3>{h}</h3><p>{p}</p><div class="src">{s}</div></div>'
                    for v, h, p, s in a["disposiciones"])
     descargas = "".join(f'<li>{t}: <a href="{f}.csv" download>CSV</a> · <a href="{f}.xlsx" download>Excel</a></li>'
@@ -105,7 +106,7 @@ def pagina(a):
 <main class="wrap">
 {a.get("antes", "")}
 <h2>{a.get("titulo_linea", "De la firma al libre comercio")}</h2>
-<ul class="tl">{tl}</ul>
+{tl}
 
 <h2>Disposiciones especiales para Paraguay</h2>
 <div class="disp">{disp}</div>
