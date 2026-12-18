@@ -526,14 +526,15 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
     dict(
         carpeta="india", sigla="Ley N° 3.317/2007", nombre="MERCOSUR–India", socio="India", titulo_linea="De la firma a la entrada en vigor",
         uso=uso.seccion("IN", "India", 2011, texto_extra=" El Acuerdo rige desde el 1/6/2009; los datos de la DNIT empiezan en 2011."),
-        titulo="Acuerdo de Comercio Preferencial MERCOSUR–India: texto completo",
-        descripcion="El Acuerdo de Comercio Preferencial entre el MERCOSUR y la India en español, tal como lo aprobó Paraguay por la Ley N° 3.317/2007.",
+        titulo="Acuerdo de Comercio Preferencial MERCOSUR–India: texto completo, anexos y listas",
+        descripcion="El Acuerdo de Comercio Preferencial entre el MERCOSUR y la India en español, tal como lo aprobó Paraguay por la Ley N° 3.317/2007, con sus anexos y las listas de concesiones de ambas partes.",
         h1="El acuerdo del MERCOSUR con la <em>India</em>, completo y en un solo lugar",
         lead="El texto del Acuerdo de Comercio Preferencial, tomado de la Ley N° 3.317/2007 de Paraguay (Biblioteca y Archivo Central del Congreso). "
              "Es un acuerdo de preferencias fijas sobre una lista limitada de productos, pensado como primer paso hacia el libre comercio.",
         kpis=[("25/01/2004", "firmado en Nueva Delhi"), ("20/09/2007", "promulgada la Ley N° 3.317, que lo aprueba en Paraguay"),
               ("01/06/2009", "entra en vigor"), kpi_uso("IN", "India")],
         linea=[("25/01/2004", "Firma del Acuerdo en Nueva Delhi.", False),
+               ("19/03/2005", "Se firma el Acta con los Anexos I a V (listas de concesiones, reglas de origen, salvaguardias y solución de controversias).", False),
                ("13/09/2007", "El Congreso paraguayo sanciona la ley que lo aprueba.", True),
                ("20/09/2007", "Se promulga la Ley N° 3.317 (publicada el 03/10/2007).", True),
                ("01/06/2009", "Entra en vigor.", False)],
@@ -541,16 +542,21 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
             ("Primer paso", "hacia un área de libre comercio", "Las preferencias son fijas y solo para los productos de los Anexos I y II; el Acuerdo rige hasta que entre en vigor un área de libre comercio.", "Artículos 2, 3 y 31"),
             ("Todos los derechos", "sobre los que se aplica la preferencia", "La preferencia se descuenta de todos los derechos aduaneros vigentes al momento de importar.", "Artículo 5"),
             ("Depositario", "Paraguay guarda el Acuerdo por el MERCOSUR", "El Gobierno de Paraguay es el depositario por el MERCOSUR y notifica a los demás la fecha de entrada en vigor.", "Artículos 33 y 34"),
+            ("30.000 t", "cupo de aceite de soja en bruto solo para Paraguay", "India da a Paraguay un cupo anual de 30.000 toneladas de aceite de soja en bruto con un margen de preferencia del 10%. Paraguay, a su vez, ofrece cupos de 250 t de coco seco y 100 t de semillas de comino.", "Anexo II, línea 14, y Anexo I, líneas 3 y 5"),
             ("Inglés", "el texto que prevalece", "El Acuerdo se firmó en español, portugués e inglés; en caso de duda, prevalece el inglés.", "Cierre del Acuerdo")],
         ejemplo="Por ejemplo: salvaguardia, reglas de origen, Comité Conjunto, antidumping",
-        grupos=["Acuerdo", "Ley paraguaya"],
-        descargas=[],
-        nota_docs="Textos tomados de la página de la ley en la BACN. Ante cualquier duda, vale el original.",
+        grupos=["Acuerdo", "Ley paraguaya", "Anexos", "Listas de concesiones"],
+        descargas=[("Anexo I: lo que el MERCOSUR otorga a India (452 líneas, con los cupos de Paraguay)", "tablas/anexo_1_mercosur_otorga_a_india"),
+                   ("Anexo II: lo que India otorga al MERCOSUR (450 líneas, con el cupo para Paraguay)", "tablas/anexo_2_india_otorga_al_mercosur")],
+        nota_docs="El Acuerdo se tomó de la página de la ley en la BACN; los Anexos III a V, del PDF de la ley en la BACN, leído con OCR (puede tener errores de lectura). Ante cualquier duda, vale el original.",
         nota_pdf='El PDF original no se publica aquí: está en la <a href="https://www.bacn.gov.py/leyes-paraguayas/3367/">Biblioteca y Archivo Central del Congreso (BACN)</a>.',
         fuente_pie="Ley N° 3.317/2007, Biblioteca y Archivo Central del Congreso de la Nación (BACN); fecha de vigencia: SICE (OEA)",
         como="<p>Se usó la <b>Ley N° 3.317/2007</b>, con la que Paraguay aprobó el Acuerdo, tomada de la página de la ley en la BACN, que la trae como texto, sin OCR.</p>"
-             "<p>La ley aprueba el Acuerdo firmado en 2004. Sus cinco anexos (listas de preferencias, reglas de origen, salvaguardias y solución de controversias) "
-             "se firmaron después y no figuran en ella; todavía no están en esta página. La fecha de entrada en vigor es la del SICE.</p>"),
+             "<p>El PDF de la ley en la BACN (52 páginas) trae también el Acta del 19/03/2005 y los cinco anexos. Los <b>Anexos III, IV y V</b> (reglas de origen, salvaguardias "
+             "y solución de controversias) están en español y se leyeron con OCR.</p>"
+             "<p>Las listas de concesiones (<b>Anexos I y II</b>) están en inglés en la ley y en todas las fuentes oficiales que revisé (MRE, BACN, Ministerio de Economía de Uruguay, IMPO); "
+             "no las encontré en español. Las tablas se armaron con las copias con texto que publica el Ministerio de Economía y Finanzas de Uruguay, iguales a las de la ley. "
+             "La columna <code>SOLO_PARAGUAY</code> marca los cupos que rigen solo para Paraguay. La fecha de entrada en vigor es la del SICE.</p>"),
     dict(
         carpeta="efta", sigla="AELC (EFTA)", nombre="MERCOSUR–EFTA", socio="Islandia, Liechtenstein, Noruega y Suiza",
         titulo_linea="De la firma a la entrada en vigor",

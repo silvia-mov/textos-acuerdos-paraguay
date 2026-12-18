@@ -1,3 +1,8 @@
 ﻿ID,TITULO,SINTESIS,GRUPO,FECHA,ARCHIVO_ALADI,PAGINAS,LECTURA,LISTA,ENLACE
 ley_3317,"Ley N° 3.317/2007, que aprueba el Acuerdo (encabezado, artículo final y sanción)",,Ley paraguaya,,Ley N° 3.317/2007 (BACN),,texto (BACN),,
 acuerdo,Texto del Acuerdo de Comercio Preferencial MERCOSUR–India (18 capítulos),,Acuerdo,,Ley N° 3.317/2007 (BACN),,texto (BACN),,
+anexo_3,Anexo III – Reglas de origen,,Anexos,,"Ley N° 3.317/2007, PDF de la BACN (52 páginas), leído con OCR",,OCR,,
+anexo_4,Anexo IV – Medidas de salvaguardia,,Anexos,,"Ley N° 3.317/2007, PDF de la BACN (52 páginas), leído con OCR",,OCR,,
+anexo_5,Anexo V – Procedimiento de solución de controversias,,Anexos,,"Ley N° 3.317/2007, PDF de la BACN (52 páginas), leído con OCR",,OCR,,
+anexo_1,"Anexo I – Lista de concesiones del MERCOSUR a India (en inglés, tabla en Excel)",,Listas de concesiones,,"Anexos I y II firmados el 19/03/2005, en inglés",,tabla (452 filas),sí,tablas/anexo_1_mercosur_otorga_a_india.xlsx
+anexo_2,"Anexo II – Lista de concesiones de India al MERCOSUR (en inglés, tabla en Excel)",,Listas de concesiones,,"Anexos I y II firmados el 19/03/2005, en inglés",,tabla (450 filas),sí,tablas/anexo_2_india_otorga_al_mercosur.xlsx
