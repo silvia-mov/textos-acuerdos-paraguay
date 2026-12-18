@@ -419,6 +419,9 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
                ("4/10/2017", "El Congreso paraguayo sanciona la ley que lo aprueba.", True),
                ("23/10/2017", "Se promulga la Ley N° 5.932 (publicada el 26/10/2017).", True),
                ("28/02/2018", "Entra en vigor: Taiwán elimina el arancel a 38 productos y empieza a bajar el de otros 16 en 5 o 6 etapas anuales.", False),
+               ("12/06/2018", "Decisiones N° 1 y 2 del Comité Conjunto: reglas de procedimiento y puntos de contacto.", False),
+               ("05/09/2019", "Rigen las Decisiones N° 3 (cupo de azúcar de 60.000 t) y N° 4 (30 productos nuevos en la lista de Taiwán), según el MIC.", False),
+               ("15/01/2022", "Rige la Decisión N° 7: arancel cero en Taiwán para 11 productos más, según el MIC.", False),
                ("05/07/2025", "Entra en vigor la Decisión N° 8 del Comité Conjunto, con nuevas rebajas de Taiwán (harina de trigo, alcohol etílico, botellas de plástico, prendas, entre otros).", False)],
         disposiciones=[
             ("54", "productos con arancel cero en Taiwán", "Taiwán elimina los derechos de importación de los productos de su lista: carne bovina, leche en polvo, madera contrachapada, calzado y otros.", "Acuerdo, Artículo 6, y Anexo I"),
@@ -426,16 +429,20 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
             ("Carne", "enteramente paraguaya", "La carne bovina de la lista tiene que ser enteramente obtenida en Paraguay para tener la preferencia.", "Anexo I, Nota 1, y Anexo II, Artículo 3 a)"),
             ("Comité Conjunto", "revisa y amplía la lista", "Debe actualizar el Anexo I a los 6 meses de la entrada en vigor y después, como máximo, cada 12 meses.", "Acuerdo, Artículos 6 y 23")],
         ejemplo="Por ejemplo: certificado de origen, carne, cooperación, Comité Conjunto",
-        grupos=["Acuerdo", "Ley paraguaya", "Anexo I: listas de productos", "Reglas de origen"],
+        grupos=["Acuerdo", "Ley paraguaya", "Anexo I: listas de productos", "Reglas de origen", "Decisiones del Comité Conjunto"],
         descargas=[("Lista de productos de Taiwán (54, con cronogramas)", "tablas/lista_productos_taiwan"),
-                   ("Lista de productos de Paraguay (19)", "tablas/lista_productos_paraguay")],
-        nota_docs="Textos tomados de la página de la ley en la BACN. Ante cualquier duda, vale el original.",
+                   ("Lista de productos de Paraguay (19)", "tablas/lista_productos_paraguay"),
+                   ("Productos que suman las Decisiones N° 3, 4, 7 y 8, con su arancel en 2025 (lista del MIC)", "tablas/decisiones_productos_taiwan")],
+        nota_docs="El Acuerdo y sus anexos se tomaron de la página de la ley en la BACN; las Decisiones del Comité Conjunto, de las copias firmadas que publica el Ministerio de Asuntos Económicos de Taiwán, leídas con OCR (pueden tener errores de lectura). Ante cualquier duda, vale el original.",
         nota_pdf='El PDF original no se publica aquí: está en la <a href="https://www.bacn.gov.py/leyes-paraguayas/9829/">Biblioteca y Archivo Central del Congreso (BACN)</a>. El Ministerio de Industria y Comercio publica también el <a href="https://www.mic.gov.py/acuerdo-taiwan-py/">texto firmado</a>.',
         fuente_pie="Ley N° 5.932/2017, Biblioteca y Archivo Central del Congreso de la Nación (BACN); fechas de vigencia: Ministerio de Economía de Taiwán",
         como="<p>Se usó la <b>Ley N° 5.932/2017</b>, con la que Paraguay aprobó el Acuerdo. El texto, las dos listas del Anexo I y las reglas de origen (Anexo II) "
              "se tomaron de la página de la ley en la BACN, que lo trae como texto, sin OCR.</p>"
              "<p>La fecha de entrada en vigor (28/02/2018) y la de la Decisión N° 8 (05/07/2025) son las que publica el Ministerio de Economía de Taiwán. "
-             "El texto de la Decisión N° 8 todavía no está en esta página. Los códigos de la lista de Taiwán son los de su arancel de 2017; uno figura con 7 dígitos en la ley (2309100).</p>"),
+             "Las <b>Decisiones N° 1 a 8 del Comité Conjunto</b> se tomaron de las copias firmadas en chino, inglés y español que publica el "
+             "<a href=\"https://fta.trade.gov.tw/fta_paraguay.aspx\">Ministerio de Asuntos Económicos de Taiwán</a> (solo la parte en español, leída con OCR). "
+             "Las fechas de vigencia de las Decisiones 3, 4, 7 y 8 son las de la <a href=\"https://www.mic.gov.py/lista-de-productos-de-la-republica-de-china-taiwan/\">lista del MIC</a>; "
+             "las de las Decisiones 5 y 6 no las encontré publicadas. La tabla de productos de las decisiones sigue esa lista del MIC. Los códigos de la lista de Taiwán son los de su arancel de 2017; uno figura con 7 dígitos en la ley (2309100).</p>"),
     dict(
         carpeta="egipto", sigla="Ley N° 5.563/2016", nombre="MERCOSUR–Egipto", socio="Egipto",
         uso=uso.seccion("EG", "Egipto", 2017, texto_extra=" El Tratado rige desde el 1/9/2017; antes no había preferencias con Egipto."),
