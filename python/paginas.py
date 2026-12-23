@@ -150,6 +150,7 @@ def documentos_ace58(orden):
             datos.append(f"{r.PAGINAS} pág." if r.PAGINAS else "")
             nota = "" if not r.RECTIFICACION else ("" if r.RECTIFICACION.startswith("Lista") else "Rectificación: ") + r.RECTIFICACION
             aviso = "<b>OCR sin revisar.</b> " + e(r.VERIFICACION) if "sin revisar" in r.VERIFICACION else ""
+            aviso = aviso or e("".join(re.findall(r"Enlace al original: .*", r.VERIFICACION)))
             fuente = f"Texto tomado de: {r.FUENTE_TEXTO}" if r.LISTA else ""
             det = "<br>".join(x for x in (" · ".join(e(x.rstrip(".") if x != datos[-1] else x) for x in datos if x), e(fuente), e(nota), aviso, " · ".join(enlaces)) if x)
             li.append(f'<li><span><a href="textos/{r.ID}.txt">{e(r.TITULO)}</a><div class="det">{det}</div></span></li>')
