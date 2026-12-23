@@ -67,6 +67,7 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   (Sch_MER_s.pdf, Sch_ISR_s.pdf).
 - ALADI, preferencia de cada producto por acuerdo: `aam.aladi.org/accesoamercados/consolidado-de-preferencias-otorgadas-y-recibidas/`
   (planillas .xls de 2023; se bajan desde la nube). La consulta en línea (puerto 8443) no abre desde la nube: la hace ella.
+- ALADI, acuerdos históricos (renegociación, comerciales): `http://www2.aladi.org/nsfaladi/histtextacdos.nsf` (con http, no https).
 - SUNAT (aduana de Perú), preferencias vigentes por convenio y arancel general: tablas ALADLIBE y NANDTASA en
   `www.aduanet.gob.pe/ol-ad-tg/ServletTGConsultaTablas` (se bajan desde la nube; le faltan filas de muchos productos).
 - Bloqueados desde la nube: SICE (403), MRE tratados nuevo (Cloudflare), EUR-Lex (WAF; el Reglamento UE 2026/1395 se
@@ -77,7 +78,7 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
 
 - **Consulta a la ALADI (sgaladi@aladi.org)**: la usuaria la manda cuando se terminen de comparar todos los acuerdos con la
   ALADI, para juntar todo en un solo correo. Hasta ahora, del ACE 58 (Perú): 180 textiles con requisito de origen en el
-  Apéndice 2 del Anexo V que la ALADI registra sin preferencia; y los textiles suspendidos que figuran con 100% (14 y 15 en la
+  Apéndice 2 del Anexo V que la ALADI registra sin preferencia; y de dónde sale el 100% de los textiles suspendidos (no viene del AAP.R N° 20; 14 y 15 en la
   ALADI; 346 en la SUNAT). Maíz y 1513.21.10 salieron del correo: la SUNAT registra 100% desde 2017. Falta comparar los demás ACE (35, 36, 59, 72).
 
 - Israel: las 2 listas de concesiones de la SICE (Sch_MER_s.pdf y Sch_ISR_s.pdf) las tiene que bajar ella a mano.

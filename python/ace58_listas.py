@@ -35,8 +35,12 @@ AGRO = "Régimen agropecuario de Perú: ver las condiciones en la llamada (1) de
 CUPO = ("Cupo: el texto le asigna al maíz amarillo duro el cronograma D6, que termina en 2017, pero la ALADI "
         "registra 95% con cupo. La SUNAT registra 100% desde 2017, sin marca de cupo")
 ALADI = Path(__file__).resolve().parent / "datos" / "ace58" / "preferencias_aladi.csv"  # la arma ace58_aladi.py
-TEXTIL = ("Textil sin requisito de origen en el Apéndice 2 del Anexo V: el programa está en suspenso (Anexo II-B); "
-          "si el producto estaba en el AAP.R N° 20, se mantienen esas preferencias y observaciones")
+TEXTIL = ("Textil sin requisito de origen en el Apéndice 2 del Anexo V: el programa está en suspenso y solo se mantienen "
+          "las preferencias del AAP.R N° 20 (Anexo II-B). ")
+# Lista consolidada del AAP.R N° 20 (Protocolo de Adecuación, 6/3/1995): Perú no otorgó textiles; Paraguay, estos tres.
+APR20_PARAGUAY = {"61103000", "61113000", "61130000"}
+APR20_SI = "En ese acuerdo, Paraguay daba 44% a las chompas, sacos o sweaters de fibras acrílicas, de punto no elástico y sin cauchutar"
+APR20_NO = "Este producto no figura en la lista consolidada de ese acuerdo"
 
 
 def clave(celda):
@@ -60,6 +64,11 @@ def categoria(celda):
 def anio_100(c):
     """Año en que el margen llega a 100% según el Anexo II-B. C3.h ya tiene 100% desde el primer tramo."""
     return "" if not c else "2006" if c in ("A", "C3.h") else "2012" if c[0] in "BC" else "2017"
+
+
+def nota_textil(codigo, otorgante, descripcion=""):
+    si = otorgante == "Paraguay" and codigo in APR20_PARAGUAY and not descripcion.startswith("Excepto")
+    return TEXTIL + (APR20_SI if si else APR20_NO)
 
 
 def filas(archivo):
@@ -113,8 +122,8 @@ def tratamientos():
     d = pd.concat([d, n], ignore_index=True)
     cupo = d.OBSERVACIONES.str.extract(r"(?i)cupo\s+anual\s+(?:de\s+)?([\d.]+)\s+toneladas")[0].fillna("")
     d.insert(9, "CUPO_ANUAL_TONELADAS", cupo.str.replace(".", "", regex=False))
-    d.insert(10, "CONDICIONES", [AGRO if re.search(r"(?i)r[eé]gimen agropecuario", o) else TEXTIL if textil(c) else ""
-                                 for o, c in zip(d.OBSERVACIONES, d.NALADISA_96)])
+    d.insert(10, "CONDICIONES", [AGRO if re.search(r"(?i)r[eé]gimen agropecuario", o) else nota_textil(c, p, x) if textil(c) else ""
+                                 for o, c, p, x in zip(d.OBSERVACIONES, d.NALADISA_96, d.OTORGANTE, d.DESCRIPCION_ESPECIFICA)])
     return d.sort_values(["APENDICE", "NALADISA_96"], kind="stable")
 
 
@@ -139,7 +148,7 @@ def actualizar(d, origen, varios):
         if r.CATEGORIA in (EXCLUIDO, USADO, PENDIENTE):
             t = r.CATEGORIA
         elif textil(r.NALADISA_96) and r.NALADISA_96 not in origen:
-            t, nota = SUSPENDIDO, [TEXTIL]
+            t, nota = SUSPENDIDO, [nota_textil(r.NALADISA_96, otorga)]
         elif r.LLAMADA_1:
             t, nota = CONDICIONADA, [AGRO]
         elif r.CATEGORIA == REMISION and not art5:

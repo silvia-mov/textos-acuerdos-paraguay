@@ -45,7 +45,9 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
   `tablas/sunat_preferencias_para_paraguay`. Faltan filas vigentes de 4.793 códigos: no quiere decir que no haya preferencia.
 - Una celda vacía es falta de dato, no 0 % ni 100 %. El margen inicial es histórico, no la preferencia de hoy.
 - Textiles (capítulos 50 a 63): 915 códigos; 202 tienen requisito de origen en el Apéndice 2 del Anexo V y 713 no. Para
-  los 713 el programa está en suspenso y se mantiene lo que tenían en el AAP.R N° 20. Uno de los 713 (63090000) figura
+  los 713 el programa está en suspenso y solo se mantiene lo que tenían en el AAP.R N° 20. Según su lista consolidada
+  (Protocolo de Adecuación, 6/3/1995, archivo histórico de la ALADI), Perú no dio textiles y Paraguay dio 44 % a tres
+  (61103000, 61113000 y 61130000, solo suéteres de fibras acrílicas). Uno de los 713 (63090000) figura
   como bien usado.
 - NCM: `TIPO` se lee siempre de NALADISA a NCM. La correspondencia es por subpartida de 6 dígitos (NALADISA 1996, SA 2002
   de Naciones Unidas, NCM de 2002, NCM actual). `COINCIDENCIA_PARCIAL` marca las divisiones parciales. Es una referencia:
