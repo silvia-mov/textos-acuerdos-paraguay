@@ -80,7 +80,7 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   ALADI, para juntar todo en un solo correo. Hasta ahora, del ACE 58 (Perú): 180 textiles con requisito de origen en el
   Apéndice 2 del Anexo V que la ALADI registra sin preferencia; y de dónde sale el 100% de los textiles suspendidos (no viene del AAP.R N° 20; 14 y 15 en la
   ALADI; 346 en la SUNAT). Maíz y 1513.21.10 salieron del correo: la SUNAT registra 100% desde 2017. Falta comparar los demás ACE (35, 36, 72).
-- **ACE 59**: comparado con el consolidado de la ALADI el 23/12/2026 (rama de trabajo; falta el visto bueno para publicar). Los
+- **ACE 59**: comparado con el consolidado de la ALADI y publicado el 23/12/2026. Los
   textos revisados están en `python/datos/ace59/` y los aplica `python/ace59_revision.py`. Falta: lista de Ecuador al MERCOSUR
   (270 páginas con OCR), cotejar el Protocolo 10 y pasar a texto las páginas 4 a 30 del Acta de Rectificación.
 
