@@ -81,8 +81,8 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   Apéndice 2 del Anexo V que la ALADI registra sin preferencia; y de dónde sale el 100% de los textiles suspendidos (no viene del AAP.R N° 20; 14 y 15 en la
   ALADI; 346 en la SUNAT). Maíz y 1513.21.10 salieron del correo: la SUNAT registra 100% desde 2017. Falta comparar los demás ACE (35, 36, 72).
 - **ACE 59**: comparado con el consolidado de la ALADI y publicado el 23/12/2026. Los
-  textos revisados están en `python/datos/ace59/` y los aplica `python/ace59_revision.py`. Falta: lista de Ecuador al MERCOSUR
-  (270 páginas con OCR), cotejar el Protocolo 10 y pasar a texto las páginas 4 a 30 del Acta de Rectificación.
+  textos revisados están en `python/datos/ace59/` y los aplica `python/ace59_revision.py`. Los anexos y la
+  lista de Ecuador (Apéndice 1) ya tienen doble control. Falta: cotejar el Protocolo 10 y pasar a texto las páginas 4 a 30 del Acta de Rectificación.
 
 - Israel: las 2 listas de concesiones de la SICE (Sch_MER_s.pdf y Sch_ISR_s.pdf) las tiene que bajar ella a mano.
 - Singapur: documentos 3702 y 3703 del MRE (tratados/1341) sin abrir (no urgente: comparado con la Gaceta N.º 212

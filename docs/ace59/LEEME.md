@@ -30,11 +30,9 @@ Las arma `python/ace59_preferencias.py`. La preferencia es la rebaja sobre el ar
 
 ## Pendiente
 
-- Lista de Ecuador para el MERCOSUR (Apéndice 1, 270 páginas): lectura con OCR sin revisar.
 - Protocolo 10 (Argentina y Ecuador, sector automotor): falta cotejar el texto y los cuadros con las páginas escaneadas.
 - Acta de Rectificación N° 1 en portugués: faltan las páginas 4 a 30, que están escaneadas.
 - Notas de los Apéndices 3.3, 3.11, 4.7, 4.8 y 4.9: no se cotejaron una por una.
-- Anexos III a VIII: lectura con OCR.
 
 Para Paraguay, la relación con Colombia se rige hoy por el ACE 72 (vigente para Paraguay desde 2019). El Protocolo 4
 (textiles entre Ecuador y Paraguay) no entró en vigor, según la ALADI (consultado el 23/12/2026).

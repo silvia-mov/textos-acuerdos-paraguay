@@ -7,7 +7,7 @@ anexo_iv_ap_3_8,texto del SICE,comprobado con el PDF de la ALADI
 anexo_iv_ap_3_9,texto del SICE,comprobado con el PDF de la ALADI
 anexo_ii_ap_1_co,texto del SICE,columna de Paraguay comprobada con el consolidado de la ALADI
 anexo_ii_ap_1_ve,texto del SICE,columna de Paraguay comprobada con el consolidado de la ALADI
-anexo_ii_ap_1_ec,OCR,lectura sin revisar
+anexo_ii_ap_1_ec,texto del SICE y del PDF,"los 6.524 códigos, con sus cronogramas y notas, comprobados con el PDF de la ALADI y con su consolidado; del SICE salen las primeras 2.621 filas y del PDF, las demás"
 anexo_ii_ap_2_py,texto del SICE,cronogramas comprobados con el consolidado de la ALADI
 anexo_ii_ap_3_3,texto del SICE,códigos comprobados con el consolidado de la ALADI; las notas no se cotejaron una por una
 anexo_ii_ap_3_7,texto del SICE,comprobado con el consolidado de la ALADI
@@ -17,3 +17,11 @@ anexo_ii_ap_4_8,texto del SICE,códigos comprobados con el consolidado de la ALA
 anexo_ii_ap_4_9,texto del SICE,códigos comprobados con el consolidado de la ALADI; las notas no se cotejaron una por una
 acta_rectificacion_1_pt,texto del PDF,"solo las primeras 3 páginas; las 27 páginas siguientes están escaneadas y no se pasaron a texto"
 protocolo_10,texto del PDF,"el acuerdo y sus cuadros (páginas 3 a 47) están escaneados: el texto tiene errores de lectura y está pendiente de cotejo"
+anexo_iii,texto del SICE,comprobado con el PDF de la ALADI
+anexo_iv,texto del SICE,comprobado con el PDF de la ALADI
+anexo_v,texto del SICE,comprobado con el PDF de la ALADI
+anexo_vi,texto del SICE,comprobado con el PDF de la ALADI
+anexo_viii,texto del SICE,comprobado con el PDF de la ALADI
+anexo_vii,texto del SICE,"comprobado con el PDF de la ALADI; donde había diferencias se siguió el PDF"
+anexo_iv_ap_1,texto del SICE,comprobado con el PDF de la ALADI
+anexo_iv_ap_2,texto del SICE,"comprobado con el PDF de la ALADI, incluidos los 213 códigos; donde había diferencias se siguió el PDF"
