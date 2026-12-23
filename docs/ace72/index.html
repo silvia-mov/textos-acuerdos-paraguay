@@ -136,9 +136,6 @@
   <div class="wrap">Fuentes: ALADI (textos oficiales, ALADI/AAP.CE/72), SICE de la OEA y Ministerio de Comercio, Industria y Turismo de Colombia (contingentes). Código con licencia MIT en <a href="https://github.com/silvia-mov/textos-acuerdos-paraguay">GitHub</a>. Proyecto independiente: no representa ni cuenta con el respaldo de la ALADI, del MERCOSUR ni de ningún gobierno. Más proyectos en <a href="https://silvia-mov.github.io/">silvia-mov.github.io</a>.</div>
 </footer>
 <script>
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const sinT = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-const fmt = n => n.toLocaleString("es-PY");
 const COL = {A:"var(--s1)", B:"var(--s4)", V:"var(--s3)", X:"var(--s2)", N:"var(--line)"};
 const EXCL = n => /\((1|8)\)/.test(n || "");
 const grupo = (c, n) => EXCL(n) || /^Bienes/i.test(c) ? "X" : /^[A]$/.test(c) ? "A" : /^[B-E]$/.test(c) ? "B" : /^Ver Ap/.test(c) ? "V" : "N";
@@ -147,10 +144,8 @@ const NOTAS = {1:"no se aplica la rebaja hasta que las partes lo acuerden", 2:"s
   8:"no se aplica; Colombia y Paraguay negociarán cuándo empieza"};
 const nota = n => (n || "").match(/\d+/g) ? (n.match(/\d+/g).map(k => `<div class="det">(${k}) ${NOTAS[k] || ""}</div>`).join("")) : "";
 const NOMG = {A:"A: 100% desde el inicio", B:"B a E: 100% desde 2018", V:"Contingente o preferencia fija (Apéndices 3.3 y 4.3)", X:"Excluidos (notas 1 y 8, bienes usados)", N:"Ver nota explicativa"};
-let P = [];
 // columnas: 0 código, 1 descripción, 2 Colombia→PY, 3 nota, 4 PY→Colombia, 5 nota, 6 detalle CO, 7 detalle PY, 8 requisito de origen
-fetch("preferencias.json").then(r => r.json()).then(d => {
-  P = d;
+const graficos = d => {
   const host = document.getElementById("barras");
   [["Colombia a Paraguay", 2], ["Paraguay a Colombia", 4]].forEach(([nom, k]) => {
     const n = {A:0, B:0, V:0, X:0, N:0}; d.forEach(r => n[grupo(r[k], r[k+1])]++);
@@ -167,50 +162,26 @@ fetch("preferencias.json").then(r => r.json()).then(d => {
   const tot = cnt.reduce((a, b) => a + b, 0), mx = Math.max(...cnt);
   const orden = GR.map(([n], i) => ({n, i, c: cnt[i]})).sort((a, b) => b.c - a.c);
   document.getElementById("grupos").innerHTML = orden.map(({n, i, c}) => `<div class="gb"><div class="gt"><span><span class="chica">Grupo ${i + 1} ·</span> ${n}</span><b>${fmt(c)} <span class="chica">· ${(100 * c / tot).toLocaleString("es-PY", {maximumFractionDigits: 1})}%</span></b></div><div class="gk"><div style="width:${100 * c / mx}%" title="${n}: ${fmt(c)} productos"></div></div></div>`).join("");
-});
+};
 function cat(c, n) { if (!c) return '<span class="chica">sin dato</span>'; const g = grupo(c, n); const t = g === "X" ? "Excluido" : c.replace("Ver Apéndice","Ap.").replace(/^Bienes.*/, "Usado");
   return `<span class="cat" style="background:${COL[g]};color:${g==="V"?"#fff":"#1d1a1c"}">${esc(t)}</span>`; }
 function detalle(t) { if (!t) return ""; return `<details style="padding:4px 8px;margin:4px 0 0"><summary class="chica">Ver detalle</summary><div class="det">${t.split(" | ").map(esc).join("<br>")}</div></details>`; }
-let tPr;
-document.getElementById("q-prod").addEventListener("input", e => { clearTimeout(tPr); tPr = setTimeout(() => buscarProd(e.target.value), 150); });
-function buscarProd(q) {
-  const t = document.getElementById("t-prod"); q = sinT(q.trim());
-  if (q.length < 3) { t.innerHTML = ""; return; }
-  const dig = q.replace(/\D/g, ""), esCod = /^\d[\d.\s]*$/.test(q);
-  const res = P.filter(r => esCod ? r[0].startsWith(dig) : sinT(r[1]).includes(q)).slice(0, 80);
-  t.innerHTML = res.length ? `<thead><tr><th>Código</th><th>Producto</th><th>Colombia da a Paraguay</th><th>Paraguay da a Colombia</th><th>Requisito de origen</th></tr></thead><tbody>` +
-    res.map(r => `<tr><td class="cod">${r[0]}</td><td>${esc(r[1])}</td><td>${cat(r[2], r[3])}${nota(r[3])}${detalle(r[6])}</td><td>${cat(r[4], r[5])}${nota(r[5])}${detalle(r[7])}</td><td class="chica">${esc(r[8] || "General (Anexo IV)")}</td></tr>`).join("") + "</tbody>"
-    : '<tbody><tr><td class="chica">No hay productos con esa búsqueda.</td></tr></tbody>';
-  if (res.length === 80) t.insertAdjacentHTML("beforeend", '<caption class="chica" style="caption-side:bottom;text-align:left">Se muestran los primeros 80. Escribí algo más preciso.</caption>');
-}
+window.PRODUCTOS = {archivo: "preferencias.json", listo: graficos,
+  columnas: ["Código", "Producto", "Colombia da a Paraguay", "Paraguay da a Colombia", "Requisito de origen"],
+  fila: r => [r[0], esc(r[1]), cat(r[2], r[3]) + nota(r[3]) + detalle(r[6]), cat(r[4], r[5]) + nota(r[5]) + detalle(r[7]), `<span class="chica">${esc(r[8] || "General (Anexo IV)")}</span>`]};
+</script>
+<script src="../acuerdo.js"></script>
+<script>
 fetch("estructura.json").then(r => r.json()).then(e => {
   document.getElementById("titulos").innerHTML = e.map(t => { const a = t.articulos;
     return `<li><b>${esc(t.titulo.replace("TÍTULO ","").trim())}.</b> ${esc(t.nombre)} <span class="chica">(art. ${a.length > 1 ? a[0] + "–" + a[a.length-1] : a[0]})</span></li>`; }).join("");
 });
-let T = [], IDX = [];
-Promise.all([fetch("textos.json").then(r => r.json()), fetch("indice.json").then(r => r.json())]).then(([t, idx]) => {
-  T = t; IDX = idx;
+fetch("indice.json").then(r => r.json()).then(idx => {
   const G = ["Acuerdo", "Rectificaciones y protocolos", "Normas de Paraguay", "Contingentes"];
   document.getElementById("docs").innerHTML = G.map(g => { const ds = idx.filter(d => d.grupo === g);
     return `<details${g === "Acuerdo" ? " open" : ""}><summary>${g} (${ds.length})</summary><ul class="docs">` + ds.map(d =>
       `<li><a href="textos/${d.id}.txt">${esc(d.titulo)}</a><span class="m">${d.fecha ? esc(d.fecha) + " · " : ""}${d.paginas} pág.${d.tabla ? " · tabla" : ""}</span></li>`).join("") + "</ul></details>"; }).join("");
 });
-let tTx;
-document.getElementById("q-txt").addEventListener("input", e => { clearTimeout(tTx); tTx = setTimeout(() => buscarTxt(e.target.value), 200); });
-function buscarTxt(q) {
-  const out = document.getElementById("r-txt"); const qq = sinT(q.trim());
-  if (qq.length < 3) { out.innerHTML = ""; return; }
-  const res = [];
-  T.forEach(d => { const plano = sinT(d.texto); let i = plano.indexOf(qq), n = 0, frag = [];
-    while (i >= 0 && n < 50) { if (frag.length < 3) frag.push(i); n++; i = plano.indexOf(qq, i + qq.length); }
-    if (n) res.push({d, n, frag}); });
-  res.sort((a, b) => b.n - a.n);
-  out.innerHTML = res.length ? `<p class="chica">${res.length} documentos.</p>` + res.slice(0, 15).map(({d, n, frag}) =>
-    `<div class="r"><a href="textos/${d.id}.txt"><b>${esc(d.titulo)}</b></a> <span class="chica">· ${n}${n === 50 ? "+" : ""} veces</span>` +
-    frag.map(i => { const a = Math.max(0, i - 110), s = d.texto.slice(a, i + qq.length + 110).replace(/\s+/g, " ");
-      const p = sinT(s).indexOf(qq); return `<div class="det">…${esc(s.slice(0, p))}<mark>${esc(s.slice(p, p + qq.length))}</mark>${esc(s.slice(p + qq.length))}…</div>`; }).join("") + "</div>").join("")
-    : '<p class="chica">No aparece en los textos.</p>';
-}
 </script>
 <script src="../tema.js"></script>
 </body>

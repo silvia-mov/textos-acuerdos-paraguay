@@ -38,7 +38,7 @@ def preferencias_ace58():
                           [getattr(r, f"{pre}_ALADI_{c}") for c in ("PREFERENCIA", "OBSERVACION", "COINCIDE")]] +
                          ([[r.PERU_SUNAT_PREFERENCIA, r.PERU_SUNAT_ARANCEL_GENERAL, r.PERU_SUNAT_COINCIDE]] if pre == "PERU" else []))
         variantes = " ".join(" ".join(s) for lado in lados for s in lado[5])
-        notas = " ".join(dict.fromkeys(x for lado in lados for x in (lado[1], lado[4], "no coincide" if "no" in [x[2] for x in lado[6:]] else "") if x))
+        notas = " ".join(dict.fromkeys(x for lado in lados for x in (lado[1], lado[4], "no coincide" if {"no", "la ALADI registra preferencia"} & {x[2] for x in lado[6:]} else "") if x))
         filas.append([r.NALADISA_96, f"{r.DESCRIPCION} {variantes} {notas}", r.DESCRIPCION, *lados, ncm.get(r.NALADISA_96, "")])
     (DOCS / "ace58/preferencias.json").write_text(json.dumps(filas, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return filas
@@ -358,7 +358,7 @@ const GT = {A:"var(--bg)", B:"#1d1a1c", C:"var(--bg)", D:"#fff", N:"inherit"};
 const NG = {A:"A: inmediata", B:"B: 100% en 2012", C:"C3: patrimonio histórico", D:"D5 y D6: 100% en 2017", N:"Otros"};
 const gr = c => /^(A|B[34]|C3\\.[a-h]|D[56])( ?\\(1\\))?$/.test(c) ? c[0] : "N";
 const cat = c => `<span class="cat" style="background:${GC[gr(c)]};color:${GT[gr(c)]}">${esc(c)}</span>`;
-const aladi = ([p, o, k], s) => `<div class="det">${k === "no" || (s && s[2] === "no") ? "<b>Las fuentes no coinciden.</b> " : ""}Según la ALADI: ${esc(p)}${k === "no" && o ? ". «" + esc(o) + "»" : ""}</div>` + (s ? `<div class="det">Según la SUNAT: ${esc(s[0])}${s[1] ? " (arancel general de Perú: " + esc(s[1]) + ")" : ""}</div>` : "");
+const aladi = ([p, o, k], s) => `<div class="det">${k === "no" || k === "la ALADI registra preferencia" || (s && s[2] === "no") ? "<b>Las fuentes no coinciden.</b> " : ""}Según la ALADI: ${esc(p)}${k === "no" && o ? ". «" + esc(o) + "»" : ""}</div>` + (s ? `<div class="det">Según la SUNAT: ${esc(s[0])}${s[1] ? " (arancel general de Perú: " + esc(s[1]) + ")" : ""}</div>` : "");
 const lado = ([c, t, y, p, n, v, a, s]) => cat(c) + ` <span class="chica">${t === "Cronograma terminado" ? "100% desde " + y : esc(t) + (y ? "; 100% desde " + y + " según el cronograma" : "")}</span>` +
   v.map(([d, k, m, o]) => `<div class="det">• ${esc(d)}: ${cat(k)}${m ? " margen inicial " + esc(m) + "%" : ""}${o ? " · " + esc(o) : ""}</div>`).join("") +
   (p ? `<div class="det">${esc(p)}</div>` : "") + (n && !v.length ? `<div class="det">${esc(n)}</div>` : v.length && (t === "Programa suspendido" || n.includes("Cupo")) ? `<div class="det">${esc(n)}</div>` : "") + aladi(a, s);
