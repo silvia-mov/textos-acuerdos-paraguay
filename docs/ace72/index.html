@@ -177,7 +177,7 @@ fetch("estructura.json").then(r => r.json()).then(e => {
     return `<li><b>${esc(t.titulo.replace("TÍTULO ","").trim())}.</b> ${esc(t.nombre)} <span class="chica">(art. ${a.length > 1 ? a[0] + "–" + a[a.length-1] : a[0]})</span></li>`; }).join("");
 });
 fetch("indice.json").then(r => r.json()).then(idx => {
-  const G = ["Acuerdo", "Rectificaciones y protocolos", "Normas de Paraguay", "Contingentes"];
+  const G = ["Acuerdo", "Rectificaciones y protocolos", "Normas de Paraguay", "Contingentes", "Guías de otros países"];
   document.getElementById("docs").innerHTML = G.map(g => { const ds = idx.filter(d => d.grupo === g);
     return `<details${g === "Acuerdo" ? " open" : ""}><summary>${g} (${ds.length})</summary><ul class="docs">` + ds.map(d =>
       `<li><a href="textos/${d.id}.txt">${esc(d.titulo)}</a><span class="m">${d.fecha ? esc(d.fecha) + " · " : ""}${d.paginas} pág.${d.tabla ? " · tabla" : ""}</span></li>`).join("") + "</ul></details>"; }).join("");
