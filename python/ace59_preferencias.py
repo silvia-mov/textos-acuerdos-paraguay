@@ -6,6 +6,9 @@
   2. ecuador_a_paraguay_preferencias_historicas: productos que tuvieron una preferencia fija hasta una fecha y después
      siguieron el Programa de Liberación Comercial. No están congelados.
 
+  3. ecuador_a_paraguay_condiciones_especiales: códigos del Apéndice 1 sujetos a la nota (1) entre Ecuador y Paraguay (el
+     Programa no se aplica hasta que las Partes lo acuerden) y códigos que remiten al Apéndice 3.7 sin aparecer en él.
+
 La preferencia es la rebaja sobre el arancel; no es el arancel que se paga. Lista y notas: SICE (OEA), comprobadas con
 el PDF y el consolidado de preferencias de la ALADI (planillas de 2023). Uso: python python/ace59_preferencias.py
 """
@@ -82,16 +85,60 @@ def guardar(d, nombre):
     print(nombre, len(d), "filas;", d.NALADISA96.nunique(), "códigos")
 
 
+def grupos_de_cupo(con):
+    """Identifica cada cupo: los códigos que la nota nombra «en conjunto» comparten una sola cantidad."""
+    grupo, ids = [], {}
+    for r in con.itertuples():
+        if not r.CUPO_TONELADAS:
+            grupo.append(("", ""))
+            continue
+        cod = " ".join(sorted({r.NALADISA96, *re.findall(r"\b\d{8}\b", r.NOTA)}))
+        clave = cod if " " in cod else f"{cod} {r.PRODUCTO}".strip()
+        grupo.append((f"cupo {ids.setdefault(clave, len(ids) + 1)}", clave))
+    return grupo
+
+
+def aplica(r):
+    """El consolidado trae un solo porcentaje por código: ¿es el de esta fila?"""
+    if r.ALADI_2023_PCT == "":
+        return "sin dato"
+    if not r.VARIOS:
+        return "sí"
+    return "sí" if r.ALADI_2023_PCT in (r.PREFERENCIA_FIJA_PCT, r.PREFERENCIA_DENTRO_CUPO_PCT) else "no, corresponde a otra variante del código"
+
+
 def comprobar(r):
     if r.ALADI_2023_PCT == "":
         return "la ALADI deja vacío el campo de preferencia" if r.PREFERENCIA_FIJA_PCT == "0" else "la ALADI deja vacío el campo; vale la nota"
+    if r.ALADI_APLICA_A_ESTA_FILA.startswith("no"):
+        return "el porcentaje de la ALADI es de otra variante del código (ver PRODUCTO); para esta fila vale la nota"
     if r.ALADI_2023_PCT == r.PREFERENCIA_FIJA_PCT:
         return "coincide con la ALADI"
     if "sigue el Programa" in r.TIPO:
-        return "la ALADI muestra 100%: dentro del cupo, el Programa llegó al final (PREFERENCIA_DENTRO_CUPO_PCT es la inicial)"
+        return "la ALADI muestra 100%: dentro del cupo, el Programa llegó al final (PREFERENCIA_INICIAL_DENTRO_CUPO_PCT es la del comienzo)"
     if r.CUPO_TONELADAS:
         return "la ALADI muestra la preferencia dentro del cupo"
-    return "la ALADI muestra un solo valor para el código; ver PRODUCTO" if r.VARIOS else "no coincide"
+    return "no coincide"
+
+
+def condiciones(d):
+    filas = [l.split("\t") for l in (DATOS / "textos" / "anexo_ii_ap_1_ec.txt").read_text(encoding="utf-8").splitlines()]
+    a = pd.read_csv(DATOS / "aladi_consolidado_ecuador_a_paraguay.csv", dtype=str).fillna("").set_index("NALADISA96").PREFERENCIA_PCT
+    out = []
+    for f in filas:
+        if not re.fullmatch(r"\d{8}", f[0]):
+            continue
+        cron, nota = f[6].strip(), f[7].strip()          # columna de Paraguay
+        if nota == "(1)":
+            cond = "el Programa no se aplica: la desgravación a 15 años y las demás condiciones empiezan cuando las Partes lo acuerden (nota 1 del Apéndice 1, Ecuador–Paraguay)"
+            com = "tiene una preferencia inicial fija de 40% según el Apéndice 3.7: ver la tabla de preferencias fijas" if f[0] in set(d[d.PREFERENCIA_FIJA_PCT == "40"].NALADISA96) else "sin porcentaje en el consolidado de la ALADI; vacío no significa 0%, y el cronograma no indica una preferencia vigente"
+        elif "3.7" in cron and f[0] not in set(d.NALADISA96):
+            cond = "remite al Apéndice 3.7, pero el código no aparece en ese Apéndice"
+            com = "el consolidado de la ALADI muestra 100%, sin observación; consulta pendiente a la ALADI"
+        else:
+            continue
+        out.append([f[0], f[0][:6], f[1].strip(), cron, nota, cond, a.get(f[0], ""), com])
+    return pd.DataFrame(out, columns=["NALADISA96", "SA6_APROX", "DESCRIPCION", "APENDICE_1", "NOTA_APENDICE_1", "CONDICION", "ALADI_2023_PCT", "COMENTARIO"])
 
 
 def main():
@@ -99,13 +146,20 @@ def main():
     con = d[~d.TIPO.isin(["", "historica"])].copy()
     con["CON_CUPO"] = (con.CUPO_TONELADAS != "").map({True: "sí", False: "no"})
     con["VARIOS"] = con.NALADISA96.duplicated(keep=False) | con.NALADISA96.isin(d[d.duplicated("NALADISA96")].NALADISA96)
+    con[["CUPO_GRUPO", "CUPO_CODIGOS"]] = grupos_de_cupo(con)
+    con["ALADI_APLICA_A_ESTA_FILA"] = con.apply(aplica, axis=1)
     con["COMPROBACION"] = con.apply(comprobar, axis=1)
+    inicial = con.TIPO.str.contains("sigue el Programa")
+    con["PREFERENCIA_INICIAL_DENTRO_CUPO_PCT"] = con.PREFERENCIA_DENTRO_CUPO_PCT.where(inicial, "")
+    con["PREFERENCIA_FIJA_DENTRO_CUPO_PCT"] = con.PREFERENCIA_DENTRO_CUPO_PCT.where(~inicial, "")
     guardar(con[["NALADISA96", "SA6_APROX", "DESCRIPCION", "PRODUCTO", "CRONOGRAMA", "TIPO", "PREFERENCIA_FIJA_PCT", "DESDE",
-                 "CON_CUPO", "CUPO_TONELADAS", "PREFERENCIA_DENTRO_CUPO_PCT", "NOTA", "ALADI_2023_PCT", "COMPROBACION"]],
+                 "CON_CUPO", "CUPO_TONELADAS", "CUPO_GRUPO", "CUPO_CODIGOS", "PREFERENCIA_FIJA_DENTRO_CUPO_PCT",
+                 "PREFERENCIA_INICIAL_DENTRO_CUPO_PCT", "NOTA", "ALADI_2023_PCT", "ALADI_APLICA_A_ESTA_FILA", "COMPROBACION"]],
             "ecuador_a_paraguay_preferencias_congeladas")
     his = d[d.TIPO == "historica"].rename(columns={"PREFERENCIA_FIJA_PCT": "PREFERENCIA_HASTA_ESA_FECHA_PCT", "DESDE": "PROGRAMA_DESDE"})
     guardar(his[["NALADISA96", "SA6_APROX", "DESCRIPCION", "PRODUCTO", "CRONOGRAMA", "PREFERENCIA_HASTA_ESA_FECHA_PCT", "HASTA",
                  "PROGRAMA_DESDE", "NOTA", "ALADI_2023_PCT"]], "ecuador_a_paraguay_preferencias_historicas")
+    guardar(condiciones(d), "ecuador_a_paraguay_condiciones_especiales")
     return con, his, d
 
 

@@ -86,6 +86,14 @@ def tarjetas_peru(nmf, consolidado):
             3: f"Es el valor más frecuente: {n((c == modo).sum(), 0)} de {n(len(c), 0)} subpartidas con techo informado. No es un máximo general: cada producto tiene su techo y el más alto es {n(c.max(), 0)}%."}
 
 
+def tarjetas_ecuador(nmf, consolidado):
+    n, c = aranceles.num, consolidado.dropna()
+    modo = c.mode()[0]
+    return tarjetas_peru(nmf, consolidado) | {
+        2: f"{n((nmf >= 20).sum(), 0)} de {n(nmf.notna().sum(), 0)} subpartidas con arancel informado.",
+        3: f"Es la mediana: la mitad de los techos está en ese valor o por debajo. El más frecuente es {n(modo, 0)}% ({n((c == modo).sum(), 0)} de {n(len(c), 0)} subpartidas con techo informado), el promedio es {n(c.mean(), 2)}% y el más alto, {n(c.max(), 1)}%. Cada producto tiene su propio techo."}
+
+
 def productos_json():
     """JSON livianos para los buscadores de productos."""
     d = preferencias_ace58()
@@ -158,12 +166,40 @@ def documentos_ace58(orden):
     return "\n".join(out)
 
 
+def documentos_ace59(orden):
+    """Documentos del ACE 59: texto, original de la ALADI, fechas con su nombre, vigencia y advertencias."""
+    cat = pd.read_csv(DOCS / "ace59" / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")
+    out = []
+    for g in orden:
+        ds, li = cat[cat.GRUPO == g], []
+        for r in ds.itertuples():
+            nombre = f'<span class="oculto"> {e(r.TITULO)}</span>'
+            original = f'<a href="{e(r.ENLACE_ORIGINAL)}">{"Original ALADI (PDF)" if r.ENLACE_ORIGINAL.endswith(".pdf") else "Página de Siscomex"}{nombre}</a>'
+            ficha = f'<a href="{e(r.ENLACE_FICHA)}">Ficha de la ALADI{nombre}</a>' if r.ENLACE_FICHA else ""
+            pag = f"{r.PAGINAS} pág." if r.PAGINAS else ""
+            if r.LECTURA.startswith("no transcripta"):
+                li.append(f'<li><span>{e(r.TITULO)}<div class="det">no transcripta · {original}</div></span></li>')
+                continue
+            fechas = " · ".join(f"{n}: {v}" for n, v in (("Firma", r.FECHA_FIRMA), ("Depósito en la ALADI", r.FECHA_DEPOSITO),
+                                                         ("Fecha del encabezado", r.FECHA_ENCABEZADO)) if v)
+            vig = f"Vigencia para Paraguay: {r.VIGENCIA_PARAGUAY}" if r.VIGENCIA_PARAGUAY else ""
+            if r.VIGENCIA and not vig:
+                vig = f"Vigencia: {r.VIGENCIA}"
+            enlaces = " · ".join(x for x in (f'<a href="textos/{r.ID}.txt">Abrir TXT{nombre}</a>', f'<a href="textos/{r.ID}.txt" download>Descargar TXT{nombre}</a>', original, ficha) if x)
+            meta = " · ".join(x for x in ("lista" if r.LISTA else "", pag, f"Texto: {r.REVISION}" if r.REVISION else "") if x)
+            aviso = f"<b>Nota:</b> {e(r.AVISO)}" if r.AVISO else ""
+            det = "<br>".join(x for x in (e(r.SINTESIS), e(fechas), e(vig), e(meta), aviso, enlaces) if x)
+            li.append(f'<li><span><a href="textos/{r.ID}.txt">{e(r.TITULO)}</a><div class="det">{det}</div></span></li>')
+        out.append(f'<details{" open" if g == orden[0] else ""}><summary>{e(g)} ({len(ds)})</summary><ul class="docs">' + "".join(li) + "</ul></details>")
+    return "\n".join(out)
+
+
 def pagina(a):
     carpeta = a["carpeta"]
     # las fechas ya están en la línea de tiempo: no se repiten en los círculos
     datos = [(v, l) for v, l in a["kpis"] if not (a.get("linea") and re.fullmatch(r"\d{1,2}/\d{1,2}/\d{4}|\d{4}", v))]
     kpis = "".join(f'<div class="kpi"><div class="v">{v}</div><div class="l">{l}</div></div>' for v, l in datos)
-    tl = linea_svg.svg(a["linea"], a.get("socio", "")) + linea_svg.tabla(a["linea"])
+    tl = linea_svg.svg(a["linea"], a.get("socio", ""), **({"leyenda": a["leyenda"]} if "leyenda" in a else {})) + linea_svg.tabla(a["linea"])
     disp = "".join(f'<div class="card"><div class="v">{v}</div><h3>{h}</h3><p>{p}</p><div class="src">{s}</div></div>'
                    for v, h, p, s in a["disposiciones"])
     descargas = "".join(f'<li>{t}: <a href="{f}.csv" download>CSV</a> · <a href="{f}.xlsx" download>Excel</a></li>'
@@ -224,7 +260,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"]) if carpeta == "ace59" else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -476,10 +512,14 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
         como="<p>Se tomaron los 66 archivos que publica la <b>ALADI</b> para el ACE 36. 38 tienen texto y se leyeron con <code>pdftotext</code>; 28 eran imágenes escaneadas (1.594 páginas) y se leyeron con OCR (<code>tesseract</code>).</p>"
              "<p>Las listas de productos de 1996 (Anexos 1 a 8) quedan como texto: no se pasaron a tablas porque sus cronogramas terminaron (el último, en 2014).</p>"),
     dict(
-        carpeta="ace59", nota_docs="Cada protocolo lleva su fecha y lo que dispone su primer artículo. Debajo de cada documento se indica qué se comprobó; ante cualquier duda, vale el original de la ALADI.", aranceles=aranceles.seccion("ecuador", "Ecuador", "ace59", DOCS, "Ecuador protege bastante: 13,3% de promedio y un tercio de los productos paga 20% o más. Los promedios más altos están en textiles, calzado y prendas, donde muchos aranceles son específicos (por kilo o por par) y la OMC los convierte a porcentaje, por eso pasan de 100%. También la carne paga 36%. Ahí la preferencia del ACE 59 le da a Paraguay una ventaja grande."), despues_uso=bilaterales("ace59_ecuador", "Ecuador", "ace59", "No forman parte del ACE 59, pero lo complementan. Incluye el acuerdo bilateral de complementación económica de 1994, antecedente del ACE 59.") + bilaterales("ace59_venezuela", "Venezuela", "ace59", "No forman parte del ACE 59, pero lo complementan: sobre todo energía (petróleo venezolano) e inversiones. El Acuerdo de Alcance Parcial de 2008 es el AAP.CE N° 64 de la ALADI."), uso=uso.seccion("EC", "Ecuador", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011.") + "\n" +
+        carpeta="ace59", nota_docs="Cada documento tiene el enlace a su original. La fecha de firma, la de depósito en la ALADI, la del encabezado y la de entrada en vigor son distintas: cada una lleva su nombre. Las fechas de vigencia salen de las fichas de la ALADI (consultadas el 23/12/2026); el catálogo trae las de todos los pares de países.",
+        nota_busca="Busca en 24 textos: el Acuerdo, los anexos de texto corrido, los protocolos y la guía de Brasil. Las otras 13 son listas de productos y no entran en la búsqueda; si escribís un código (por ejemplo, 15079000), aparecen los enlaces a las listas donde está.",
+        script='<script>window.LISTAS_TXT = "listas.json";</script>',
+        leyenda="Barra clara: antes de regir · oscura: en vigor hasta hoy (para Paraguay, con Ecuador y Venezuela; con Colombia, ver el ACE 72)",
+        aranceles=aranceles.seccion("ecuador", "Ecuador", "ace59", DOCS, "El arancel general de Ecuador es de 13,3% en promedio y un tercio de los productos con dato paga 20% o más. Los promedios más altos están en textiles, calzado y prendas, donde muchos aranceles son específicos (por kilo o por par) y la OMC los convierte a porcentaje, por eso pasan de 100%. También la carne paga 36%. La ventaja concreta depende de cada producto: hay preferencias fijas menores a 100%, cupos y requisitos de origen.", tarjetas_ecuador), despues_uso=bilaterales("ace59_ecuador", "Ecuador", "ace59", "No forman parte del ACE 59, pero lo complementan. Incluye el acuerdo bilateral de complementación económica de 1994, antecedente del ACE 59.") + bilaterales("ace59_venezuela", "Venezuela", "ace59", "No forman parte del ACE 59, pero lo complementan: sobre todo energía (petróleo venezolano) e inversiones. El Acuerdo de Alcance Parcial de 2008 es el AAP.CE N° 64 de la ALADI; sobre su entrada en vigor, la ficha de la ALADI dice «No se cuenta con información» (consultada el 23/12/2026)."), uso=uso.seccion("EC", "Ecuador", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011.") + "\n" +
             uso.seccion("VE", "Venezuela", 2011, titulo="Y para venderle a Venezuela") + "\n" +
             uso.seccion("CO", "Colombia", 2011, hasta=2018, titulo="Colombia, mientras regía el ACE 59 (2011–2018)",
-                        texto_extra="Desde 2019, el comercio con Colombia se rige por el ACE 72 (ver su página)."), sigla="ALADI/AAP.CE/59", nombre="MERCOSUR–Colombia, Ecuador y Venezuela", socio="Ecuador",
+                        texto_extra="Desde 2019, el comercio con Colombia se rige por el ACE 72 (<a href=\"../ace72/\">ver su página</a>)."), sigla="ALADI/AAP.CE/59", nombre="MERCOSUR–Colombia, Ecuador y Venezuela", socio="Ecuador",
         titulo="ACE 59 MERCOSUR–Colombia, Ecuador y Venezuela: texto completo y listas de Paraguay",
         descripcion="El ACE 59 (MERCOSUR–Comunidad Andina) ordenado y buscable: texto del Acuerdo, 9 anexos, 10 protocolos y "
                     "todas las listas de preferencias y de origen en las que participa Paraguay.",
@@ -488,10 +528,15 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
         kpis=[("18/10/2004", "firmado en Montevideo"), ("10", "protocolos adicionales"),
               kpi_uso("EC", "Ecuador"), ("ACE 72", "rige hoy la relación de Paraguay con Colombia")],
         linea=[("18/10/2004", "Firma del Acuerdo y del Protocolo 1 (Régimen de Solución de Controversias).", False),
+               ("05/01/2005", "El Acuerdo entra en vigor para los primeros pares de países; los demás se suman hasta el 19/04/2005.", False),
+               ("19/04/2005", "El Acuerdo entra en vigor para Paraguay con Colombia, con Ecuador y con Venezuela.", True),
                ("18/08/2006", "Protocolo 4: firma del cambio de las notas de los capítulos 61 a 63 en las listas entre Ecuador y Paraguay. Según la ALADI, no entró en vigor.", True),
-               ("2008 y 2010", "Protocolos 5 a 8: prórroga de requisitos de origen transitorios y preferencias de Brasil.", False),
-               ("2011", "Protocolo 9: cambia el nombre del Acuerdo.", False),
-               ("29/01/2019", "Entre Paraguay y Colombia rige el ACE 72.", True),
+               ("21/05/2008", "Protocolos 5, 6 y 7: firma. Cambian listas, notas y requisitos de origen; su vigencia depende de cada par de países.", False),
+               ("27/05/2009", "Protocolo 1 (Solución de Controversias): entra en vigor para todas las partes.", False),
+               ("30/12/2009", "Protocolo 8: firma de las preferencias brasileñas para productos ecuatorianos.", False),
+               ("31/12/2010", "Protocolo 5: entra en vigor entre Paraguay y Colombia (notas sobre bienes de uso automotor, artículos 5 y 7). Según la ALADI, no entró en vigor con Ecuador ni con Venezuela.", True),
+               ("22/12/2011", "Protocolo 9: firma del cambio de nombre del Acuerdo. Según la ALADI, no entró en vigor.", False),
+               ("29/01/2019", "Entre Paraguay y Colombia empieza a regir el ACE 72.", True),
                ("24/11/2026", "Protocolo 10: firma del acuerdo automotor entre Argentina y Ecuador. Según la ALADI, no entró en vigor.", False)],
         disposiciones=[
             ("Listas", "Paraguay con cada país andino", "Paraguay tiene listas propias de preferencias para Colombia, Ecuador y Venezuela (Apéndice 2) y listas bilaterales con dos o más cronogramas (Apéndices 4.7, 4.8 y 4.9).", "Anexo II"),
@@ -501,10 +546,11 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
         ejemplo="Por ejemplo: medidas especiales, certificado de origen, salvaguardia",
         grupos=["Acuerdo", "Anexos", "Programa de Liberación", "Protocolos adicionales", "Guías de otros países"],
         descargas=[("Ecuador a Paraguay: productos con preferencia fija, que no siguen el Programa hasta el final (719 códigos)", "tablas/ecuador_a_paraguay_preferencias_congeladas"),
-                   ("Ecuador a Paraguay: productos que tuvieron una preferencia fija hasta 2007, 2012 o 2016 y después siguieron el Programa (541 códigos)", "tablas/ecuador_a_paraguay_preferencias_historicas")],
+                   ("Ecuador a Paraguay: productos que tuvieron una preferencia fija hasta 2007, 2012 o 2016 y después siguieron el Programa (541 códigos)", "tablas/ecuador_a_paraguay_preferencias_historicas"),
+                   ("Ecuador a Paraguay: códigos con condiciones especiales (15 sujetos a un acuerdo posterior de las Partes y 2 sin fila en el Apéndice 3.7)", "tablas/ecuador_a_paraguay_condiciones_especiales")],
         como="<p>Se tomaron los 66 archivos que publica la <b>ALADI</b> para el ACE 59. Se pasaron a texto el Acuerdo, sus anexos, los protocolos y todas las listas en las que participa Paraguay. Las 30 listas entre otros países (por ejemplo, Colombia–Argentina) figuran en el catálogo como «no transcriptas».</p>"
-             "<p>El Acuerdo, sus anexos y las listas de preferencias se tomaron de las planillas y páginas del <b>SICE (OEA)</b> y se comprobaron con los PDF de la ALADI o con su consolidado de preferencias (planillas de 2023). La planilla del SICE con la lista de Ecuador está incompleta: desde el código 39045000 se leyó el PDF de la ALADI con un programa y cada fila se comprobó con el consolidado y con la imagen. Queda por cotejar el Protocolo 10. El catálogo dice qué se comprobó en cada uno.</p>"
-             "<p>En las tablas de Ecuador, la preferencia es la rebaja sobre el arancel, no el arancel que se paga. Cuando varios productos comparten un cupo, la cantidad es una sola para todos. Si la ALADI deja vacío el campo de preferencia, no se lo toma como 0%.</p>"),
+             "<p>El Acuerdo, sus anexos y las listas de preferencias se tomaron de las planillas y páginas del <b>SICE (OEA)</b> y se comprobaron con los PDF de la ALADI o con su consolidado de preferencias (planillas de 2023). La planilla del SICE con la lista de Ecuador está incompleta: desde el código 39045000 se leyó el PDF de la ALADI con un programa y cada fila se comprobó con el consolidado y con la imagen. Del Protocolo 10 se comprobaron con la imagen los 533 códigos y sus aranceles; faltan los artículos y las descripciones. El catálogo dice qué se comprobó en cada uno.</p>"
+             "<p>En las tablas de Ecuador, la preferencia es la rebaja sobre el arancel, no el arancel que se paga. Cuando varios productos comparten un cupo, la cantidad es una sola para todos: la columna CUPO_GRUPO indica cuáles son, para no sumarla varias veces. Si la ALADI deja vacío el campo de preferencia, no se lo toma como 0%.</p>"),
     dict(
         carpeta="sacu", sigla="Ley N° 4.560/2012", nombre="MERCOSUR–SACU", socio="la SACU",
         uso=uso.seccion("ZA", "Sudáfrica", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011. Botsuana, Lesoto, Namibia y Esuatini no figuran en estos datos."),

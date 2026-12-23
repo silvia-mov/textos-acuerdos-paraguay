@@ -6,13 +6,15 @@ const junta = s => sinT(s).replace(/\s+/g, " ").trim();
 
 /* Lo común a los dos buscadores: carga con aviso y reintento, total anunciado (role=status) y botón «Ver más».
    buscar(texto) devuelve la lista de resultados; pintar(resultados visibles) los muestra. */
-function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada, errorCarga, espera, filtro}) {
+function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada, errorCarga, espera, filtro, extra}) {
   const aviso = document.createElement("div"), pie = document.createElement("div");
   aviso.className = pie.className = "chica";
   aviso.setAttribute("role", "status");
   aviso.style.margin = "8px 0";
   salida.before(aviso);
   salida.after(pie);
+  const mas = document.createElement("div");
+  if (extra) { mas.className = "chica"; aviso.after(mas); }
   let estado = "cargando", res = [], ver = paso, t0;
   const boton = (texto, accion) => {
     const b = document.createElement("button");
@@ -28,10 +30,11 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
   }
   function mostrar() {
     const v = junta(q.value);
-    res = []; ver = paso; salida.innerHTML = ""; pie.replaceChildren(); aviso.textContent = "";
+    res = []; ver = paso; salida.innerHTML = ""; pie.replaceChildren(); aviso.textContent = ""; mas.innerHTML = "";
     const solo = filtro && filtro.checked;
     if (!v && !solo) return;
     if (v && v.length < 3) { aviso.textContent = "Escribí al menos 3 letras o números."; return; }
+    if (extra) extra(v, mas);
     if (estado === "cargando") { aviso.textContent = "Cargando… la búsqueda aparece sola cuando termine."; return; }
     if (estado === "error") { aviso.textContent = errorCarga; boton("Reintentar", cargar); return; }
     res = buscar(v);
@@ -42,7 +45,12 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
     const n = Math.min(ver, res.length);
     aviso.textContent = total(res.length) + (n < res.length ? ` Se muestran los primeros ${fmt(n)}.` : "");
     pintar(salida, res.slice(0, n));
-    if (n < res.length) boton(`Ver ${fmt(Math.min(paso, res.length - n))} más`, () => { ver += paso; dibujar(); if (pie.firstChild) pie.firstChild.focus({preventScroll: true}); });
+    if (n < res.length) boton(`Ver ${fmt(Math.min(paso, res.length - n))} más`, () => {
+      ver += paso; dibujar();
+      // El foco pasa al primer resultado nuevo.
+      const nuevo = salida.querySelectorAll(".r, tbody tr")[n], f = nuevo && (nuevo.querySelector("a") || nuevo);
+      if (f) { if (f === nuevo) f.tabIndex = -1; f.focus({preventScroll: true}); }
+    });
     else pie.replaceChildren();
   }
   if (filtro) filtro.addEventListener("change", mostrar);
@@ -53,11 +61,28 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
 (function () {
   const q = document.getElementById("q-txt");
   if (!q) return;
-  let T = [];
+  let T = [], L;
+  /* window.LISTAS_TXT (opcional): archivo que dice en qué listas de productos está cada código. */
+  const listas = !window.LISTAS_TXT ? null : (v, el) => {
+    const cod = v.replace(/\D/g, "");
+    if (!/^\d[\d.\s]*$/.test(v) || cod.length < 4 || cod.length > 8) return;
+    const dibujar = () => {
+      const todos = L[0].todos, esta = c => (" " + (c === "todos" ? todos : c)).includes(" " + cod) ||
+        c.split(" ").some(x => x.length >= 4 && x.length < cod.length && cod.startsWith(x));
+      const r = L.slice(1).filter(x => esta(x.codigos));
+      el.innerHTML = r.length ? `<p>El código ${esc(v)} está en estas listas de productos, que se abren aparte:</p><ul>` +
+        r.map(x => `<li><a href="textos/${x.id}.txt">${esc(x.titulo)}</a></li>`).join("") + "</ul>"
+        : `<p>El código ${esc(v)} no aparece en las ${L.length - 1} listas de productos pasadas a texto.</p>`;
+    };
+    if (L) return dibujar();
+    fetch(window.LISTAS_TXT).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(d => { L = d; if (junta(q.value) === v) dibujar(); })
+      .catch(() => { if (junta(q.value) === v) el.textContent = "No se pudo comprobar en qué listas está el código. Están más abajo, en «Los documentos»."; });
+  };
   // Texto sin tildes ni mayúsculas, con el mismo largo que el original para poder resaltar el fragmento.
   const plano = s => { const p = sinT(s); return p.length === s.length ? p : Array.from(s, c => { const x = sinT(c); return x.length === c.length ? x : c; }).join(""); };
   buscador({
-    q, salida: document.getElementById("r-txt"), archivo: "textos.json", paso: 15, espera: 200,
+    q, salida: document.getElementById("r-txt"), archivo: "textos.json", paso: 15, espera: 200, extra: listas,
     listo: d => { T = d.map(x => ({...x, texto: x.texto.normalize("NFC")})); },
     buscar: v => {
       // Entre palabras vale cualquier espacio o salto de línea.
@@ -74,6 +99,7 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
       const lim = s => esc(s.replace(/\s+/g, " "));
       el.innerHTML = res.map(({d, n, frag}) =>
         `<div class="r"><a href="textos/${d.id}.txt"><b>${esc(d.titulo)}</b></a> <span class="chica">· ${n === 1 ? "1 vez" : fmt(n) + " veces"}${n > 3 ? " (se muestran las 3 primeras)" : ""}</span>` +
+        (d.aviso ? `<div class="det"><b>Nota:</b> ${esc(d.aviso)}</div>` : "") +
         frag.map(([i, l]) => `<div class="det">…${lim(d.texto.slice(Math.max(0, i - 110), i))}<mark>${lim(d.texto.slice(i, i + l))}</mark>${lim(d.texto.slice(i + l, i + l + 110))}…</div>`).join("") + "</div>").join("");
     },
     total: n => n === 1 ? "1 documento." : `${fmt(n)} documentos.`,
@@ -111,3 +137,8 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
     errorCarga: "No se pudieron cargar los productos. Puede ser un problema de conexión."
   });
 })();
+
+/* Los bloques que se deslizan de costado también se pueden recorrer con el teclado. */
+document.querySelectorAll(".tw, .tlx").forEach(b => {
+  if (b.scrollWidth > b.clientWidth) { b.tabIndex = 0; b.setAttribute("role", "group"); b.setAttribute("aria-label", b.classList.contains("tlx") ? "Línea de tiempo, se desliza de costado" : "Tabla, se desliza de costado"); }
+});

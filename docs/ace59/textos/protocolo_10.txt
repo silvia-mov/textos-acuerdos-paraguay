@@ -1,3 +1,6 @@
+[Nota de esta página: no forma parte del documento. El protocolo es entre Argentina y Ecuador: Paraguay no participa. Según la ALADI, no entró en vigor (consultado el 23/12/2026). El acuerdo que incorpora (páginas 3 a 47) está escaneado: los 533 códigos y sus aranceles se comprobaron con la imagen, pero los artículos y las descripciones pueden tener errores de lectura. Original: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace59/ACE_059_010.pdf]
+[Fin de la nota. Desde aquí, el texto del documento.]
+
 ALADI/AAP.CE/59.10
                                               26 de noviembre de 2026
 
@@ -1052,7 +1055,7 @@ NCM2026 , ..      ·. · · .· . D~J~I.lrjpción~       .
             de encendido por chispa o por
             compresión (por ejemplo magnetos,
             dínamomagnetos, bobinas de encendido,
-8511.30.1 O bujías de encendido o calentamiento,          0%
+8511.30.10 bujías de encendido o calentamiento,          0%
             motores de arranque); generadores (por
             ejemplo: dínamos, alternadores) y
             reguladores disyuntores utilizados con
@@ -1141,8 +1144,8 @@ NCM 2026 ·.               DescripCión:       · ·. ·• ·   · · ObservaCi
              de encendido por chispa o por
              compresión (por ejemplo magnetos,
              dínamomagnetos, bobinas de encendido,
-   1.        bujías de encendido o calentamiento,
-851 8030                                                                           0%
+             bujías de encendido o calentamiento,
+8511.80.30                                                                           0%
              motores de arranque); generadores (por
              ejemplo: dínamos, alternadores) y
              reguladores disyuntores utilizados con
@@ -1164,8 +1167,8 @@ NCM 2026 ·.               DescripCión:       · ·. ·• ·   · · ObservaCi
              encendido o de arranque, para motores
              de encendido por chispa o por
              compresión (por ejemplo magnetos,
-    . .      dínamomagnetos, bobinas de encendido,
-8511 90 00                                                                         0%
+             dínamomagnetos, bobinas de encendido,
+8511.90.00                                                                         0%
              bujías de encendido o calentamiento,
              motores de arranque); generadores (por
              ejemplo: dínamos, alternadores) y
@@ -1620,21 +1623,21 @@ NCM202~     •... · .   <   ··· J)~~cripción   ..   ··.·.·   .
        8702.10.10.90                                - - - Los demás                                                       10%
        8702.10.90.80                                  --- EnCKD                                                           0%
        8702.10.90.90                                - - - Los demás                                                       0%
-       8702.20.10.1 o                                 --- EnCKD                                                           0%
+       8702.20.10.10                                 --- EnCKD                                                           0%
        8702.20.10.90                                - - - Los demás                                                       0%
-       8702.20.90.1 o                                 --- EnCKD                                                           0%
+       8702.20.90.10                                 --- EnCKD                                                           0%
        8702.20.90.90                                - - - Los demás                                                       0%
-       8702.30.10.1 o                                 --- EnCKD                                                            0%
+       8702.30.10.10                                 --- EnCKD                                                            0%
        8702.30.10.90                                - - - Los demás                                                        0%
        8702.30.90.10                                  ---En CKD                                                            0%
        8702.30.90.90                                - - - Los demás                                                        0%
-       8702.40.10.1 o                                 --- EnCKD                                                            0%
+       8702.40.10.10                                 --- EnCKD                                                            0%
        8702.40.10.90                                - - - Los demás                                                        0%
        8702.40.90.11                                 ---- EnCKD                                                            0%
        8702.40.90.19                                ----Los demás                                                          0%
        8702.40.90.91                                 ----EnCKD                                                             0%
        8702.40.90.99                                ----Los demás                                                          0%
-       8702.90.20.1 o                                 ---En CKD                                                            0%
+       8702.90.20.10                                 ---En CKD                                                            0%
        8702.90.20.90                                - - - Los demás                                                       10%
 
                                               36
@@ -1648,7 +1651,7 @@ Código. arap.l)elar.io de
                                                                                                        .;
      (10 dígitos)                                                                               . ·.
 
-    8702.90.90.1 o                                   --- EnCKD                         0%
+    8702.90.90.10                                   --- EnCKD                         0%
     8702.90.90.90                                   - - - Los demás                    0%
     8703.10.00.11                                    --- EnCKD                         0%
     8703.10.00.19                                   - - - Los demás                    0%
@@ -1714,7 +1717,7 @@ Código. arap.l)elar.io de
         8703.40.10.93                                                                                           0%
                                         pero inferior o igual a 4000 cm3
         8703.40.10.99                           - - - - Los demás                                               0%
-        8703.40.90.1 o                             --- EnCKD                                                    10%
+        8703.40.90.10                             --- EnCKD                                                    10%
                                     - - - - De cilindrada inferior o igual a
         8703.40.90.91                                                                                           0%
                                                      2.000 cm3
@@ -1758,7 +1761,7 @@ Código. arap.l)elar.io de
                                         pero inferior o igual a 4000 cm3
          8703.60.10.90                            - - - Los demás                                               10%
                                       - - - De cilindrada inferior o igual a
-         8703.60.90.1 o                                                                                          0%
+         8703.60.90.10                                                                                          0%
                                                      2.000 cm3
 
                                             38
@@ -1801,7 +1804,7 @@ Código. arap.l)elar.io de
         8703.70.90.90                           - - - Los demás                                                      10%
         8703.80.10.10                             --- EnCKD                                                          0%
         8703.80.10.90                           - - - Los demás                                                      0%
-        8703.80.90.1 o                            ---En CKD                                                          0%
+        8703.80.90.10                            ---En CKD                                                          0%
         8703.80.90.90                            - - - Los demás                                                     0%
         8703.90.00.70                              -- EnCKD                                                          10%
         8703.90.00.90                             --Los demás                                                        10%
@@ -1855,7 +1858,7 @@ Código. arap.l)elar.io de
        8704.32.20.90                           - - - - Los demás                    10%
        8704.32.90.80                             ---- EnCKD                          0%
        8704.32.90.90                           - - - - Los demás                     0%
-       8704.41.10.1 o                            ---- EnCKD                         10%
+       8704.41.10.10                            ---- EnCKD                         10%
                                    -De cilindrada inferior o igual a 2.000
        8704.41.10.91                                                                 0%
                                                        cm3
@@ -1866,7 +1869,7 @@ Código. arap.l)elar.io de
        8704.41.10.93                                                                10%
                                        pero inferior o igual a 4000 cm3
        8704.41.10.99                              -Los demás                        10%
-       8704.41.90.1 o                            ---- EnCKD                         10%
+       8704.41.90.10                            ---- EnCKD                         10%
                                    - De cilindrada inferior o igual a 2.000
        8704.41.90.91                                                                 0%
                                                        cm3
@@ -1890,7 +1893,7 @@ CMigó. IIJ:llll<:éladq dé ..   1
      8704.41.90.93                                                                         10%
                                        pero inferior o igual a 4000 cm3
      8704.41.90.99                               -Los demás                                10%
-     8704.42.00.1 o                              --- EnCKD                                 10%
+     8704.42.00.10                              --- EnCKD                                 10%
 
                                     - - - - De cilindrada inferior o igual a
      8704.42.00.91                                                                         0%
@@ -1903,7 +1906,7 @@ CMigó. IIJ:llll<:éladq dé ..   1
      8704.42.00.93                                                                         10%
                                          pero inferior o igual a 4000 cm3
      8704.42.00.99                               - - - - Los demás                         10%
-     8704.43.00.1 o                                 --- EnCKD                              10%
+     8704.43.00.10                                 --- EnCKD                              10%
                                      - - - - De cilindrada inferior o igual a
      8704.43.00.91                                                                          0%
                                                      2.000 cm3
@@ -1925,7 +1928,7 @@ CMigó. IIJ:llll<:éladq dé ..   1
      8704.51.10.93                                                                          0%
                                          pero inferior o igual a 4000 cm3
      8704.51.10.99                                  -Los demás                             10%
-     8704.51.90.1 o                                ----En CKD                              10%
+     8704.51.90.10                                ----En CKD                              10%
                                     - De cilindrada inferior o igual a 2.000
      8704.51.90.91                                                                          0%
                                                          cm3
@@ -1936,7 +1939,7 @@ CMigó. IIJ:llll<:éladq dé ..   1
      8704.51.90.93                                                                         10%
                                          pero inferior o igual a 4000 cm3
      8704.51.90.99                                  -Los demás                             10%
-     8704.52.00.1 o                                 --- EnCKD                              10%
+     8704.52.00.10                                 --- EnCKD                              10%
                                       - - - - De cilindrada inferior o igual a
      8704.52.00.91                                                                          0%
                                                      2.000 cm3
@@ -1959,11 +1962,11 @@ CMigó. IIJ:llll<:éladq dé ..   1
                8704.52.00.99                         - - - - Los demás                                              10%
                8704.60.10.10                           ---En CKD                                                    0%
                8704.60.10.90                          - - - Los demás                                               0%
-               8704.60.90.1 o                          --- EnCKD                                                    0%
+               8704.60.90.10                          --- EnCKD                                                    0%
                8704.60.90.90                          - - - Los demás                                                0%
-               8704.90.10.1 o                          ---En CKD                                                     0%
+               8704.90.10.10                          ---En CKD                                                     0%
                8704.90.10.90                          - - - Los demás                                                0%
-               8704.90.90.1 o                           --- EnCKD                                                    0%
+               8704.90.90.10                           --- EnCKD                                                    0%
                8704.90.90.90                          - - - Los demás                                                0%
 
                                                                  LISTA2
@@ -2031,12 +2034,12 @@ CMigó. IIJ:llll<:éladq dé ..   1
                                                       partida 70.15), sin trabajar
                                                                 ópticamente.
                  7312.90.00.00                                   Los demás                         0%
-                 7318.11. OO. 00                               - - Tirafondos                      0%
+                 7318.11.00.00                               - - Tirafondos                      0%
                  7320.10.00.00                           - Ballestas y sus hojas                   0%
                                                 - - Para sistemas de suspensión de
                  7320.20.10.00                                                                     0%
                                                                   vehículos
-                 7320.20.90.1 o                 - - - De tracción o torsión de acero               0%
+                 7320.20.90.10                 - - - De tracción o torsión de acero               0%
                  7320.20.90.90                                - - - Los demás                      0%
                                              - Cerraduras de los tipos utilizados en
                  8301.20.00.00                                                                     0%
@@ -2198,7 +2201,7 @@ Código arancelal'ill de · ·
         8547.20.00.00                       - Piezas aislantes de plástico               0%
         8707.10.00.00                   - De vehículos de la partida 87.03               0%
                                      - Parachoques (paragolpes, defensas)
-        8708.1 O. OO. 00                                                                 0%
+        8708.10.00.00                                                                 0%
                                                          y sus partes
         8708.21.00.00                        - - Cinturones de seguridad                 0%
         8708.30.21.00                                     Tambores                       0%
@@ -2210,7 +2213,7 @@ Código arancelal'ill de · ·
         8708.40.90.00                                     --Partes                       0%
         8708.50.11.00                              Ejes con diferencial                  0%
         8708.80.10.00                           - - Rótulas y sus partes                 0%
-        8708.80.20.1 o                             - - Amortiguadores                    0%
+        8708.80.20.10                             - - Amortiguadores                    0%
         8708.80.20.20                                     --Partes                       0%
         8708.80.90.00                                  --Los demás                       0%
         8708.91.00.00                         - - Radiadores y sus partes                0%

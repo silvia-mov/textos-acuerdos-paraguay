@@ -1,3 +1,6 @@
+[Nota de esta página: no forma parte del documento. Código 33011990, columna de Paraguay: el PDF de la ALADI (página 75) dice «Ver Apéndice 3.11» y ese Apéndice (página 18 del PDF) tiene dos filas: «Excepto de cidra», B5.e, y «Los demás», A11. La planilla del SICE pone B5.e en su lugar. Se siguió el PDF de la ALADI. Original: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace59/ACE_059_Anexo_002_Apen_001_Ve.pdf]
+[Fin de la nota. Desde aquí, el texto del documento.]
+
 ANEXO II-Programa de Liberación Comercial
 Apéndice 1
 Notas Explicativas: Ver al final de este Apendice
@@ -2305,7 +2308,7 @@ Código NALADISA 96	Descripción NALADISA 96	Preferencias otorgadas por la Repú
 33011300	De limón	B2.e		B4.e		D6		A14	
 33011400	De lima	Ver Apéndice 3.9		A8		D6		A14	
 33011910	De cidra; de toronja o pomelo; de mandarina	A4		A8		A11		A14	
-33011990	Los demás	B2.e		B4.e		B5.e		A14	
+33011990	Los demás	B2.e		B4.e		Ver Apéndice 3.11		A14	
 33012100	De geranio	A4		A8		B5.e		A14	
 33012200	De jazmín	A4		A8		B5.e		A14	
 33012300	De lavanda (espliego) o de lavandín	A4		A8		Ver Apéndice 3.11		A14	

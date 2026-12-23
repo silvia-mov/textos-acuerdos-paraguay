@@ -32,7 +32,7 @@ def fila(texto, py, socio):
 
 def corta(t):
     """Etiqueta breve para el gráfico; el texto completo queda en la tabla."""
-    r = [(r"Terminan las negociaciones", "Fin de la negociación"), (r"Acuerdo Marco", "Acuerdo Marco"),
+    r = [(r"empieza a regir el ACE 72", "Colombia: ACE 72"), (r"Terminan las negociaciones", "Fin de la negociación"), (r"Acuerdo Marco", "Acuerdo Marco"),
          (r"Entendimiento", "Entendimiento"), (r"Acta con los Anexos", "Acta y anexos"), (r"Acta de Rectificación", "Acta de rectificación"),
          (r"ACE 59, antecedente", "ACE 59"), (r"Protocolo Adicional|Protocolos Segundo", "Protocolos"), (r"Primeras ventas", "Primeras ventas"),
          (r"Grupo Mercado Común", "Res. GMC"), (r"Gaceta", "Gaceta"), (r"Mensaje|envía", "Mensaje al Senado"),
@@ -67,7 +67,7 @@ def corta(t):
     return " ".join(t.split()[:2])
 
 
-def svg(linea, socio=""):
+def svg(linea, socio="", leyenda="Barra clara: antes de regir · barra oscura: vigente hasta hoy"):
     ev = [(fecha(f), f, t, py) for f, t, py in linea]
     ev = [x for x in ev if x[0]]
     if not ev:
@@ -120,7 +120,7 @@ def svg(linea, socio=""):
             ult = x
             s.append(f'<line x1="{x:.1f}" y1="{y}" x2="{x:.1f}" y2="{y + 5}" class="ej"/><text x="{x:.1f}" y="{y + 19}" text-anchor="middle" class="ax">{yr}</text>')
     hoy = X(HOY)
-    s.append(f'<text x="{X1}" y="{y + 36}" text-anchor="end" class="ax">Barra clara: antes de regir · barra oscura: vigente hasta hoy</text>')
+    s.append(f'<text x="{X1}" y="{y + 36}" text-anchor="end" class="ax">{e(leyenda)}</text>')
     return (f'<div class="tlx"><svg viewBox="0 0 {W} {y + 44}" role="img" aria-label="Línea de tiempo del acuerdo; '
             f'el detalle está en la tabla de fechas">{"".join(s)}</svg></div>')
 
