@@ -3,8 +3,8 @@ Fuente: https://www.gov.br/siscomex (página impresa el 26/11/2026)
 
 Mercosul – Peru (ACE 58)
 Publicado em 23/03/2022 17h32 Atualizado em 12/12/2023 16h19
-    
- Sobre o Acordo
+    
+ Sobre o Acordo
 O Acordo de Complementação Econômica nº 58 (ACE 58) foi firmado entre Mercosul e Peru em 30 de novembro de 2005, com o objetivo de estabelecer uma área de livre comércio entre as Partes,
 bem como de promover o desenvolvimento, os investimentos recíprocos, a integração física e a cooperação econômica, energética, científica e tecnológica. O ACE 58 foi incorporado ao ordenamento
 jurídico brasileiro pelo Decreto nº 5.651, de 29 de dezembro de 2005 e entrou em vigor para Brasil e Peru em 02 de janeiro de 2006.
@@ -13,12 +13,12 @@ açúcar, álcool, pneus e artefatos de matérias têxteis, os quais estão excl
 Zonas Francas
 O comércio de produtos originários de zonas francas ou de áreas aduaneiras especiais entre Brasil e Peru é regulamentado pelo 2º Protocolo Adicional ao ACE 58, o qual estabelece preferências
 tarifárias fixas para lista positiva de produtos.
- Preferências tarifárias
-
+ Preferências tarifárias
+
 Normativo: Anexo II-A do ACE 58 (Decreto nº 5.651, de 29 de dezembro de 2005).
 Nomenclatura: Naladi/SH 1996
- Siscomex
-
+ Siscomex
+
 Cobertura: 6.524 códigos (100% do universo tarifário), dos quais 99,8% dos códigos estão em regime de livre comércio.
 ▪ Preferências recebidas pelo Brasil
 ▪ Preferências outorgadas pelo Brasil
@@ -28,13 +28,13 @@ Nomenclatura: Naladi SH/1993
 Cobertura: 1.697 linhas tarifárias com preferências outorgadas pelo Brasil (24% do universo tarifário); e 1.506 linhas tarifárias com preferências recebidas pelo Brasil (21% do universo tarifário).
 ▪ Preferências recebidas pelo Brasil
 ▪ Preferências outorgadas pelo Brasil
- Regras de Origem
+ Regras de Origem
 O Regime de Origem desse Acordo encontra-se no Anexo V do Acordo de Complementação Econômica nº 58 (ACE 58).
 O Apêndice nº 1 dispõe sobre os requisitos específicos de origem acordados entre Brasil, Argentina e Peru.
 O Certificado de Origem utilizado deve ser no formato do Regime Geral de Origem da ALADI, disposto na Resolução nº 252, que foi internalizada no Brasil pelo Decreto nº 3.325, de 30 de dezembro
 de 1999.
 Maiores informações sobre o Regime de Origem estão dispostas na Ficha Técnica do ACE 58.
- Temas não tarifários
+ Temas não tarifários
 Defesa Comercial e Salvaguardas Bilaterais
 O Acordo de Complementação Econômica nº 58, Mercosul – Peru, prevê disposições sobre mecanismos multilaterais de defesa comercial (Título V –“Medidas Antidumping e Compensatórias” e Art.
 2º do Anexo VI – “Regime de Salvaguardas”), bem como sobre salvaguardas bilaterais (Título VIII – “Salvaguardas” e Anexo VI – “Regime de Salvaguardas”).
@@ -44,17 +44,17 @@ distinção.. Cumpre informar, no entanto, que este Acordo prevê, em seu Anexo 
 listados em seus apêndices, as quais não poderão ser aplicadas simultaneamente com as medidas de salvaguardas bilaterais previstas no Anexo VI.
 O Título V –“Medidas Antidumping e Compensatórias” e o Art. 2º do Anexo VI – “Regime de Salvaguardas” reafirmam os direitos e deveres previstos nos correspondentes acordos da OMC (Acordo
 Antidumping, Acordo sobre Subsídios e Medidas Compensatórias e Acordo de Salvaguardas), ao mesmo tempo em que estabelecem disposições sobre notificações que vão além dos compromissos
-
+
 firmados no âmbito multilateral.
 Por sua vez, o Anexo VI – “Regime de Salvaguardas” regulamenta o uso de salvaguardas bilaterais no âmbito deste acordo comercial. As medidas de salvaguardas bilaterais poderão consistir i) na
- Siscomex
-
+ Siscomex
+
 suspensão temporária do cronograma de desgravação tarifária para o produto sujeito à medida ou ii) na temporária redução (parcial ou total) da margem de preferência tarifária vigente para o produto
 sujeito à medida. Essas medidas poderão ser aplicadas por um prazo de 2 (dois) anos, prorrogável uma única vez por mais 1 (um) ano, mediante procedimento de revisão. Para que uma medida possa
 ser reaplicada sobre um mesmo produto, deverá ser respeitado o intervalo de 1 (um) ano, contado do fim da vigência de medida de salvaguarda bilateral anterior.
 Mais informações sobre os mecanismos de defesa comercial (guias, cadernos, estatísticas) e sobre as investigações em curso e as medidas em vigor Brasil, bem como sobre as investigações em
 curso e as medidas em vigor em outros países que afetam exportações brasileiras podem ser acessadas em: https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/defesa-comercial-einteresse-publico.
- Textos e outros documentos do Acordo
+ Textos e outros documentos do Acordo
 Documento
 Descrição
 Vigência / Internalização
@@ -94,11 +94,11 @@ Concessões do Peru ao Paraguai.
 Apêndice VII
 Concessões do Paraguai ao Peru com 2 ou mais cronogramas aplicáveis a cada item tarifário.
 Obs.: só é necessário consultar o Apêndice VII se o Apêndice I-B fizer referência ao mesmo.
-
+
 Apêndice VIII
- Siscomex
+ Siscomex
 Concessões do Peru ao Paraguai com 2 ou mais cronogramas aplicáveis a cada item tarifário. Obs.: só é necessário consultar o Apêndice VIII
-
+
 se o Apêndice II-B fizer referência ao mesmo.
 Anexo II-C
 Cronogramas de Desgravação Uruguai - Peru
@@ -151,17 +151,17 @@ Adicional
 Regime para produtos originários de zonas francas ou áreas aduaneiras especiais entre o Brasil e o Peru.
 Entrada em Vigor:
 08/02/2006
-
+
 Anexo I
 Preferencias aplicáveis.
 Anexo II
 Requisitos específicos de Origem.
 Terceiro Protocolo
 Preferências Outorgadas pelo Peru ao Uruguai.
- Siscomex
+ Siscomex
 Adicional
 Internalização:
-
+
 Decreto nº 5.651, de 29 de
 dezembro de 2005.
 Entrada em Vigor: 07/01/2007.

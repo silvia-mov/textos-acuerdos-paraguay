@@ -1,20 +1,63 @@
 # ACE 58 – MERCOSUR–Perú
 
-Textos y tablas del Acuerdo de Complementación Económica N° 58, armados con `python/ace58_armar.py` a partir de los
-archivos publicados por la ALADI (los PDF no se publican aquí). Casi todo el Acuerdo está escaneado: 31 de los 37
-documentos se leyeron con OCR y pueden tener errores de lectura.
+Textos y tablas del Acuerdo de Complementación Económica N° 58. Los PDF originales no se publican aquí: el catálogo
+lleva el enlace de cada uno.
 
-- `catalogo.csv/.xlsx`: 37 documentos (Acuerdo, Acta de Rectificación, Anexos I a X con sus apéndices, Protocolos 1 a 6).
-- `textos/`: texto de cada documento.
-- `tablas/paraguay_a_peru` (Apéndice I-B) y `tablas/peru_a_paraguay` (Apéndice II-B): cronograma de cada ítem
-  NALADISA 96. Leídas por columnas (`python/ace58_listas.py`) y completadas con el OCR de texto corrido; se descartaron
-  los códigos que no existen en la NALADISA 96. Cronogramas (Anexo II-B): A = desgravación inmediata; B3 (Paraguay) y
-  B4 (Perú) = cronograma general, 100 % en 2012; C3a–C3h = patrimonio histórico (AAP.R N° 20), 100 % en 2012;
-  D5 y D6 = 100 % en 2017.
-- `tablas/preferencias_paraguay_peru`: une las dos listas (6.522 productos) con el año en que cada lado llega al 100 %.
-  Queda sin cronograma una parte (≈ 900 de Perú y ≈ 600 de Paraguay): lectura fallida o productos con dos o más
-  cronogramas, que están en los Apéndices VII y VIII (en `textos/`).
+## Fuentes y orden
 
-Para Paraguay: el Protocolo 4 precisa que la preferencia de Perú de 95 % con cupo anual de 60.000 toneladas es para el
-maíz amarillo duro; el Anexo II-B deja en suspenso el programa entre Perú y Paraguay para los textiles (capítulos 50 a 63)
-que no están en el Apéndice 2 del Anexo V (requisitos específicos de origen Paraguay–Perú).
+1. ALADI (depositaria), con sus dos actas de rectificación y los seis protocolos.
+2. Textos oficiales de los países (Perú, Brasil).
+3. Archivos Word y Excel del SICE (OEA), como base de la transcripción de lo que en la ALADI está escaneado.
+
+Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artículo 20 y Artículo 38, literal j).
+
+## Qué hay
+
+- `catalogo.csv/.xlsx`: 51 documentos, con fecha de firma, de protocolización y de vigencia, estado, enlace al original,
+  fuente del texto, rectificaciones y qué se verificó en cada uno.
+- `textos/`: un TXT por documento, en UTF-8. Las listas tienen las columnas separadas por tabulaciones. **Estos TXT son
+  la fuente**: los programas los leen y no los reescriben.
+- `tablas/listas/`: las listas de los otros países y las planillas de Brasil, en CSV y Excel. Las de zonas francas usan la
+  NALADISA 1993, no la de 1996.
+- `tablas/paraguay_a_peru` (Apéndice I-B) y `tablas/peru_a_paraguay` (Apéndice II-B): listas originales de 2005,
+  6.524 códigos NALADISA 1996 cada una.
+- `tablas/tratamientos_apendices_VII_VIII`: una fila por tratamiento. En el texto original son 217 tratamientos de 105
+  códigos (59 de Paraguay a Perú y 46 de Perú a Paraguay). Se agregan las 2 filas del Protocolo 4; las columnas
+  `EN_LISTA_ORIGINAL` y `EN_LISTA_ACTUALIZADA` separan una versión de la otra.
+- `tablas/protocolo_4_paraguay_peru`: los 12 productos que cambia el Protocolo 4 (vigente desde el 16/10/2007).
+- `tablas/preferencias_paraguay_peru`: las dos listas juntas, con el Protocolo 4 aplicado.
+- `tablas/requisitos_origen_paraguay_peru`: Apéndice 2 del Anexo V (290 códigos).
+- `tablas/correlacion_naladisa96_ncm` y `tablas/preferencias_por_ncm`: correspondencia con la NCM de noviembre de 2026.
+
+## Cómo leer las tablas
+
+- Cronogramas (Anexo II-B): A, inmediata; B3 (Paraguay) y B4 (Perú), 100 % en 2012; C3.a a C3.g, patrimonio histórico,
+  100 % en 2012; C3.h, 100 % desde el inicio; D5 y D6, 100 % en 2017.
+- `CATEGORIA` describe la celda de la lista: desgravación inmediata, cronograma general, patrimonio histórico, otros
+  cronogramas, remisión a otro apéndice, producto excluido, bien usado o información pendiente de verificación (hoy, ninguna).
+- `TRATAMIENTO` agrega las condiciones: cronograma terminado, varios tratamientos, programa suspendido, preferencia
+  condicionada, producto excluido o bien usado.
+- Una celda vacía es falta de dato, no 0 % ni 100 %. El margen inicial es histórico, no la preferencia de hoy.
+- Textiles (capítulos 50 a 63): 915 códigos; 202 tienen requisito de origen en el Apéndice 2 del Anexo V y 713 no. Para
+  los 713 el programa está en suspenso y se mantiene lo que tenían en el AAP.R N° 20. Uno de los 713 (63090000) figura
+  como bien usado.
+- NCM: `TIPO` se lee siempre de NALADISA a NCM. La correspondencia es por subpartida de 6 dígitos (NALADISA 1996, SA 2002
+  de Naciones Unidas, NCM de 2002, NCM actual). `COINCIDENCIA_PARCIAL` marca las divisiones parciales. Es una referencia:
+  no es la nomenclatura de Perú ni tiene valor legal.
+
+## Pendiente o sin conciliar
+
+- Páginas 3 a 347 del Acta de Rectificación N° 1 (versión en portugués): leídas con OCR, sin revisar.
+- La ficha de la ALADI (13/02/2026) cuenta 5.634 ítems con preferencia por sentido; estas tablas dan 5.800 con cronograma
+  y sin suspensión. No se pudo conciliar.
+- Entre la versión en español y la portuguesa hay diferencias que no tocan a Paraguay: Apéndice III 08062010, IV 02062910,
+  V 35079016, VI 32061100 y 52114200. Se conserva el español.
+- Decreto 7.110 de Paraguay: citado por la ALADI (06/02/2006); no se encontró su texto en la ALADI, el SICE ni el MIC. El MIC
+  lo cita como «7.110/05».
+- Protocolo 1: la ALADI no informa la fecha de vigencia. Protocolo 6: sin vigencia informada.
+
+## Cómo se arma
+
+    python python/ace58_armar.py [carpeta con los PDF de la ALADI, para comprobar las páginas]
+    python python/ace58_ncm.py <copia de nomenclaturas-y-correlaciones-del-mercosur>
+    python python/paginas.py

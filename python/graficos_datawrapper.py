@@ -92,17 +92,24 @@ def ventaja_real(carpeta_dnit):
     return d
 
 
-def desgravacion_peru():
+def tabla_desgravacion_peru():
+    """Porcentaje de productos con 100% cada año. No cuenta los textiles en suspenso, los excluidos ni los usados."""
     d = pd.read_csv(RAIZ / "docs" / "ace58" / "tablas" / "preferencias_paraguay_peru.csv", encoding="utf-8-sig", dtype=str)
     n = len(d)
     filas = []
     for a in range(2005, 2027):
         filas.append({"AÑO": a,
-                      "PERU_A_PARAGUAY_PCT_100": round(100 * (pd.to_numeric(d["PERU_100_DESDE"], errors="coerce") <= a).sum() / n, 1),
-                      "PARAGUAY_A_PERU_PCT_100": round(100 * (pd.to_numeric(d["PARAGUAY_100_DESDE"], errors="coerce") <= a).sum() / n, 1)})
+                      "PERU_A_PARAGUAY_PCT_100": round(100 * (pd.to_numeric(d["PERU_CIEN_DESDE"], errors="coerce") <= a).sum() / n, 1),
+                      "PARAGUAY_A_PERU_PCT_100": round(100 * (pd.to_numeric(d["PARAGUAY_CIEN_DESDE"], errors="coerce") <= a).sum() / n, 1)})
     t = pd.DataFrame(filas)
     guardar(t, "desgravacion_peru")
-    textil = d["NOTA"].fillna("").str.startswith("Textil").sum()
+    return d, t
+
+
+def desgravacion_peru():
+    d, t = tabla_desgravacion_peru()
+    n = len(d)
+    textil = (d["PERU_TRATAMIENTO"] == "Programa suspendido").sum()
     w = t.rename(columns={"AÑO": "Año", "PERU_A_PARAGUAY_PCT_100": "Lo que Perú le abrió a Paraguay",
                           "PARAGUAY_A_PERU_PCT_100": "Lo que Paraguay le abrió a Perú"})
     w["Año"] = w["Año"].astype(str)
@@ -112,7 +119,7 @@ def desgravacion_peru():
             "de los productos sigue sin preferencia completa", w,
             {"intro": f"% de los {n:,} productos del ACE 58 (NALADISA 1996) con 100% de preferencia cada año. ".replace(",", ".")
                       + "La línea sube de golpe en 2006, 2012 y 2017, cuando vencían los cronogramas.",
-             "source-name": "ACE 58, Anexo II-B (ALADI), leído con OCR; cálculo propio",
+             "source-name": "ACE 58, Anexo II-B y Protocolo 4 (ALADI); cálculo propio",
              "source-url": "https://silvia-mov.github.io/textos-acuerdos-paraguay/ace58/", "number-format": "0.[0]"},
             {"custom-colors": {"Lo que Perú le abrió a Paraguay": "#284b63", "Lo que Paraguay le abrió a Perú": "#3c6e71"},
              "lines": {k: {"width": "style2"} for k in ("Lo que Perú le abrió a Paraguay", "Lo que Paraguay le abrió a Perú")},

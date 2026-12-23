@@ -1,116 +1,105 @@
-"""Arma la carpeta docs/ace58 con los textos del ACE 58 (MERCOSUR–Perú) publicados por la ALADI.
+"""Arma docs/ace58 (catálogo, índice, buscador de textos y tablas) a partir de los textos revisados.
+
+Los textos de docs/ace58/textos son la fuente: están revisados y este programa NO los reescribe (antes salían de un OCR).
+Los datos de cada documento (fechas, vigencia, enlace al original, rectificaciones, páginas) están en
+python/datos/ace58/documentos.csv.
 
 Uso (desde la raíz del repositorio):
-    python python/ace58_armar.py <carpeta_con_los_PDF> <carpeta_ocr> [<carpeta_tsv>]
-
-<carpeta_ocr>: como en ace35_armar.py. <carpeta_tsv>: OCR con posiciones (tesseract tsv) de los Apéndices I-B, II-B,
-VII y VIII, con las líneas de la tabla borradas, para leer las listas Paraguay–Perú por columnas.
+    python python/ace58_armar.py [<carpeta_con_los_PDF_de_la_ALADI>]
+Con la carpeta de PDF, comprueba además las páginas de cada documento.
 """
 import json
 import re
+import subprocess
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import pandas as pd
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from ace35_armar import leer, limpiar, fecha, sintesis  # noqa: E402
+import ace58_listas
+import csv_a_excel
 
 RAIZ = Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / "docs" / "ace58"
-ROMANO = {1: "I", 2: "II", 3: "III", 4: "IV", 5: "V", 6: "VI", 7: "VII", 8: "VIII", 9: "IX", 10: "X"}
-ANEXOS = {
-    1: "Anexo I – Referido al segundo párrafo del Artículo 3 (acuerdos bilaterales que se mantienen)",
-    2: "Anexo II – Programa de Liberación Comercial",
-    3: "Anexo III – Gravámenes y cargas que afectan al comercio bilateral (notas al Artículo 5)",
-    4: "Anexo IV – Gravámenes a las exportaciones (notas al Artículo 7)",
-    5: "Anexo V – Régimen de Origen",
-    6: "Anexo VI – Régimen de Salvaguardias",
-    7: "Anexo VII – Régimen de Solución de Controversias",
-    8: "Anexo VIII – Régimen de Normas, Reglamentos Técnicos y Evaluación de la Conformidad",
-    9: "Anexo IX – Régimen de Medidas Sanitarias y Fitosanitarias",
-    10: "Anexo X – Medidas Especiales",
-}
-PAREJA = {"A": "Argentina, Brasil y Perú", "B": "Paraguay y Perú", "C": "Uruguay y Perú"}
-APENDICES_II = {
-    "1_A": "Apéndice I-A: desgravación de Argentina y Brasil a Perú",
-    "2_A": "Apéndice II-A: desgravación de Perú a Argentina y Brasil",
-    "3": "Apéndice III: Argentina a Perú, con dos o más cronogramas",
-    "4": "Apéndice IV: Perú a Argentina, con dos o más cronogramas",
-    "5": "Apéndice V: Brasil a Perú, con dos o más cronogramas",
-    "6": "Apéndice VI: Perú a Brasil, con dos o más cronogramas",
-    "1_B": "Apéndice I-B: desgravación de Paraguay a Perú",
-    "2_B": "Apéndice II-B: desgravación de Perú a Paraguay",
-    "7": "Apéndice VII: Paraguay a Perú, con dos o más cronogramas",
-    "8": "Apéndice VIII: Perú a Paraguay, con dos o más cronogramas",
-    "1_C": "Apéndice I-C: desgravación de Uruguay a Perú",
-    "2_C": "Apéndice II-C: desgravación de Perú a Uruguay",
-    "9": "Apéndice IX: Uruguay a Perú, con dos o más cronogramas",
-    "10": "Apéndice X: Perú a Uruguay, con dos o más cronogramas",
-}
-APENDICES_V = {1: "Apéndice 1: requisitos específicos de origen Argentina–Brasil–Perú",
-               2: "Apéndice 2: requisitos específicos de origen Paraguay–Perú",
-               3: "Apéndice 3: requisitos específicos de origen Uruguay–Perú"}
+DATOS = RAIZ / "python" / "datos" / "ace58" / "documentos.csv"
+GRUPOS = ["Acuerdo", "Programa de Liberación", "Anexos", "Protocolos adicionales", "Normas nacionales de incorporación",
+          "Documentos técnicos de Brasil", "Antecedentes e información"]
+MAXIMO_LISTA = 60_000  # las listas más largas no van al buscador de textos: se consultan en el de productos o en su TXT
 
 
-def identificar(b):
-    if b == "ACE_058_Acuerdo_Texto":
-        return "acuerdo", "Texto del Acuerdo de Complementación Económica N° 58", "Acuerdo"
-    if b == "ACE_058_ACR_001":
-        return "acta_rectificacion_1", "Acta de Rectificación N° 1 del Acuerdo (2006)", "Acuerdo"
-    m = re.fullmatch(r"ACE_058_00(\d)", b)
-    if m:
-        return f"protocolo_{m.group(1)}", f"Protocolo Adicional N° {m.group(1)}", "Protocolos adicionales"
-    m = re.fullmatch(r"ACE_058_Anexo_0(\d\d)", b)
-    if m:
-        n = int(m.group(1))
-        return f"anexo_{ROMANO[n].lower()}", ANEXOS[n], "Anexos"
-    m = re.fullmatch(r"ACE_058_Anexo_002_([ABC])", b)
-    if m:
-        return f"anexo_ii_{m.group(1).lower()}", f"Anexo II-{m.group(1)} – Cronogramas de desgravación {PAREJA[m.group(1)]}", "Programa de Liberación"
-    m = re.fullmatch(r"ACE_058_Anexo_002_[ABC]_Apen_0(\d\d)(?:_([ABC]))?(_Rectificado)?", b)
-    if m:
-        k = str(int(m.group(1))) + (f"_{m.group(2)}" if m.group(2) else "")
-        rect = " (rectificado)" if m.group(3) else ""
-        return f"anexo_ii_apendice_{k.lower()}", "Anexo II, " + APENDICES_II[k] + rect, "Programa de Liberación"
-    m = re.fullmatch(r"ACE_058_Anexo_005_Apen_00(\d)", b)
-    if m:
-        return f"anexo_v_apendice_{m.group(1)}", "Anexo V, " + APENDICES_V[int(m.group(1))], "Anexos"
-    if b == "ACE_058_Guia_BR_Siscomex":
-        return ("guia_brasil_siscomex", "Brasil (Siscomex): página del ACE 58, resumen del Acuerdo y de sus protocolos (en portugués)",
-                "Guías de otros países")
-    raise ValueError(b)
+def contar_paginas(pdf):
+    """Páginas que declara el PDF (contar saltos en el texto extraído suma o resta páginas en los escaneados)."""
+    return int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True).stdout)[1])
 
 
-def main(carpeta_pdf, ocr, tsv=None):
-    carpeta_pdf, ocr = Path(carpeta_pdf), Path(ocr)
-    (SALIDA / "textos").mkdir(parents=True, exist_ok=True)
-    (SALIDA / "tablas").mkdir(exist_ok=True)
-    filas, textos = [], []
-    for pdf in sorted(carpeta_pdf.glob("ACE_058_*.pdf")) + [carpeta_pdf / "ACE_058_Guia_BR_Siscomex.pdf"]:
-        id_, titulo, grupo = identificar(pdf.stem)
-        bruto, lectura = leer(pdf.stem, ocr)
-        tabla = "apendice" in id_ or id_ == "anexo_iv"
-        t = limpiar(bruto, tabla)
-        sin = sintesis(bruto) if grupo == "Protocolos adicionales" else ""
-        if id_ == "protocolo_1":            # no tiene «CONVIENEN»: es el texto completo del régimen
-            sin = "Establece el Régimen de Solución de Controversias del Acuerdo (consultas, Comisión Administradora y arbitraje)."
-        paginas = bruto.count("\f") + 1
-        filas.append({"ID": id_, "TITULO": titulo, "SINTESIS": sin, "GRUPO": grupo, "FECHA": fecha(bruto),
-                      "ARCHIVO_ALADI": pdf.name if pdf.exists() else "(Siscomex, Brasil)", "PAGINAS": paginas, "LECTURA": lectura, "LISTA": "sí" if tabla else ""})
-        (SALIDA / "textos" / f"{id_}.txt").write_text(t, encoding="utf-8")
-        textos.append({"id": id_, "titulo": titulo, "sintesis": sin, "grupo": grupo, "fecha": fecha(bruto),
-                       "paginas": paginas, "lectura": lectura, "tabla": tabla, "texto": t})
-    cat = pd.DataFrame(filas).sort_values(["GRUPO", "ID"])
-    cat.to_csv(SALIDA / "catalogo.csv", index=False, encoding="utf-8-sig")
-    (SALIDA / "textos.json").write_text(json.dumps([t for t in textos if not t["tabla"]], ensure_ascii=False),
-                                        encoding="utf-8")
-    (SALIDA / "indice.json").write_text(json.dumps([{k: v for k, v in t.items() if k != "texto"} for t in textos],
-                                                   ensure_ascii=False), encoding="utf-8")
-    print(len(cat), "documentos;", (cat.LECTURA == "OCR").sum(), "con OCR")
-    if tsv:
-        import ace58_listas
-        ace58_listas.main(tsv, SALIDA / "tablas", ocr / "pag")
+N, D, C, M, O = "NALADISA_96", "DESCRIPCION", "CRONOGRAMA", "MARGEN_INICIAL", "OBSERVACION"
+B96, B93 = ["CODIGO_NALADISA_1996", D, O, "PREFERENCIA_PCT"], ["CODIGO_NALADISA_1993", "DOBLE_TRATAMIENTO", D, O, "PREFERENCIA_PCT"]
+COLUMNAS = {  # columnas de las listas que no son de Paraguay (las de Paraguay las arma ace58_listas.py)
+    "anexo_ii_apendice_1_a": [N, D, "CRONOGRAMA_ARGENTINA", "CRONOGRAMA_BRASIL"],
+    "anexo_ii_apendice_1_c": [N, D, C, O], "anexo_ii_apendice_2_c": [N, D, C, O],
+    "anexo_ii_apendice_2_a": [N, D, "CRONOGRAMA_ARGENTINA", "MARGEN_INICIAL_ARGENTINA", "CRONOGRAMA_BRASIL", "MARGEN_INICIAL_BRASIL"],
+    "anexo_ii_apendice_3": [N, D, C, O], "anexo_ii_apendice_4": [N, D, M, C, O], "anexo_ii_apendice_5": [N, D, C],
+    "anexo_ii_apendice_6": [N, D, M, C], "anexo_ii_apendice_9": [N, D, M, C, O], "anexo_ii_apendice_10": [N, D, M, C, O],
+    "anexo_v_apendice_1": [N, D, "REQUISITO_ESPECIFICO_DE_ORIGEN"], "anexo_v_apendice_3": [N, D, "REQUISITO_ESPECIFICO_DE_ORIGEN"],
+    "anexo_iv": ["CODIGO_NCM_2002", D, "DERECHO_DE_EXPORTACION", "RESOLUCION", "PLAZO", "OBSERVACION_1", "OBSERVACION_2"],
+    "brasil_preferencias_recibidas_naladisa96": B96, "brasil_preferencias_otorgadas_naladisa96": B96,
+    "brasil_zonas_francas_recibidas_naladisa93": B93, "brasil_zonas_francas_otorgadas_naladisa93": B93}
+
+
+def tabla_documento(id_):
+    """Descarga en CSV y Excel de una lista, con las mismas filas y el mismo orden que su texto."""
+    col, filas = COLUMNAS[id_], []
+    for linea in (SALIDA / "textos" / f"{id_}.txt").read_text(encoding="utf-8").splitlines():
+        p = [x.strip() for x in linea.split("\t")]
+        if re.fullmatch(r"\d{4}\.?\d\d\.?\d\d", p[0]) and not (id_ == "anexo_iv" and "." in p[0]):
+            assert not any(p[len(col):]), (id_, p)
+            filas.append((p + [""] * len(col))[:len(col)])
+    ruta = SALIDA / "tablas" / "listas" / f"{id_}.csv"
+    ruta.parent.mkdir(exist_ok=True)
+    pd.DataFrame(filas, columns=col).to_csv(ruta, index=False, encoding="utf-8-sig", lineterminator="\n")
+    csv_a_excel.convertir(ruta)
+
+
+def orden(id_):
+    return ["" if id_ == "acuerdo" else id_] if not re.search(r"\d", id_) else [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", id_)]
+
+
+def comprobar_paginas(d, carpeta):
+    for r in d.itertuples():
+        pdf = Path(carpeta) / r.ARCHIVO_ORIGINAL
+        if pdf.exists() and not r.ID.endswith("_cuerpo"):
+            n = contar_paginas(pdf)
+            assert n == int(r.PAGINAS), (r.ID, n, r.PAGINAS)
+
+
+def main(carpeta_pdf=None):
+    d = pd.read_csv(DATOS, dtype=str, encoding="utf-8-sig").fillna("")
+    en_disco = {p.stem for p in (SALIDA / "textos").glob("*.txt")}
+    assert set(d.ID) == en_disco, set(d.ID) ^ en_disco
+    assert set(d.GRUPO) == set(GRUPOS)
+    if carpeta_pdf:
+        comprobar_paginas(d, carpeta_pdf)
+    d["_g"] = d.GRUPO.map(GRUPOS.index)
+    d = d.iloc[sorted(range(len(d)), key=lambda i: (d._g[i], [str(x).zfill(4) for x in orden(d.ID[i])]))].drop(columns="_g")
+    d.to_csv(SALIDA / "catalogo.csv", index=False, encoding="utf-8-sig", lineterminator="\n")
+    csv_a_excel.convertir(SALIDA / "catalogo.csv")
+    indice, textos = [], []
+    for r in d.itertuples():
+        t = (SALIDA / "textos" / f"{r.ID}.txt").read_text(encoding="utf-8")
+        buscable = not r.LISTA or len(t) <= MAXIMO_LISTA
+        fila = {"id": r.ID, "titulo": r.TITULO, "sintesis": r.SINTESIS, "grupo": r.GRUPO, "fecha": r.FECHA_SUSCRIPCION,
+                "vigencia": r.FECHA_VIGENCIA, "estado": r.ESTADO, "original": r.ENLACE_ORIGINAL, "paginas": r.PAGINAS,
+                "tabla": bool(r.LISTA), "buscable": buscable}
+        indice.append(fila)
+        if buscable:
+            textos.append({"id": r.ID, "titulo": r.TITULO, "texto": t})
+    (SALIDA / "indice.json").write_text(json.dumps(indice, ensure_ascii=False), encoding="utf-8")
+    (SALIDA / "textos.json").write_text(json.dumps(textos, ensure_ascii=False), encoding="utf-8")
+    print(len(indice), "documentos;", len(textos), "en el buscador de textos")
+    with ProcessPoolExecutor(4) as ex:
+        list(ex.map(tabla_documento, COLUMNAS))
+    ace58_listas.main()
 
 
 if __name__ == "__main__":

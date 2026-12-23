@@ -1,87 +1,52 @@
-ALADÍ
-Associacáo Latino-Americana de Integracáo
 ALADI/AAP.CE/58/ACR.1
 21 de diciembre de 2006
 ACTA DE RECTIFICACIÓN
-ACUERDO DE COMPLEMENTACIÓN ECONÓMICA NC 58
+ACUERDO DE COMPLEMENTACIÓN ECONÓMICA Nº 58
 
 En la ciudad de Montevideo, a los treinta días del mes de noviembre de dos mil
-seis, la Secretaría General de la Asociación Latinoamericana de Integración (ALAD)), en
+seis, la Secretaría General de la Asociación Latinoamericana de Integración (ALADI), en
 uso de las facultades que les confiere la Resolución 30 del Comité de Representantes,
 como depositaria de los Acuerdos y Protocolos suscritos por los Gobiernos de los países
 miembros de la ALADI, y de conformidad con lo establecido en su artículo tercero, hace
 constar:
 
 Primero.- Que la Representación Permanente de Brasil ante la ALADI y el
-MERCOSUR, por Nota N* 10 de fecha 9 de enero de 2006, solicitó la revisión del texto
-en portugués del Acuerdo de Complementación Económica N* 58, a fin de detectar
+MERCOSUR, por Nota Nº 10 de fecha 9 de enero de 2006, solicitó la revisión del texto
+en portugués del Acuerdo de Complementación Económica Nº 58, a fin de detectar
 errores en el mismo.
 
-Segundo.- Que por nota N* 80 de 23 de marzo de 2006, la Representación
+Segundo.- Que por nota Nº 80 de 23 de marzo de 2006, la Representación
 Permanente de Brasil ante la ALADI y el MERCOSUR comunicó correcciones
 adicionales a dicho texto.
 
 Tercero.- Que los errores detectados en la versión en portugués del Acuerdo de
-Complementación Económica N* 58, son los que a continuación se detallan:
+Complementación Económica Nº 58, son los que a continuación se detallan:
 
-2 Ubicación _____ Dondedice: —___Debedecir: |
-Anexo II-B, Apéndice 1-B ...Otorgadas... ...Outorgadas
-Pie de página 1 a 157 ... Paraguay ao Perú... ...Paraguai ao Peru....
-.. Apéndice... ... Apéndice...
-20 y 25
-Pie de página 1 a 151 ...Apéndice... ...Apéndice...
-de pagara AA
-Pie de página 1 a 17
-Anexo II-A, Apéndice IV ...ESTA... ESTÁ...
-Página 16, Título de la llamada (1) ... AGROPECUARIOS ... AGROPECUÁRIOS
-...(... AGROPECUARIO)... | ...(... AGROPECUÁRIO)...
-
-Ubicación ——_____ Dondedice: | Debedecir: |
-
-Página 16, llamada (1)
-
-Pie de página 1 a 6 0 HA... e HB...
-
-Anexo II-B, Apéndice VII! ...ESTA... ESTÁ...
-
-Página 5, título de la llamada (1) ... AGROPECUARIOS ... AGROPECUÁRIOS
-
-...(... AGROPECUARIO)... ...(... AGROPECUÁRIO)...
-
-Página 5, llamada (1.1)
-
-Página 4, Numeral 20
-
-Página 7, Numeral 39
-
-Página 7, Numeral 40
-
-Página 8, Título
-
-Página 8, Numeral 1
-
-Anexo V, Apéndice 1 ... de as... das ...
-
-Páginas 76 y 77 (ítems 85442000 al
-
-85446090)
-
-Anexo VII ... NOArtigo... ...NO Artigo...
-
-Artículo 14, literal d)
-
-Página 5
-
-Anexo VII ... deveráo... ...deveráo...
-
-Artículo 15, 2do párrafo
-
-Página 5
-
-Páginas 3 y 4
-E
-
-Página 7
+Ubicación	Donde dice	Debe decir
+Indice – Anexo I	PÁRÁGRAFO	PARÁGRAFO
+Indice – Anexo III	CARGAS	ENCARGOS
+Indice – Anexo IV	GRAVÁMES	GRAVAMES
+Indice – Anexo V	RÉGIME	REGIME
+Indice – Anexo X	RÉGIME	REGIME
+Anexo II-B, Apéndice I-B. Pie de página 1 a 157	…otorgadas… …Paraguay ao Perú… …Apéndice…	…outorgadas …Paraguai ao Peru… …Apêndice…
+Anexo II-A, Apéndice II-A. Páginas 20 y 25	Nâo se aplica…	Não se aplica…
+Anexo II-B, Apéndice II-B. Pie de página 1 a 151	…pelo Perú… …Apéndice…	…pelo Peru… …Apêndice…
+Anexo II-A, Apéndice IV. Pie de página 1 a 17	… á …	… à …
+Anexo II-A, Apéndice IV. Página 16, Título de la llamada (1)	…ESTÀ… …AGROPECUÀRIOS …(…AGROPECUÀRIO)…	…ESTÁ… …AGROPECUÁRIOS …(…AGROPECUÁRIO)…
+Anexo II-A, Apéndice IV. Página 16, llamada (1)	… agràrios…	… agropecuários…
+Anexo II-B, Apéndice VIII. Pie de página 1 a 6	… a … … II-A…	… ao … … II-B…
+Anexo II-B, Apéndice VIII. Página 5, título de la llamada (1)	…ESTÀ… …AGROPECUÀRIOS …(…AGROPECUÀRIO)…	…ESTÁ… …AGROPECUÁRIOS …(…AGROPECUÁRIO)…
+Anexo II-B, Apéndice VIII. Página 5, llamada (1.1)	… agrários…	… agropecuários…
+Anexo III, Notas Argentina. Página 4, Numeral 20	…daSaúde.	…da Saúde.
+Anexo III, Notas Argentina. Página 7, Numeral 39	…monitoragem…	…monitoramento…
+Anexo III, Notas Argentina. Página 7, Numeral 40	…anfiboles…	…anfíbolis…
+Anexo III, Notas Brasil. Página 8, Título	REPUBLICA…	REPÚBLICA…
+Anexo III, Notas Brasil. Página 8, Numeral 1	…Aeroportuaria…	…Aeroportuária…
+Anexo V, Apéndice 1. Páginas 76 y 77 (ítems 85442000 al 85446090)	… de as …	… das …
+Anexo VII, Artículo 14, literal d). Página 5	…noArtigo…	…no Artigo…
+Anexo VII, Artículo 15, 2do párrafo. Página 5	…deveráo…	…deverão…
+Anexo VIII, Artículos 1, 5 y 6. Páginas 3 y 4	… comercio…	… comércio…
+Anexo IX, Artículo 23, tercer párrafo. Página 7	…a …	…à …
 
 Cuarto.- Que la existencia de dichos errores fue verificada por la Secretaría
 General, poniendo el hecho en conocimiento de la Representación Argentina para
@@ -94,7 +59,7 @@ calendario para formular observaciones.
 
 Quinto.- Que transcurrido dicho plazo sin haber recibido observaciones de los
 países signatarios, esta Secretaría General ha procedido, en la versión en portugués del
-Acuerdo de Complementación Económica N* 58, suscrito el 30 de noviembre de 2005,
+Acuerdo de Complementación Económica Nº 58, suscrito el 30 de noviembre de 2005,
 entre los Gobiernos de la República Argentina, de la República Federativa del Brasil, de
 la República del Paraguay y de la República Oriental del Uruguay, Estados Partes del
 MERCOSUR, y el Gobierno de la República del Perú, a efectuar las modificaciones
@@ -103,6 +68,8 @@ correspondientes.
 Y para constancia, esta Secretaría General extiende la presente Acta de
 Rectificación en el lugar y fecha indicados, en idioma español y portugués, siendo
 ambos textos igualmente válidos.
+
+[Nota de esta página: hasta acá, el cuerpo del acta (páginas 1 y 2), transcripción revisada. Desde acá, las páginas 3 a 347: la versión en portugués del Acuerdo que acompaña al acta, leída con OCR y sin revisar. Ante cualquier duda, vale el PDF de la ALADI.]
 
 ÍNDICE
 TEXTO DO ACORDO

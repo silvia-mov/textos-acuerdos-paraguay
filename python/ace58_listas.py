@@ -1,139 +1,202 @@
-"""ACE 58: listas de desgravación Paraguay–Perú (Anexo II-B, Apéndices I-B y II-B) leídas de un OCR con posiciones.
+"""ACE 58: tablas de preferencias Paraguay–Perú (Anexo II-B), leídas de los textos revisados de docs/ace58/textos.
 
-Cada página se pasó por tesseract en modo tsv después de borrar las líneas de la tabla. Las columnas se ubican con
-los títulos «Cronograma» y «Margen/preferencia» de cada página; las filas empiezan en cada código NALADISA 96.
-Uso: python3 ace58_listas.py <carpeta_tsv> <carpeta_salida>
+Los textos de las listas tienen columnas separadas por tabulaciones y salen de los Excel del SICE (OEA), cotejados con
+la versión en portugués de Siscomex y con el facsímil de la ALADI. No se usa OCR.
+Las listas originales (2005) y las modificadas por el Protocolo 4 se guardan en archivos distintos.
+Uso: python python/ace58_listas.py
 """
-import csv
 import re
-import sys
 from pathlib import Path
 
 import pandas as pd
 
-APENDICES = {"ACE_058_Anexo_002_B_Apen_001_B": ("paraguay_a_peru", "B3"),
-             "ACE_058_Anexo_002_B_Apen_002_B": ("peru_a_paraguay", "B4")}
-CODIGO = re.compile(r"^\d{8}$")
+import csv_a_excel
+
+DOCS = Path(__file__).resolve().parent.parent / "docs" / "ace58"
+TEXTOS, TABLAS = DOCS / "textos", DOCS / "tablas"
+CODIGO = re.compile(r"\d{8}")
+CRONOGRAMA = re.compile(r"A|B3|B4|C3\.[a-h]|D5|D6")
+LISTAS = {"paraguay_a_peru": ("anexo_ii_apendice_1_b", "Paraguay", "Perú", "I-B"),
+          "peru_a_paraguay": ("anexo_ii_apendice_2_b", "Perú", "Paraguay", "II-B")}
+DESGLOSES = {"VII": ("anexo_ii_apendice_7", "Paraguay", "Perú"), "VIII": ("anexo_ii_apendice_8", "Perú", "Paraguay")}
+
+# Situaciones de la celda «Cronograma». Primero las que no son un cronograma: «Ver Apéndice VII» tiene una A.
+INMEDIATA, GENERAL, HISTORICO = "Desgravación inmediata", "Cronograma general", "Patrimonio histórico"
+OTROS, REMISION, EXCLUIDO, USADO = "Otros cronogramas", "Remisión a otro apéndice", "Producto excluido", "Bien usado"
+PENDIENTE = "Información pendiente de verificación"
+# Tratamiento según las condiciones del producto
+SUSPENDIDO, CONDICIONADA = "Programa suspendido", "Preferencia condicionada"
+VARIOS, COMPLETA = "Varios tratamientos", "Cronograma terminado"
+
+P4 = "Protocolo 4 (vigente desde el 16/10/2007)"
+P4_ART5 = ["28352500", "33041000", "33042000", "33043000", "33049100", "33049900", "73079100", "73079200", "73079300",
+           "73079900"]
+AGRO = "Régimen agropecuario de Perú: ver las condiciones en la llamada (1) de la lista"
+CUPO = ("Cupo: el texto no dice si el margen con cupo pasa a 100% al terminar el cronograma D6 (2017); "
+        "preferencia de hoy por verificar")
+TEXTIL = ("Textil sin requisito de origen en el Apéndice 2 del Anexo V: el programa está en suspenso (Anexo II-B); "
+          "si el producto estaba en el AAP.R N° 20, se mantienen esas preferencias y observaciones")
 
 
-def pagina(ruta):
-    try:
-        d = pd.read_csv(ruta, sep="\t", quoting=3, dtype={"text": str}, keep_default_na=False)
-    except pd.errors.EmptyDataError:
-        return pd.DataFrame()
-    d = d[(d.conf.astype(float) > -1) & (d.text.str.strip() != "")]
-    return d[["left", "top", "width", "height", "text"]].astype({"left": int, "top": int, "width": int})
+def clave(celda):
+    """Cronograma sin la llamada (1) ni espacios; vacío si la celda no es un cronograma."""
+    c = re.sub(r"\(1\)|\s", "", celda)
+    return c if CRONOGRAMA.fullmatch(c) else ""
 
 
-def columnas(d):
-    """x donde empiezan las columnas de cronograma y de margen inicial. La de cronograma se ubica por las palabras
-    que parecen categorías (A, B3, B4, C3a…, D5, D6) en la mitad derecha de la página."""
-    ancho = int((d.left + d.width).max())
-    cat = d[d.text.str.fullmatch(r"[|\[(.]?(A|B[34A-Za-z]{0,2}|C3\s?[a-h]?|D[56])[|\])o.]?") & (d.left > ancho * 0.55)]
-    crono = int(cat.left.quantile(0.02)) - 30 if len(cat) >= 3 else int(ancho * 0.66)
-    f = d[d.text.str.match(r"^(Margen|preferencia|inicial)")]
-    margen = int(f.left.min()) - 60 if len(f) else crono + 450
-    return crono, max(margen, crono + 250)
+def categoria(celda):
+    t = celda.strip()
+    if re.match(r"(?i)no se le aplica", t):
+        return EXCLUIDO
+    if re.match(r"(?i)bienes usados", t):
+        return USADO
+    if re.match(r"(?i)ver ap[eé]ndice", t):
+        return REMISION
+    c = clave(t)
+    return {"A": INMEDIATA, "B": GENERAL, "C": HISTORICO, "D": OTROS}[c[0]] if c else PENDIENTE
 
 
-def categoria(texto, b):
-    t = texto.replace("€", "C").replace("O", "0").replace(" ", "")
-    m = re.findall(r"C3[a-hA-H]|D[56]|B[34A-Za-z]|A", t)
-    if not m:
-        return ""
-    c = m[-1]
-    if c.startswith("B"):
-        return b
-    return c[:2] + c[2:].lower()
+def anio_100(c):
+    """Año en que el margen llega a 100% según el Anexo II-B. C3.h ya tiene 100% desde el primer tramo."""
+    return "" if not c else "2006" if c in ("A", "C3.h") else "2012" if c[0] in "BC" else "2017"
 
 
-def leer(carpeta, base, b):
-    filas = []
-    for ruta in sorted(Path(carpeta).glob(f"{base}_[0-9][0-9][0-9][0-9].tsv")):
-        d = pagina(ruta)
-        if d.empty:
-            continue
-        crono, margen = columnas(d)
-        d["text"] = [re.sub(r"\D", "", t) if re.fullmatch(r"\W?\d{8}\W?", t) else t for t in d.text]
-        cods = d[d.text.str.match(CODIGO) & (d.left < crono * 0.35)].sort_values("top")
-        tops = list(cods.top) + [10 ** 6]
-        for i, (_, c) in enumerate(cods.iterrows()):
-            banda = d[(d.top + d.height / 2 >= tops[i] - 15) & (d.top + d.height / 2 < tops[i + 1] - 15)]
-            desc = " ".join(banda[(banda.left > c.left + c.width) & (banda.left < crono)].text)
-            desc = re.sub(r"\s+[|o_\-—.:;']+(?=\s|$)", "", " " + desc).strip(" |_-—.:;'")
-            cr = " ".join(banda[(banda.left >= crono) & (banda.left < margen)].text)
-            mg = re.findall(r"\d{1,3}", " ".join(banda[banda.left >= margen].text))
-            filas.append({"NALADISA_96": c.text, "DESCRIPCION_OCR": desc, "CRONOGRAMA": categoria(cr, b),
-                          "MARGEN_INICIAL": mg[0] if mg and b == "B4" and categoria(cr, b) in ("D5", "D6") else "", "PAGINA": int(ruta.stem[-4:])})
-    return pd.DataFrame(filas)
+def filas(archivo):
+    for linea in (TEXTOS / f"{archivo}.txt").read_text(encoding="utf-8").splitlines():
+        p = [x.strip() for x in linea.split("\t")]
+        if CODIGO.fullmatch(p[0]):
+            yield p + [""] * (5 - len(p))
 
 
-def segunda_lectura(carpeta_txt, base, b):
-    """Cronograma leído del OCR de texto corrido (primer pase), para completar los que faltan."""
-    r = {}
-    for ruta in sorted(Path(carpeta_txt).glob(f"{base}_[0-9][0-9][0-9][0-9].txt")):
-        for linea in ruta.read_text(encoding="utf-8").splitlines():
-            m = re.match(r"[\s|¡_\-.']*(\d{8})\b(.*)", linea)
-            if m:
-                c = categoria(m.group(2)[-25:], b)
-                if c:
-                    r.setdefault(m.group(1), c)
-    return r
+def textil(codigo):
+    return 50 <= int(codigo[:2]) <= 63
 
 
-def main(carpeta, salida, carpeta_txt=None):
-    for base, (nombre, b) in APENDICES.items():
-        d = leer(carpeta, base, b)
-        if d.empty:
-            continue
-        d = d.drop_duplicates("NALADISA_96")
-        d["LECTURA"] = "columnas"
-        if carpeta_txt:
-            r = segunda_lectura(carpeta_txt, base, b)
-            vacio = d.CRONOGRAMA == ""
-            d.loc[vacio, "CRONOGRAMA"] = d.loc[vacio, "NALADISA_96"].map(r).fillna("")
-            d.loc[vacio & (d.CRONOGRAMA != ""), "LECTURA"] = "texto corrido"
-            faltan = sorted(set(r) - set(d.NALADISA_96))
-            extra = pd.DataFrame({"NALADISA_96": faltan, "DESCRIPCION_OCR": "", "CRONOGRAMA": [r[c] for c in faltan],
-                                  "MARGEN_INICIAL": "", "PAGINA": "", "LECTURA": "texto corrido"})
-            d = pd.concat([d, extra]).sort_values("NALADISA_96")
-        d["PAGINA"] = d.PAGINA.astype(str).str.replace(".0", "", regex=False)
-        nomen = Path(__file__).resolve().parent.parent / "docs" / "ace72" / "tablas" / "colombia_otorga_al_mercosur.csv"
-        validos = set(pd.read_csv(nomen, dtype=str).NALADISA_96.str.replace(".", "", regex=False))
-        malos = ~d.NALADISA_96.isin(validos)
-        print(nombre, "códigos que no existen en la NALADISA 96 (error de OCR, se descartan):", int(malos.sum()))
-        d = d[~malos]
-        d.to_csv(Path(salida) / f"{nombre}.csv", index=False, encoding="utf-8-sig", quoting=csv.QUOTE_MINIMAL)
-        print(nombre, len(d), "productos;", (d.CRONOGRAMA == "").sum(), "sin cronograma;",
-              d.CRONOGRAMA.value_counts().to_dict())
-    unir(salida)
+def requisitos():
+    d = pd.DataFrame([p[:3] for p in filas("anexo_v_apendice_2")],
+                     columns=["NALADISA_96", "DESCRIPCION", "REQUISITO_ESPECIFICO_DE_ORIGEN"])
+    return d
 
 
-# Año en que el margen llega a 100% según el Anexo II-B (A = inmediata, al entrar en vigor el Acuerdo)
-CIEN = {"A": "2006", "B3": "2012", "B4": "2012", "D5": "2017", "D6": "2017"}
-CIEN.update({f"C3{x}": "2012" for x in "abcdefgh"})
+def lista(archivo, otorgante, beneficiario, apendice):
+    d = pd.DataFrame([p[:4] for p in filas(archivo)], columns=["NALADISA_96", "DESCRIPCION", "CRONOGRAMA", "MARGEN_INICIAL"])
+    d["CATEGORIA"] = d.CRONOGRAMA.map(categoria)
+    d["LLAMADA_1"] = ["sí" if "(1)" in c else "" for c in d.CRONOGRAMA]
+    d["OTORGANTE"], d["BENEFICIARIO"], d["APENDICE"] = otorgante, beneficiario, apendice
+    return d
 
 
-def unir(salida):
-    """Una fila por producto con lo que da cada país al otro."""
-    s = Path(salida)
-    pe = pd.read_csv(s / "peru_a_paraguay.csv", dtype=str).fillna("")
-    py = pd.read_csv(s / "paraguay_a_peru.csv", dtype=str).fillna("")
-    d = pe[["NALADISA_96", "DESCRIPCION_OCR", "CRONOGRAMA", "MARGEN_INICIAL"]].rename(columns={
-        "CRONOGRAMA": "PERU_A_PARAGUAY", "MARGEN_INICIAL": "PERU_MARGEN_INICIAL"}).merge(
-        py[["NALADISA_96", "DESCRIPCION_OCR", "CRONOGRAMA"]].rename(columns={
-            "CRONOGRAMA": "PARAGUAY_A_PERU", "DESCRIPCION_OCR": "D2"}), on="NALADISA_96", how="outer").fillna("")
-    d["DESCRIPCION_OCR"] = [a if len(a) >= len(b) else b for a, b in zip(d.DESCRIPCION_OCR, d.D2)]
-    d["PERU_100_DESDE"] = d.PERU_A_PARAGUAY.map(CIEN).fillna("")
-    d["PARAGUAY_100_DESDE"] = d.PARAGUAY_A_PERU.map(CIEN).fillna("")
-    cap = d.NALADISA_96.str[:2].astype(int)
-    d["NOTA"] = ["Textil: programa en suspenso entre Perú y Paraguay salvo los productos del Apéndice 2 del Anexo V"
-                 if 50 <= c <= 63 else "" for c in cap]
-    cols = ["NALADISA_96", "DESCRIPCION_OCR", "PERU_A_PARAGUAY", "PERU_MARGEN_INICIAL", "PERU_100_DESDE",
-            "PARAGUAY_A_PERU", "PARAGUAY_100_DESDE", "NOTA"]
-    d[cols].sort_values("NALADISA_96").to_csv(s / "preferencias_paraguay_peru.csv", index=False, encoding="utf-8-sig")
-    print("preferencias_paraguay_peru:", len(d), "productos")
+def tratamientos():
+    """Apéndices VII y VIII: la primera fila de cada código es el título; cada una de las siguientes, un tratamiento."""
+    out = []
+    for ap, (archivo, otorga, recibe) in DESGLOSES.items():
+        titulo, anterior = "", ""
+        for cod, desc, margen, crono, obs in (p[:5] for p in filas(archivo)):
+            if not crono and not margen:
+                titulo, anterior = desc, cod
+                continue
+            assert cod == anterior and clave(crono), (ap, cod, desc, crono)
+            out.append([cod, titulo, desc, otorga, recibe, crono, categoria(crono), margen, obs, ap, "sí", "sí", ""])
+    d = pd.DataFrame(out, columns=["NALADISA_96", "DESCRIPCION_GENERAL", "DESCRIPCION_ESPECIFICA", "OTORGANTE", "BENEFICIARIO",
+                                   "CRONOGRAMA", "CATEGORIA", "MARGEN_INICIAL", "OBSERVACIONES", "APENDICE",
+                                   "EN_LISTA_ORIGINAL", "EN_LISTA_ACTUALIZADA", "PROTOCOLO"])
+    m = (d.APENDICE == "VIII") & (d.NALADISA_96 == "10059090")
+    d.loc[m, ["EN_LISTA_ACTUALIZADA", "PROTOCOLO"]] = ["no", f"Eliminado del Apéndice VIII: {P4}, artículo 3"]
+    m = (d.OTORGANTE == "Paraguay") & d.NALADISA_96.isin(P4_ART5)
+    d.loc[m, "PROTOCOLO"] = f"Paraguay otorga 100%: {P4}, artículo 5"
+    base = ["10059020", "En grano"]
+    fin = ["Perú", "Paraguay", "D6", OTROS]
+    nuevos = [base + ["Maíz amarillo duro"] + fin + ["95", "Cupo anual 60.000 toneladas"],
+              base + ["Los demás"] + fin + ["", ""]]
+    n = pd.DataFrame([x + ["VIII", "no", "sí", f"Incorporado: {P4}, artículo 4"] for x in nuevos], columns=d.columns)
+    d = pd.concat([d, n], ignore_index=True)
+    cupo = d.OBSERVACIONES.str.extract(r"(?i)cupo\s+anual\s+(?:de\s+)?([\d.]+)\s+toneladas")[0].fillna("")
+    d.insert(9, "CUPO_ANUAL_TONELADAS", cupo.str.replace(".", "", regex=False))
+    d.insert(10, "CONDICIONES", [AGRO if re.search(r"(?i)r[eé]gimen agropecuario", o) else TEXTIL if textil(c) else ""
+                                 for o, c in zip(d.OBSERVACIONES, d.NALADISA_96)])
+    return d.sort_values(["APENDICE", "NALADISA_96"], kind="stable")
+
+
+def actualizar(d, origen, varios):
+    """Aplica el Protocolo 4 y clasifica el tratamiento de cada código."""
+    d = d.copy()
+    d["CRONOGRAMA_ORIGINAL"], d["PROTOCOLO"] = d.CRONOGRAMA, ""
+    otorga = d.OTORGANTE.iloc[0]
+    if otorga == "Perú":
+        for cod, nuevo in (("10059020", "Ver Apéndice VIII"), ("10059090", "D6")):
+            d.loc[d.NALADISA_96 == cod, ["CRONOGRAMA", "PROTOCOLO"]] = [nuevo, f"{P4}, artículo 2"]
+    else:
+        d.loc[d.NALADISA_96.isin(P4_ART5), "PROTOCOLO"] = f"100% de preferencia: {P4}, artículo 5"
+    d["CATEGORIA"] = d.CRONOGRAMA.map(categoria)
+    v = varios[(varios.OTORGANTE == otorga) & (varios.EN_LISTA_ACTUALIZADA == "sí")]
+    trat, desde, margen, notas = [], [], [], []
+    for r in d.itertuples():
+        c, sub = clave(r.CRONOGRAMA), v[v.NALADISA_96 == r.NALADISA_96]
+        art5 = "artículo 5" in r.PROTOCOLO
+        anio = "2007" if art5 else anio_100(c) or (max(anio_100(clave(x)) for x in sub.CRONOGRAMA) if len(sub) else "")
+        nota = []
+        if r.CATEGORIA in (EXCLUIDO, USADO, PENDIENTE):
+            t = r.CATEGORIA
+        elif textil(r.NALADISA_96) and r.NALADISA_96 not in origen:
+            t, nota = SUSPENDIDO, [TEXTIL]
+        elif r.LLAMADA_1:
+            t, nota = CONDICIONADA, [AGRO]
+        elif r.CATEGORIA == REMISION and not art5:
+            t = VARIOS
+        else:
+            t = COMPLETA
+        if r.CATEGORIA == REMISION:
+            assert len(sub), r.NALADISA_96
+            if sub.CUPO_ANUAL_TONELADAS.any():
+                nota.append(CUPO)
+            nota.append(f"{len(sub)} tratamientos: ver el detalle en los Apéndices VII y VIII")
+        if t in (EXCLUIDO, USADO, PENDIENTE, SUSPENDIDO):
+            anio = ""
+        if r.MARGEN_INICIAL:
+            nota.append(f"Margen inicial de {r.MARGEN_INICIAL}% (histórico)")
+        trat.append(t), desde.append(anio), margen.append("100" if anio else ""), notas.append("; ".join(nota))
+    d["TRATAMIENTO"], d["CIEN_DESDE"], d["MARGEN_AL_FINAL_DEL_CRONOGRAMA"], d["NOTA"] = trat, desde, margen, notas
+    return d
+
+
+def guardar(d, nombre):
+    ruta = TABLAS / f"{nombre}.csv"
+    d.to_csv(ruta, index=False, encoding="utf-8-sig", lineterminator="\n")
+    csv_a_excel.convertir(ruta)
+    print(f"{nombre}: {len(d)} filas")
+
+
+def main():
+    req = requisitos()
+    origen = set(req.NALADISA_96)
+    guardar(req, "requisitos_origen_paraguay_peru")
+    varios = tratamientos()
+    guardar(varios, "tratamientos_apendices_VII_VIII")
+    act = {}
+    for nombre, args in LISTAS.items():
+        d = lista(*args)
+        assert len(d) == d.NALADISA_96.nunique() == 6524, nombre
+        ap = "VII" if args[1] == "Paraguay" else "VIII"
+        remite = set(d.loc[d.CATEGORIA == REMISION, "NALADISA_96"])
+        assert remite == set(varios[(varios.APENDICE == ap) & (varios.EN_LISTA_ORIGINAL == "sí")].NALADISA_96), ap
+        guardar(d, nombre)
+        act[args[1]] = actualizar(d, origen, varios)
+    campos = ["CRONOGRAMA", "MARGEN_INICIAL", "CATEGORIA", "TRATAMIENTO", "CIEN_DESDE", "MARGEN_AL_FINAL_DEL_CRONOGRAMA",
+              "PROTOCOLO", "NOTA", "CRONOGRAMA_ORIGINAL"]
+    lados = []
+    for pais, pre in (("Perú", "PERU"), ("Paraguay", "PARAGUAY")):
+        x = act[pais].set_index("NALADISA_96")
+        lados.append(x[campos].rename(columns=lambda c: f"{pre}_{c}"))
+    base = act["Perú"].set_index("NALADISA_96")[["DESCRIPCION"]]
+    d = base.join(lados).reset_index()
+    d["TEXTIL"] = ["" if not textil(c) else "con requisito de origen" if c in origen else "sin requisito de origen" for c in d.NALADISA_96]
+    guardar(d, "preferencias_paraguay_peru")
+    p4 = pd.concat([x[x.PROTOCOLO != ""] for x in act.values()])
+    guardar(p4[["NALADISA_96", "DESCRIPCION", "OTORGANTE", "BENEFICIARIO", "CRONOGRAMA_ORIGINAL", "CRONOGRAMA", "PROTOCOLO"]]
+            .rename(columns={"CRONOGRAMA": "CRONOGRAMA_ACTUALIZADO"}), "protocolo_4_paraguay_peru")
+    for pre in ("PERU", "PARAGUAY"):
+        print(pre, d[f"{pre}_TRATAMIENTO"].value_counts().to_dict())
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    main()

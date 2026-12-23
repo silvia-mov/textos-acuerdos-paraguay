@@ -1,0 +1,1698 @@
+﻿CODIGO_NALADISA_1993,DOBLE_TRATAMIENTO,DESCRIPCION,OBSERVACION,PREFERENCIA_PCT
+0102.10.00,,Reprodutores de raça pura,,70
+0102.90.90,,Outros,,70
+0105.11.00,,Galos e galinhas,,50
+0302.11.00,,"Trutas (Salmo trutta, salmo gairdneri, Salmo clarki, Salmo aguabonita, Salmo gilae)",,80
+0302.31.00,,Atuns-brancos ou albacoras (Thunnus alalunga),,50
+0302.32.00,,Albacoras-de-laje ou atuns-de-barbatanas-amarelas (Thunnus albacares),,50
+0302.33.00,,Bonitos-listrados ou bonitos-de-ventre-raiado,,70
+0302.69.00,,Outros,,50
+0303.10.00,,"Salmões-do-pacifico (Oncorhynchus spp.), exceto os fígados, ovas e lácteas",,50
+0303.21.00,,"Trutas (Salmo trutta, Salmo gairdneri, Salmo clarki, Salmo aguabonita, Salmo gilae)",,100
+0303.22.00,,Salmões-do-atlantico (Salmo salar) e salmões-do-danúbio (Hucho hucho),,50
+0303.29.00,,Outros,,50
+0303.31.00,,"Linguados-gigantes ou hipoglossos (Reinhardtius hippoglossoides, Hipoglossus hippoglossus, Hippoglossus stenolepis)",,50
+0303.32.00,,Solhas (Pleuronectes platessa),,50
+0303.33.00,,Linguados (Solea spp.),,100
+0303.39.00,,Outros,,100
+0303.41.00,,Atuns-brancos ou albacoras (Thunnus alalunga),,100
+0303.42.00,,Albacoras-de-laje ou atuns-de-barbatanas-amarelas (Thunnus albacares),,100
+0303.43.00,,Bonitos-listrados ou bonitos-de-ventre-raiado,,100
+0303.49.00,,Outros,,100
+0303.50.00,,"Arenques (Clupea harengus, Clupea pallasii), exceto os fígados, ovas e lácteas",,50
+0303.60.00,,"Bacalhaus (Gadus morhua, Gadus ogac, Gadus macrocephalus), exceto os fígados, ovas e lácteas",,60
+0303.71.00,,"Sardinhas (Sardina pilchardus, Sardinops spp.), sardinelas (Sardinella spp.) e espadilhas (Sprattus sprattus)",,100
+0303.72.00,,Hadoques (eglefins) (Melanogrammus aeglefinus),,75
+0303.73.00,,Peixes-carvao (Pollachius virens),,50
+0303.74.00,,"Cavalas (Scomber scombrus, Scomber australasicus, Scomber japonicus)",,100
+0303.75.00,,Esqualos,,100
+0303.76.00,,Enguias (Anguilla spp.),,100
+0303.77.00,,"Lobos-do-mar ou labros (Dicentrarchus labrax, Dicentrarchus punctatus)",,50
+0303.78.00,,Merluzas (<<Merluccius spp.>>) e abróteas (<<Urophycis spp.>>),,100
+0303.79.00,,Outros,,100
+0303.80.00,,"Fígados, ovas e lácteas",,50
+0304.10.10,,Filés,,80
+0304.10.90,,Outros,,100
+0304.20.00,,Filês congelados,,100
+0304.90.00,,Outros,,100
+0305.10.00,,"Farinhas, pós e ""pellets"", de peixe, próprios para alimentação humana",,100
+0305.20.10,,Secos,,50
+0305.20.30,,Salgados ou em salmoura,,50
+0305.30.10,,Secos,,100
+0305.30.20,,Salgados ou em salmoura,,100
+0305.49.00,,Outros,,50
+0305.59.00,,Outros,,100
+0305.61.00,,"Arenques (Clupea harengus, Clupea pallasii)",,50
+0305.62.00,,"Bacalhaus (Gadus morhua, Gadus ogac, Gadus macrocephalus)",,50
+0305.63.00,,Anchovas (Engraulis spp.),,100
+0305.69.00,,Outros,,100
+0306.11.00,,"Lagostas (Palinurus spp., Panulirus spp., Jasus spp.)",,100
+0306.12.00,,"Lavagantes (""homards"") (Homarus spp.)",,50
+0306.13.00,,Camarões,,100
+0306.14.10,,Santolas (Lithodes antarcticus),,50
+0306.14.90,,Outros,,50
+0306.19.00,,"Outros, incluídos as farinhas, pós e ""pellets"", de crustáceos, próprios para alimentação humana",,70
+0306.21.10,,Vivas,,100
+0306.21.20,,Frescas ou refrigeradas,,50
+0306.21.30,,"Secas, salgadas ou em salmoura",,50
+0306.22.30,,"Secos, salgados ou em salmoura",,50
+0306.23.10,,Vivos,,50
+0306.23.20,,Frescos ou refrigerados,,100
+0306.23.30,,"Secos, salgados ou em salmoura",,50
+0306.24.10,,Vivos,,50
+0306.24.30,,"Secos, salgados ou em salmoura",,50
+0306.29.10,,Vivos,,50
+0306.29.20,,Frescos ou refrigerados,,50
+0306.29.30,,"Secos, salgados ou em salmoura",,50
+0306.29.40,,"Farinhas, pós e ""pellets""",,70
+0307.10.10,,Vivas,,70
+0307.10.20,,Frescas ou refrigeradas,,50
+0307.10.30,,Congeladas,,70
+0307.10.40,,"Secas, salgadas ou em salmoura",,50
+0307.21.10,,Vivos,,50
+0307.21.20,,Frescos ou refrigerados,,100
+0307.29.10,,Congelados,,100
+0307.29.20,,"Secos, salgados ou em salmoura",,50
+0307.31.10,,Vivos,,50
+0307.31.20,,Frescos ou refrigerados,,50
+0307.39.10,,Congelados,,50
+0307.39.20,,"Secos, salgados ou em salmoura",,50
+0307.41.10,,Vivos,,50
+0307.41.20,,Frescos ou refrigerados,,50
+0307.49.10,,Congelados,,100
+0307.49.20,,"Secos, salgados ou em salmoura",,50
+0307.51.10,,Vivos,,50
+0307.51.20,,Frescos ou refrigerados,,100
+0307.59.10,,Congelados,,100
+0307.59.20,,"Secos, salgados ou em salmoura",,100
+0307.60.10,,Vivos,,50
+0307.60.20,,Frescos ou refrigerados,,50
+0307.60.30,,Congelados,,70
+0307.60.40,,"Secos, salgados ou em salmoura",,50
+0307.91.10,,Moluscos vivos,,50
+0307.91.21,,"""Locos"" (Concholepas concholepas)",,50
+0307.91.22,,Caramujos marinhos,,50
+0307.91.29,,Outros,,50
+0307.91.31,,Das espécies utilizadas principalmente para consumo humano,,50
+0307.91.39,,Outros,,50
+0307.91.41,,Ouriços-do-mar,,50
+0307.91.49,,Outros,,50
+0307.99.11,,"""Locos"" (Concholepas concholepas)",,50
+0307.99.12,,Caramujos marinhos,,50
+0307.99.19,,Outros,,75
+0307.99.20,,"Moluscos secos, salgados ou em salmoura",,50
+0307.99.31,,Ouriços-do-mar,,50
+0307.99.39,,Outros,,50
+0307.99.40,,"Outros invertebrados aquaticos secos, salgados ou em salmoura",,50
+0307.99.50,,"Farinhas, pós e ""pellets"" de moluscos e outros invertebrados aquáticos",,70
+0407.00.10,,Para incubação,,70
+0407.00.90,,Outros,,10
+0409.00.00,,Mel natural,,20
+0511.91.20,,Desperdícios de peixe,,80
+0511.99.10,,Cochonila e insetos semelhantes,,100
+0602.10.00,,Estacas e outras partes de plantas para plantar não enraizadas e enxertos,,70
+0602.20.00,,"Árvores, arbustos e silvados, de frutos coméstiveis, enxertados ou não",,75
+0602.30.00,,"Rododendros e azaleias, enxertados ou não",,75
+0602.40.00,,"Roseiras, enxertadas ou não",,60
+0602.99.00,,Outras,,80
+0603.10.00,,Frescos,,100
+0603.90.00,,Outros,,40
+0604.91.00,,Frescos,,40
+0604.99.00,,Outros,,40
+0701.90.00,,Outras,,60
+0702.00.00,,"Tomates, frescos ou refrigerados",,50
+0703.10.10,,Cebolas,,80
+0703.10.20,,Chalotas,,50
+0703.20.00,,Alho,,50
+0704.10.00,,Couve-flor e brócolos,,40
+0705.11.00,,Repolhudas,,50
+0705.19.00,,Outras,,50
+0706.10.10,,Cenouras,,80
+0707.00.00,,"Pepinos e pepininhos (""cornichons""), frescos ou refrigerados",,50
+0708.10.00,,Ervilhas («Pisum sativum»),,80
+0708.20.00,,"Feijões («Vigna spp., Phaseolus spp.»)",,100
+0709.10.00,,Alcachofras,,100
+0709.20.00,,Aspargos,,100
+0709.30.00,,Berinjelas,,50
+0709.51.00,,Cogumelos,,75
+0709.52.00,,Trufas,,50
+0709.90.90,,Outros,,50
+0710.10.00,,Batatas,,100
+0710.22.00,,"Feijões (Vigna spp., Phaseolus spp.)",,100
+0710.40.00,,Milho doce,,100
+0710.80.10,,Aspargos,,100
+0710.80.90,,Outros,,100
+0710.90.00,,Misturas de produtos hortícolas,,50
+0711.20.00,,Azeitonas,,100
+0711.90.19,,Outros,,30
+0712.20.00,,Cebolas,,80
+0712.90.11,,Alhos,,40
+0712.90.19,,Outros,,20
+0713.20.90,,Outros,,70
+0713.31.90,,Outros,,100
+0713.32.90,,Outros,,100
+0713.33.90,,Outros,,100
+0713.39.90,,Outras,,100
+0713.50.90,,Outras,,80
+0713.90.90,,Outras,,100
+0801.20.00,,Castanhas-do-Pará,,50
+0801.30.00,,Castanhas de caju,,60
+0802.90.10,,Pinhões,,50
+0804.20.20,,Secos,,100
+0804.30.00,,Abacaxis (ananases),,60
+0804.40.00,,Abacates,,50
+0804.50.10,,Goiabas,,30
+0804.50.20,,Mangas e mangostões,,70
+0805.30.00,,Limões (Citrus limon e Citrus limonum) e limas (Citrus aurantifolia),,75
+0805.90.00,,Outros,,35
+0806.10.00,,Frescas,,100
+0807.10.20,,Melancias,,10
+0808.10.00,,Maçãs,,100
+0809.30.10,,"Pêssegos, exceto nectarinas",,30
+0810.10.00,,Morangos,,50
+0810.20.00,,"Framboesas, amoras, incluídas as silvestres, e amoras-framboesas",,75
+0810.90.90,,Outras,,50
+0811.10.10,,Sem adição de açúcar nem de outros edulcorantes,,50
+0811.10.20,,Com adição de açúcar,,50
+0811.10.90,,Outros,,30
+0811.90.20,,Adicionadas de açúcar ou de outros edulcorantes,,50
+0811.90.90,,Outros,,50
+0813.20.20,,Sem caroço,,50
+0814.00.10,,De citricos,,50
+0901.11.10,,Em grão,,40
+0901.11.90,,Outros,,50
+0901.12.10,,Em grão,,40
+0901.21.10,,Em grão,,40
+0901.21.90,,Outros,,40
+0902.20.00,,Chá verde (não fermentado) apresentado de qualquer outra forma,,50
+0902.40.00,,"Chá preto (fermentado) e chá parcialmente fermentado, apresentado de qualquer outra forma",,100
+0904.11.00,,Não triturada nem em pó,,50
+0904.12.00,,Triturada ou em pó,,30
+0904.20.11,,Triturados ou em pó,,100
+0904.20.19,,Outros,,100
+0904.20.90,,Outros,,100
+0907.00.00,,"Cravo-da-índia (frutos, flores e pedúnculos)",,50
+0910.10.00,,Gengibre,,50
+0910.30.00,,Açafrão-da-terra,,100
+1008.90.00,,Outros cereais,,50
+1102.20.00,,Farinha de milho,,35
+1102.30.00,,Farinha de arroz,,35
+1102.90.10,,De aveia,,50
+1102.90.90,,Outras,"De ""kiwicha"" e ""quinua""",100
+1105.10.10,,Farinha,,60
+1105.10.20,,Sêmola,,60
+1106.20.90,,Outras,"De ""maca""",50
+1106.30.10,,De bananas,,70
+1106.30.90,,Outros,"Farinha de ""lúcuma""",40
+1107.10.10,,De cevada,,80
+1107.20.10,,De cevada,,80
+1108.13.00,,Fécula de batata,,100
+1207.40.90,,Outras,,70
+1209.21.00,,De alfafa,,50
+1209.99.10,,De árvores frutíferas ou florestais,,50
+1209.99.90,,Outros,,50
+1211.90.11,,Boldo,,50
+1211.90.40,,Orégão,,100
+1211.90.91,,Timbo (Lonchocarpus spp.),,100
+1211.90.99,1 / 2,Outros,"De unha de gato, maca, sangue de grau, “hercampuri”, “pasuchaca”, “chancapiedra”",100
+1211.90.99,2 / 2,Outros,Resto do ítem,60
+1212.99.90,,Outros,,50
+1301.90.19,,Outras,"Borracha de ""tara""",100
+1302.14.10,,De piretro,,80
+1302.14.90,,Outros,,80
+1302.39.00,,Outros,,40
+1404.10.10,,Urucum,,100
+1404.10.90,1 / 2,Outras,"""Tara” em pó",100
+1404.10.90,2 / 2,Outras,Resto do ítem,50
+1404.20.00,,Línteres de algodão,,50
+1504.10.11,,Óleo em bruto,,50
+1504.10.19,,Outros,,50
+1504.10.91,,Óleo em bruto,,50
+1504.10.99,,Outros,,50
+1504.20.10,,Gorduras e óleos em bruto,,100
+1504.20.90,,Outros,,100
+1504.30.11,,Gorduras e óleos em bruto,,50
+1504.30.19,,Outros,,50
+1504.30.91,,Gorduras e óleos em bruto,,50
+1509.10.00,,Virgens,,100
+1510.00.10,,Óleo em bruto,,50
+1510.00.90,,Outros,,50
+1511.10.00,,Óleos em bruto,,60
+1511.90.00,,Outros,Manteiga de palma,100
+1513.21.10,,"De amêndoas de palmeiras, exceto babaçu",,60
+1515.30.10,,Óleo em bruto,,40
+1515.50.10,,Óleo em bruto,,30
+1515.50.90,,Outros,,30
+1516.10.10,,De peixe,,75
+1518.00.53,,De rícino,,40
+1519.12.00,,Ácido oléico (oleina),,50
+1519.19.00,,Outros,,50
+1520.10.10,,Glicerina em bruto,,50
+1520.90.00,,"Outras, incluída a glicerina sintética",,50
+1521.10.10,,"De ""candelila""",,40
+1521.10.20,,De carnaúba,,60
+1521.90.19,,Outras,,50
+1601.00.91,,De fígado,,50
+1601.00.99,,Outros,,50
+1602.10.10,,De carne ou de miúdos de bovinos,,50
+1602.10.20,,Das demais carnes ou miúdos,,50
+1602.10.30,,De sangue,,50
+1602.20.10,,De bovinos,,50
+1602.20.20,,De ovinos,,50
+1602.41.00,,Pernas e respectivos pedaços,,50
+1602.42.00,,Paletas e respectivos pedaços,,20
+1602.49.20,,De língua,,50
+1602.49.90,,Outros,,20
+1602.90.10,,De carne ou de miúdos,,50
+1602.90.20,,De sangue,,50
+1603.00.30,,Extratos e sucos de peixes,,40
+1603.00.40,,"Extratos e sucos de crustáceos, moluscos ou outros invertebrados aquáticos",,40
+1604.12.00,,Arenques,,50
+1604.13.10,,Sardinhas,,60
+1604.13.90,,Outros,,100
+1604.14.10,,Atuns,,50
+1604.14.20,,Bonitos-listrados,,90
+1604.14.30,,Outros bonitos,,90
+1604.15.00,,Cavalas,,100
+1604.16.10,,Files,,100
+1604.16.90,,Outros,,100
+1604.19.00,,Outros,,100
+1604.20.10,,Enchidos,,50
+1604.20.91,,De atuns,,50
+1604.20.92,,De bonitos (Sarda spp.),,70
+1604.20.94,,"De sardinhas, sardinelas e espadilhas",,100
+1604.20.99,,Outras,,100
+1604.30.00,,Caviar e seus sucedâneos,,50
+1605.10.10,,Caranguejos marinhos do gênero Câncer,,75
+1605.10.90,,Outros,,75
+1605.20.00,,Camarões,,70
+1605.40.10,,Lagostas,,50
+1605.40.20,,Cracas (Balanus spp.),,50
+1605.40.90,,Outros,,50
+1605.90.10,,Sibas e sepias; lulas; polvos,,50
+1605.90.20,,Amêijoas,,100
+1605.90.30,,Berbigões,,50
+1605.90.41,,"""Choros"" ou ""choros zapato"" (Choromytilus chorus); ""cholga"" ou ""cholgua"" (Aulacomya ater ater, Aulacomya magellanica)",,50
+1605.90.49,,Outros,,70
+1605.90.71,,abalones (Haliotis tuberculata),,70
+1605.90.72,,"""Locos""",,100
+1605.90.73,,"""Machas"" (Mesodesma donacium, Solen macha)",,80
+1605.90.79,,Outros,,50
+1605.90.91,,Ouriços-do-mar,,50
+1605.90.99,,Outros,,50
+1801.00.10,,Cru,,80
+1802.00.10,,Cascas e películas,,50
+1802.00.20,,Tortas,,50
+1802.00.90,,Outros,,50
+1803.10.00,,Não desengordurada,,80
+1803.20.00,,Total ou parcialmente desengordurada,,80
+1804.00.00,,"Manteiga, gordura e óleo, de cacau",,60
+1805.00.00,,"Cacau em pó, sem adição de açúcar ou de outros edulcorantes",,40
+1806.10.00,,"Cacau em pó, con adição de açúcar ou de outros edulcorantes",,50
+1806.32.90,,Outros,,30
+1901.10.90,,Outras,"A base de ""kiwicha"" e ""quinua""",50
+1901.90.90,,Outros,"A base de ""kiwicha"" e ""quinua""",50
+1902.20.00,,Massas alimentícias recheadas (mesmo cozidas ou preparadas de outro modo),,20
+1902.30.00,,Outras massas alimentícias,,20
+1905.10.00,,"Pao crocante denominado ""Knaeckbrot""",,20
+1905.30.90,,Outros,,30
+1905.90.99,,Outros,,30
+2001.10.00,,"Pepinos e pepininhos (""cornichons"")",,75
+2001.20.00,,Cebolas,,50
+2001.90.10,,Azeitonas,,35
+2001.90.30,,Palmitos,,100
+2001.90.90,1 / 2,Outros,De alcachofra,100
+2001.90.90,2 / 2,Outros,Resto do ítem,50
+2002.10.00,,Tomates inteiros ou em pedaços,,40
+2002.90.00,,Outros,,80
+2003.10.00,,Cogumelos,,60
+2004.10.00,,Batatas,,50
+2004.90.20,,Aspargos,,80
+2004.90.50,,Milho doce (Zea mays var. saccharata),,50
+2005.40.00,,Ervilhas (Pisum sativum),,50
+2005.51.00,,Em grão,,100
+2005.59.00,,Outros,,100
+2005.60.00,,Aspargos,,100
+2005.70.00,,Azeitonas,,100
+2005.80.00,,Milho doce (Zea mays var. saccharata),,50
+2005.90.10,,Alcachofras,,100
+2005.90.20,,Pepinos,,50
+2007.10.00,,Preparações homogeneizadas,,35
+2007.91.10,,"Doces, geléias e ""marmelades""",,40
+2007.99.10,,"Doces, geléias e ""marmelades""",,50
+2007.99.24,,De goiaba,,70
+2007.99.29,,Outros,,50
+2008.19.20,,Outras frutas de casca rija,,50
+2008.20.10,,"Em água edulcorada, incluído o xarope",,50
+2008.20.20,,Em álcool,,30
+2008.20.90,,Outros,,50
+2008.80.10,,"Em água edulcorada, incluído o xarope",,50
+2008.80.90,,Outros,,50
+2008.91.00,,Palmitos,,100
+2008.92.10,,"Em água edulcorada, incluído o xarope",,40
+2008.99.12,,"Abrico-do-pará e sapota (""mamey"")",,50
+2008.99.13,,Mangas,,40
+2008.99.15,,Mamão,,40
+2008.99.19,,Outras,,50
+2008.99.99,,Outras,,50
+2009.30.10,,De limão,,40
+2009.40.00,,Suco de abacaxi (ananas),,50
+2009.50.00,,Suco de tomate,,50
+2009.60.10,,Não concentrado,,50
+2009.60.20,,Concentrado,,50
+2009.70.00,,Suco de maçã,,50
+2009.80.10,,De frutas,,50
+2009.80.20,,De produtos hortícolas,,50
+2009.90.00,,Misturas de sucos,,50
+2101.10.10,,Café solúvel,,30
+2101.10.90,,Outros,,30
+2102.10.10,,Leveduras-mãe para cultura,,40
+2102.10.90,,Outras,,50
+2103.10.00,,Molho de soja,,50
+2103.20.10,,"""Ketchup""",,50
+2103.20.90,,Outras,,50
+2103.30.20,,Mostarda preparada,,35
+2103.90.90,,Outros,,60
+2104.10.00,,Preparações para caldos e sopas; caldos e sopas preparados,,40
+2105.00.00,,"Sorvetes e produtos semelhantes, mesmo contendo cacau",,50
+2106.10.00,,Concentrados de proteínas e substâncias protéicas texturizadas,,40
+2106.90.10,,Hidrolisatos de proteínas,,50
+2106.90.30,,"Pós, mesmo adicionados de açúcar ou de outros edulcorantes, para preparação de pudins, cremes, sorvetes, gelatinas e semelhantes",,50
+2106.90.90,,Outras,,60
+2202.90.00,,Outras,,50
+2203.00.00,,Cervejas de malte,,60
+2208.20.10,,"De vinho (por exemplo: conhaque, ""brandy"", ""pisco"")",,100
+2208.40.00,,Cachaça e caninha (run e tafiá),,50
+2208.90.31,,Anis ou anisado,,35
+2208.90.32,,Cremes,,50
+2208.90.39,,Outros,,35
+2301.20.10,,De peixes,,100
+2301.20.90,,Outros,,60
+2308.90.00,,Outros,,80
+2309.10.10,,Biscoitos,,50
+2309.10.90,,Outros,,50
+2309.90.99,1 / 2,Outros,Alimentos balanceados para camarões,100
+2309.90.99,2 / 2,Outros,Resto do ítem,40
+2401.10.10,,"Em folhas, não secas nem fermentadas",,40
+2401.10.20,,"Em folhas secas ou fermentadas, tipo capeiro",,40
+2401.20.10,,"Em folhas secas ou fermentadas, tipo capeiro",,40
+2401.20.20,,"Em folhas secas, em secador de ar quente (""flue cured""), do tipo ""Virginia""",,40
+2401.20.90,,Outros,,40
+2403.91.00,,"Fumo ""homogeneizado"" ou ""reconstituído""",,30
+2501.00.10,,Sal (incluídos o sal de mesa e o sal desnaturado),,75
+2501.00.90,,Outros,,30
+2502.00.00,,Piritas de ferro não ustuladas,,50
+2503.10.10,,Em bruto (enxofre nativo),,50
+2503.10.20,,Não refinado,,50
+2503.90.00,,Outros,,50
+2508.10.00,,Bentonita,,75
+2508.60.00,,Mulita,,30
+2510.10.10,,Fosfatos de cálcio naturais (fosfatos tricálcicos ou fosforitas),,75
+2510.20.10,,Fosfatos de cálcio naturais (fosfatos tricálcicos ou fosforitas),,50
+2511.10.00,,Sulfato de bário natural (baritina),,80
+2513.11.00,,"Em bruto ou em fragmentos irregulares, incluída a pedra-pomes esmagada (""brimskies"")",,60
+2513.19.00,,Outras,,50
+2517.10.00,,"Calhaus, cascalho, pedras britadas, dos tipos geralmente usados em concreto (betão) ou para empedramento de estradas, de vias férreas ou outros balastros, seixos rolados e sílex, mesmo tratados termicamente",,100
+2517.49.00,,Outros,,100
+2519.90.20,,Magnésia calcinada a fundo (sinterizada),,50
+2522.10.00,,Cal viva,,100
+2522.20.00,,Cal apagada,,30
+2522.30.00,,Cal hidráulica,,100
+2523.21.00,,"Cimentos brancos, mesmo corados artificialmente",,100
+2523.29.00,,Outros,,100
+2526.20.10,,Esteatita natural,,30
+2526.20.20,,Talco,,100
+2528.10.00,,Boratos de sódio naturais e seus concentrados (mesmo calcinados),,100
+2528.90.00,,Outros,,100
+2601.11.10,,Hematitas vermelhas (óxidos de ferro),,50
+2601.12.10,,Hematitas vermelhas (óxidos de ferro),,50
+2602.00.10,,Braunita (sesquióxido de manganês),,100
+2602.00.20,,Dialogita ou rodocrosita (carbonato de manganês),,100
+2602.00.30,,Hausmanita (óxido salino de manganês),,100
+2602.00.40,,Manganita ou acerdésio (sesquióxido hidratado de manganês),,100
+2602.00.50,,Psilomelanita (bióxido hidratado de manganês),,100
+2602.00.60,,Pirolusita (bioxido de manganês),,100
+2602.00.90,1 / 2,Outros,Bióxido de manganês natural,100
+2602.00.90,2 / 2,Outros,Resto do ítem,50
+2603.00.10,,Atacamita (hidroxicloreto natural de cobre),,100
+2603.00.20,,Azurita (carbonato básico de cobre),,100
+2603.00.30,,Bornita (sulfeto de cobre e de ferro),,100
+2603.00.40,,Calcosina (sulfeto de cobre),,100
+2603.00.50,,Calcopirita ou pirita de cobre (sulfeto de cobre e de ferro),,100
+2603.00.60,,Cuprita (óxido cuproso),,100
+2603.00.70,,Malaquita (carbonato básico de cobre),,100
+2603.00.80,,Tenorita (óxido cúprico),,100
+2603.00.90,,Outros,,100
+2607.00.90,,Outros,,60
+2608.00.10,,Blenda (sulfeto de zinco),,100
+2609.00.10,,Cassiterita (bióxido de estanho),,60
+2611.00.10,,Ferberita (tungstato de ferro),,60
+2613.10.00,,Ustulados,,60
+2613.90.00,,Outros,,100
+2616.10.00,,Minerios de prata e seus concentrados,,50
+2616.90.29,,Outros,,50
+2617.10.00,,Minérios de antimônio e seus concentrados,,50
+2701.11.00,,Antracita,,75
+2701.12.00,,Hulha betuminosa,,75
+2701.19.00,,Outras hulhas,,75
+2701.20.00,,"Briquetes, ovóides e combustíveis sólidos semelhantes, obtidos a partir da hulha",,30
+2704.00.11,,Coques,,50
+2704.00.12,,Semicoques,,50
+2704.00.21,,Coques,,50
+2704.00.22,,Semicoques,,50
+2706.00.10,,Alcatrões de hulha,,30
+2707.50.90,,Outros,,30
+2707.99.00,,Outros,,30
+2708.10.00,,Breu,,30
+2709.00.00,,Óleos brutos de petróleo ou de minerais betuminosos,,50
+2710.00.11,,"Éteres de petróleo (nafta solvente, benzina de extração)",,50
+2710.00.51,,Óleos brancos (de vaselina ou de parafina),,40
+2710.00.52,,"Óleos de fuso (""Spindle oil"")",,40
+2710.00.59,,Outros,,40
+2710.00.61,,Sem conter sabão de alumínio,,50
+2710.00.69,,Outras,,50
+2710.00.91,,Óleos para transformadores e disjuntores,,50
+2711.11.00,,Gás natural,,60
+2711.12.00,,Propano,,60
+2711.13.00,,Butanos,,60
+2711.14.00,,"Etileno, propileno, butileno e butadieno",,50
+2711.19.10,,Metano,,50
+2711.19.90,,Outros,,50
+2711.21.00,,Gás natural,,60
+2712.20.10,,"Parafina, exceto a sintética",,100
+2712.90.90,,"Outros, incluídas as misturas",,75
+2713.11.00,,Não calcinado,,30
+2713.12.00,,Calcinado,,30
+2713.20.00,,Betume de petróleo,,30
+2714.90.00,,Outros,,35
+2715.00.10,,Mastiques betuminosos,,30
+2715.00.20,,"Betumes fluidificados (""Cut-backs"")",,75
+2715.00.90,,Outros,,40
+2801.10.00,,Cloro,,40
+2802.00.00,,Enxofre sublimado ou precipitado; enxofre coloidal,,50
+2803.00.00,,Carbono (negros de carbono e outras formas de carbono não especificadas nem compreendidas em outra parte da nomenclatura),,60
+2804.21.00,,Argônio,,30
+2804.50.00,,Boro; telúrio,,50
+2804.90.00,,Selênio,,60
+2806.10.10,,Em estado gasoso ou liqüefeito,,60
+2806.10.20,,Em solução aquosa,,50
+2807.00.10,,Ácido sulfurico,,100
+2809.20.10,,Ácido fosforico (ortofosfórico),,50
+2810.00.21,,Ácido ortobórico (ácido bórico),,100
+2811.22.10,,"""Sílica gel""",,60
+2811.22.90,,Outros,,60
+2811.23.00,,Dióxido de enxofre,,50
+2811.29.00,,Outros,,70
+2814.10.00,,Amoníaco anidro,,60
+2814.20.00,,Amoníaco em solução aquosa (amônia),,40
+2815.11.00,,Sólido,,70
+2815.12.00,,Em solução aquosa (lixívia de soda cáustica),,70
+2816.10.00,,Hidróxido e peróxido de magnésio,,50
+2817.00.10,,Óxido de zinco (branco de zinco),,100
+2818.10.00,,"Corindo artificial, quimicamente definido ou não",,50
+2818.20.00,,"Óxido de alumínio, exceto o corindo artificial",,80
+2818.30.00,,Hidróxido de alumínio,,50
+2819.90.10,,Trióxido de dicromo (sesquióxido de cromo ou óxido verde) e outros óxidos de cromo,,50
+2820.10.00,,Dióxido de manganês,,100
+2820.90.00,,Outros,,50
+2821.10.10,,Óxidos de ferro,,60
+2824.10.00,,"Monóxido de chumbo (litargírio, massicote)",,100
+2824.20.00,,Mínio (zarcão) e mínio-laranja,,50
+2824.90.00,,Outros,,35
+2825.50.00,,Óxidos e hidróxidos de cobre,,70
+2825.70.00,,Óxidos e hidróxidos de molibdênio,,50
+2825.90.00,,Outros,,75
+2827.33.00,,De ferro,,30
+2827.34.00,,De cobalto,,50
+2827.36.00,,De zinco,,50
+2827.41.00,,De cobre,,75
+2827.49.90,,Outros,,40
+2828.90.11,,De sódio,,30
+2830.10.00,,Sulfetos de sódio,,30
+2831.10.10,,Ditionitos (hidrossulfitos),,30
+2831.10.20,,Sulfoxilatos,,50
+2832.10.00,,Sulfitos de sódio,,75
+2833.11.00,,Sulfato dissódico,,75
+2833.25.00,,De cobre,,100
+2833.26.00,,De zinco,,100
+2833.29.90,1 / 2,Outros,Sulfato de chumbo,100
+2833.29.90,2 / 2,Outros,Resto do ítem,70
+2834.21.00,,De potássio,,50
+2835.10.10,,Fosfinatos (hipofosfitos),,50
+2835.10.20,,Fosfonatos (fosfitos),,50
+2835.25.00,,"Hidrogenoortofosfato de cálcio (""fosfato dicálcico"")",,75
+2835.26.00,,Outros fosfatos de cálcio,,75
+2835.31.00,,Trifosfato de sódio (tripolifosfato de sódio),,50
+2835.39.10,,Pirofosfato de sódio neutro,,40
+2836.20.00,,Carbonato dissódico,,50
+2836.30.00,,Hidrogenocarbonato (bicarbonato) de sódio,,40
+2836.50.00,,Carbonato de cálcio,,40
+2839.11.00,,Metassilicatos,,40
+2839.19.00,,Outros,,50
+2839.20.00,,De potássio,,50
+2839.90.10,,De alumínio,,40
+2839.90.90,,Outros,,40
+2840.19.00,,Outros,,80
+2840.20.10,,De sódio,,80
+2840.20.90,,Outros,,80
+2841.30.00,,Dicromato de sódio,,60
+2847.00.00,,"Peróxido de hidrogênio (água oxigenada), mesmo solidificado com uréia",,50
+2849.20.00,,De silício,,60
+2901.21.00,,Etileno,,60
+2901.22.00,,Propeno (propileno),,50
+2902.20.00,,Benzeno,,50
+2902.30.00,,Tolueno,,30
+2902.41.00,,o-Xileno,,30
+2903.15.00,,"1,2-Dicloroetano (cloreto de etileno)",,50
+2903.21.00,,Cloreto de vinila (cloroetileno),,50
+2905.11.00,,Metanol (alcool metilico),,75
+2905.32.00,,"Propilenoglicol (propano-1,2-diol)",,40
+2905.44.00,,D-glucitol (sorbitol),,50
+2909.19.10,,Éteres acíclicos,,50
+2910.10.00,,Oxirano (óxido de etileno),,50
+2915.70.10,,"Ácido palmítico, seus sais e seus ésteres",,30
+2915.70.33,,Estearato de zinco,,70
+2915.70.39,,Outros,,80
+2916.19.00,,Outros,,70
+2916.20.20,,Aletrina,,50
+2916.20.90,,Outros,,50
+2916.31.10,,Ácido benzóico,,70
+2917.34.00,,Outros ésteres do ácido ortoftálico,,40
+2917.35.00,,Anidrido ftálico,,100
+2917.36.00,,Ácido tereftálico e seus sais,,40
+2917.39.90,,Outros,Ftalato dibásico de chumbo,70
+2918.11.29,,Outros,,50
+2918.14.00,,Ácido cítrico,,40
+2918.15.90,,Outros,,50
+2918.21.10,,Ácido salicílico,,50
+2918.22.10,,Ácido o-acetilsalicílico (aspirina),,40
+2918.23.10,,Salicilato de metila,,50
+2918.23.30,,Salicilato de fenila,,50
+2918.29.90,,Outros,Galato de propila e ácido gálico,90
+2918.90.10,,"Ácido 2,4,diclorofenoxiacético (2,4-D)",,60
+2918.90.90,1 / 2,Outros,Tiratricol,70
+2918.90.90,2 / 2,Outros,Resto do ítem,60
+2921.11.00,,"Mono, di-ou trimetilamina e seus sais",,20
+2921.30.90,,Outros,Diciclohexilamina,30
+2921.43.10,,Toluidinas,Orto-toluidina,30
+2922.50.90,,Outros,Cloridrato de fenilefrina,30
+2923.90.00,,Outros,Sal quaternário de amönio (QUAB),30
+2924.29.40,,Acetil-p-aminofenol,,50
+2924.29.90,1 / 2,Outros,Lidocaína base/cloridrato//prilocaína base/cloridrato,60
+2924.29.90,2 / 2,Outros,Resto do ítem,35
+2925.19.00,,Outros,,30
+2926.90.00,,Outros,,50
+2928.00.00,,Derivados orgânicos da hidrazina ou da hidroxilamina,,50
+2930.10.00,,Ditiocarbonatos (xantatos e xantogenatos),,80
+2930.30.10,,Dissulfeto de tetrametiltiourama (tiram),,30
+2931.00.90,,Outros,,40
+2932.19.00,,Outros,,50
+2933.71.00,,O-Hexanolactama (epsilon-caprolactama),,50
+2934.90.00,,Outros,,50
+2935.00.30,,Sulfatiazol (p-aminobenzeno sulfanamidotiazol),,50
+2939.90.30,,Escopolamina; colquicina (colchicina); veratrina; cevadina,,50
+2939.90.40,,Cocaína; emetina; estricnina; teobromina,,40
+2941.10.00,,"Penicilinas e seus derivados, com estrutura de ácido penicilânico; sais destes produtos",,50
+2942.00.00,,Outros compostos orgânicos,,50
+3001.20.20,,De bile,,50
+3001.20.90,,Outros,,50
+3003.90.10,,Opoterápicos,,30
+3003.90.30,,"Vermífugos, antissépticos e inseticidas",,30
+3005.10.00,,Curativos adesivos e outros artigos com uma camada adesiva,,50
+3005.90.10,,Algodão hidrófilo,,50
+3006.10.11,,Categutes,,50
+3006.10.12,,Fio de seda,,50
+3006.10.13,,Fio de linho,,50
+3006.10.19,,Outros,,50
+3006.40.11,,Cimentos,,70
+3006.40.19,,Outros,,50
+3101.00.11,,Guano,,50
+3102.10.00,,"Uréia, mesmo em solução aquosa",,100
+3102.21.00,,Sulfato de amônio,,50
+3102.30.00,,"Nitrato de amônio, mesmo em solução aquosa",,35
+3105.10.10,,Em tabletes ou formas semelhantes,,30
+3105.10.90,,Outros,,30
+3105.20.00,,"Adubos ou fertilizantes minerais ou químicos, contendo os tres elementos fertilizantes: nitrogênio, fôsforo e potássio",,50
+3105.30.00,,Hidrogenoortofosfato de diamônio (fosfato diamônico ou diamoniacal),,50
+3105.59.00,,Outros,,50
+3105.90.11,,Nitrato sódico-potássico natural,,50
+3105.90.90,,Outros,,50
+3201.90.10,,Extratos tanantes de origem vegetal,,50
+3203.00.11,,Bixina (uruçu),,100
+3203.00.19,,Outros,,100
+3203.00.21,,Carmim de cochonila,,100
+3203.00.29,,Outras,,50
+3204.11.00,,Corantes dispersos e preparações à base desses corantes,,60
+3204.12.10,,"Corantes ácidos, mesmo metalizados, e preparações à base desses corantes",,60
+3204.12.20,,Corantes a mordentes e preparações à base desses corantes,,60
+3204.13.00,,Corantes básicos e preparações à base desses corantes,,60
+3204.14.00,,Corantes diretos e preparações desses corantes,,50
+3204.15.00,,"Corantes à cuba (incluídos os utilizáveis, no estado que se apresentam, como pigmentos) e preparações à base desses corantes",,60
+3204.16.00,,Corantes reagentes e preparações à base desses corantes,,60
+3204.17.90,,Outros,,60
+3204.19.10,,Carotenóides,,40
+3204.19.90,,Outras,,60
+3205.00.10,,"Em pó, ou pó cristalino",,100
+3205.00.20,,"Em dispersões concentradas (em placas, em pedaços e semelhantes)",,100
+3205.00.90,,Outros,,100
+3206.10.20,,Preparações,,60
+3206.20.20,,Preparações,,60
+3206.30.20,,Preparações,,60
+3206.41.10,,Ultramares,,75
+3206.41.20,,Preparações,,60
+3206.42.10,,Litopônio e outros pigmentos,,60
+3206.42.20,,Preparações,,60
+3206.43.20,,Preparações,,60
+3206.49.30,,Pigmentos e preparações a base de compostos de cobalto,,60
+3206.49.40,,Pigmentos e preparações a base de compostos de chumbo,,60
+3206.49.90,,Outras,,60
+3207.10.10,,À base de metais preciosos ou de seus compostos,,50
+3207.20.10,,Engobos,,50
+3207.20.90,,Outros,,30
+3207.40.10,,Fritas de vidro,,40
+3208.90.10,,Tintas,Tinta refletiva,100
+3208.90.30,,Soluções definidas na Nota 4 deste Capítulo,,40
+3215.90.00,,Outras,,50
+3301.13.00,,De limão (Citrus limon),,70
+3301.14.00,,De lima,,50
+3301.30.00,,Resinóides,,50
+3301.90.20,,Subprodutos terpênicos residuais da desterpenação de óleos essenciais,,40
+3302.10.00,,Dos tipos utilizados nas indústrias alimentares ou de bebidas,,50
+3302.90.10,,Dos tipos das utilizadas em perfumaria,,50
+3402.11.00,,Aniônicos,,40
+3402.13.00,,Não iônicos,,50
+3403.19.00,,Outras,,50
+3403.91.10,,Para tratamento de matérias têxteis,,50
+3403.99.00,,Outras,,50
+3405.10.00,,"Pomadas, cremes e preparações semelhantes, para calcados ou para couros",,90
+3502.10.00,,Ovalbumina,,40
+3503.00.10,,Gelatinas e seus derivados,,70
+3503.00.90,,Outras,,40
+3506.91.00,,Adesivos a base de borracha ou de plástico (incluídas as resinas artificiais),,40
+3506.99.00,,Outros,,50
+3507.10.00,,Coalho e seus concentrados,,50
+3507.90.12,,Pancreatina,,70
+3507.90.13,,Papaína,,40
+3507.90.19,,Outras,,60
+3602.00.10,,Dinamite,,70
+3602.00.20,,Misturas à base de nitrato de amônio,,70
+3602.00.90,,Outros,,70
+3603.00.10,,"Estopins ou rastilhos, de segurança",,80
+3603.00.20,,Cordéis detonantes,,75
+3603.00.30,,Escorvas (cápsulas fulminantes),,80
+3603.00.40,,Espoletas,,80
+3603.00.50,,Detonadores elétricos,,80
+3701.10.00,,Para raios X,,80
+3701.30.00,,Outras chapas e filmes planos cuja dimensão de pelo menos um dos lados seja superior a 255 mm,,80
+3702.10.00,,Para raios X,,80
+3702.44.00,,"De largura superior a 105 mm, mas não superior a 610 mm",,80
+3702.94.00,,"De largura superior a 16 mm, mas não superior a 35 mm, e comprimento superior a 30 m",,80
+3703.10.11,,Para fotografia a cores,,80
+3703.10.19,,Outros,,80
+3703.90.10,,Papéis ou cartões,,80
+3705.10.00,,Para reprodução ofsete,,35
+3706.90.10,,"Contendo impressão de imagens, positivos a cores",,35
+3706.90.90,,Outros,,35
+3707.90.10,,Fixadores,,100
+3707.90.20,,Reveladores,,100
+3801.10.00,,Grafita artificial,,30
+3801.20.00,,Grafita coloidal ou semicoloidal,,30
+3802.10.00,,Carvões ativados,,75
+3802.90.12,,"Terras de pisão (terras de ""fuller"")",,50
+3802.90.19,,Outras,,90
+3806.10.10,,Colofônias,,30
+3806.10.20,,Ácidos resínicos,,50
+3806.30.00,,Gomas-ésteres,,50
+3808.10.10,,Apresentados em formas ou em embalagens para venda a varejo,,60
+3808.10.91,,A base de piretro,,50
+3808.10.99,,Outros,,60
+3808.20.10,,Apresentados em formas ou em embalagens para venda a varejo,,50
+3808.20.91,,A base de compostos de cobre,,80
+3808.20.92,,"A base de etilenobisditiocarbamatos,mesmo de cobre",,50
+3808.30.11,,Herbicidas,,45
+3808.30.19,,Outros,,45
+3808.30.21,,A base de ésteres e aminas dos ácidos clorofenoxiacéticos,,40
+3808.30.30,,"Inibidores de germinação, apresentados em outras formas",,40
+3808.30.40,,"Reguladores de crescimento para plantas, apresentados em outras formas",,40
+3809.91.10,,Aprestos preparados,,50
+3810.10.20,,"Pastas e pos para soldar, constituídos por metal e outras matérias",,50
+3811.21.00,,Contendo óleos de petróleo ou de minerais betuminosos,,80
+3811.29.00,,Outros,,30
+3811.90.00,,Outros,,50
+3812.10.00,,"Preparações denominadas ""aceleradores de vulcanização""",,35
+3812.30.11,,Preparações antioxidantes,,70
+3812.30.20,,Para plástico,,60
+3814.00.00,,"Solventes e diluentes orgânicos compostos, não especificados nem compreendidos em outra parte da nomenclatura; preparações para remover tintas ou vernizes",,30
+3815.11.00,,Tendo como substância ativa o níquel ou um composto de níquel,,60
+3815.12.00,,Tendo como substância ativa um metal precioso ou um composto de metal precioso,,60
+3815.19.00,,Outros,,60
+3815.90.00,,Outros,,60
+3817.10.10,,Dodecilbenzenos,,80
+3822.00.00,,"Reagentes compostos de diagnóstico ou de laboratório, exceto os das posições 3002 ou 3006",,70
+3823.20.00,,"Ácidos naftênicos, seus sais insolúveis em água e seus ésteres",,70
+3823.40.10,,Preparações antiacidas para cimentos,,40
+3823.60.00,,"Sorbitol, exceto o da subposição 2905.44",,50
+3823.90.60,,Preparações-base para fabricação de gomas de mascar,,70
+3901.10.00,,"Polietileno de densidade inferior a 0,94",,40
+3901.20.00,,"Polietileno de densidade igual ou superior a 0,94",,50
+3902.10.00,,Polipropileno,,100
+3902.30.00,,Copolímeros de propileno,,50
+3903.11.00,,Expansível,,30
+3903.19.10,,De uso geral (GPPS),,50
+3903.19.90,,Outros,,50
+3904.10.10,,Obtido por polimerização em emulsão,,40
+3904.10.20,,Obtido por polimerização em suspensão,,40
+3904.10.90,,Outros,,30
+3904.21.00,,Não plastificado,,40
+3905.19.00,,Outros,,50
+3905.90.00,,Outros,,30
+3906.10.00,,Polimetacrilato de metila,,50
+3906.90.00,,Outros,,40
+3907.20.00,,Outros poliésteres,,50
+3907.40.00,,Policarbonatos,,70
+3907.99.00,,Outros,,70
+3908.10.00,,"Poliamida -6, -11, -12, -6,6, -6,9, -6,10 ou -6,12",,70
+3909.50.00,,Poliuretanos,,40
+3910.00.00,,Silicones em formas primárias,,70
+3912.31.00,,Carboximetilcelulose e seus sais,,40
+3913.10.00,,"Ácido algínico, seus sais e seus ésteres+B844",,30
+3916.10.10,,De polietileno,,30
+3916.20.10,,De policloreto de vinila,,40
+3916.20.30,,Outras,,50
+3917.23.00,,De polímeros de cloreto de vinila,,50
+3917.29.00,,De outros plásticos,,40
+3917.32.00,,"Outros, não reforçados com outras matérias nem associados de outra forma com outras matérias, sem acessórios",,40
+3917.33.00,,"Outros, não reforçados com outras matérias, nem associados de outra forma com outras matérias, com acessórios",,40
+3918.10.10,,Revestimentos para pisos,,60
+3918.90.10,,Revestimento para pisos,,50
+3919.10.00,,Em rolos de largura não superior a 20 cm,,30
+3919.90.00,,Outras,,30
+3920.30.00,,De polimero de estireno,,40
+3920.42.90,,Outras,,40
+3920.73.00,,De acetatos de celulose,,35
+3920.99.00,,De outros plásticos,,35
+3921.12.10,,De policloreto de vinila,,40
+3921.12.90,,Outros,,40
+3924.90.10,,Artigos de higiene ou de toucador,,40
+3924.90.90,,Outros,,30
+3926.20.00,,Vestuário e seus acessórios (incluidas as luvas),,30
+3926.30.00,,"Guarnições para movéis, carroçarias ou semelhantes",,30
+3926.90.00,,Outras,,50
+4001.10.10,,Estabilizado ou concentrado,,50
+4001.22.00,,Borracha natural tecnicamente especificada (TSNR),,50
+4001.29.10,,Borracha natural em folhas e folhas crepadas,,50
+4001.29.20,,Borracha natural granulada ou prensada (reaglomerada),,50
+4001.29.30,,"Borracha natural em pó ou em migalhas, não aglomerada",,50
+4001.29.90,,Outras,,50
+4002.11.20,,De borracha de estireno-butadieno carboxilada (XSBR),,50
+4005.20.00,,"De soluções; dispersões, exceto as da subposição 4005.10",,70
+4005.91.00,,"Chapas, folhas e tiras",,30
+4006.10.00,,Perfis para recauchutagem,,50
+4008.11.00,,"Chapas, folhas e tiras",,50
+4008.21.00,,"Chapas, folhas e tiras",,70
+4010.91.00,,De largura superior a 20 cm,,60
+4010.99.00,,Outras,,60
+4011.40.00,,Dos tipos utilizados em motocicletas,,40
+4012.90.10,,"""Flaps""",,80
+4013.20.00,,Dos tipos utilizados em bicicletas,,80
+4013.90.00,,Outras,,70
+4014.10.00,,Preservativos,,50
+4015.11.00,,Para cirurgia,,50
+4015.19.90,,Outras,,50
+4016.10.00,,De borracha alveolar,,30
+4016.91.00,,Revestimentos para piso e capachos,,30
+4016.92.00,,Borrachas de apagar,,50
+4016.93.00,,Juntas e outros elementos com função semelhante de vedação,,80
+4016.95.00,,Outros artigos infláveis,,30
+4102.10.10,,"Frescas, secas ou salgadas",,50
+4102.29.10,,"Frescas, secas ou salgadas",,40
+4103.10.10,,Com pêlo,,50
+4104.22.00,,"Couros e peles, de bovinos, pré-curtidos de outro modo",,30
+4104.29.10,,De bovino,,30
+4105.19.00,,Outros,,40
+4106.12.00,,Pré-curtidos de outro modo,,50
+4106.19.00,,Outros,,50
+4107.90.00,,De outros animais,,40
+4109.00.20,,Metalizados,,40
+4111.00.00,,"Couro reconstituído a base de couro ou de fibras de couro, em chapas, folhas ou tiras, mesmo enroladas",,50
+4202.11.00,,"Com a superfície exterior de couro natural ou reconstituído, ou de couro envernizado",,40
+4202.12.00,,Com a superficie exterior de plástico ou de matérias têxteis,,40
+4202.19.00,,Outros,,40
+4202.22.00,,Com a superfície exterior de folhas de plástico ou de matérias têxteis,,40
+4202.29.00,,Outras,,40
+4202.91.00,,"Com a superfície exterior de couro natural ou reconstituído, ou de couro envernizado",,40
+4202.92.00,,Com a superfície exterior de folhas de plástico ou de matérias têxteis,,30
+4202.99.00,,Outros,,60
+4205.00.00,,Outras obras de couro natural ou reconstituído,,50
+4206.10.00,,Cordas de tripa,,50
+4303.90.00,,Outros,,50
+4404.20.00,,De não coníferas,,100
+4407.21.00,,"Dark Red Meranti, Light Red Meranti, Meranti Bakau, White Lavan, White Meranti, White Seraya, Yellow Meranti, Alan, Kerwing, Ramin, Kapur, Teak, Jongkong, Merbau, Jelutong e Kempas",,50
+4407.23.00,,"Baboen, Mahogany (aguano ou mogno) (Swietenia spp.), Imbuia e Balsa",,70
+4407.99.10,,De cedros,,50
+4407.99.90,,Outras,,50
+4408.10.11,,De pinho insigne (Pinus radiata),,50
+4408.20.10,,Folhas para folheados e folhas para compensados (mesmo unidas),,50
+4408.90.10,,Folhas para folheados e folhas para compensados (mesmo unidas),,40
+4409.10.10,,"Tacos e frisos para soalhos, não montados",,50
+4409.10.90,,Outras,,40
+4410.10.00,,De madeira,,30
+4410.90.00,,De outras matérias lenhosas,,50
+4411.11.00,,Não trabalhados mecanicamente nem recobertos à superfície,,50
+4411.19.00,,Outros,,40
+4411.21.00,,Não trabalhados mecanicamente nem recobertos à superfície,,30
+4411.29.00,,Outros,,30
+4411.31.00,,Não trabalhados mecanicamente nem recobertos à superfície,,30
+4411.39.00,,Outros,,30
+4411.91.00,,Não trabalhados mecanicamente nem recobertos á superfície,,30
+4411.99.00,,Outros,,30
+4412.11.00,,"Com, pelo menos, uma fase de madeiras tropicais dentre as a seguir enumeradas: Dark Red Meranti, Light Red Meranti, White Lauan, Sipo, Limba, Okoumé (Okumé), Obeche, Acajou d' Afrique, Sapel li, Baboen, Mahogany (aguano ou magno) (Swietenia spp.), Jac",,50
+4412.12.00,,"Outras, com pelo menos uma face de madeira não conífera",,50
+4412.21.10,,Com alma de pinho,,40
+4412.29.10,,Constituídas exclusivamente por folhas de madeira,,50
+4412.91.10,,Com alma de pinho,,40
+4414.00.00,,"Molduras de madeira para quadros, fotografias, espelhos ou objetos semelhantes",,50
+4416.00.00,,"Barris, cubas, balsas, dornas, selhas e outras obras de tanoeiro e respectivas partes, de madeira, incluídas as aduelas",,30
+4417.00.10,,"Ferramentas, armações e cabos, de ferramentas",,30
+4417.00.20,,"Armações de escovas, cabos de escovas e de vassouras",,50
+4418.20.00,,"Portas e respectivos caixilhos, alizares e soleiras",,30
+4418.90.90,,Outras,,30
+4419.00.00,,Artefatos de madeira para mesa ou cozinha,,50
+4420.10.00,,"Estatuetas e outros objetos de ornamentação, de madeira",,60
+4420.90.00,,Outros,,50
+4421.90.90,,Outras,,30
+4601.10.90,,Outros,,50
+4601.20.10,,Tecidos,,50
+4602.10.00,,De matérias vegetais,,50
+4602.90.00,,Outras,,50
+4706.10.00,,Pastas de línteres de algodão,,50
+4802.51.00,,Com gramatura inferior a 40 g/m2,,50
+4802.60.00,,"Outros papéis e cartões, em que mais de 10%, em peso, do conteúdo total de fibras seja consti tuído por fibras obtidas por processo mecânico",,50
+4803.00.20,,"Papel encrespado, plissado, gofrado, estampado ou perfurado",,40
+4803.00.90,,Outros,,50
+4804.11.00,,Crus,,40
+4804.19.00,,Outros,,30
+4804.39.00,,Outros,,30
+4804.49.00,,Outros,,30
+4805.10.00,,Papel semiquímico para ondular,,40
+4805.60.00,,Outros papéis e cartões de gramatura não superior a 150 g/m2,,40
+4807.10.00,,"Papel e cartão estratificados com betume, alcatrão ou asfalto",,40
+4807.99.00,,Outros,,50
+4809.10.00,,Papel-carbono e semelhantes,,40
+4810.39.00,,Outros,,40
+4810.91.00,,De camadas múltiplas,,40
+4811.31.00,,"Branqueados, de gramatura superior a 150 g/m2",,50
+4811.40.00,,"Papel e cartão revestidos, impregnados ou recobertos de cera, parafina, estearina, óleo ou de glicerina",,50
+4811.90.00,,"Outros papéis, cartões, pasta (""ouate"") de celulosa e mantas de fibras de celulose",,30
+4813.20.00,,Em rolos de largura não superior a 5 cm,,40
+4813.90.00,,Outros,,35
+4814.20.00,,"Papel de parede e revestimentos de parede seme lhantes, constituidos por papel revestido ou recoberto, do lado direito, por uma camada de plastico granido, gofrada, colorida, impressa com desenhos ou decorada de qualquer outra forma",,50
+4814.90.19,,Outros,,50
+4816.10.10,,"Papel-carbono, exceto o papel-carbono para duplicadores hectográficos",,40
+4816.90.00,,Outros,,30
+4817.10.00,,Envelopes,,40
+4817.20.00,,"Aerogramas, bilhetes-postais não ilustrados e cartões para correspondência",,30
+4817.30.00,,"Caixas, sacos e semelhantes, de papel ou cartão, contendo jogos (""Kits"") de artigos para correspondência",,40
+4818.20.00,,Lenços (incluídos os de maquilagem) e toalhas de mão,,30
+4818.30.00,,"Toalhas e guardanapos, de mesa",,30
+4818.50.00,,Vestuário e seus acessórios,,30
+4819.50.00,,"Outras embalagens, incluídas as capas para discos",,40
+4820.10.10,,Blocos de papel para cartas ou de outros papéis semelhantes para escrever,,40
+4820.10.90,,Outros,,40
+4820.20.00,,Cadernos,,40
+4820.30.00,,"Classificadores, capas para encadernação (exceto as capas para livros) e capas de processos",,40
+4820.90.00,,Outros,,30
+4823.11.00,,Auto-adesivos,,40
+4823.30.00,,"Cartões não perfurados, mesmo em tiras, para máquinas de cartões perfurados",,40
+4823.40.00,,"Papéis-diagrama para aparelhos registradores, em bobinas, em folhas ou em discos",,30
+4823.60.00,,"Bandejas, travessas, pratos, xícaras, taças e artigos semelhantes, de papel ou cartão",,40
+4823.70.90,,Outros,,30
+4823.90.10,,Juntas,,30
+4823.90.30,,"Padrões, modelos e moldes",,30
+4903.00.00,,"Álbuns ou livros de ilustrações e álbuns para desenhar ou colorir, para crianças",,80
+4907.00.00,,"Selos postais, fiscais e semelhantes, não obliterados, tendo ou destinando-se a ter curso legal no pais de destino; papel selado; papel-moeda; cheques; certificados de ações ou de obrigações e titulos semelhantes",,30
+4909.00.90,,Outros,,50
+4910.00.00,,"Calendários de qualquer espécie, impressos, incluídos os blocos-calendários para desfolhar",,30
+4911.10.90,,Outros,,50
+4911.91.00,,"Estampas, gravuras e fotografias",,70
+4911.99.00,,Outros,,40
+5004.00.90,,Outros,,50
+5101.11.10,,Fibras de diâmetro não superior a 23 micra,,70
+5101.19.10,,Fibras de diâmetro não superior a 23 micra,,70
+5102.10.10,,De vicunha,,50
+5102.10.20,,De alpaca ou de lhama,,50
+5103.20.00,,Outros desperdícios de lã ou de pêlos finos,,50
+5105.29.10,,"""Tops""",,80
+5105.29.90,,Outras,,50
+5105.30.10,,"""Tops""",,100
+5105.30.92,,"De alpaca ou de lhama, exceto o guanaco",,60
+5106.10.10,,Crus,,60
+5106.10.90,,Outros,,60
+5107.10.10,,Crus,,50
+5107.20.10,,Crus,,50
+5108.10.10,,Crus,,85
+5108.10.90,,Outros,,85
+5108.20.10,,Crus,,85
+5108.20.90,,Outros,,85
+5109.10.10,,De lã,,60
+5109.90.20,,De pêlos finos,,60
+5110.00.20,,Acondicionados para venda a varejo,,60
+5111.11.00,,Com peso não superior a 300 g/m2,,80
+5111.19.00,,Outros,,80
+5111.20.10,,Com filamentos sintéticos,,80
+5111.20.20,,Com filamentos artificiais,,80
+5111.30.10,,Com fibras sintéticas,,80
+5111.30.20,,Com fibras artificiais,,80
+5111.90.00,,Outros,,80
+5112.11.00,,Com peso não superior a 200 g/m2,,80
+5112.19.00,,Outros,,80
+5112.20.10,,Com filamentos sintéticos,,80
+5112.20.20,,Com filamentos artificiais,,80
+5112.30.10,,Com fibras sintéticas,,80
+5112.30.20,,Com fibras artificiais,,80
+5112.90.00,,Outros,,80
+5201.00.00,,Algodão não cardado nem penteado,,60
+5205.11.10,,Crus,,70
+5205.11.90,,Outros,,70
+5205.12.10,,Crus,,70
+5205.12.90,,Outros,,70
+5205.13.10,,Crus,,70
+5205.13.90,,Outros,,70
+5205.14.10,,Crus,,70
+5205.14.90,,Outros,,70
+5205.15.10,,Crus,,70
+5205.15.90,,Outros,,70
+5205.21.10,,Crus,,80
+5205.21.90,,Outros,,80
+5205.22.10,,Crus,,80
+5205.22.90,,Outros,,80
+5205.23.10,,Crus,,80
+5205.23.90,,Outros,,80
+5205.24.10,,Crus,,80
+5205.24.90,,Outros,,80
+5205.25.10,,Crus,,80
+5205.25.90,,Outros,,80
+5205.31.10,,Crus,,70
+5205.31.90,,Outros,,70
+5205.32.10,,Crus,,70
+5205.32.90,,Outros,,70
+5205.33.10,,Crus,,40
+5205.33.90,,Outros,,40
+5205.34.10,,Crus,,70
+5205.34.90,,Outros,,40
+5205.35.10,,Crus,,70
+5205.35.90,,Outros,,40
+5205.41.10,,Crus,,80
+5205.41.90,,Outros,,80
+5205.42.10,,Crus,,80
+5205.42.90,,Outros,,80
+5205.43.10,,Crus,,80
+5205.43.90,,Outros,,80
+5205.44.10,,Crus,,80
+5205.44.90,,Outros,,80
+5205.45.10,,Crus,,80
+5205.45.90,,Outros,,80
+5206.13.10,,Crus,,70
+5206.24.10,,Crus,,70
+5206.24.90,,Outros,,70
+5207.10.00,,"Contendo pelo menos 85%, em peso, de algodão",,60
+5207.90.00,,Outros,,60
+5208.11.00,,"Em ponto de tafetá, com peso não superior a 100 g/m2",,70
+5208.12.00,,"Em ponto de tafetá, com peso superior a 100 g/m2",,70
+5208.13.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,70
+5208.19.00,,Outros tecidos,,70
+5208.21.00,,"Em ponto de tafetá, com peso não superior a 100 g/m2",,70
+5208.22.00,,"Em ponto de tafetá, com peso superior a 100 g/m2",,70
+5208.23.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,70
+5208.29.00,,Outros tecidos,,70
+5208.31.00,,"Em ponto de tafetá, com peso não superior a 100 g/m2",,70
+5208.32.00,,"Em ponto de tafetá, com peso superior a 100 g/m2",,70
+5208.33.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,70
+5208.39.00,,Outros tecidos,,80
+5208.41.00,,"Em ponto de tafetá, com peso não superior a 100 g/m2",,70
+5208.42.00,,"Em ponto de tafetá, com peso superior a 100 g/m2",,70
+5208.43.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,70
+5208.49.00,,Outros tecidos,,70
+5208.51.00,,"Em ponto de tafetá, com peso não superior a 100 g/m2",,70
+5208.52.00,,"Em ponto de tafetá, com peso superior a 100 g/m2",,70
+5208.53.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,70
+5208.59.00,,Outros tecidos,,70
+5209.11.00,,Em ponto de tafetá,,70
+5209.12.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,60
+5209.19.00,,Outros tecidos,,60
+5209.21.00,,Em ponto de tafetá,,70
+5209.22.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,60
+5209.29.00,,Outros tecidos,,60
+5209.31.00,,Em ponto de tafetá,,70
+5209.32.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,60
+5209.39.00,,Outros tecidos,,60
+5209.41.00,,Em ponto de tafetá,,70
+5209.42.00,,"""Denim""",,60
+5209.43.00,,"Outros tecidos em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,60
+5209.49.00,,Outros tecidos,,50
+5209.51.00,,Em ponto de tafetá,,70
+5209.52.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,60
+5209.59.00,,Outros tecidos,,70
+5210.11.00,,Em ponto de tafetá,,70
+5210.12.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,70
+5210.19.00,,Outros tecidos,,70
+5210.21.00,,Em ponto de tafetá,,70
+5210.22.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,70
+5210.29.00,,Outros tecidos,,70
+5210.31.00,,Em ponto de tafetá,,70
+5210.32.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,70
+5210.39.00,,Outros tecidos,,70
+5210.41.00,,Em ponto de tafetá,,70
+5210.42.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,70
+5210.49.00,,Outros tecidos,,70
+5210.51.00,,Em ponto de tafetá,,70
+5210.52.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,70
+5210.59.00,,Outros tecidos,,70
+5211.11.00,,Em ponto de tafetá,,70
+5211.12.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,70
+5211.19.00,,Outros tecidos,,50
+5211.21.00,,Em ponto de tafetá,,70
+5211.22.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,50
+5211.29.00,,Outros tecidos,,50
+5211.31.00,,De ponto de tafetá,,70
+5211.32.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,50
+5211.39.00,,Outros tecidos,,50
+5211.41.00,,Em ponto de tafetá,,70
+5211.43.00,,"Outros tecidos, em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,50
+5211.49.00,,Outros tecidos,,50
+5211.51.00,,Em ponto de tafetá,,70
+5211.52.00,,"Em ponto sarjado ou diagonal, cuja relação de textura não seja superior a 4",,50
+5211.59.00,,Outros tecidos,,70
+5212.21.00,,Crus,,70
+5212.23.00,,Tingidos,,70
+5303.10.00,,"Juta e outras fibras têxteis liberianas, em bruto ou maceradas",,50
+5304.10.00,,"Sisal e outras fibras têxteis do gênero Agave, em bruto",,50
+5305.21.00,,Em bruto,,50
+5307.10.00,,Simples,,50
+5307.20.00,,Retorcidos ou retorcidos múltiplos,,50
+5308.90.20,,De sisal,,50
+5308.90.90,,Outros,,50
+5310.10.00,,Crus,,50
+5310.90.00,,Outros,,50
+5311.00.19,,Outros,,50
+5402.10.00,,"Fios de alta tenacidade, de náilon ou de outras poliamidas",,50
+5402.20.00,,"Fios de alta tenacidade, de poliésteres",,50
+5403.20.20,,De acetato de celulose,,70
+5403.33.00,,De acetato de celulose,,60
+5403.42.00,,De acetato de celulose,,50
+5404.10.00,,Monofilamentos,,30
+5407.10.00,,"Tecidos obtidos a partir de fios de alta tenacidade, de náilon ou de outras poliamidas ou de poliésteres",,50
+5407.52.00,,Tingidos,,40
+5407.54.00,,Estampados,,40
+5407.60.00,,"Outros tecidos, que contenham pelo menos 85%, em peso, de filamentos de poliéster não texturizados",,40
+5501.30.00,,Acrílicos ou modacrílicos,,90
+5501.90.00,,Outros,,50
+5502.00.20,,De acetato de celulose,,80
+5503.30.00,,Acrílicas ou modacrílicas,,90
+5506.30.00,,Acrílicas ou modacrílicas,,90
+5511.10.00,,"De fibras sintéticas descontínuas, contendo pelo menos 85%, em peso, destas fibras",,60
+5512.19.00,,Outros,,40
+5513.21.00,,"De fibras descontínuas de poliéster, em ponto de tafetá",,40
+5513.22.00,,"De fibras descontínuas de poliéster, em ponto sarjado, incluído o diagonal, cuja relação de textura não seja superior a 4",,40
+5513.29.00,,Outros tecidos,,40
+5513.31.00,,"De fibras descontínuas de poliéster, em ponto de tafetá",,40
+5513.39.00,,Outros tecidos,,40
+5513.41.00,,"De fibras descontínuas de poliéster, em ponto de tafetá",,40
+5514.22.00,,"De fibras descontínuas de poliéster, em ponto sarjado, incluído o diagonal, cuja relação de textura não seja superior a 4",,40
+5514.42.00,,"De fibras descontínuas de poliéster, em ponto sarjado, incluído o diagonal, cuja relação de textura não seja superior a 4",,40
+5515.11.00,,"Combinadas, principal ou unicamente, com fibras descontínuas de raiom viscose",,80
+5515.13.00,,"Combinadas, principal ou unicamente, com lã ou pêlos finos",,50
+5515.19.00,,Outros,,80
+5515.29.00,,Outros,,70
+5516.11.00,,Crus ou branqueados,,30
+5516.14.00,,Estampados,,30
+5601.21.00,,De algodão,,40
+5604.10.00,,"Fios e cordas, de borracha, recobertos de têxteis",,40
+5604.20.10,,De borracha,,40
+5604.20.20,,De plástico,,50
+5606.00.10,,"Fios revestidos por enrolamento (""guipés""), lâminas e formas semelhantes das posições 5404 ou 5405, revestidas por enrolamento (""guipés"")",,50
+5607.29.00,,Outros,,50
+5607.30.00,,"De abacá (canhamo-de-manilha, Musa textilis Nee) ou de outras fibras (de folhas) duras",,50
+5607.90.90,,Outros,,20
+5608.11.00,,Redes confeccionadas para a pesca,,40
+5701.10.00,,De lã ou de pêlos finos,,30
+5702.32.00,,De matérias têxteis sintéticas ou artificiais,,30
+5702.42.00,,De matérias têxteis sintéticas ou artificiais,,30
+5702.92.00,,De matérias têxteis sintéticas ou artificiais,,30
+5702.99.00,,De outras matérias têxteis,,30
+5801.21.00,,"Veludos e pelúcias obtidos por trama, não cortados",,50
+5801.22.00,,"Veludos e pelucias obtidos por trama, cortados, canelados (""coteles"")",,50
+5801.23.00,,Outros veludos e pelúcias obtidos por trama,,50
+5801.24.00,,"Veludos e pelúcias obtidos por urdidura, não cortados (""épinglés"")",,50
+5801.25.00,,"Veludos e pelúcias obtidos por urdidura, cortados",,50
+5801.35.00,,"Veludos e pelúcias obtidos por urdidura, cortados",,50
+5801.90.00,,De outras matérias têxteis,,50
+5802.11.00,,Crus,,60
+5802.19.00,,Outros,,60
+5902.10.90,,Outras,,50
+5909.00.00,,"Mangueiras e tubos semelhantes, de matérias têxteis, mesmo com reforço ou acessórios de outras matérias",,40
+5911.40.00,,"""Tecidos"" filtrantes (""étreindelles"") e tecidos espessos, compreendendo os de cabelo, dos tipos usados em prensas de óleo ou outros usos técnicos análogos",,50
+6002.92.00,,De algodão,,50
+6101.10.00,,De lã ou de pêlos finos,,50
+6101.20.00,,De algodão,,70
+6101.30.00,,De fibras sintéticas ou artificiais,,30
+6102.10.00,,De lã ou de pêlos finos,,40
+6102.20.00,,De algodão,,70
+6103.22.00,,De algodão,,90
+6103.31.00,,De lã ou de pêlos finos,,60
+6103.32.00,,De algodão,,90
+6103.42.00,,De algodão,,90
+6104.11.00,,De lã ou de pêlos finos,,60
+6104.22.00,,De algodão,,90
+6104.31.00,,De lã ou de pêlos finos,,60
+6104.32.00,,De algodão,,90
+6104.39.10,,De fibras artificiais,,30
+6104.39.90,,Outras,,30
+6104.41.00,,De lã ou de pêlos finos,,60
+6104.42.00,,De algodão,,90
+6104.51.00,,De lã ou de pêlos finos,,60
+6104.52.00,,De algodão,,90
+6104.62.00,,De algodão,,90
+6105.10.00,,De algodão,,90
+6106.10.00,,De algodão,,90
+6106.90.10,,De lã ou de pêlos finos,,70
+6107.11.00,,De algodão,,80
+6107.21.00,,De algodão,,90
+6107.91.00,,De algodão,,50
+6108.21.00,,De algodão,,80
+6108.31.00,,De algodão,,90
+6108.91.00,,De algodão,,90
+6109.10.00,,De algodão,,100
+6110.10.00,,De lã ou de pêlos finos,,80
+6110.20.00,,De algodão,,100
+6111.10.00,,De lã ou de pêlos finos,,60
+6111.20.00,,De algodão,,90
+6112.11.00,,De algodão,,70
+6203.43.00,,De fibras sintéticas,,50
+6204.63.00,,De fibras sintéticas,,50
+6214.20.00,,De lã ou de pêlos finos,,60
+6214.30.00,,De fibras sintéticas,,80
+6217.10.11,,De algodão,,30
+6217.10.99,,Outros,,40
+6301.20.00,,"Cobertores e mantas (exceto os elétricos), de lã ou de pêlos finos",,80
+6401.99.00,,Outros,,40
+6406.10.00,,"Partes superiores de calçado e seus componentes, exceto contrafortes e biqueiras rígidas",,30
+6502.00.10,,"De palha ""toquilla"" ou de palha ""mocora""",,60
+6502.00.90,,Outros,,70
+6503.00.00,,"Chapéus e outros artefatos de uso semelhante, de feltro, obtidos a partir dos esboços ou discos da posição 6501, mesmo guarnecidos",,50
+6504.00.00,,"Chapéus e outros artefatos de uso semelhante, entrançados ou obtidos por reunião de tiras, de qualquer matéria, mesmo guarnecidos",,60
+6505.90.00,,Outros,,50
+6506.10.00,,Capacetes e artefatos de uso semelhante de proteção,,30
+6506.91.00,,De borracha ou de plástico,,50
+6506.99.00,,De outras matérias,,50
+6601.10.00,,Guarda-sóis de jardim e artefatos semelhantes,,50
+6702.90.00,,De outras matérias,,50
+6802.21.00,,"Mármore, travertino e alabastro",,100
+6804.22.20,,De cerâmica,,50
+6804.30.00,,"Pedras para amolar ou para polir, manualmente",,50
+6807.90.00,,Outros,,40
+6810.19.00,,Outros,,30
+6812.20.00,,Fios,,100
+6812.30.00,,"Cordas e cordões, entrançados ou não",,100
+6812.40.00,,Tecidos e tecidos de malha,,100
+6812.90.00,,Outros,,50
+6813.90.90,,Outras,,40
+6901.00.00,,"Tijolos, lajes, ladrilhos e outras peças cerâmicas de farinhas siliciosas fósseis (por exemplo: ""Kieselguhr"", tripolita, diatomita) ou de terras siliciosas semelhantes",,40
+6903.10.10,,Cadinhos,,50
+6903.20.10,,Cadinhos,,50
+6903.90.10,,De carboneto de silício,,50
+6903.90.20,,De compostos de zircônio,,50
+6903.90.91,,Magnesianos,,50
+6905.10.00,,Telhas,,30
+6907.90.00,,Outros,,30
+6908.10.00,,"Ladrilhos, cubos, pastilhas e artigos semelhantes, mesmo de forma diferente da quadrada ou retangular, cuja maior superfície possa ser inscrita num quadrado de lado inferior a 7 cm",,50
+6910.90.00,,Outros,,50
+6911.90.00,,Outros,,50
+6913.10.00,,De porcelana,,35
+6913.90.00,,Outros,,50
+6914.90.00,,Outras,,40
+7002.20.00,,Barras ou varetas,,40
+7002.39.00,,Outros,,50
+7003.11.11,,Com espessura não superior a 10 mm,,40
+7003.11.90,,Outros,,40
+7003.19.11,,Com espessura não superior a 10 mm,,40
+7003.19.12,,Com espessura superior a 10 mm,,40
+7003.19.90,,Outros,,40
+7003.20.00,,Folhas armadas,,40
+7004.10.10,,Com espessura não superior a 10 mm,,50
+7004.10.20,,Com espessura superior a 10 mm,,40
+7004.90.10,,Com espessura não superior a 10 mm,,100
+7004.90.20,,Com espessura superior a 10 mm,,40
+7005.30.00,,Armados,,50
+7006.00.00,,"Vidro das posições 7003, 7004 ou 7005, recurvado, biselado, gravado, brocado, esmaltado ou trabalhado de outro modo, mas não emoldurado nem associado a outras matérias",,40
+7007.11.90,,Outros,,70
+7007.19.10,,Curvo,,40
+7007.19.90,,Outros,,50
+7007.21.90,,Outros,,70
+7007.29.10,,Curvos,,30
+7009.91.00,,Não emoldurados,,30
+7009.92.00,,Emoldurados,,30
+7010.10.00,,Ampolas,,40
+7010.90.10,,Garrafões e garrafas,,50
+7010.90.20,,"Frascos, potes, vasos, embalagens tubulares e outros recipientes próprios para transporte ou embalagem",,50
+7013.10.00,,Objetos de vitrocerâmica,,50
+7013.29.00,,Outros,,50
+7013.32.00,,"De vidro de coeficiente de dilatação linear não superior a 5x10-6 por Kelvin, entre 0 C e 300 C",,50
+7013.99.00,,Outros,,50
+7015.90.00,,Outros,,40
+7017.20.00,,"De outro vidro de coeficiente de diliatação linear não superior a 5x10-6 por Kelvin, entre 0 C e 300 C",,40
+7018.10.00,,"Contas, imitações de pérolas, imitações de pedras preciosas ou semipreciosas e artefatos semelhantes, de vidro",,40
+7019.10.00,,"Mechas, mesmo com uma ligeira torção (""rovings"") e fios, cortados ou não",,50
+7019.20.00,,"Tecidos, incluídas as fitas",,50
+7019.31.00,,"""Mats""",,50
+7019.32.00,,Veus,,70
+7019.39.00,,Outros,,30
+7019.90.00,,Outras,,40
+7020.00.00,,Outras obras de vidro,,40
+7102.10.00,,Não selecionados,,50
+7106.10.00,,Pós,,30
+7106.91.00,,Em formas brutas,,100
+7106.92.10,,"Chapas, folhas, fitas e formas planas semelhantes",,50
+7108.12.90,,Outras,,35
+7108.13.00,,Em outras formas semimanufaturadas,,50
+7109.00.00,,"Metais comuns ou prata, folheados de ouro, em formas brutas ou semimanufaturadas",,50
+7113.11.00,,"De prata, mesmo revestida ou folheada de outros metais preciosos",,100
+7113.19.10,,"De ouro, mesmo revestidos ou folheados, de outros metais preciosos",,100
+7113.20.00,,De metais comuns folheados de metais preciosos,,100
+7114.11.00,,"De prata, mesmo revestidos ou folheados, de metais preciosos",,100
+7114.20.00,,De metais comuns folheados de metais preciosos,,100
+7115.90.00,,Outras,,50
+7117.11.00,,Abotoaduras e botões,,30
+7117.90.00,,Outras,,40
+7201.10.00,,"Ferro fundido bruto não ligado, contendo, em peso, 0,5% ou menos de fósforo",,30
+7202.21.00,,"Contendo, em peso, mais de 55% de silício",,70
+7202.60.00,,Ferro-níquel,,70
+7203.10.00,,Produtos ferrosos obtidos por redução direta dos minérios de ferro,,50
+7203.90.00,,Outros,,70
+7205.29.00,1 / 2,Outros,Pó de ferro,70
+7205.29.00,2 / 2,Outros,Resto do ítem,50
+7206.90.00,,Outros,,40
+7207.11.00,,De seção transversal quadrada ou retangular e com largura inferior a duas vezes a espessura,,60
+7207.12.00,,"Outros, de seção transversal retangular",,80
+7207.19.00,,Outros,,50
+7207.20.00,,"Contendo, em peso, 0,25 % ou mais de carbono",,70
+7208.21.00,,De espessura superior a 10 mm,,30
+7209.11.00,,De espessura igual ou superior a 3 mm,,60
+7209.21.00,,De espessura igual ou superior a 3 mm,,50
+7209.31.00,,De espessura igual ou superior a 3 mm,,50
+7210.50.00,,"Revestidos de óxidos de cromo, ou de cromo e óxidos de cromo",,70
+7214.10.00,,Forjadas,,30
+7217.11.00,,"Não revestidos, mesmo polidos",,30
+7217.21.00,,"Não revestidos, mesmo polidos",,30
+7217.31.00,,"Não revestidos, mesmo polidos",,30
+7307.22.00,,"Cotovelos, curvas e luvas, roscados",,30
+7307.91.00,,Flanges,,40
+7308.20.00,,Torres e mastros em treliça,,50
+7308.40.00,,"Material para andaimes, para armações e para suporte e para escoramentos",,50
+7312.90.00,,Outros,,30
+7313.00.10,,Arame farpado,,100
+7314.11.00,,De aço inoxidável,,50
+7315.12.90,,Outras,,30
+7315.81.00,,Correntes de elos com suporte (travessas),,30
+7315.82.00,,"Outras correntes, de elos soldados",,30
+7315.89.00,,Outras,,30
+7317.00.00,,"Pontas, pregos, percevejos, escápulas, grampos ondulados ou biselados e artefatos semelhantes, de ferro fundido, ferro ou aço, mesmo com cabeça de outra matéria, exceto cobre",,100
+7318.12.00,,Outros parafusos para madeira,,30
+7318.13.00,,Ganchos e armelas,,30
+7318.14.00,,"Parafusos perfurantes (ditos ""auto-roscantes"")",,50
+7318.16.00,,Porcas,,30
+7318.19.00,,Outros,,30
+7318.21.00,,Arruelas de mola ou de pressão e outras arruelas de segurança,,30
+7318.22.00,,Outras arruelas,,30
+7318.23.00,,Rebites,,30
+7318.24.00,,"Chavetas, cavilhas e contrapinos",,30
+7318.29.00,,Outros,,30
+7319.20.00,,Alfinetes de segurança,,40
+7319.30.00,,Outros alfinetes,,40
+7320.10.00,,Molas de folhas e suas folhas,,95
+7321.81.00,,"A combustíveis gasosos, ou a gás e outros combustíveis",,50
+7323.10.00,,"Palha de ferro ou aço; esponjas, esfregões, luvas e artefatos semelhantes para limpeza, polimento e usos semelhantes",,50
+7323.94.10,,Artefatos de cozinha e suas partes,,40
+7323.99.10,,Artefatos de cozinha e suas partes,,30
+7325.91.00,,"Esferas trituradoras e artefatos semelhantes, para moinhos",,100
+7325.99.00,,Outras,,50
+7326.11.00,,"Esferas trituradoras e artefatos semelhantes, para moinhos",,100
+7326.90.00,,Outras,,30
+7402.00.11,,"Cobre ""blister""",,70
+7402.00.20,,Ânodos de cobre para refinação,,70
+7403.11.00,,Cátodos e seus elementos,,100
+7403.12.00,,"Barras para obtenção de fios (""wire-bars"")",,88
+7403.13.00,,Palanquilhas,,75
+7403.19.00,,Outros,,75
+7403.21.00,,A base de cobre-zinco (latão),,50
+7403.29.00,,Outras ligas de cobre (exceto as ligas-mães da posição 7405),,50
+7404.00.00,,"Desperdícios e resíduos, de cobre",,60
+7407.10.10,1 / 2,Barras,"Cobre não ligado, de 6,5 mm de diâmetro",100
+7407.10.10,2 / 2,Barras,Outros,88
+7407.10.30,,Outros perfis,,40
+7407.21.10,,Barras,,70
+7407.21.30,,Outros perfis,,50
+7407.22.10,,Barras,,40
+7407.29.10,,Barras,,40
+7408.11.00,,Com a maior dimensão da seção transversal superior a 6 mm,,78
+7408.19.00,,Outros,,60
+7408.21.00,,A base de cobre-zinco (latão),,78
+7408.22.00,,"A base de cobre-níquel (cuproniquel) ou de cobre-níquel-zinco (""maillechort"")",,40
+7408.29.00,,Outros,,80
+7409.11.00,,Em rolos,,78
+7409.19.00,,Outras,,78
+7409.21.00,,Em rolos,,70
+7409.29.00,,Outras,,40
+7409.31.00,,Em rolos,,40
+7409.39.00,,Outras,,40
+7409.40.00,,"Ligas a base de cobre-níquel (cuproniquel) ou de cobre-níquel-zinco (""maillechort"")",,40
+7409.90.00,,De outras ligas de cobre,,40
+7410.11.00,,De cobre refinado,,85
+7410.12.00,,De ligas de cobre,,85
+7410.21.00,,De cobre refinado,,40
+7410.22.00,,De ligas de cobre,,40
+7411.10.00,,De cobre refinado,,70
+7412.20.00,,De ligas de cobre,,30
+7413.00.00,,"Cordas, cabos, tranças e semelhantes, de cobre, não isolados para usos elétricos",,78
+7414.90.00,,Outras,,40
+7415.10.00,,"Pontas, pregos, percevejos, escápulas e artefatos semelhantes",,35
+7418.20.00,,"Artefatos de higiene ou toucador, e suas partes",,30
+7419.91.00,,"Vazadas, moldadas, estampadas ou forjadas, mas sem qualquer outro trabalho",,70
+7419.99.00,,Outras,,70
+7601.10.00,,Alumínio não ligado,,60
+7601.20.00,,Ligas de alumínio,,50
+7602.00.00,,"Desperdícios e resíduos, de alumínio",,50
+7604.10.10,,Barras,,30
+7605.11.00,,Com a maior dimensão da seção transversal superior a 7 mm,,50
+7605.21.00,,Com a maior dimensão da seção tranversal superior a 7 mm,,50
+7605.29.00,,Outros,,50
+7606.12.10,,De duralumínio,,40
+7606.92.10,,De duralumínio,,60
+7607.11.00,,Simplesmente laminadas,,50
+7607.19.00,,Outras,,50
+7608.10.00,,De alumínio não ligado,,30
+7608.20.00,,De ligas de alumínio,,30
+7613.00.00,,"Recipientes para gases comprimidos ou liqüefeitos, de alumínio",,30
+7614.90.10,,Cabos,,30
+7614.90.90,,Outros,,50
+7615.10.20,,"Esponjas, esfregões, luvas e artefatos semelhantes, para limpeza, polimento e usos semelhantes",,30
+7616.90.00,,Outras,,30
+7801.10.10,,Em lingotes,,100
+7801.10.90,,Outros,,50
+7801.91.10,,Em lingotes,,100
+7801.91.90,,Outros,,100
+7801.99.00,,Outros,,50
+7803.00.20,,Perfis,,50
+7803.00.30,,Fios,,50
+7804.11.00,,"Folhas e tiras, de espessura não superior a 0,2 mm (excluído o suporte)",,60
+7804.19.00,,Outros,,50
+7805.00.10,,Tubos,,50
+7901.11.10,,Em lingotes ou pães,,100
+7901.11.90,,Outros,,40
+7901.12.10,,Em lingotes ou pães,,40
+7901.20.10,,Em lingotes,,100
+7901.20.90,,Outras,,40
+7904.00.10,,Barras,,50
+7905.00.00,,"Chapas, folhas e tiras, de zinco",,100
+7907.90.00,,Outras,,100
+8001.10.10,,Em lingotes,,40
+8106.00.00,,"Bismuto e suas obras, incluídos os desperdícios e resíduos",,100
+8107.10.00,,Cádmio em formas brutas; desperdícios e resíduos; pós,,100
+8110.00.00,,"Antimônio e suas obras, incluídos os desperdícios e resíduos",,50
+8112.91.00,,Em formas brutas; desperdícios e resíduos; pós,,40
+8201.40.00,,"Machados, podões e ferramentas semelhantes com gume",,60
+8201.90.00,,"Outras ferramentas manuais, para agricultura, horticultura e silvicultura",,60
+8202.10.00,,Serras manuais,,50
+8202.20.00,,Folhas para serras de fita,,80
+8202.91.00,,"Folhas de serras retilíneas, para trabalhar metais",,50
+8203.10.00,,"Limas, grosas e ferramentas semelhantes",,50
+8203.30.00,,Cisalhas para metais e ferramentas semelhantes,,50
+8204.11.00,,De abertura (parte operante) fixa,,50
+8205.20.00,,Martelos e marretas,,50
+8205.40.00,,Chaves de fenda,,30
+8205.59.00,,Outras,,50
+8207.11.00,,"Com a parte operante de carbonetos metálicos sinterizados ou de ceramais (""cermets"")",,60
+8207.12.00,,Com a parte operante de outras matérias,,60
+8207.30.00,,"Ferramentas de embutir,de estampar ou de puncionar",,70
+8207.50.00,,Ferramentas de furar,,80
+8210.00.10,,"Moinhos de café, de especiarias, de produtos hortícolas e semelhantes",,60
+8211.91.00,,"Facas de mesa, de lâmina fixa",,50
+8211.92.00,,Outras facas de lâmina fixa,,50
+8212.10.00,,"Navalhas e aparelhos, de barbear",,50
+8212.20.00,,"Lâminas de barbear, incluídos os esboços em tiras",,90
+8212.90.00,,Outras partes,,50
+8213.00.10,,Tesouras,,50
+8213.00.20,,Lâminas,,50
+8214.10.00,,"Corta-papéis, abre-cartas, raspadeiras, apontadores de lápis e suas lâminas",,60
+8215.20.00,,"Outros jogos (""kits"")",,30
+8301.20.00,,Fechaduras dos tipos utilizados em veículos automóveis,,50
+8301.40.20,,Ferrolhos,,50
+8301.60.00,,Partes,,50
+8301.70.00,,Chaves apresentadas isoladamente,,50
+8302.41.00,,Para construções,,40
+8302.42.00,,"Outros, para móveis",,40
+8302.49.00,,Outros,,40
+8303.00.00,,"Cofres-fortes, portas blindadas e compartimentos para casas-fortes, cofres e caixas de segurança e artefatos semelhantes, de metais comuns",,50
+8305.10.00,,Ferragens para encadernação de folhas móveis ou para classificadores,,40
+8305.90.00,,"Outros, incluídas as partes",,40
+8306.29.00,,Outros,,50
+8307.10.00,,De ferro ou aço,,40
+8308.10.00,,"Grampos, colchetes e ilhoses",,30
+8308.20.00,,Rebites tubulares ou de haste fendida,,40
+8308.90.00,,"Outros, incluídas as partes",,40
+8402.11.00,,Caldeiras aquatubulares com produção de vapor superior a 45 t por hora,,35
+8402.12.00,,Caldeiras aquatubulares com produção de vapor não superior a 45 t por hora,,35
+8402.19.00,,"Outras caldeiras para produção de vapor, incluídas as caldeiras mistas",,30
+8402.20.00,,"Caldeiras denominadas ""de água superaquecida""",,30
+8402.90.00,,Partes,,50
+8404.90.00,,Partes,,30
+8405.10.00,,"Geradores de gás de ar (gás pobre) ou de gás de água, com ou sem depuradores; geradores de acetileno e geradores semelhantes de gás, operados a água, com ou sem depuradores",,50
+8405.90.00,,Partes,,30
+8406.90.00,,Partes,,50
+8409.91.00,1 / 2,"Reconhecíveis como exclusiva ou principalmente destinadas aos motores de pistão, de ignição por centelha",Pistões,100
+8409.91.00,2 / 2,"Reconhecíveis como exclusiva ou principalmente destinadas aos motores de pistão, de ignição por centelha",Resto do ítem,50
+8409.99.00,,Outras,Pistões,100
+8410.12.00,,"De potência superior a 1.000 kW, mas não superior a 10.000 kW",,60
+8412.80.00,,Outros,,50
+8412.90.00,,Partes,,60
+8413.19.00,,Outras,,70
+8413.70.00,,Outras bombas centrífugas,,90
+8413.81.00,,Bombas,,50
+8413.82.00,,Elevadores de líquidos,,30
+8413.91.00,,De bombas,,40
+8414.40.00,,Compressores de ar montados sobre chassis com rodas e rebocáveis,,60
+8414.90.00,,Partes,,50
+8415.10.00,,"Dos tipos utilizados em paredes ou janelas, formando corpo único",,40
+8415.81.00,,Com dispositivo de refrigeração e válvula de inversão de ciclo térmico,,50
+8415.83.00,,Sem dispositivo de refrigeração,,40
+8417.10.00,,"Fornos para ustulação, fusão ou outros tratamentos térmicos de minérios ou de metais (incluídos as piritas) ou de metais",,50
+8417.20.00,,"Fornos de padaria, pastelaria ou para a indústria de bolachas e biscoitos",,50
+8417.90.00,,Partes,,50
+8418.21.00,,De compressão,,50
+8418.61.00,,Grupos de compressão cujo condensador seja constituído por um permutador de calor,,30
+8419.20.00,,"Esterilizadores médicos, cirúrgicos ou de laboratório",,50
+8419.50.00,,Permutadores de calor,,50
+8419.89.90,,Outros,,30
+8419.90.00,,Partes,,30
+8420.10.10,,Para papel e cartão,,50
+8420.10.90,,Outros,,50
+8422.20.00,,Máquinas e aparelhos para limpar ou secar garrafas ou outros recipientes,,50
+8422.30.00,,"Máquinas e aparelhos para encher, fechar, capsular ou rotular garrafas, caixas, latas, sacos ou outros recipientes; máquinas e aparelhos para gasear bebidas",,50
+8422.40.00,,Máquinas e aparelhos para empacotar ou embalar mercadorias,,50
+8423.10.10,,"Balanças para pessoas, incluídas as balanças para bebes",,50
+8423.10.20,,Balanças de uso doméstico,,40
+8424.20.00,,Pistolas aerográficas e aparelhos semelhantes,,100
+8424.81.10,,Manuais ou de pedal,,60
+8424.81.90,,Outros,,70
+8424.89.10,,Manuais ou de pedal,,60
+8424.90.00,,Partes,,90
+8425.19.00,,Outros,,50
+8425.31.00,,De motor elétrico,,40
+8425.39.00,,Outros,,40
+8426.11.00,,"Pontes e vigas, rolantes, de suportes fixos",,50
+8426.20.00,,Guindastes de torre,,50
+8428.10.00,,Elevadores e monta-cargas,,50
+8431.10.00,,Das máquinas e aparelhos da posição 8425,,40
+8431.39.00,,Outras,,50
+8431.41.00,,"Caçambas, mesmo de mandíbulas, pás, ganchos e tenazes",,40
+8431.43.00,,Partes das máquinas de sondagem ou de perfuração das subposições 8430.41 ou 8430.49,,40
+8431.49.00,,Outras,,50
+8432.10.00,,Arados,,50
+8433.19.00,,Outros,,40
+8433.90.00,,Partes,,40
+8434.20.90,,Outros,,50
+8436.29.00,,Outros,,40
+8436.80.90,,Outros,,40
+8436.99.00,,Outras,,50
+8437.90.00,,Partes,,50
+8438.10.00,,"Máquinas e aparelhos para as indústrias de panificação, pastelaria, bolachas e biscoitos e de massas alimentícias",,50
+8441.10.00,,Cortadeiras,,80
+8442.50.00,,"Caracteres tipográficos, clichês, blocos, cilindros e outros elementos de impressão; pedras litográficas, blocos, placas e cilindros, preparados para impressão (por exemplo: aplainados, granidos ou polidos)",,60
+8443.90.00,,Partes,,50
+8447.12.00,,Com cilindro de diâmetro superior a 165 mm,,40
+8448.20.00,,Partes e acessórios das máquinas da posição 8444 ou das suas máquinas e aparelhos auxiliares,,50
+8448.32.00,,"De máquinas para preparação de matérias têxteis, exceto as guarnições de carda",,50
+8448.39.00,,Outros,,50
+8448.42.00,,"Pentes, liços e quadros de liços",,40
+8448.49.00,,Outros,,50
+8448.59.00,,Outros,,50
+8451.10.00,,Máquina para lavar a seco,,35
+8452.90.00,,Outras partes de máquinas de costura,,50
+8454.30.00,,Máquinas de vazar,,40
+8465.93.00,,"Máquinas para esmerilar, lixar ou polir",,40
+8468.10.00,,Maçaricos de uso manual,,40
+8468.20.00,,Outras máquinas e aparelhos a gás,,40
+8468.90.00,,Partes,,50
+8471.10.00,,"Máquinas automáticas para processamento de dados, analógicas ou híbridas",,50
+8471.99.00,,Outras,,50
+8472.90.00,,Outros,,70
+8473.30.00,,Partes e acessórios das máquinas da posição 8471,,50
+8474.20.00,,"Máquinas e aparelhos para esmagar, moer ou pulverizar",,60
+8474.31.00,,Betoneiras e aparelhos para preparar argamassas,,50
+8474.32.00,,Máquinas para misturar matérias minerais com betume,,50
+8474.39.00,,Outros,,50
+8474.90.00,,Partes,,50
+8477.20.00,,Extrusoras,,50
+8477.90.00,,Partes,,50
+8479.10.00,,"Máquinas e aparelhos para obras públicas, construção civil ou trabalhos semelhantes",,50
+8479.20.00,,Máquinas e aparelhos para extração ou preparação de óleos ou gorduras vegetais fixos ou de óleos ou gorduras animais,,40
+8480.60.00,,Moldes para matérias minerais,,40
+8480.71.00,,Para moldagem por injeção ou por compressão,,80
+8480.79.00,,Outros,,70
+8481.10.00,,Válvulas redutoras de pressão,,60
+8481.20.00,,Válvulas para transmissões oleo-hidráulicas ou pneumáticas,,60
+8481.30.00,,Válvulas de retenção,,60
+8481.40.00,,Válvulas de segurança ou de alívio,,50
+8481.80.90,,Outros,Válvulas denominadas árvores de natal,50
+8481.90.00,,Partes,,70
+8482.91.00,,"Esferas, roletes e agulhas",,50
+8483.20.00,,Mancais com rolamentos incorporados,,50
+8483.30.00,,Mancais sem rolamentos; bronzinas,,50
+8483.90.00,,Partes,,60
+8484.10.00,,Juntas metaloplásticas,,50
+8501.10.00,,"Motores de potência não superior a 37,5 W",,50
+8501.40.00,,"Outros motores de corrente alternada, monofásicos",,30
+8501.52.00,,De potência superior a 750 W mas não superior a 75 KW,,40
+8501.53.00,,De potência superior a 75 KW,,40
+8501.61.00,,De potência não superior a 75 KVA,,30
+8504.10.00,,Reatores para lâmpadas ou tubos de descargas,,50
+8504.23.00,,De potência superior a 10.000 KVA,,70
+8504.34.00,,De potência superior a 500 KVA,,40
+8505.20.00,,"Acoplamentos, embreagens, variadores de velocidade e freios, eletromagnéticos",,50
+8506.20.00,,Com volume exterior superior a 300 cm3,,50
+8506.90.00,,Partes,,50
+8507.10.00,,"De chumbo, do tipo utilizado para o arranque dos motores de pistão",,50
+8507.20.00,,Outros acumuladores de chumbo,,50
+8507.90.00,,Partes,,70
+8508.10.00,,"Perfuradoras de qualquer tipo, incluídas as perfuradoras rotativas",,50
+8508.20.00,,Serras,,60
+8508.80.00,,Outras ferramentas,,50
+8508.90.00,,Partes,,60
+8514.20.00,,Fornos de indução ou de perdas dielétricas,,50
+8514.40.00,,Outros aparelhos para tratamento térmico de matérias por indução ou por perdas dielétricas,,50
+8517.82.00,,Para telegrafia,,50
+8517.90.00,,Partes,,50
+8519.10.00,,"Toca-discos com amplificação própria, comandados por moeda ou ficha",,50
+8522.10.00,,Fonocaptores,,60
+8522.90.00,,Outros,,70
+8523.11.00,,De largura não superior a 4 mm,,60
+8523.12.00,,"De largura superior a 4 mm mas não superior a 6,5 mm",,60
+8523.13.00,,"De largura superior a 6,5 mm",,60
+8523.20.00,,Discos magnéticos,,60
+8523.90.00,,Outros,,50
+8524.10.00,,Discos para toca-discos,,30
+8524.21.00,,De largura não superior a 4 mm,,30
+8524.22.00,,"De largura superior a 4 mm mas não superior a 6,5 mm",,30
+8529.10.00,,Antenas e refletores de antenas de qualquer tipo; partes reconhecíveis como de utilização conjunta com esses artefatos,,40
+8530.10.00,,Aparelhos para vias fêrreas ou semelhantes,,35
+8530.80.00,,Outros aparelhos,,35
+8531.10.00,,"Aparelhos elétricos de alarme, para proteção contra roubo ou incêndio e aparelhos semelhantes",,50
+8531.80.00,,Outros aparelhos,,30
+8532.21.00,,De tântalo,,50
+8532.22.00,,"Eletrolíticos, de alumínio",,40
+8532.25.00,,Com dielétrico de papel ou de plástico,,60
+8532.90.00,,Partes,,50
+8536.41.00,,Para tensao não superior a 60 V,,35
+8539.22.00,,"Outros, de potência não superior a 200 W e tensão superior a 100 V",,50
+8539.31.00,,"Fluorescentes, de cátodo quente",,50
+8541.10.00,,"Díodos, exceto fotodíodos e díodos emissores de luz",,50
+8544.11.00,,De cobre,,80
+8544.20.00,,Cabos coaxiais e outros condutores elétricos coaxiais,De cobre,80
+8544.30.90,,Outros,,80
+8544.41.00,,Munidos de peças de conexão,De cobre,80
+8544.49.00,,Outros,De cobre,80
+8544.51.00,,Munidos de peças de conexão,De cobre,80
+8544.59.10,,Com armadura metálica,De cobre,80
+8544.59.90,,Outros,De cobre,80
+8544.60.10,,Com armadura metálica,De cobre,80
+8544.60.90,,Outros,De cobre,80
+8544.70.00,,Cabos de fibras ópticas,,60
+8545.11.00,,Dos tipos utilizados em fornos,,50
+8548.00.00,,"Partes elétricas de máquinas e aparelhos, não especificadas nem compreendidas em outra parte neste capítulo",,30
+8609.00.00,,"Conteineres, incluídos os de transporte de fluídos, especialmente concebidos e equipados para transporte intermodal",,50
+8708.70.00,,"Rodas, suas partes e acessórios",,70
+8708.80.00,,Amortecedores de suspensão,,70
+8708.91.00,,Radiadores,,70
+8713.10.00,,Sem mecanismo de propulsão,,50
+8902.00.00,,Barcos de pesca; navios-fábricas e outras embarcações para processamento ou conservação de produtos da pesca,,50
+8903.10.00,,Embarcações infláveis,,30
+9003.11.00,,De plástico,,30
+9009.30.00,,Aparelhos de termocópia,,50
+9017.20.00,,"Outros instrumentos de desenho, de traçado ou de cálculo",,50
+9018.31.00,,"Seringas, mesmo com agulhas",,80
+9018.32.00,,Agulhas tubulares de metal e agulhas para suturas,,50
+9018.39.00,,Outros,,80
+9018.49.00,,Outros,,60
+9018.90.00,,Outros instrumentos e aparelhos,,80
+9019.20.00,,"Aparelhos de ozonoterapia, de oxigenoterapia, de aerossolterapia, aparelhos respiratórios de reanimação e outros aparelhos de terapia respiratória",,30
+9021.21.90,,Outros,,50
+9022.11.00,,"Para usos médicos, cirúrgicos, odontológicos ou veterinários",,80
+9025.11.00,,"De líquido, de leitura direta",,30
+9026.80.00,,Outros instrumentos e aparelhos,,30
+9026.90.00,,Partes e acessórios,,30
+9027.80.00,,Outros instrumentos e aparelhos,,50
+9028.90.00,,Partes e acessórios,,50
+9030.39.00,,Outros,,30
+9032.10.10,,Para fogões,,50
+9032.10.30,,Para refrigeradores,,50
+9032.89.00,,Outros,,50
+9102.19.00,,Outros,,50
+9102.29.00,,Outros,,50
+9105.21.00,,"De pilha ou de acumulador, ou para serem ligados a rede elétrica",,50
+9105.29.00,,Outros,,50
+9106.90.00,,Outros,,50
+9113.10.00,,De metais preciosos ou de metais folheados de metais preciosos,,50
+9202.90.00,,Outros,,40
+9306.29.00,,Outros,,30
+9401.40.90,,Outros,,50
+9401.80.00,,Outros assentos,,50
+9403.70.00,,Móveis de plástico,,50
+9405.40.00,,Outros aparelhos elétricos de iluminação,,50
+9405.50.00,,Aparelhos não elétricos de iluminação,,50
+9405.60.00,,"Anúncios, cartazes ou tabuletas e placas indicadoras luminosos, e artigos semelhantes",,50
+9405.99.00,,Outras,,50
+9406.00.90,,Outras,,50
+9503.90.00,,Outros,,40
+9506.62.00,,Infláveis,,100
+9506.69.00,,Outras,,40
+9602.00.10,,Cápsulas vazias de gelatina para produtos farmacêuticos,,70
+9602.00.90,,Outras,,100
+9603.10.00,,"Vassouras e escovas, constituídas por pequenos ramos ou outras matérias vegetais reunidas em feixes, com ou sem cabo",,40
+9603.29.00,,Outros,,40
+9603.90.00,,Outros,,30
+9606.21.00,,"De plástico, não recobertos de matérias têxteis",,50
+9606.22.00,,"De metais comuns, não recobertos de matérias têxteis",,50
+9606.29.00,,Outros,,50
+9607.11.00,,Com grampos de metal comum,,50
+9607.19.00,,Outros,,50
+9607.20.00,,Partes,,30
+9608.20.00,,"Canetas e marcadores, com ponta de feltro ou com outras pontas porosas",,40
+9612.10.00,,Fitas impressoras,,50
+9613.10.00,,"Isqueiros de bolso, a gás, não recarregáveis",,40
+9613.20.00,,"Isqueiros de bolso, a gás, recarregáveis",,40
+9615.11.00,,De borracha endurecida ou de plástico,,30
+9615.19.00,,Outros,,30
+9615.90.00,,Outros,,30
+9616.10.00,,"Vaporizador de toucador, suas armações e cabeças de armações",,40
+9617.00.10,,Garrafas térmicas e outros recipientes isotérmicos,,50
+9617.00.90,,Partes,,30

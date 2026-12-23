@@ -1,12 +1,10 @@
-Asociación Latineamericana de Integración
-Associagén lelino-Ámericana de integracán
 ALADI/AAP.CE/58
 7 de diciembre de 2005
 ACUERDO DE COMPLEMENTACIÓN ECONÓMICA SUSCRITO ENTRE LOS
-GOBIERNOS DE LA REPUBLICA ARGENTINA, DE LA REPÚBLICA FEDERATIVA
-DEL BRASIL, DE LA REPUBLICA DEL PARAGUAY Y DE LA REPUBLICA
+GOBIERNOS DE LA REPÚBLICA ARGENTINA, DE LA REPÚBLICA FEDERATIVA
+DEL BRASIL, DE LA REPÚBLICA DEL PARAGUAY Y DE LA REPÚBLICA
 ORIENTAL DEL URUGUAY, ESTADOS PARTES DEL MERCOSUR Y EL
-GOBIERNO DE LA REPÚBLICA DEL PERU
+GOBIERNO DE LA REPÚBLICA DEL PERÚ
 
 Los Gobiernos de la República Argentina, de la República Federativa del Brasil,
 de la República del Paraguay y de la República Oriental del Uruguay, Estados Partes del
@@ -57,7 +55,7 @@ En celebrar el presente Acuerdo de Complementación Económica, al amparo del
 Tratado de Montevideo 1980 y de la Resolución 2 del Consejo de Ministros de la
 Asociación Latinoamericana de Libre Comercio (ALALC).
 
-TÍTULO 1
+TÍTULO I
 OBJETIVOS Y ALCANCE
 
 Artículo 1.- El presente Acuerdo tiene los siguientes objetivos:
@@ -88,12 +86,12 @@ tecnológica;
 - Promover consultas, cuando corresponda, en las negociaciones comerciales que se
 efectúen con terceros países y bloques o grupos de países extrarregionales.
 
-Artículo _2.- Las Partes Signatarias se comprometen, de conformidad a sus
+Artículo 2.- Las Partes Signatarias se comprometen, de conformidad a sus
 normas constitucionales, a que las disposiciones del presente Acuerdo sean cumplidas
 en sus territorios en el ámbito federal, estatal o provincial, departamental o municipal y
 cualquier otra división política que tengan las Partes Signatarias.
 
-TÍTULO |
+TÍTULO II
 PROGRAMA DE LIBERACIÓN COMERCIAL
 
 Artículo 3.- Las Partes Signatarias conformarán una Zona de Libre Comercio a
@@ -104,7 +102,7 @@ vigentes para la importación de terceros países en cada Parte Signataria al mo
 la aplicación de las preferencias de conformidad con lo dispuesto en sus legislaciones.
 
 No obstante lo establecido en el párrafo anterior, para los productos incluidos
-en el Anexo | las preferencias sólo se aplicarán sobre los aranceles consignados en
+en el Anexo I las preferencias sólo se aplicarán sobre los aranceles consignados en
 dicho Anexo.
 
 En el comercio de bienes entre las Partes, la clasificación de las mercaderías se
@@ -120,14 +118,14 @@ la Organización Mundial de Aduanas.
 
 Artículo 4.- A los efectos de implementar el Programa de Liberación Comercial
 las Partes Signatarias acuerdan entre sí los cronogramas específicos y sus reglas y
-disciplinas, contenidos en el Anexo ll.
+disciplinas, contenidos en el Anexo II.
 
 Artículo 5.- Las Partes Signatarias no podrán adoptar gravámenes y cargas de
 efectos equivalentes distintos de los derechos aduaneros, que afecten al comercio
 bilateral al amparo del presente Acuerdo. En cuanto a los existentes a la fecha de
 suscripción del Acuerdo, sólo se podrán mantener los gravámenes y cargas que
 constan en las Notas Complementarias al presente Acuerdo, pero sin aumentar la
-incidencia de los mismos. Las mencionadas Notas figuran en el Anexo lII.
+incidencia de los mismos. Las mencionadas Notas figuran en el Anexo III.
 
 Se entenderá por "gravámenes" los derechos aduaneros y cualquier otro tributo o
 recargo de efecto equivalente, sean de carácter fiscal, monetario, cambiario o de
@@ -138,12 +136,12 @@ antidumping o compensatorios.
 
 Artículo 6.- La importación por la República Federativa del Brasil de los productos
 incluidos en el presente Acuerdo no estará sujeta a la aplicación del Adicional al Flete
-para la Renovación de la Marina Mercante, establecido por Decreto Ley N* 2.404 del 23
-de diciembre de 1987, conforme a lo dispuesto por el Decreto N* 97.945 del 11 de julio
+para la Renovación de la Marina Mercante, establecido por Decreto Ley Nº 2.404 del 23
+de diciembre de 1987, conforme a lo dispuesto por el Decreto Nº 97.945 del 11 de julio
 de 1989, sus modificatorias y complementarias.
 
 La importación por la República Argentina no estará sujeta a la aplicación de la
-Tasa de Estadística, reimplantada por Decreto N” 389 de fecha 23 de marzo de 1995,
+Tasa de Estadística, reimplantada por Decreto Nº 389 de fecha 23 de marzo de 1995,
 sus modificatorias y complementarias.
 
 Artículo 7.- Sin perjuicio de lo dispuesto en los Acuerdos de la Organización
@@ -166,12 +164,12 @@ ALADI para su información.
 
 Artículo 10.- Ninguna disposición del presente Acuerdo será interpretada en el
 sentido de impedir que una Parte Signataria adopte o aplique medidas de conformidad
-con el Artículo 50 del Tratado de Montevideo 1980 o con los Artículos XX y XXI| del GATT
-de 1994,
+con el Artículo 50 del Tratado de Montevideo 1980 o con los Artículos XX y XXI del GATT
+de 1994.
 
 Artículo 11.- El Programa de Liberación no se aplicará a los productos usados.
 
-TÍTULO 111
+TÍTULO III
 RÉGIMEN DE ORIGEN
 
 Artículo 12.- Las Partes Signatarias aplicarán a las importaciones realizadas al
@@ -182,7 +180,7 @@ TÍTULO IV
 TRATO NACIONAL
 
 Artículo 13.- En materia de trato nacional, las Partes Signatarias se regirán por
-lo dispuesto en el Artículo [ll del GATT de 1994 y el Artículo 46 del Tratado de
+lo dispuesto en el Artículo III del GATT de 1994 y el Artículo 46 del Tratado de
 Montevideo 1980.
 
 TÍTULO V
@@ -190,7 +188,7 @@ MEDIDAS ANTIDUMPING Y COMPENSATORIAS
 
 Artículo 14.- En la aplicación de derechos antidumping o medidas
 compensatorias, las Partes Signatarias se regirán por sus respectivas legislaciones, las
-que deberán ser consistentes con el Acuerdo Relativo a la Aplicación del Artículo Vl del
+que deberán ser consistentes con el Acuerdo Relativo a la Aplicación del Artículo VI del
 GATT de 1994, y el Acuerdo sobre Subvenciones y Medidas Compensatorias de la OMC.
 
 Asimismo, las Partes Signatarias cumplirán con los compromisos asumidos
@@ -243,7 +241,7 @@ Realizada esta consulta, si de ella se constata la existencia del subsidio la Pa
 Signataria afectada podrá suspender los beneficios del Programa de Liberación
 Comercial al producto o productos beneficiados con la medida.
 
-TÍTULO VHII
+TÍTULO VIII
 SALVAGUARDIAS
 
 Artículo 19.- Las Partes Signatarias adoptan el Régimen de Salvaguardias
@@ -258,7 +256,7 @@ Régimen de Solución de Controversias contenido en el Anexo VII.
 TÍTULO X
 VALORACIÓN ADUANERA
 Artículo 21.- En su comercio recíproco las Partes Signatarias se regirán por las
-disposiciones del Acuerdo relativo a la Aplicación del Artículo VIl del Acuerdo General
+disposiciones del Acuerdo relativo a la Aplicación del Artículo VII del Acuerdo General
 sobre Aranceles Aduaneros y Comercio de 1994 y por la Resolución 226 del Comité de
 Representantes de la ALADI.
 TÍTULO XI
@@ -309,7 +307,7 @@ TÍTULO XVI
 INVERSIONES Y DOBLE TRIBUTACIÓN
 
 Artículo 29.- Las Partes Signatarias propiciarán la realización de inversiones
-recíprocas, con el objetivo de intensificar tos flujos bilaterales de comercio y de
+recíprocas, con el objetivo de intensificar los flujos bilaterales de comercio y de
 tecnología, conforme sus respectivas legislaciones nacionales.
 
 Artículo 30.- Las Partes Signatarias examinarán la posibilidad de suscribir nuevos
@@ -324,7 +322,7 @@ mantendrán su plena vigencia.
 TÍTULO XVII
 PROPIEDAD INTELECTUAL
 
-Artículo_32.- Las Partes Signatarias se regirán por el Acuerdo sobre los
+Artículo 32.- Las Partes Signatarias se regirán por el Acuerdo sobre los
 Aspectos de los Derechos de Propiedad Intelectual Relacionados con el Comercio,
 contenido en el Anexo 1 C) del Acuerdo de Marrakech, así como por los derechos y
 obligaciones que constan en el Convenio sobre la Diversidad Biológica. Asimismo
@@ -352,7 +350,7 @@ y fijar los plazos para su implementación.
 TÍTULO XIX
 COMPLEMENTACIÓN CIENTÍFICA Y TECNOLÓGICA
 
-Artículo_36.- Las Partes Signatarias procurarán facilitar y apoyar formas de
+Artículo 36.- Las Partes Signatarias procurarán facilitar y apoyar formas de
 colaboración e iniciativas conjuntas en materia de ciencia y tecnología, así como
 proyectos conjuntos de investigación.
 
@@ -419,7 +417,7 @@ f) Realizar el seguimiento de la aplicación de las disciplinas comerciales acor
 entre las Partes Signatarias, tales como régimen de origen, cláusulas de
 salvaguardia, defensa de la competencia y prácticas desleales del comercio;
 
-9) Modificar las Normas de Origen y establecer o modificar Requisitos Específicos;
+g) Modificar las Normas de Origen y establecer o modificar Requisitos Específicos;
 
 h) Establecer, cuando corresponda, procedimientos para la aplicación de las disciplinas
 comerciales contempladas en el presente Acuerdo y proponer a las Partes
@@ -429,7 +427,7 @@ i) Establecer mecanismos adecuados para efectuar el intercambio de información
 relativa a la legislación nacional dispuesto en el Artículo 16 del presente Acuerdo;
 
 j) Convocar a las Partes Signatarias para cumplir con los objetivos y disposiciones
-establecidos en el Anexo VIIl del presente Acuerdo, relativo a Normas y
+establecidos en el Anexo VIII del presente Acuerdo, relativo a Normas y
 Reglamentos Técnicos y los establecidos en el Anexo IX sobre Medidas Sanitarias y
 Fitosanitarias;
 
@@ -437,7 +435,7 @@ k) Intercambiar información sobre las negociaciones que las Partes Signatarias 
 con terceros países para formalizar Acuerdos no previstos en el Tratado de
 Montevideo de 1980;
 
-Il) Cumplir con las demás tareas que se encomiendan a la Comisión Administradora en
+l) Cumplir con las demás tareas que se encomiendan a la Comisión Administradora en
 virtud de las disposiciones del presente Acuerdo, sus Protocolos Adicionales y otros
 Instrumentos firmados en su ámbito, o bien por las Partes Signatarias;
 
@@ -455,9 +453,9 @@ Partes Signatarias dejan sin efecto las preferencias arancelarias negociadas y l
 
 aspectos normativos vinculadas a ellas, que constan en los Acuerdos de Alcance Parcial
 
-de Complementación Económica N* 39 y N* 48 y los Acuerdos de Alcance Parcial de
+de Complementación Económica Nº 39 y Nº 48 y los Acuerdos de Alcance Parcial de
 
-Renegociación N* 20 y N* 33 y sus respectivos Protocolos suscritos en el marco del
+Renegociación Nº 20 y Nº 33 y sus respectivos Protocolos suscritos en el marco del
 
 Tratado de Montevideo de 1980. Sin embargo, se mantendrán en vigor las disposiciones
 
@@ -492,7 +490,7 @@ se refiere el Artículo 33 del Tratado de Montevideo 1980, las Partes Signataria
 examinarán la posibilidad de proceder a la convergencia progresiva de los tratamientos
 previstos en el presente Acuerdo.
 
-TÍTULO XXII|
+TÍTULO XXIII
 ADHESIÓN
 
 Artículo 42.- En cumplimiento de lo establecido en el Tratado de Montevideo
@@ -559,7 +557,7 @@ ellas, comunicadas a la Comisión Administradora y formalizadas mediante Protoco
 TÍTULO XXVIII
 CLÁUSULA DE EVALUACIÓN
 
-Artículo _47.- Las Partes Signatarias convocarán a una Conferencia de
+Artículo 47.- Las Partes Signatarias convocarán a una Conferencia de
 Evaluación de los resultados y de perfeccionamiento de todos los mecanismos y
 disciplinas del presente Acuerdo en agosto de 2018, para garantizar el equilibrio
 dinámico de los resultados para todas las Partes y la profundización del proceso de
@@ -582,6 +580,6 @@ Acuerdo en la ciudad de Montevideo a los treinta días del mes de noviembre de d
 mil cinco, en los idiomas español y portugués, siendo ambos textos igualmente
 válidos. (Fdo.:) Por el Gobierno de la República Argentina: Juan Carlos Olima; Por el
 Gobierno de la República Federativa del Brasil: Bernardo Pericás Neto; Por el
-Gobierno de la República del Paraguay: Juan Carlos Ramírez Montaibetti; Por el
+Gobierno de la República del Paraguay: Juan Carlos Ramírez Montalbetti; Por el
 Gobierno de la República Oriental del Uruguay: Gonzalo Rodríguez Gigena; Por el
 Gobierno de la República del Perú: William Belevan Mc Bride.

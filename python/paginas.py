@@ -21,10 +21,30 @@ URL = "https://silvia-mov.github.io/textos-acuerdos-paraguay/"
 e = html.escape
 
 
+def preferencias_ace58():
+    """Buscador del ACE 58: una fila por código, con todos sus tratamientos (Apéndices VII y VIII) y la NCM actual."""
+    tab = DOCS / "ace58/tablas"
+    lee = lambda n: pd.read_csv(tab / f"{n}.csv", dtype=str, encoding="utf-8-sig").fillna("")
+    d, v, n = lee("preferencias_paraguay_peru"), lee("tratamientos_apendices_VII_VIII"), lee("correlacion_naladisa96_ncm")
+    v = v[v.EN_LISTA_ACTUALIZADA == "sí"]
+    ncm = dict(zip(n.NALADISA_96, n.CODIGOS_NCM))
+    filas = []
+    for r in d.itertuples():
+        lados = []
+        for pre, pais in (("PERU", "Perú"), ("PARAGUAY", "Paraguay")):
+            sub = v[(v.NALADISA_96 == r.NALADISA_96) & (v.OTORGANTE == pais)] if getattr(r, f"{pre}_CATEGORIA").startswith("Remisión") else v[:0]
+            lados.append([getattr(r, f"{pre}_{c}") for c in ("CRONOGRAMA", "TRATAMIENTO", "CIEN_DESDE", "PROTOCOLO", "NOTA")] +
+                         [[[s.DESCRIPCION_ESPECIFICA, s.CRONOGRAMA, s.MARGEN_INICIAL, s.OBSERVACIONES] for s in sub.itertuples()]])
+        variantes = " ".join(" ".join(s) for lado in lados for s in lado[5])
+        notas = " ".join(dict.fromkeys(x for lado in lados for x in (lado[1], lado[4]) if x))
+        filas.append([r.NALADISA_96, f"{r.DESCRIPCION} {variantes} {notas}", r.DESCRIPCION, *lados, ncm.get(r.NALADISA_96, "")])
+    (DOCS / "ace58/preferencias.json").write_text(json.dumps(filas, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return filas
+
+
 def productos_json():
     """JSON livianos para los buscadores de productos."""
-    d = pd.read_csv(DOCS / "ace58/tablas/preferencias_paraguay_peru.csv", dtype=str).fillna("")
-    (DOCS / "ace58/preferencias.json").write_text(json.dumps(d.values.tolist(), ensure_ascii=False), encoding="utf-8")
+    d = preferencias_ace58()
     g = pd.read_csv(DOCS / "ace35/tablas/requisitos_especificos_origen.csv", dtype=str).fillna("")
     p = pd.read_csv(DOCS / "ace35/tablas/origen_diferenciado_paraguay_a_chile.csv", dtype=str).fillna("")
     filas = [[r.NALADISA_2012, r.DESCRIPCION, r.OBSERVACIONES, r.REQUISITO_ESPECIFICO, "Todas las Partes (Apéndice 1)"]
@@ -54,6 +74,32 @@ def lista_documentos(carpeta, orden):
             li.append(f'<li><span><a href="{destino}">{e(r.TITULO)}</a>{sin}</span><span class="m">{e(meta)}</span></li>')
         abierto = " open" if g == orden[0] else ""
         out.append(f'<details{abierto}><summary>{e(g)} ({len(ds)})</summary><ul class="docs">' + "".join(li) + "</ul></details>")
+    return "\n".join(out)
+
+
+TABLAS_ACE58 = {"anexo_ii_apendice_1_b": "tablas/paraguay_a_peru", "anexo_ii_apendice_2_b": "tablas/peru_a_paraguay",
+                "anexo_ii_apendice_7": "tablas/tratamientos_apendices_VII_VIII", "anexo_ii_apendice_8": "tablas/tratamientos_apendices_VII_VIII",
+                "anexo_v_apendice_2": "tablas/requisitos_origen_paraguay_peru"}
+
+
+def documentos_ace58(orden):
+    """Documentos del ACE 58: texto, original oficial, tabla, fechas, vigencia y rectificaciones de cada uno."""
+    cat = pd.read_csv(DOCS / "ace58" / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")
+    out = []
+    for g in orden:
+        ds, li = cat[cat.GRUPO == g], []
+        comun = g in ("Programa de Liberación", "Anexos")
+        for r in ds.itertuples():
+            tabla = TABLAS_ACE58.get(r.ID) or (f"tablas/listas/{r.ID}" if (DOCS / "ace58/tablas/listas" / f"{r.ID}.csv").exists() else "")
+            enlaces = [f'<a href="{e(r.ENLACE_ORIGINAL)}">original</a>'] + ([f'<a href="{tabla}.csv" download>CSV</a>', f'<a href="{tabla}.xlsx" download>Excel</a>'] if tabla else [])
+            datos = [r.SINTESIS] + ([] if comun else [f"Firma: {r.FECHA_SUSCRIPCION}" if r.FECHA_SUSCRIPCION else "",
+                                                    f"Protocolizado en la ALADI: {r.FECHA_PROTOCOLIZACION}" if r.FECHA_PROTOCOLIZACION else "",
+                                                    f"En vigor: {r.FECHA_VIGENCIA}" if r.FECHA_VIGENCIA else "", r.ESTADO])
+            datos.append(f"{r.PAGINAS} pág." if r.PAGINAS else "")
+            nota = "" if not r.RECTIFICACION else ("" if r.RECTIFICACION.startswith("Lista") else "Rectificación: ") + r.RECTIFICACION
+            det = "<br>".join(x for x in (" · ".join(e(x.rstrip(".") if x != datos[-1] else x) for x in datos if x), e(nota), " · ".join(enlaces)) if x)
+            li.append(f'<li><span><a href="textos/{r.ID}.txt">{e(r.TITULO)}</a><div class="det">{det}</div></span></li>')
+        out.append(f'<details{" open" if g == orden[0] else ""}><summary>{e(g)} ({len(ds)})</summary><ul class="docs">' + "".join(li) + "</ul></details>")
     return "\n".join(out)
 
 
@@ -117,13 +163,13 @@ def pagina(a):
 {a.get("productos", "")}
 {titulos}
 <h2>Buscá en el texto</h2>
-<p class="chica">Busca en el Acuerdo, los anexos de texto corrido y los protocolos (no en las listas de productos).</p>
+<p class="chica">{a.get("nota_busca", "Busca en el Acuerdo, los anexos de texto corrido y los protocolos (no en las listas de productos).")}</p>
 <input type="search" id="q-txt" placeholder="{e(a["ejemplo"])}" aria-label="Buscar en los textos">
 <div id="r-txt" class="res"></div>
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -275,36 +321,49 @@ window.PRODUCTOS = {archivo: "origen.json", columnas: ["Código", "Producto", "L
         h1="ACE 58: el acuerdo del MERCOSUR con <em>Perú</em>, completo y en un solo lugar",
         lead="El texto del Acuerdo de 2005, sus 10 anexos y los 6 protocolos adicionales, tomados de la ALADI y pasados a texto. "
              "Y un buscador para ver, producto por producto, cuándo llegó al 100% la preferencia entre Paraguay y Perú.",
-        kpis=[("30/11/2005", "firmado en Montevideo"), ("6.522", "productos en las listas Paraguay–Perú"),
+        kpis=[("30/11/2005", "firmado en Montevideo"), ("06/02/2006", "en vigor entre Paraguay y Perú"), ("6.524", "productos en cada lista Paraguay–Perú"),
               kpi_uso("PE", "Perú")],
         linea=[("30/11/2005", "Firma del Acuerdo; se protocoliza en la ALADI el 7/12/2005. Reemplaza al AAP.R N° 20.", False),
-               ("Inicio", "Desgravación inmediata para los productos de categoría A.", False),
-               ("2007", "Protocolo 4: Perú confirma a Paraguay 95% de preferencia para el maíz amarillo duro, con cupo anual de 60.000 toneladas.", True),
+               ("02/01/2006", "En vigor entre Argentina y Perú.", False),
+               ("02/01/2006", "En vigor entre Brasil y Perú.", False),
+               ("02/01/2006", "En vigor entre Uruguay y Perú.", False),
+               ("06/02/2006", "En vigor entre Paraguay y Perú (Decreto 7.110 de Paraguay).", True),
+               ("08/02/2006", "Protocolo 2 en vigor entre Brasil y Perú: productos de zonas francas.", False),
+               ("07/01/2007", "Protocolo 3 en vigor entre Perú y Uruguay: «tops» de lana.", False),
+               ("05/03/2007", "Acta de Rectificación N° 2: corrige dos ítems del Anexo II-A.", False),
+               ("16/10/2007", "Protocolo 4 en vigor entre Paraguay y Perú (firmado el 11/04/2007): maíz amarillo duro y 100% de Paraguay para 10 productos.", True),
+               ("28/01/2011", "Protocolo 5 en vigor entre Argentina y Perú.", False),
                ("1/1/2012", "100% para el cronograma general (B3 de Paraguay, B4 de Perú) y el patrimonio histórico (C3).", True),
                ("1/1/2017", "100% para los cronogramas más largos (D5 y D6).", True),
-               ("2018", "Protocolo 6: cambios en el cronograma entre Perú y Brasil.", False)],
+               ("27/03/2018", "Firma del Protocolo 6 entre Perú y Brasil: sin fecha de vigencia informada.", False)],
         disposiciones=[
-            ("95%", "maíz amarillo duro", "Perú da a Paraguay 95% de preferencia con un cupo anual de 60.000 toneladas (ítem 1005.90.20).", "Protocolo 4 (2007)"),
-            ("Textiles", "programa en suspenso", "Entre Perú y Paraguay, el programa no se aplica a los textiles (capítulos 50 a 63) que no tienen requisito específico de origen en el Apéndice 2 del Anexo V.", "Anexo II-B"),
+            ("95%", "maíz amarillo duro", "Margen inicial de Perú a Paraguay, con un cupo anual de 60.000 toneladas (ítem 1005.90.20) y cronograma D6. Es el margen de partida, no necesariamente el de hoy.", "Protocolo 4, artículo 4"),
+            ("100%", "10 productos para Perú", "Paraguay otorga 100% de preferencia en fosfato dicálcico, maquillaje y cosméticos, y accesorios de tubería de hierro o acero.", "Protocolo 4, artículo 5"),
+            ("713 de 915", "textiles en suspenso", "Entre Perú y Paraguay, el programa está en suspenso para los textiles (capítulos 50 a 63) sin requisito de origen en el Apéndice 2 del Anexo V. Se mantienen las preferencias que tenían en el AAP.R N° 20.", "Anexo II-B"),
             ("D5 y D6", "márgenes fijos", "Los productos de estas categorías mantienen su margen inicial hasta que el cronograma lo alcanza; llegan a 100% en 2017.", "Anexo II-B"),
             ("Zonas francas", "fuera del programa", "El Programa de Liberación no comprende las mercaderías elaboradas en zonas francas o áreas aduaneras especiales.", "Anexo II-B"),
             ("Origen", "requisitos Paraguay–Perú", "El Anexo V tiene un apéndice propio con los requisitos específicos de origen entre Paraguay y Perú.", "Anexo V, Apéndice 2"),
             ("Medidas", "especiales", "Las Partes pueden suspender o reducir la preferencia si las importaciones de ciertos productos crecen mucho o llegan a precios muy bajos.", "Anexo X")],
         antes="""<h2>Qué tan rápido llegó cada lado al 100%</h2>
 <div class="card"><div class="barras" id="barras"></div><div class="ley" id="ley"></div>
-<p class="note">Categorías del Anexo II-B: A = inmediata; B = cronograma general (100% en 2012); C3 = patrimonio histórico (2012); D5 y D6 = 100% en 2017. «Sin dato»: no se pudo leer o el producto tiene dos o más cronogramas (Apéndices VII y VIII).</p></div>""",
-        productos=BUSCA.format(texto="Cronograma de cada producto en las listas del Anexo II-B (NALADISA 96). Leídas con OCR: ante cualquier duda, vale el original.", ej="maíz, 1005, carne"),
+<p class="note">Categorías del Anexo II-B: A = inmediata; B = cronograma general (100% en 2012); C3 = patrimonio histórico (2012); D5 y D6 = 100% en 2017. «Otros»: productos con dos o más tratamientos (Apéndices VII y VIII), excluidos o usados. Es el cronograma escrito en la lista, con los cambios del Protocolo 4: no descuenta los textiles en suspenso.</p></div>""",
+        productos=BUSCA.format(texto="Cronograma de cada producto en las listas del Anexo II-B, con los cambios del Protocolo 4 y todos los tratamientos de los productos que tienen más de uno. Los códigos son de la NALADISA 1996, la nomenclatura del Acuerdo. Para buscar por la NCM actual, escribí «ncm» antes del código. La NCM es una referencia, calculada por subpartida de 6 dígitos: no es la nomenclatura de Perú ni reemplaza el texto legal.", ej="maíz, 1005, carne, cupo, ncm 10059010"),
         script="""<script>
-const GC = {A:"var(--s1)", B:"var(--s4)", C:"var(--s3)", D:"var(--s2)", N:"var(--line)"};
-const NG = {A:"A: inmediata", B:"B: 100% en 2012", C:"C3: patrimonio histórico", D:"D5 y D6: 100% en 2017", N:"Sin dato"};
-const gr = c => c ? c[0] : "N";
-const cat = (c, y) => c ? `<span class="cat" style="background:${GC[gr(c)]};color:#1d1a1c">${esc(c)}</span> <span class="chica">${y ? "100% desde " + y : ""}</span>` : '<span class="chica">sin dato</span>';
-window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Producto", "Perú da a Paraguay", "Paraguay da a Perú"],
-  fila: r => [r[0], esc(r[1]) + (r[7] ? `<div class="det">${esc(r[7])}</div>` : ""), cat(r[2], r[4]) + (r[3] ? `<div class="det">margen inicial ${esc(r[3])}%</div>` : ""), cat(r[5], r[6])],
+const GC = {A:"var(--s1)", B:"var(--s4)", C:"var(--s3)", D:"#a4546b", N:"var(--line)"};
+const GT = {A:"var(--bg)", B:"#1d1a1c", C:"var(--bg)", D:"#fff", N:"inherit"};
+const NG = {A:"A: inmediata", B:"B: 100% en 2012", C:"C3: patrimonio histórico", D:"D5 y D6: 100% en 2017", N:"Otros"};
+const gr = c => /^(A|B[34]|C3\\.[a-h]|D[56])( ?\\(1\\))?$/.test(c) ? c[0] : "N";
+const cat = c => `<span class="cat" style="background:${GC[gr(c)]};color:${GT[gr(c)]}">${esc(c)}</span>`;
+const lado = ([c, t, y, p, n, v]) => cat(c) + ` <span class="chica">${t === "Cronograma terminado" ? "100% desde " + y : esc(t) + (y ? "; 100% desde " + y + " según el cronograma" : "")}</span>` +
+  v.map(([d, k, m, o]) => `<div class="det">• ${esc(d)}: ${cat(k)}${m ? " margen inicial " + esc(m) + "%" : ""}${o ? " · " + esc(o) : ""}</div>`).join("") +
+  (p ? `<div class="det">${esc(p)}</div>` : "") + (n && !v.length ? `<div class="det">${esc(n)}</div>` : v.length && (t === "Programa suspendido" || n.includes("Cupo")) ? `<div class="det">${esc(n)}</div>` : "");
+window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "Producto", "Perú da a Paraguay", "Paraguay da a Perú"],
+  fila: r => [r[0], esc(r[2]) + `<div class="det">NCM actual (referencia): ${r[5] ? esc(r[5].split(" ").slice(0, 12).join(", ")) + (r[5].split(" ").length > 12 ? " y más" : "") : "sin correspondencia encontrada"}</div>`, lado(r[3]), lado(r[4])],
   listo: d => {
+    d.forEach(r => { r[1] += r[5].split(" ").map(c => " ncm " + c).join(""); });
     const host = document.getElementById("barras");
-    [["Perú a Paraguay", 2], ["Paraguay a Perú", 5]].forEach(([nom, k]) => {
-      const n = {A:0, B:0, C:0, D:0, N:0}; d.forEach(r => n[gr(r[k])]++);
+    [["Perú a Paraguay", 3], ["Paraguay a Perú", 4]].forEach(([nom, k]) => {
+      const n = {A:0, B:0, C:0, D:0, N:0}; d.forEach(r => n[gr(r[k][0])]++);
       const tot = d.length;
       host.insertAdjacentHTML("beforeend", `<div class="barra"><div class="t"><b>${nom}</b><span>${Math.round(100 * n.A / tot)}% inmediata · ${fmt(tot)} productos</span></div><div class="pila">` +
         ["A","B","C","D","N"].map(g => `<span style="width:${100 * n[g] / tot}%;background:${GC[g]}" title="${NG[g]}: ${fmt(n[g])}"></span>`).join("") + "</div></div>");
@@ -312,13 +371,24 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
     document.getElementById("ley").innerHTML = ["A","B","C","D","N"].map(g => `<span><i style="background:${GC[g]}"></i>${NG[g]}</span>`).join("");
   }};
 </script>""",
-        ejemplo="Por ejemplo: zona franca, medidas especiales, certificado de origen",
-        grupos=["Acuerdo", "Programa de Liberación", "Anexos", "Protocolos adicionales", "Guías de otros países"],
-        descargas=[("Preferencias Paraguay–Perú, una fila por producto", "tablas/preferencias_paraguay_peru"),
-                   ("Lista de Paraguay a Perú (Apéndice I-B)", "tablas/paraguay_a_peru"),
-                   ("Lista de Perú a Paraguay (Apéndice II-B)", "tablas/peru_a_paraguay")],
-        como="<p>Se tomaron los 37 archivos que publica la <b>ALADI</b> para el ACE 58. Casi todo está escaneado: 31 documentos (1.946 páginas) se leyeron con OCR (<code>tesseract</code>).</p>"
-             "<p>Las listas Paraguay–Perú se leyeron dos veces: primero borrando las líneas de las tablas y separando las columnas por su posición en la página, y después con el texto corrido para completar lo que faltaba. Se descartaron los códigos que no existen en la NALADISA 96 (errores de lectura). Quedan sin cronograma cerca de 900 productos del lado de Perú y 600 del de Paraguay: lecturas fallidas o productos con dos o más cronogramas, que están como texto en los Apéndices VII y VIII.</p>"),
+        nota_busca="Busca en el Acuerdo, los anexos, los protocolos, las normas nacionales y las listas cortas. Las listas largas de productos se consultan en el buscador de productos o en su archivo, más abajo.",
+        nota_docs="Cada documento tiene su texto y el enlace al original oficial. Las fechas de firma, de protocolización y de entrada en vigor son distintas. Los documentos de Brasil y los antecedentes son informativos: no forman parte del Acuerdo.",
+        ejemplo="Por ejemplo: zonas francas, medidas especiales, certificado de origen",
+        grupos=["Acuerdo", "Programa de Liberación", "Anexos", "Protocolos adicionales", "Normas nacionales de incorporación", "Documentos técnicos de Brasil", "Antecedentes e información"],
+        descargas=[("Preferencias Paraguay–Perú actualizadas con el Protocolo 4, una fila por producto", "tablas/preferencias_paraguay_peru"),
+                   ("Productos con más de un tratamiento (Apéndices VII y VIII), una fila por tratamiento", "tablas/tratamientos_apendices_VII_VIII"),
+                   ("Cambios del Protocolo 4 entre Paraguay y Perú (12 productos)", "tablas/protocolo_4_paraguay_peru"),
+                   ("Lista original de Paraguay a Perú, 2005 (Apéndice I-B)", "tablas/paraguay_a_peru"),
+                   ("Lista original de Perú a Paraguay, 2005 (Apéndice II-B)", "tablas/peru_a_paraguay"),
+                   ("Requisitos específicos de origen Paraguay–Perú (Anexo V, Apéndice 2)", "tablas/requisitos_origen_paraguay_peru"),
+                   ("Correspondencia de la NALADISA 1996 con la NCM actual (referencia)", "tablas/correlacion_naladisa96_ncm"),
+                   ("Tratamiento por código de la NCM actual (referencia)", "tablas/preferencias_por_ncm")],
+        como="<p>Los textos del Acuerdo, los anexos y los protocolos se compararon con los archivos de la <b>ALADI</b>, que es la depositaria, y con las versiones en Word y Excel del <b>SICE</b> (OEA). Cuando no coinciden, vale la ALADI: por ejemplo, en los Artículos 20 y 38. Las listas escaneadas de la ALADI no se releyeron renglón por renglón: se miró el facsímil donde había diferencias. Queda sin revisar el anexo en portugués del Acta de Rectificación N° 1 (páginas 3 a 347), leído con OCR.</p>"
+             "<p>Las listas Paraguay–Perú tienen 6.524 códigos por lado. Se cotejaron código por código y cronograma por cronograma con la versión en portugués de Siscomex (Brasil). De ellos, 105 tienen dos o más tratamientos, según el producto: están en los Apéndices VII y VIII y suman 217 tratamientos en el texto original.</p>"
+             "<p>Cómo leer el tratamiento: «100% desde» es el año en que termina el cronograma. «Programa suspendido» no quiere decir 0% ni 100%: son textiles que conservan lo que tenían en el AAP.R N° 20. «Producto excluido» es el que la lista deja fuera del Acuerdo. «Preferencia condicionada» son los productos del régimen agropecuario de Perú, con las condiciones de la llamada (1). El margen inicial es el de 2005.</p>"
+             "<p>La ficha de la ALADI (13/02/2026) cuenta 5.634 productos con preferencia en cada sentido. El conteo de estas tablas da más, porque incluye todos los códigos con cronograma salvo los textiles en suspenso, los excluidos y los usados. La diferencia no se pudo conciliar con las fuentes consultadas.</p>"
+             "<p>La NCM se calculó en tres pasos: NALADISA 1996 a SA 2002 con la tabla de Naciones Unidas, SA 2002 a la NCM de 2002 y de ahí a la de noviembre de 2026 con las <a href=\"https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur\">correlaciones de la NCM</a>. Si a un código le llegan productos con tratamientos distintos, dice «Tratamiento mixto».</p>"
+             "<p>Paraguay incorporó el Acuerdo con el Decreto 7.110 del 06/02/2006, según la ALADI. El texto de ese decreto no se encontró en la ALADI, el SICE ni el Ministerio de Industria y Comercio.</p>"),
     dict(
         carpeta="ace36", aranceles=aranceles.seccion("bolivia", "Bolivia", "ace36", DOCS, "Bolivia protege mucho más que Chile: el 61% de sus productos paga 10% o más, y la confección, el calzado y los muebles llegan a 40%. Con el ACE 36 todo lo de Paraguay entra con 0%, así que la ventaja frente a terceros es grande justo en esos sectores. Desde 2024 Bolivia es Estado Parte del MERCOSUR y tiene hasta 2028 para adoptar el Arancel Externo Común."), despues_uso=bilaterales("ace36_bolivia", "Bolivia", "ace36", "No forman parte del ACE 36, pero lo complementan: depósitos francos en Villeta, energía, inversiones, aduanas y fronteras."), uso=uso.seccion("BO", "Bolivia", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011."), sigla="ALADI/AAP.CE/36", nombre="MERCOSUR–Bolivia", socio="Bolivia",
         titulo="ACE 36 MERCOSUR–Bolivia: texto completo, anexos y protocolos",
