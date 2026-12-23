@@ -68,10 +68,12 @@ def lista_documentos(carpeta, orden):
         for r in ds.itertuples():
             meta = " · ".join(x for x in [r.FECHA, f"{r.PAGINAS} pág." if r.PAGINAS else "", "OCR" if r.LECTURA == "OCR" else "",
                                           "lista" if r.LISTA else ""] if x)
+            revision = getattr(r, "REVISION", "")
             if r.LECTURA.startswith("no transcripta"):
                 li.append(f'<li><span>{e(r.TITULO)}</span><span class="m">no transcripta</span></li>')
                 continue
             sin = f'<div class="det">{e(r.SINTESIS)}</div>' if r.SINTESIS else ""
+            sin += f'<div class="det">{"OCR" if r.LECTURA == "OCR" else "Texto"}: {e(revision)}.</div>' if revision else ""
             destino = r.ENLACE if "ENLACE" in cat.columns and r.ENLACE else f"textos/{r.ID}.txt"
             li.append(f'<li><span><a href="{destino}">{e(r.TITULO)}</a>{sin}</span><span class="m">{e(meta)}</span></li>')
         abierto = " open" if g == orden[0] else ""
@@ -427,28 +429,30 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
             uso.seccion("CO", "Colombia", 2011, hasta=2018, titulo="Colombia, mientras regía el ACE 59 (2011–2018)",
                         texto_extra="Desde 2019, el comercio con Colombia se rige por el ACE 72 (ver su página)."), sigla="ALADI/AAP.CE/59", nombre="MERCOSUR–Colombia, Ecuador y Venezuela", socio="Ecuador",
         titulo="ACE 59 MERCOSUR–Colombia, Ecuador y Venezuela: texto completo y listas de Paraguay",
-        descripcion="El ACE 59 (MERCOSUR–Comunidad Andina) ordenado y buscable: texto del Acuerdo, 9 anexos, 9 protocolos y "
+        descripcion="El ACE 59 (MERCOSUR–Comunidad Andina) ordenado y buscable: texto del Acuerdo, 9 anexos, 10 protocolos y "
                     "todas las listas de preferencias y de origen en las que participa Paraguay.",
         h1="ACE 59: el acuerdo del MERCOSUR con <em>Colombia, Ecuador y Venezuela</em>",
-        lead="El texto del Acuerdo de 2004, sus 9 anexos, los 9 protocolos adicionales y todas las listas en las que participa Paraguay, tomados de la ALADI y pasados a texto.",
-        kpis=[("18/10/2004", "firmado en Montevideo"), ("9", "protocolos adicionales"),
+        lead="El texto del Acuerdo de 2004, sus 9 anexos, los 10 protocolos adicionales y todas las listas en las que participa Paraguay, tomados de la ALADI y del SICE (OEA) y pasados a texto.",
+        kpis=[("18/10/2004", "firmado en Montevideo"), ("10", "protocolos adicionales"),
               kpi_uso("EC", "Ecuador"), ("ACE 72", "rige hoy la relación de Paraguay con Colombia")],
-        linea=[("18/10/2004", "Firma del Acuerdo.", False),
-               ("2005", "Protocolo 1: Régimen de Solución de Controversias.", False),
-               ("2006", "Protocolo 4: cambia las notas de los capítulos 61 a 63 en las listas entre Ecuador y Paraguay.", True),
+        linea=[("18/10/2004", "Firma del Acuerdo y del Protocolo 1 (Régimen de Solución de Controversias).", False),
+               ("18/08/2006", "Protocolo 4: firma del cambio de las notas de los capítulos 61 a 63 en las listas entre Ecuador y Paraguay. Según la ALADI, no entró en vigor.", True),
                ("2008 y 2010", "Protocolos 5 a 8: prórroga de requisitos de origen transitorios y preferencias de Brasil.", False),
                ("2011", "Protocolo 9: cambia el nombre del Acuerdo.", False),
-               ("29/01/2019", "Entre Paraguay y Colombia rige el ACE 72.", True)],
+               ("29/01/2019", "Entre Paraguay y Colombia rige el ACE 72.", True),
+               ("24/11/2026", "Protocolo 10: firma del acuerdo automotor entre Argentina y Ecuador. Según la ALADI, no entró en vigor.", False)],
         disposiciones=[
             ("Listas", "Paraguay con cada país andino", "Paraguay tiene listas propias de preferencias para Colombia, Ecuador y Venezuela (Apéndice 2) y listas bilaterales con dos o más cronogramas (Apéndices 4.7, 4.8 y 4.9).", "Anexo II"),
             ("Recibe", "preferencias para Paraguay", "Colombia, Ecuador y Venezuela tienen listas propias para Paraguay (Apéndices 3.3, 3.7 y 3.11), además de su lista para el MERCOSUR (Apéndice 1).", "Anexo II"),
             ("Origen", "requisitos bilaterales", "Requisitos específicos de origen de Paraguay con Colombia, Ecuador y Venezuela (Apéndices 3.7, 3.8 y 3.9).", "Anexo IV"),
-            ("Textiles", "Ecuador–Paraguay", "El Protocolo 4 cambia las notas de los capítulos 61, 62 y 63 en las listas entre Ecuador y Paraguay.", "Protocolo 4 (2006)")],
+            ("Textiles", "Ecuador–Paraguay", "El Protocolo 4 elimina la nota que dice que los productos de los capítulos 61, 62 y 63 no se desgravan entre Ecuador y Paraguay. Según la ALADI, no entró en vigor (consultado el 23/12/2026).", "Protocolo 4 (2006)")],
         ejemplo="Por ejemplo: medidas especiales, certificado de origen, salvaguardia",
         grupos=["Acuerdo", "Anexos", "Programa de Liberación", "Protocolos adicionales", "Guías de otros países"],
-        descargas=[],
-        como="<p>Se tomaron los 65 archivos que publica la <b>ALADI</b> para el ACE 59. Se pasaron a texto el Acuerdo, sus anexos, los protocolos y todas las listas en las que participa Paraguay (24 con OCR, 1.695 páginas). Las 30 listas entre otros países (por ejemplo, Colombia–Argentina) figuran en el catálogo como «no transcriptas».</p>"
-             "<p>Las listas quedan como texto: todavía no se pasaron a tablas.</p>"),
+        descargas=[("Ecuador a Paraguay: productos con preferencia fija, que no siguen el Programa hasta el final (719 códigos)", "tablas/ecuador_a_paraguay_preferencias_congeladas"),
+                   ("Ecuador a Paraguay: productos que tuvieron una preferencia fija hasta 2007, 2012 o 2016 y después siguieron el Programa (541 códigos)", "tablas/ecuador_a_paraguay_preferencias_historicas")],
+        como="<p>Se tomaron los 66 archivos que publica la <b>ALADI</b> para el ACE 59. Se pasaron a texto el Acuerdo, sus anexos, los protocolos y todas las listas en las que participa Paraguay. Las 30 listas entre otros países (por ejemplo, Colombia–Argentina) figuran en el catálogo como «no transcriptas».</p>"
+             "<p>El Acuerdo, los Anexos II y IX, los requisitos de origen de Paraguay y 9 listas de preferencias se tomaron de las planillas y páginas del <b>SICE (OEA)</b> y se comprobaron con los PDF de la ALADI o con su consolidado de preferencias (planillas de 2023). Otros 9 documentos (356 páginas) se leyeron con OCR y pueden tener errores, entre ellos la lista de Ecuador para el MERCOSUR. El catálogo dice qué se comprobó en cada uno.</p>"
+             "<p>En las tablas de Ecuador, la preferencia es la rebaja sobre el arancel, no el arancel que se paga. Cuando varios productos comparten un cupo, la cantidad es una sola para todos. Si la ALADI deja vacío el campo de preferencia, no se lo toma como 0%.</p>"),
     dict(
         carpeta="sacu", sigla="Ley N° 4.560/2012", nombre="MERCOSUR–SACU", socio="la SACU",
         uso=uso.seccion("ZA", "Sudáfrica", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011. Botsuana, Lesoto, Namibia y Esuatini no figuran en estos datos."),

@@ -1,12 +1,13 @@
 """Arma docs/ace59: ACE 59 (MERCOSUR–Colombia, Ecuador y Venezuela), textos de la ALADI.
 Se pasaron a texto el Acuerdo, sus anexos y todas las listas en las que participa Paraguay; las listas bilaterales entre
-otros países quedan en el catálogo como «no transcripta».
+otros países quedan en el catálogo como «no transcripta». Al final aplica la revisión (ace59_revision.py).
 Uso: python python/ace59_armar.py <carpeta_con_los_PDF> <carpeta_ocr>"""
 import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ace59_revision import revisar  # noqa: E402
 from armar_comun import armar  # noqa: E402
 
 PAIS = {"AR": "Argentina", "BR": "Brasil", "PY": "Paraguay", "UY": "Uruguay", "CO": "Colombia", "EC": "Ecuador",
@@ -29,9 +30,10 @@ def identificar(b):
         return "acuerdo", "Texto del Acuerdo de Complementación Económica N° 59", "Acuerdo", False
     if b == "ACE_059_ACR_001_pt":
         return "acta_rectificacion_1_pt", "Acta de Rectificación N° 1 (versión en portugués)", "Acuerdo", False
-    m = re.fullmatch(r"ACE_059_00(\d)", b)
+    m = re.fullmatch(r"ACE_059_0(\d\d)", b)
     if m:
-        return f"protocolo_{m.group(1)}", f"Protocolo Adicional N° {m.group(1)}", "Protocolos adicionales", False
+        n = int(m.group(1))
+        return f"protocolo_{n}", f"Protocolo Adicional N° {n}", "Protocolos adicionales", False
     m = re.fullmatch(r"ACE_059_Anexo_00(\d)(?:_Rectificado)?", b)
     if m:
         n = int(m.group(1))
@@ -70,6 +72,7 @@ def main(carpeta_pdf, ocr, excluir):
     armar("ace59", "ACE_059_", identificar, carpeta_pdf, ocr, sin, {"protocolo_1": "Establece el Régimen de Solución de "
           "Controversias del Acuerdo (negociaciones directas, Comisión Administradora y arbitraje)."},
           extras=["ACE_059_Guia_BR_Siscomex"])
+    revisar()
 
 
 if __name__ == "__main__":

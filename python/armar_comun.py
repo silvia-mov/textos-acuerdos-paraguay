@@ -4,6 +4,8 @@ Cada acuerdo tiene su script (ace36_armar.py, ace59_armar.py…) con una funció
 devuelve (id, título, grupo, es_lista) o None para omitir el archivo.
 """
 import json
+import re
+import subprocess
 from pathlib import Path
 
 import pandas as pd
@@ -11,6 +13,15 @@ import pandas as pd
 from ace35_armar import leer, limpiar, fecha, sintesis
 
 RAIZ = Path(__file__).resolve().parent.parent
+
+
+def contar_paginas(pdf, bruto):
+    """Páginas reales del PDF; sin el PDF, separadores de página del texto (el último separador no es otra página)."""
+    if pdf.exists():
+        m = re.search(r"^Pages:\s+(\d+)", subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True).stdout, re.M)
+        if m:
+            return int(m.group(1))
+    return bruto.rstrip("\f\n ").count("\f") + 1
 
 
 def armar(carpeta, prefijo, identificar, carpeta_pdf, ocr, sin_transcribir=None, sintesis_fija=None, extras=()):
@@ -40,7 +51,7 @@ def armar(carpeta, prefijo, identificar, carpeta_pdf, ocr, sin_transcribir=None,
         sin = sintesis(bruto) if grupo == "Protocolos adicionales" and id_.count("_") == 1 else ""
         sin = (sintesis_fija or {}).get(id_, sin)
         f = fecha(bruto)
-        paginas = bruto.count("\f") + 1
+        paginas = contar_paginas(pdf, bruto)
         filas.append({"ID": id_, "TITULO": titulo, "SINTESIS": sin, "GRUPO": grupo, "FECHA": f,
                       "ARCHIVO_ALADI": pdf.name if pdf.exists() else "(Siscomex, Brasil)", "PAGINAS": paginas, "LECTURA": lectura, "LISTA": "sí" if lista else ""})
         (salida / "textos" / f"{id_}.txt").write_text(t, encoding="utf-8")

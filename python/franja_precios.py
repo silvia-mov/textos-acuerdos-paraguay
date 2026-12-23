@@ -1,12 +1,11 @@
-"""Sistema Andino de Franjas de Precios (SAFP) y preferencias congeladas de Ecuador a Paraguay (ACE 59).
+"""Sistema Andino de Franjas de Precios (SAFP) para el ACE 59.
 
-Arma tres tablas en docs/ace59/tablas/ (CSV y Excel):
+Arma dos tablas en docs/ace59/tablas/ (CSV y Excel):
   1. ecuador_franja_precios: códigos del arancel de Ecuador marcados con franja (marcador o vinculado), según el
      buscador oficial de la aduana de Ecuador (SENAE, mesadeservicios.aduana.gob.ec/arancel).
   2. can_franja_precios_quincenal: precio de referencia, derecho variable (o rebaja) y arancel total de cada producto
      marcador, según las circulares quincenales de la Secretaría General de la Comunidad Andina.
-  3. ecuador_a_paraguay_preferencias_congeladas: productos del Apéndice 3.7 del ACE 59 (Ecuador otorga a Paraguay)
-     que no se desgravan por el artículo 24 y conservan una preferencia fija.
+La tabla de preferencias congeladas de Ecuador a Paraguay se arma aparte: python/ace59_preferencias.py.
 
 Uso: python python/franja_precios.py [carpeta_cache]
 La carpeta de caché guarda los PDF de las circulares para no volver a bajarlos (por defecto /tmp/can_safp).
@@ -23,7 +22,6 @@ import requests
 
 RAIZ = Path(__file__).resolve().parent.parent
 TABLAS = RAIZ / "docs" / "ace59" / "tablas"
-AP37 = RAIZ / "docs" / "ace59" / "textos" / "anexo_ii_ap_3_7.txt"
 SENAE = "https://mesadeservicios.aduana.gob.ec/arancel/rest/data/list"
 CAN = "https://www.comunidadandina.org"
 PRODUCTOS = ["Carne de cerdo", "Trozos de pollo", "Leche entera", "Trigo", "Cebada", "Maíz amarillo", "Maíz blanco",
@@ -146,39 +144,9 @@ def circulares_can(cache):
     guardar(d, "can_franja_precios_quincenal")
 
 
-# Ítems con cupo cuyo texto reconocido sale cortado: preferencia fija FUERA del cupo, leída en la imagen del Apéndice 3.7
-# (páginas 3 a 13 del documento).
-LECTURA_MANUAL_AP37 = {"02062100": 25, "02062200": 25, "02062910": 25, "04022110": 0, "04022120": 0, "04022910": 0,
-                       "04022920": 0, "04029110": 0, "04029120": 0, "04029910": 0, "04029920": 0, "04031090": 10,
-                       "04039010": 10, "04039090": 10, "04052000": 20, "04059090": 0, "04061090": 0}
-
-
-def preferencias_congeladas():
-    """Apéndice 3.7 (texto reconocido de la imagen): ítem por ítem, si no se desgrava (artículo 24 o «no se desgrava») y
-    cuál es su preferencia fija (punto inicial de desgravación, o la de fuera del cupo cuando hay cupo)."""
-    t = AP37.read_text(encoding="utf-8")
-    pos = [(m.start(), m.group(1)) for m in re.finditer(r"(?<!\d)(\d{8})(?!\d)", t)]
-    filas = []
-    for i, (p, cod) in enumerate(pos):
-        b = re.sub(r"\s+", " ", t[p:pos[i + 1][0] if i + 1 < len(pos) else p + 700][:700])
-        if not re.search(r"Art[íi]culo 2[4A]|no se desgrava|no sujeto", b, re.I):
-            continue
-        fuera = (re.search(r"permanece con una\s*\S*\s*preferencia (?:fija )?de ?(\d+) ?%", b, re.I)
-                 or re.search(r"[Ff]uera de\S? [Cc]upo:? ?(\d+) ?%", b))
-        inicial = re.search(r"Punto\s*\S*\s*\S*de\s*desgravaci\S*:? ?(\d+) ?%", b, re.I)
-        fija = re.search(r"preferencia fija de ?(\d+) ?%", b, re.I)
-        pref = int(fuera.group(1)) if fuera else int(inicial.group(1)) if inicial else int(fija.group(1)) if fija else None
-        lectura = "texto reconocido"
-        if pref is None and cod in LECTURA_MANUAL_AP37:
-            pref, lectura = LECTURA_MANUAL_AP37[cod], "imagen escaneada, leída a mano"
-        filas.append({"NALADISA96": cod, "SA6_APROX": cod[:6], "PREFERENCIA_FIJA_PCT": pref, "LECTURA": lectura,
-                      "CON_CUPO": bool(re.search(r"cupo", b, re.I)), "NOTA": b[:240]})
-    d = pd.DataFrame(filas).drop_duplicates("NALADISA96")
-    guardar(d, "ecuador_a_paraguay_preferencias_congeladas")
 
 
 if __name__ == "__main__":
     cache = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("/tmp/can_safp")
-    preferencias_congeladas()
     arancel_ecuador()
     circulares_can(cache)
