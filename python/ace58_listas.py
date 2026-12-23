@@ -32,8 +32,9 @@ P4 = "Protocolo 4 (vigente desde el 16/10/2007)"
 P4_ART5 = ["28352500", "33041000", "33042000", "33043000", "33049100", "33049900", "73079100", "73079200", "73079300",
            "73079900"]
 AGRO = "Régimen agropecuario de Perú: ver las condiciones en la llamada (1) de la lista"
-CUPO = ("Cupo: el texto no dice si el margen con cupo pasa a 100% al terminar el cronograma D6 (2017); "
-        "preferencia de hoy por verificar")
+CUPO = ("Cupo: el texto le asigna al maíz amarillo duro el cronograma D6, que termina en 2017, pero la ALADI "
+        "registra 95% con cupo; no aclara qué pasa fuera del cupo")
+ALADI = Path(__file__).resolve().parent / "datos" / "ace58" / "preferencias_aladi.csv"  # la arma ace58_aladi.py
 TEXTIL = ("Textil sin requisito de origen en el Apéndice 2 del Anexo V: el programa está en suspenso (Anexo II-B); "
           "si el producto estaba en el AAP.R N° 20, se mantienen esas preferencias y observaciones")
 
@@ -159,6 +160,26 @@ def actualizar(d, origen, varios):
     return d
 
 
+def comparar_aladi(act):
+    """Agrega la preferencia que registra la ALADI y si coincide con lo que sale del texto del Acuerdo."""
+    a = pd.read_csv(ALADI, dtype=str, encoding="utf-8-sig").fillna("")
+    for pais, d in act.items():
+        g = a[a.OTORGANTE == pais].groupby("NALADISA_96")
+        pct, obs = g.PREFERENCIA_PCT.agg(list), g.OBSERVACION.agg(list)
+        filas = []
+        for r in d.itertuples():
+            p, o = pct[r.NALADISA_96], obs[r.NALADISA_96]
+            if len(p) > 1:
+                valor = "; ".join(f"{x}% {y[0].lower() + y[1:]}" for x, y in zip(p, o))
+                filas.append([valor, "", "no"])
+                continue
+            sin = r.TRATAMIENTO in (EXCLUIDO, USADO, SUSPENDIDO)
+            igual = p[0] == ("0" if sin else "100")
+            c = "sí" if igual else "la ALADI registra preferencia" if r.TRATAMIENTO == SUSPENDIDO else "no"
+            filas.append(["sin preferencia" if p[0] == "0" else f"{p[0]}%", o[0], c])
+        d[["ALADI_PREFERENCIA", "ALADI_OBSERVACION", "ALADI_COINCIDE"]] = filas
+
+
 def guardar(d, nombre):
     ruta = TABLAS / f"{nombre}.csv"
     d.to_csv(ruta, index=False, encoding="utf-8-sig", lineterminator="\n")
@@ -182,7 +203,8 @@ def main():
         guardar(d, nombre)
         act[args[1]] = actualizar(d, origen, varios)
     campos = ["CRONOGRAMA", "MARGEN_INICIAL", "CATEGORIA", "TRATAMIENTO", "CIEN_DESDE", "MARGEN_AL_FINAL_DEL_CRONOGRAMA",
-              "PROTOCOLO", "NOTA", "CRONOGRAMA_ORIGINAL"]
+              "PROTOCOLO", "NOTA", "CRONOGRAMA_ORIGINAL", "ALADI_PREFERENCIA", "ALADI_OBSERVACION", "ALADI_COINCIDE"]
+    comparar_aladi(act)
     lados = []
     for pais, pre in (("Perú", "PERU"), ("Paraguay", "PARAGUAY")):
         x = act[pais].set_index("NALADISA_96")
@@ -195,7 +217,7 @@ def main():
     guardar(p4[["NALADISA_96", "DESCRIPCION", "OTORGANTE", "BENEFICIARIO", "CRONOGRAMA_ORIGINAL", "CRONOGRAMA", "PROTOCOLO"]]
             .rename(columns={"CRONOGRAMA": "CRONOGRAMA_ACTUALIZADO"}), "protocolo_4_paraguay_peru")
     for pre in ("PERU", "PARAGUAY"):
-        print(pre, d[f"{pre}_TRATAMIENTO"].value_counts().to_dict())
+        print(pre, d[f"{pre}_TRATAMIENTO"].value_counts().to_dict(), "| ALADI:", d[f"{pre}_ALADI_COINCIDE"].value_counts().to_dict())
 
 
 if __name__ == "__main__":

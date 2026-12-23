@@ -37,6 +37,9 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
   cronogramas, remisión a otro apéndice, producto excluido, bien usado o información pendiente de verificación (hoy, ninguna).
 - `TRATAMIENTO` agrega las condiciones: cronograma terminado, varios tratamientos, programa suspendido, preferencia
   condicionada, producto excluido o bien usado.
+- `ALADI_PREFERENCIA`, `ALADI_OBSERVACION` y `ALADI_COINCIDE`: lo que registra la ALADI en su consolidado de preferencias
+  (planillas de marzo de 2023; el maíz con cupo, de su consulta en línea del 23/12/2026) y si coincide con el texto. Es
+  informativo: no reemplaza el Acuerdo.
 - Una celda vacía es falta de dato, no 0 % ni 100 %. El margen inicial es histórico, no la preferencia de hoy.
 - Textiles (capítulos 50 a 63): 915 códigos; 202 tienen requisito de origen en el Apéndice 2 del Anexo V y 713 no. Para
   los 713 el programa está en suspenso y se mantiene lo que tenían en el AAP.R N° 20. Uno de los 713 (63090000) figura
@@ -48,8 +51,12 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
 ## Pendiente o sin conciliar
 
 - Páginas 3 a 347 del Acta de Rectificación N° 1 (versión en portugués): leídas con OCR, sin revisar.
-- La ficha de la ALADI (13/02/2026) cuenta 5.634 ítems con preferencia por sentido; estas tablas dan 5.800 con cronograma
-  y sin suspensión. No se pudo conciliar.
+- El texto del Acuerdo y la base de la ALADI no coinciden en 180 textiles con requisito de origen en el Apéndice 2 del
+  Anexo V (los dos sentidos: la ALADI los registra sin preferencia) ni, de Perú a Paraguay, en 10059020 (maíz amarillo
+  duro, 95 % con cupo) y 15132110 (90 %). Se muestran los dos datos.
+- Además, la ALADI registra 100 % en 14 textiles suspendidos de Perú a Paraguay y 15 de Paraguay a Perú. Con eso se explica
+  que su ficha (13/02/2026) cuente 5.634 ítems con preferencia y estas tablas, 5.800 con cronograma y sin suspensión. En las
+  planillas, de Paraguay a Perú son 5.635.
 - Entre la versión en español y la portuguesa hay diferencias que no tocan a Paraguay: Apéndice III 08062010, IV 02062910,
   V 35079016, VI 32061100 y 52114200. Se conserva el español.
 - Decreto 7.110 de Paraguay: citado por la ALADI (06/02/2006); no se encontró su texto en la ALADI, el SICE ni el MIC. El MIC
@@ -59,5 +66,7 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
 ## Cómo se arma
 
     python python/ace58_armar.py [carpeta con los PDF de la ALADI, para comprobar las páginas]
+    python python/ace58_aladi.py <carpeta con las planillas del consolidado de la ALADI, en .xlsx>
+    python python/ace58_listas.py
     python python/ace58_ncm.py <copia de nomenclaturas-y-correlaciones-del-mercosur>
     python python/paginas.py

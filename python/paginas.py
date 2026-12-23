@@ -34,9 +34,10 @@ def preferencias_ace58():
         for pre, pais in (("PERU", "Perú"), ("PARAGUAY", "Paraguay")):
             sub = v[(v.NALADISA_96 == r.NALADISA_96) & (v.OTORGANTE == pais)] if getattr(r, f"{pre}_CATEGORIA").startswith("Remisión") else v[:0]
             lados.append([getattr(r, f"{pre}_{c}") for c in ("CRONOGRAMA", "TRATAMIENTO", "CIEN_DESDE", "PROTOCOLO", "NOTA")] +
-                         [[[s.DESCRIPCION_ESPECIFICA, s.CRONOGRAMA, s.MARGEN_INICIAL, s.OBSERVACIONES] for s in sub.itertuples()]])
+                         [[[s.DESCRIPCION_ESPECIFICA, s.CRONOGRAMA, s.MARGEN_INICIAL, s.OBSERVACIONES] for s in sub.itertuples()],
+                          [getattr(r, f"{pre}_ALADI_{c}") for c in ("PREFERENCIA", "OBSERVACION", "COINCIDE")]])
         variantes = " ".join(" ".join(s) for lado in lados for s in lado[5])
-        notas = " ".join(dict.fromkeys(x for lado in lados for x in (lado[1], lado[4]) if x))
+        notas = " ".join(dict.fromkeys(x for lado in lados for x in (lado[1], lado[4], "no coincide con la ALADI" if lado[6][2] == "no" else "") if x))
         filas.append([r.NALADISA_96, f"{r.DESCRIPCION} {variantes} {notas}", r.DESCRIPCION, *lados, ncm.get(r.NALADISA_96, "")])
     (DOCS / "ace58/preferencias.json").write_text(json.dumps(filas, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return filas
@@ -337,7 +338,7 @@ window.PRODUCTOS = {archivo: "origen.json", columnas: ["Código", "Producto", "L
                ("1/1/2017", "100% para los cronogramas más largos (D5 y D6).", True),
                ("27/03/2018", "Firma del Protocolo 6 entre Perú y Brasil: sin fecha de vigencia informada.", False)],
         disposiciones=[
-            ("95%", "maíz amarillo duro", "Margen inicial de Perú a Paraguay, con un cupo anual de 60.000 toneladas (ítem 1005.90.20) y cronograma D6. Es el margen de partida, no necesariamente el de hoy.", "Protocolo 4, artículo 4"),
+            ("95%", "maíz amarillo duro", "Preferencia de Perú a Paraguay con un cupo anual de 60.000 toneladas (ítem 1005.90.20), según la base de la ALADI. El Protocolo 4 fija ese 95% como margen inicial, con cronograma D6. El resto del maíz de los ítems 1005.90.20 y 1005.90.90 figura con 100%.", "Protocolo 4, artículo 4, y consulta de la ALADI del 23/12/2026"),
             ("100%", "10 productos para Perú", "Paraguay otorga 100% de preferencia en fosfato dicálcico, maquillaje y cosméticos, y accesorios de tubería de hierro o acero.", "Protocolo 4, artículo 5"),
             ("713 de 915", "textiles en suspenso", "Entre Perú y Paraguay, el programa está en suspenso para los textiles (capítulos 50 a 63) sin requisito de origen en el Apéndice 2 del Anexo V. Se mantienen las preferencias que tenían en el AAP.R N° 20.", "Anexo II-B"),
             ("D5 y D6", "márgenes fijos", "Los productos de estas categorías mantienen su margen inicial hasta que el cronograma lo alcanza; llegan a 100% en 2017.", "Anexo II-B"),
@@ -347,16 +348,17 @@ window.PRODUCTOS = {archivo: "origen.json", columnas: ["Código", "Producto", "L
         antes="""<h2>Qué tan rápido llegó cada lado al 100%</h2>
 <div class="card"><div class="barras" id="barras"></div><div class="ley" id="ley"></div>
 <p class="note">Categorías del Anexo II-B: A = inmediata; B = cronograma general (100% en 2012); C3 = patrimonio histórico (2012); D5 y D6 = 100% en 2017. «Otros»: productos con dos o más tratamientos (Apéndices VII y VIII), excluidos o usados. Es el cronograma escrito en la lista, con los cambios del Protocolo 4: no descuenta los textiles en suspenso.</p></div>""",
-        productos=BUSCA.format(texto="Cronograma de cada producto en las listas del Anexo II-B, con los cambios del Protocolo 4 y todos los tratamientos de los productos que tienen más de uno. Los códigos son de la NALADISA 1996, la nomenclatura del Acuerdo. Para buscar por la NCM actual, escribí «ncm» antes del código. La NCM es una referencia, calculada por subpartida de 6 dígitos: no es la nomenclatura de Perú ni reemplaza el texto legal.", ej="maíz, 1005, carne, cupo, ncm 10059010"),
+        productos=BUSCA.format(texto="Cronograma de cada producto en las listas del Anexo II-B, con los cambios del Protocolo 4 y todos los tratamientos de los productos que tienen más de uno. Los códigos son de la NALADISA 1996, la nomenclatura del Acuerdo. Para buscar por la NCM actual, escribí «ncm» antes del código. La NCM es una referencia, calculada por subpartida de 6 dígitos: no es la nomenclatura de Perú ni reemplaza el texto legal. Debajo de cada cronograma está la preferencia que registra la ALADI. Para ver los casos en que las dos fuentes no coinciden, escribí «no coincide».", ej="maíz, 1005, carne, cupo, ncm 10059010"),
         script="""<script>
 const GC = {A:"var(--s1)", B:"var(--s4)", C:"var(--s3)", D:"#a4546b", N:"var(--line)"};
 const GT = {A:"var(--bg)", B:"#1d1a1c", C:"var(--bg)", D:"#fff", N:"inherit"};
 const NG = {A:"A: inmediata", B:"B: 100% en 2012", C:"C3: patrimonio histórico", D:"D5 y D6: 100% en 2017", N:"Otros"};
 const gr = c => /^(A|B[34]|C3\\.[a-h]|D[56])( ?\\(1\\))?$/.test(c) ? c[0] : "N";
 const cat = c => `<span class="cat" style="background:${GC[gr(c)]};color:${GT[gr(c)]}">${esc(c)}</span>`;
-const lado = ([c, t, y, p, n, v]) => cat(c) + ` <span class="chica">${t === "Cronograma terminado" ? "100% desde " + y : esc(t) + (y ? "; 100% desde " + y + " según el cronograma" : "")}</span>` +
+const aladi = ([p, o, k]) => `<div class="det">${k === "no" ? "<b>Las fuentes no coinciden.</b> " : ""}Según la ALADI: ${esc(p)}${k === "no" && o ? ". «" + esc(o) + "»" : ""}</div>`;
+const lado = ([c, t, y, p, n, v, a]) => cat(c) + ` <span class="chica">${t === "Cronograma terminado" ? "100% desde " + y : esc(t) + (y ? "; 100% desde " + y + " según el cronograma" : "")}</span>` +
   v.map(([d, k, m, o]) => `<div class="det">• ${esc(d)}: ${cat(k)}${m ? " margen inicial " + esc(m) + "%" : ""}${o ? " · " + esc(o) : ""}</div>`).join("") +
-  (p ? `<div class="det">${esc(p)}</div>` : "") + (n && !v.length ? `<div class="det">${esc(n)}</div>` : v.length && (t === "Programa suspendido" || n.includes("Cupo")) ? `<div class="det">${esc(n)}</div>` : "");
+  (p ? `<div class="det">${esc(p)}</div>` : "") + (n && !v.length ? `<div class="det">${esc(n)}</div>` : v.length && (t === "Programa suspendido" || n.includes("Cupo")) ? `<div class="det">${esc(n)}</div>` : "") + aladi(a);
 window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "Producto", "Perú da a Paraguay", "Paraguay da a Perú"],
   fila: r => [r[0], esc(r[2]) + `<div class="det">NCM actual (referencia): ${r[5] ? esc(r[5].split(" ").slice(0, 12).join(", ")) + (r[5].split(" ").length > 12 ? " y más" : "") : "sin correspondencia encontrada"}</div>`, lado(r[3]), lado(r[4])],
   listo: d => {
@@ -375,7 +377,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
         nota_docs="Cada documento tiene su texto y el enlace al original oficial. Las fechas de firma, de protocolización y de entrada en vigor son distintas. Los documentos de Brasil y los antecedentes son informativos: no forman parte del Acuerdo.",
         ejemplo="Por ejemplo: zonas francas, medidas especiales, certificado de origen",
         grupos=["Acuerdo", "Programa de Liberación", "Anexos", "Protocolos adicionales", "Normas nacionales de incorporación", "Documentos técnicos de Brasil", "Antecedentes e información"],
-        descargas=[("Preferencias Paraguay–Perú actualizadas con el Protocolo 4, una fila por producto", "tablas/preferencias_paraguay_peru"),
+        descargas=[("Preferencias Paraguay–Perú actualizadas con el Protocolo 4 y con la preferencia que registra la ALADI, una fila por producto", "tablas/preferencias_paraguay_peru"),
                    ("Productos con más de un tratamiento (Apéndices VII y VIII), una fila por tratamiento", "tablas/tratamientos_apendices_VII_VIII"),
                    ("Cambios del Protocolo 4 entre Paraguay y Perú (12 productos)", "tablas/protocolo_4_paraguay_peru"),
                    ("Lista original de Paraguay a Perú, 2005 (Apéndice I-B)", "tablas/paraguay_a_peru"),
@@ -386,7 +388,8 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
         como="<p>Los textos del Acuerdo, los anexos y los protocolos se compararon con los archivos de la <b>ALADI</b>, que es la depositaria, y con las versiones en Word y Excel del <b>SICE</b> (OEA). Cuando no coinciden, vale la ALADI: por ejemplo, en los Artículos 20 y 38. Las listas escaneadas de la ALADI no se releyeron renglón por renglón: se miró el facsímil donde había diferencias. Queda sin revisar el anexo en portugués del Acta de Rectificación N° 1 (páginas 3 a 347), leído con OCR.</p>"
              "<p>Las listas Paraguay–Perú tienen 6.524 códigos por lado. Se cotejaron código por código y cronograma por cronograma con la versión en portugués de Siscomex (Brasil). De ellos, 105 tienen dos o más tratamientos, según el producto: están en los Apéndices VII y VIII y suman 217 tratamientos en el texto original.</p>"
              "<p>Cómo leer el tratamiento: «100% desde» es el año en que termina el cronograma. «Programa suspendido» no quiere decir 0% ni 100%: son textiles que conservan lo que tenían en el AAP.R N° 20. «Producto excluido» es el que la lista deja fuera del Acuerdo. «Preferencia condicionada» son los productos del régimen agropecuario de Perú, con las condiciones de la llamada (1). El margen inicial es el de 2005.</p>"
-             "<p>La ficha de la ALADI (13/02/2026) cuenta 5.634 productos con preferencia en cada sentido. El conteo de estas tablas da más, porque incluye todos los códigos con cronograma salvo los textiles en suspenso, los excluidos y los usados. La diferencia no se pudo conciliar con las fuentes consultadas.</p>"
+             "<p>La preferencia «según la ALADI» sale de su <a href=\"https://aam.aladi.org/accesoamercados/consolidado-de-preferencias-otorgadas-y-recibidas/\">consolidado de preferencias</a> (planillas de marzo de 2023) y, para el maíz, de su consulta en línea (23/12/2026). Se comparó código por código con el texto del Acuerdo. No coinciden en 180 textiles, en los dos sentidos: tienen requisito de origen en el Apéndice 2 del Anexo V, pero la ALADI los registra sin preferencia «hasta que se negocien los Requisitos Específicos de Origen». Tampoco coinciden, de Perú a Paraguay, en el maíz amarillo duro (95% con cupo) y en el aceite de almendra de palma del ítem 1513.21.10 (90%): el cronograma de los dos llega a 100% en 2017. La página muestra los dos datos y no define cuál se aplica.</p>"
+             "<p>De los 712 textiles con el programa suspendido, la ALADI registra 100% en 14 de Perú a Paraguay y en 15 de Paraguay a Perú. Por estas diferencias, su ficha (13/02/2026) cuenta 5.634 productos con preferencia en cada sentido y estas tablas, 5.800 con cronograma y sin suspensión.</p>"
              "<p>La NCM se calculó en tres pasos: NALADISA 1996 a SA 2002 con la tabla de Naciones Unidas, SA 2002 a la NCM de 2002 y de ahí a la de noviembre de 2026 con las <a href=\"https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur\">correlaciones de la NCM</a>. Si a un código le llegan productos con tratamientos distintos, dice «Tratamiento mixto».</p>"
              "<p>Paraguay incorporó el Acuerdo con el Decreto 7.110 del 06/02/2006, según la ALADI. El texto de ese decreto no se encontró en la ALADI, el SICE ni el Ministerio de Industria y Comercio.</p>"),
     dict(

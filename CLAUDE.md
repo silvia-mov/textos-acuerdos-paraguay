@@ -65,11 +65,19 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   SICE (OEA), IMPO (Uruguay), Cancillería argentina, Senado (trámite de leyes), EUR-Lex / Oficina de Publicaciones (UE).
 - **Citar SICE** (abierto) y no el SIM para las listas de Israel: sice.oas.org/Trade/MER_ISR/Index_s.asp
   (Sch_MER_s.pdf, Sch_ISR_s.pdf).
+- ALADI, preferencia de cada producto por acuerdo: `aam.aladi.org/accesoamercados/consolidado-de-preferencias-otorgadas-y-recibidas/`
+  (planillas .xls de 2023; se bajan desde la nube). La consulta en línea (puerto 8443) no abre desde la nube: la hace ella.
 - Bloqueados desde la nube: SICE (403), MRE tratados nuevo (Cloudflare), EUR-Lex (WAF; el Reglamento UE 2026/1395 se
   bajó por cellar de la Oficina de Publicaciones), Concordia (Itamaraty). Lo bloqueado lo baja Cowork en la PC de
   Silvia o ella a mano; nunca intentar saltear la protección.
 
 ## Pendientes conocidos (al 23/12/2026)
+
+- **Consulta a la ALADI (sgaladi@aladi.org)**: la usuaria la manda cuando se terminen de comparar todos los acuerdos con la
+  ALADI, para juntar todo en un solo correo. Hasta ahora, del ACE 58 (Perú): 180 textiles con requisito de origen en el
+  Apéndice 2 del Anexo V que la ALADI registra sin preferencia (por ejemplo, 5503.20.00); maíz amarillo duro 1005.90.20
+  (95% con cupo, cronograma D6 hasta 2017); 1513.21.10 (90%, cronograma D6 hasta 2017); 14 y 15 textiles suspendidos que
+  registra con 100%. Falta comparar los demás ACE (35, 36, 59, 72).
 
 - Israel: las 2 listas de concesiones de la SICE (Sch_MER_s.pdf y Sch_ISR_s.pdf) las tiene que bajar ella a mano.
 - Singapur: documentos 3702 y 3703 del MRE (tratados/1341) sin abrir (no urgente: comparado con la Gaceta N.º 212

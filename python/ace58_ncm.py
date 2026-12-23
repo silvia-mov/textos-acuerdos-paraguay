@@ -67,6 +67,8 @@ def main(repo):
             f[f"{lado}_DETALLE"] = "; ".join(f"{k}: {n}" for k, n in t.items())
             cr = sorted(set(q.loc[nal, f"{pre}_CRONOGRAMA"])) if nal else []
             f[f"{lado}_CRONOGRAMAS"] = " | ".join(cr)
+            al = q.loc[nal, f"{pre}_ALADI_PREFERENCIA"].value_counts() if nal else pd.Series(dtype=int)
+            f[f"{lado}_ALADI"] = al.index[0] if len(al) == 1 else " | ".join(f"{k}: {n}" for k, n in al.items())
         f["VERSION_NCM"] = version
         out.append(f)
     d = pd.DataFrame(out)
