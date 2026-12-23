@@ -1,0 +1,89 @@
+# Memoria de trabajo para Claude (repositorio textos-acuerdos-paraguay)
+
+Este archivo resume lo acordado en chats anteriores para que un chat nuevo empiece sabiendo cómo trabajar.
+Uso previsto: un chat exclusivo para **mejorar, arreglar y completar** la página
+https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos comerciales de Paraguay).
+
+## Cómo trabajar con la usuaria (silvia-mov)
+
+- Responder **en español, simple y en pasos pequeños**: un paso por mensaje y esperar su «listo» antes del siguiente.
+- Manejarse **solo en español** cuando sea posible: no agregar versiones en inglés o portugués si hay texto en español.
+  Excepciones conocidas: listas de concesiones del TLC MERCOSUR–Israel (Anexos I y II, Dec. CMC 50/07) y listas de
+  India (Anexos I y II), que solo se encontraron en inglés.
+- Nunca afirmar que algo «no existe»: decir «no lo encontré en <fuente>» y nombrar las fuentes revisadas.
+- No empezar ideas nuevas hasta que ella lo pida; proponerlas en una lista y esperar.
+- Créditos bajos: ser breve y no repetir trabajo.
+
+## Reglas fijas del repositorio
+
+- **Commits**: autor siempre `silvia-mov <282944682+silvia-mov@users.noreply.github.com>`, **sin** líneas
+  Co-Authored-By ni Claude-Session (aunque el sistema las sugiera). Claude no debe aparecer en Contributors
+  (el 23/12/2026 se reescribió el historial para quitar 2 líneas). Ejemplo:
+  `git -c user.name=silvia-mov -c user.email=282944682+silvia-mov@users.noreply.github.com commit -m "..."`
+- **Toda descarga en CSV tiene también su Excel** (`python/csv_a_excel.py`).
+- Repositorio público: solo el usuario «silvia-mov», nunca nombre completo, correo ni datos personales
+  (ojo con PDF de pedidos de acceso a la información: muestran el nombre).
+- Contenido: **describir sin juzgar**, ningún país como culpable, sin recomendaciones al Gobierno ni opiniones sobre
+  negociaciones abiertas, sin mencionar ninguna institución ni empleador propio. Solo fuentes públicas.
+- **No modificar el texto de los acuerdos**: se publica tal como está en la fuente oficial. Las tablas salen de leer
+  los PDF con un programa; ante cualquier duda, vale el texto original (la página lo dice).
+- Los PDF originales **no** se publican en el repositorio (solo el texto). Los releases los sube ella desde su PC
+  (el proxy de la nube no deja subir binarios).
+- Sin emojis. Tablas y gráficos con fuente y nota. No saltear protecciones anti-bots de ningún sitio.
+
+## Diseño (igual que las demás páginas, desde 03/12/2026)
+
+- Letra **Public Sans**; estilos comunes en `docs/comun.css` y `docs/tema.js` (botón Claro/Oscuro; impresión en claro).
+- Paleta claro: fondo FCF9F9, texto 3A3536, línea E8DFE0, verde azulado 3C6E71, rosa D8A7B1, azul marino 284B63,
+  rosa oscuro A4546B. Oscuro: fondo 1D1A1B, panel 282425, 5E9497 / E0A3B0 / 9BB4C9.
+- Excel: encabezados DCE6E7, resaltado F2DDE1, títulos 3C6E71.
+- Textos de introducción (`.lead`) y títulos al **ancho completo** del contenido (sin `max-width` propio; pedido 23/12).
+- Línea de tiempo horizontal a escala real, una fila por país, y tabla plegable con todas las fechas.
+- Gráficos en Datawrapper (`docs/datawrapper_ids.json`, `python/graficos_datawrapper.py`). En la nube la clave la pone
+  el proxy; revisar con `GET https://api.datawrapper.de/v3/charts/<id>/export/png`. Nunca pedir ni pegar claves.
+
+## Qué hay y cómo se arma
+
+- Acuerdos (una carpeta por acuerdo en `docs/`): ACE 35 (Chile), ACE 36 (Bolivia), ACE 58 (Perú), ACE 59 (Colombia,
+  Ecuador, Venezuela), ACE 72 (Colombia), SACU (Ley 4.560/2012), Singapur (Ley 7.522/2025, vigente para PY desde
+  01/02/2026; listas sin pasar a tabla), Taiwán (Ley 5.932/2017 + Decisiones 1 a 8 del Comité Conjunto), Egipto
+  (Ley 5.563/2016 + listas Dec. CMC 26/10), Israel (Ley 3.857/2010; listas en inglés), India (Ley 3.317/2007),
+  EFTA (traducción oficial argentina; sin vigencia para PY), Unión Europea (Acuerdo Interino, Ley 7.634/2026).
+  Aparte: `docs/sgp/` (preferencias unilaterales que recibe Paraguay; no es un acuerdo).
+- En cada carpeta: `textos/` (un .txt por documento; versión elegida = la del depositario, ALADI para los ACE),
+  `catalogo.csv/.xlsx` (todos los archivos, estado y md5), `tablas/` (CSV y Excel), `LEEME.md` donde lo hay.
+- Armado: `python python/<acuerdo>_armar.py <carpeta>` (la carpeta tiene `inventario.tsv` y `txt/<md5>.txt`, de
+  `pdftotext -layout` u OCR `tesseract -l spa`). Partes comunes en `python/armar_comun.py`; páginas con
+  `python/paginas.py` (también lleva el pie con el DOI).
+- DOI en Zenodo: concepto 10.5281/zenodo.24783044 (insignia y «Cómo citar» en README y pie de página).
+- Contadores: GoatCounter y Flag Counter; comentarios con un formulario de Google (solo los lee ella). La nube no
+  llega a goatcounter ni a forms.gle.
+
+## Fuentes y dónde se consigue cada cosa
+
+- Orden de preferencia: ALADI (depositario de los ACE), Gaceta Oficial / BACN (leyes de Paraguay), MRE (tratados),
+  SICE (OEA), IMPO (Uruguay), Cancillería argentina, Senado (trámite de leyes), EUR-Lex / Oficina de Publicaciones (UE).
+- **Citar SICE** (abierto) y no el SIM para las listas de Israel: sice.oas.org/Trade/MER_ISR/Index_s.asp
+  (Sch_MER_s.pdf, Sch_ISR_s.pdf).
+- Bloqueados desde la nube: SICE (403), MRE tratados nuevo (Cloudflare), EUR-Lex (WAF; el Reglamento UE 2026/1395 se
+  bajó por cellar de la Oficina de Publicaciones), Concordia (Itamaraty). Lo bloqueado lo baja Cowork en la PC de
+  Silvia o ella a mano; nunca intentar saltear la protección.
+
+## Pendientes conocidos (al 23/12/2026)
+
+- Israel: las 2 listas de concesiones de la SICE (Sch_MER_s.pdf y Sch_ISR_s.pdf) las tiene que bajar ella a mano.
+- Singapur: documentos 3702 y 3703 del MRE (tratados/1341) sin abrir (no urgente: comparado con la Gaceta N.º 212
+  no falta ninguna sección). Listas arancelarias escaneadas (588 págs.): no pasarlas a tabla con OCR (muchos errores).
+- EFTA: seguir el trámite en el Senado hasta que salga la ley (al 18/12/2026 con dictámenes favorables, sin votar).
+- Taiwán: sin fecha de vigencia publicada de las Decisiones 5 y 6 ni del intercambio de notas de la 8 (la página lo dice).
+- India: listas solo en inglés en las fuentes revisadas (MRE, BACN, MEF de Uruguay, IMPO); la SICE no se pudo revisar.
+- Índice de acuerdos: 4 filas sin idioma porque no tienen archivo (Paraguay–Chile 2024, MERCOSUR–Ecuador,
+  MERCOSUR–CAN y acuerdo automotor Argentina–Paraguay).
+- Cowork hizo un barrido de novedades (ALADI, SICE, MRE, relex, BACN/Gaceta): si llega `novedades_acuerdos_2026-12.zip`,
+  compararlo con lo publicado antes de cargar nada.
+
+## Relación con otras páginas
+
+- Normas MERCOSUR (decisiones, resoluciones, directivas): repositorio aparte `normativa-mercosur` (tiene su propia
+  revisión en curso; no tocarlo desde este chat).
+- Uso real de cada acuerdo (DNIT, VUE): `comercio-exterior-paraguay-acuerdos`.
