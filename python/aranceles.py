@@ -35,7 +35,8 @@ def num(x, d=1):
     return f"{x:,.{d}f}".replace(",", "X").replace(".", ",").replace("X", ".")
 
 
-def seccion(pais, socio, carpeta, docs, contexto=""):
+def seccion(pais, socio, carpeta, docs, contexto="", textos=None):
+    """textos: función opcional (a, b) que devuelve {número de tarjeta: texto} para cambiar la explicación de un país."""
     a = pd.read_csv(DATOS / f"{pais}_nmf_aplicado_2026.csv", dtype={"product_code": str})
     b = pd.read_csv(DATOS / f"{pais}_consolidado.csv", dtype={"product_code": str})
     v = a.value.dropna()
@@ -61,6 +62,8 @@ def seccion(pais, socio, carpeta, docs, contexto=""):
         (f"{num(100 * altos / n, 0)}%", "Productos con arancel de 20% o más", f"{num(altos, 0)} subpartidas: ahí la preferencia del acuerdo vale más."),
         (f"{num(techo, 0)}%", "Techo consolidado en la OMC", "Lo máximo que puede cobrar a quienes no tienen acuerdo (valor más frecuente)."),
     ]
+    for i, t in (textos(out.NMF_APLICADO, out.CONSOLIDADO_OMC) if textos else {}).items():
+        tarjetas[i] = (*tarjetas[i][:2], t)
     cards = "".join(f'<div class="card"><div class="v">{v_}</div><h3>{h}</h3><p>{p}</p><div class="src">OMC, Tariff &amp; Trade Data</div></div>'
                     for v_, h, p in tarjetas)
     return (f'<h2>Qué tan protegido está el mercado de {socio}</h2>\n<p>{contexto}</p>\n<div class="disp dos">{cards}</div>\n'

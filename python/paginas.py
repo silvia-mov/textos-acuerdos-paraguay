@@ -36,12 +36,54 @@ def preferencias_ace58():
             lados.append([getattr(r, f"{pre}_{c}") for c in ("CRONOGRAMA", "TRATAMIENTO", "CIEN_DESDE", "PROTOCOLO", "NOTA")] +
                          [[[s.DESCRIPCION_ESPECIFICA, s.CRONOGRAMA, s.MARGEN_INICIAL, s.OBSERVACIONES] for s in sub.itertuples()],
                           [getattr(r, f"{pre}_ALADI_{c}") for c in ("PREFERENCIA", "OBSERVACION", "COINCIDE")]] +
-                         ([[r.PERU_SUNAT_PREFERENCIA, r.PERU_SUNAT_ARANCEL_GENERAL, r.PERU_SUNAT_COINCIDE]] if pre == "PERU" else []))
+                         ([[r.PERU_SUNAT_PREFERENCIA, r.PERU_SUNAT_ARANCEL_GENERAL, r.PERU_SUNAT_COINCIDE] + ([r.PERU_SUNAT_COBERTURA_ARANCEL] if ":" in r.PERU_SUNAT_COBERTURA_ARANCEL else [])] if pre == "PERU" else []))
         variantes = " ".join(" ".join(s) for lado in lados for s in lado[5])
-        notas = " ".join(dict.fromkeys(x for lado in lados for x in (lado[1], lado[4], "no coincide" if {"no", "la ALADI registra preferencia"} & {x[2] for x in lado[6:]} else "") if x))
+        notas = " ".join(dict.fromkeys(x for lado in lados for x in (lado[1], lado[4], "no coincide" if {"no", "la ALADI registra preferencia"} & {x[2] for x in lado[6:]} else "", "cobertura parcial" if len(lado) > 7 and "".join(lado[7][3:]).startswith("cobertura parcial") else "") if x))
         filas.append([r.NALADISA_96, f"{r.DESCRIPCION} {variantes} {notas}", r.DESCRIPCION, *lados, ncm.get(r.NALADISA_96, "")])
     (DOCS / "ace58/preferencias.json").write_text(json.dumps(filas, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return filas
+
+
+def cifras_ace58():
+    """Cifras de la página del ACE 58, contadas en las mismas tablas que se descargan."""
+    lee = lambda n: pd.read_csv(DOCS / "ace58" / f"{n}.csv", dtype=str, encoding="utf-8-sig").fillna("")
+    d, cat = lee("tablas/preferencias_paraguay_peru"), lee("catalogo")
+    t = d[d.TEXTIL != ""]
+    con = t[t.TEXTIL == "con requisito de origen"]
+    sus, usado = t[t.PERU_TRATAMIENTO == "Programa suspendido"], t[t.PERU_TRATAMIENTO == "Bien usado"]
+    assert len(con) + len(sus) + len(usado) == len(t) and len(usado) == 1 and (sus.PARAGUAY_TRATAMIENTO == "Programa suspendido").all()
+    cob, sin_aladi = d.PERU_SUNAT_COBERTURA_ARANCEL, sus.PERU_ALADI_PREFERENCIA == "sin preferencia"
+    disputa, sunat = con[con.PERU_ALADI_COINCIDE == "no"], sus.PERU_SUNAT_PREFERENCIA == "100%"
+    con_pref = lambda p: (d[f"{p}_ALADI_PREFERENCIA"] != "sin preferencia").sum()
+    crono = {(d[f"{p}_CIEN_DESDE"] != "").sum() for p in ("PERU", "PARAGUAY")}
+    assert len(crono) == 1 and (disputa.PARAGUAY_ALADI_COINCIDE == "no").all()
+    parcial = d[cob.str.startswith("cobertura parcial")]
+    indice = json.loads((DOCS / "ace58/indice.json").read_text(encoding="utf-8"))
+    fuera = [x for x in indice if not x["buscable"]]
+    c = dict(textiles=len(t), con=len(con), sus=len(sus), disputa=len(disputa), disputa_sunat=(disputa.PERU_SUNAT_PREFERENCIA == "100%").sum(),
+             sus_aladi_pe=(sus.PERU_ALADI_PREFERENCIA == "100%").sum(), sus_aladi_py=(sus.PARAGUAY_ALADI_PREFERENCIA == "100%").sum(),
+             sus_sunat=sunat.sum(), sus_sunat_sin=(sunat & sin_aladi).sum(), sus_ambas=(sunat & ~sin_aladi).sum(),
+             sin_fila=(d.PERU_SUNAT_PREFERENCIA != "100%").sum(), codigos=len(d), aladi_pe=con_pref("PERU"), aladi_py=con_pref("PARAGUAY"),
+             crono=crono.pop(), parcial=len(parcial), sin_dato=cob.str.startswith("sin dato").sum(), docs=len(cat), busca=len(indice) - len(fuera), fuera_n=len(fuera))
+    c = {k: aranceles.num(v, 0) for k, v in c.items()}
+    corto = lambda t: "planilla " + t.split("preferencias ")[1].replace(" (en portugués)", "") if t.startswith("Siscomex") else re.split(r":| –", t)[0]
+    return c | {"usado_cod": usado.NALADISA_96.iloc[0], "ambas_cod": ", ".join(sus[sunat & ~sin_aladi].NALADISA_96), "parcial_cod": " y ".join(parcial.NALADISA_96),
+                "fuera": "; ".join(f'<a href="textos/{x["id"]}.txt">{e(corto(x["titulo"]))}</a>' for x in fuera)}
+
+
+def con_cifras(x, c):
+    """Pone las cifras en los {huecos} de los textos."""
+    if isinstance(x, str):
+        return re.sub(r"\{(\w+)\}", lambda m: c[m[1]], x)
+    return type(x)(con_cifras(y, c) for y in x)
+
+
+def tarjetas_peru(nmf, consolidado):
+    n, c = aranceles.num, consolidado.dropna()
+    modo = c.mode()[0]
+    return {0: f"Promedio simple de {n(nmf.notna().sum(), 0)} subpartidas con arancel informado, de {n(len(nmf), 0)} de la tabla ({n(nmf.isna().sum(), 0)} no traen arancel aplicado). No incluye las preferencias del acuerdo.",
+            1: f"{n((nmf == 0).sum(), 0)} subpartidas con arancel 0. En los demás casos puede haber ventaja si la mercancía cumple las condiciones y la preferencia resulta aplicable.",
+            3: f"Es el valor más frecuente: {n((c == modo).sum(), 0)} de {n(len(c), 0)} subpartidas con techo informado. No es un máximo general: cada producto tiene su techo y el más alto es {n(c.max(), 0)}%."}
 
 
 def productos_json():
@@ -86,6 +128,10 @@ TABLAS_ACE58 = {"anexo_ii_apendice_1_b": "tablas/paraguay_a_peru", "anexo_ii_ape
                 "anexo_v_apendice_2": "tablas/requisitos_origen_paraguay_peru"}
 
 
+ROTULO_ACE58 = {"antecedente_iii_reunion_2003": "documento en el SICE", "antecedente_vii_reunion_2003": "documento en el SICE",
+                "nota_prensa_peru_uruguay_2025": "copia en el SICE"}
+
+
 def documentos_ace58(orden):
     """Documentos del ACE 58: texto, original oficial, tabla, fechas, vigencia y rectificaciones de cada uno."""
     cat = pd.read_csv(DOCS / "ace58" / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")
@@ -95,13 +141,17 @@ def documentos_ace58(orden):
         comun = g in ("Programa de Liberación", "Anexos")
         for r in ds.itertuples():
             tabla = TABLAS_ACE58.get(r.ID) or (f"tablas/listas/{r.ID}" if (DOCS / "ace58/tablas/listas" / f"{r.ID}.csv").exists() else "")
-            enlaces = [f'<a href="{e(r.ENLACE_ORIGINAL)}">original</a>'] + ([f'<a href="{tabla}.csv" download>CSV</a>', f'<a href="{tabla}.xlsx" download>Excel</a>'] if tabla else [])
+            nombre = f'<span class="oculto"> {e(r.TITULO)}</span>'
+            enlaces = [f'<a href="textos/{r.ID}.txt">Abrir TXT{nombre}</a>', f'<a href="textos/{r.ID}.txt" download>Descargar TXT{nombre}</a>',
+                       f'<a href="{e(r.ENLACE_ORIGINAL)}">{ROTULO_ACE58.get(r.ID, "original")}</a>'] + ([f'<a href="{tabla}.csv" download>CSV</a>', f'<a href="{tabla}.xlsx" download>Excel</a>'] if tabla else [])
             datos = [r.SINTESIS] + ([] if comun else [f"Firma: {r.FECHA_SUSCRIPCION}" if r.FECHA_SUSCRIPCION else "",
                                                     f"Protocolizado en la ALADI: {r.FECHA_PROTOCOLIZACION}" if r.FECHA_PROTOCOLIZACION else "",
                                                     f"En vigor: {r.FECHA_VIGENCIA}" if r.FECHA_VIGENCIA else "", r.ESTADO])
             datos.append(f"{r.PAGINAS} pág." if r.PAGINAS else "")
             nota = "" if not r.RECTIFICACION else ("" if r.RECTIFICACION.startswith("Lista") else "Rectificación: ") + r.RECTIFICACION
-            det = "<br>".join(x for x in (" · ".join(e(x.rstrip(".") if x != datos[-1] else x) for x in datos if x), e(nota), " · ".join(enlaces)) if x)
+            aviso = "<b>OCR sin revisar.</b> " + e(r.VERIFICACION) if "sin revisar" in r.VERIFICACION else ""
+            fuente = f"Texto tomado de: {r.FUENTE_TEXTO}" if r.LISTA else ""
+            det = "<br>".join(x for x in (" · ".join(e(x.rstrip(".") if x != datos[-1] else x) for x in datos if x), e(fuente), e(nota), aviso, " · ".join(enlaces)) if x)
             li.append(f'<li><span><a href="textos/{r.ID}.txt">{e(r.TITULO)}</a><div class="det">{det}</div></span></li>')
         out.append(f'<details{" open" if g == orden[0] else ""}><summary>{e(g)} ({len(ds)})</summary><ul class="docs">' + "".join(li) + "</ul></details>")
     return "\n".join(out)
@@ -318,7 +368,7 @@ window.PRODUCTOS = {archivo: "origen.json", columnas: ["Código", "Producto", "L
         como="<p>Se tomaron los 131 archivos que publica la <b>ALADI</b> para el ACE 35, sin copias repetidas. 88 tienen texto y se leyeron con <code>pdftotext</code>; 43 eran imágenes escaneadas (casi todo lo de 1996 a 1998: 2.942 páginas) y se leyeron con OCR (<code>tesseract</code>). Las tablas del Régimen de Origen se leyeron celda por celda (<code>pdfplumber</code>): los 805 requisitos del Apéndice 1 están numerados del 1 al 805 sin huecos.</p>"
              "<p>Se sumaron después el Anexo 9 y el Protocolo sobre Integración Física (escaneados, con OCR), las 72 fichas de la ALADI (que solo llegan hasta el Protocolo 60) y las páginas de la Aduana de Chile y del Ministerio de Relaciones Exteriores de Paraguay. Dos anexos del Protocolo 30 (Anexos II y V) dan error 404 en la ALADI; se usaron copias que ya estaban reunidas.</p><p>Siete documentos se tomaron del <b>SICE de la OEA</b>, que los publica como texto y no como imagen: el Anexo 4 (autopartes de Paraguay), las listas de Adecuación del Anexo 12 de los cuatro países, las notas complementarias de Paraguay y el Anexo 15, que no está en la ALADI (hay además una copia escaneada en portugués). Las listas del Anexo 10 se tomaron completas del SICE: lo que Chile dio a Paraguay (243 productos) y lo que Paraguay dio a Chile (95). La lectura anterior con OCR tenía productos de menos y márgenes equivocados.</p><p>De la página del ACE 35 en Siscomex (Brasil) se sumaron la ficha técnica y el manual del régimen de origen (en portugués), la Decisión N° 02/2024 de la Comisión Administradora del Acuerdo de Libre Comercio Brasil–Chile (escaneada, con OCR) y la planilla de preferencias en NALADISA 2012, que confirma que los 6.811 códigos tienen 100%.</p><p>El Anexo 15 Lista las normas del MERCOSUR sobre transporte vigentes en 1996; la Comisión Administradora debía identificar cuáles aplicar también con Chile (Artículo 38 del Acuerdo). Los textos base de los Protocolos 21, 31, 39, 52 y 53 tampoco, pero sí sus versiones rectificadas, que son las vigentes.</p>"),
     dict(
-        carpeta="ace58", aranceles=aranceles.seccion("peru", "Perú", "ace58", DOCS, "Perú tiene uno de los aranceles más bajos de la región: 2,3% de promedio, dos de cada tres productos entran libres para todos y ninguno paga más de 11%. Por eso la preferencia del ACE 58 le da a Paraguay poca ventaja frente a otros proveedores, salvo en prendas, calzado y textiles, donde Perú cobra 11%."), despues_uso=bilaterales("ace58_peru", "Perú", "ace58") + "\n<h2>Cuánto tardó el libre comercio con Perú</h2>\n" + dw("qr1AB", "Desgravación del acuerdo con Perú", 520), uso=uso.seccion("PE", "Perú", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011."), sigla="ALADI/AAP.CE/58", nombre="MERCOSUR–Perú", socio="Perú",
+        carpeta="ace58", aranceles=aranceles.seccion("peru", "Perú", "ace58", DOCS, "Perú tiene uno de los aranceles más bajos de la región: 2,3% de promedio, dos de cada tres productos entran libres para todos y ninguno paga más de 11%. Por eso la preferencia del ACE 58 le da a Paraguay poca ventaja frente a otros proveedores, salvo en prendas, calzado y textiles, donde Perú cobra 11%.", tarjetas_peru), despues_uso=bilaterales("ace58_peru", "Perú", "ace58") + "\n<h2>Cuánto tardó el libre comercio con Perú</h2>\n" + dw("qr1AB", "Desgravación del acuerdo con Perú", 520), uso=uso.seccion("PE", "Perú", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011."), sigla="ALADI/AAP.CE/58", nombre="MERCOSUR–Perú", socio="Perú",
         titulo="ACE 58 MERCOSUR–Perú: texto completo y preferencias producto por producto para Paraguay",
         descripcion="El ACE 58 (MERCOSUR–Perú) ordenado y buscable: texto del Acuerdo, 10 anexos, 6 protocolos y un buscador "
                     "con el cronograma de desgravación de cada producto entre Paraguay y Perú.",
@@ -343,7 +393,7 @@ window.PRODUCTOS = {archivo: "origen.json", columnas: ["Código", "Producto", "L
         disposiciones=[
             ("95% o 100%", "maíz amarillo duro", "De Perú a Paraguay (ítem 1005.90.20), la ALADI registra 95% con un cupo anual de 60.000 toneladas, y la aduana de Perú, 100% desde 2017 y sin marca de cupo. El Protocolo 4 fija el 95% como margen inicial, con cronograma D6. El arancel general de Perú para este maíz es 0% en 2026.", "Protocolo 4, artículo 4; ALADI (23/12/2026) y SUNAT (22/12/2026)"),
             ("100%", "10 productos para Perú", "Paraguay otorga 100% de preferencia en fosfato dicálcico, maquillaje y cosméticos, y accesorios de tubería de hierro o acero.", "Protocolo 4, artículo 5"),
-            ("713 de 915", "textiles en suspenso", "Entre Perú y Paraguay, el programa está en suspenso para los textiles (capítulos 50 a 63) sin requisito de origen en el Apéndice 2 del Anexo V. Solo se mantienen las preferencias del AAP.R N° 20. En la lista consolidada de ese acuerdo, Perú no dio textiles a Paraguay y Paraguay dio 44% a tres productos: suéteres de fibras acrílicas.", "Anexo II-B y Protocolo de Adecuación del AAP.R N° 20"),
+            ("{sus} de {textiles}", "textiles en suspenso", "Entre Perú y Paraguay, el programa está en suspenso para los textiles (capítulos 50 a 63) sin requisito de origen en el Apéndice 2 del Anexo V. Solo se mantienen las preferencias del AAP.R N° 20. De los {textiles} códigos textiles, {con} tienen requisito de origen, {sus} están en suspenso y uno es ropa usada ({usado_cod}). En la lista consolidada de ese acuerdo, Perú no dio textiles a Paraguay y Paraguay dio 44% a tres productos: suéteres de fibras acrílicas.", "Anexo II-B y Protocolo de Adecuación del AAP.R N° 20"),
             ("D5 y D6", "márgenes fijos", "Los productos de estas categorías mantienen su margen inicial hasta que el cronograma lo alcanza; llegan a 100% en 2017.", "Anexo II-B"),
             ("Zonas francas", "fuera del programa", "El Programa de Liberación no comprende las mercaderías elaboradas en zonas francas o áreas aduaneras especiales.", "Anexo II-B"),
             ("Origen", "requisitos Paraguay–Perú", "El Anexo V tiene un apéndice propio con los requisitos específicos de origen entre Paraguay y Perú.", "Anexo V, Apéndice 2"),
@@ -351,18 +401,19 @@ window.PRODUCTOS = {archivo: "origen.json", columnas: ["Código", "Producto", "L
         antes="""<h2>Qué tan rápido llegó cada lado al 100%</h2>
 <div class="card"><div class="barras" id="barras"></div><div class="ley" id="ley"></div>
 <p class="note">Categorías del Anexo II-B: A = inmediata; B = cronograma general (100% en 2012); C3 = patrimonio histórico (2012); D5 y D6 = 100% en 2017. «Otros»: productos con dos o más tratamientos (Apéndices VII y VIII), excluidos o usados. Es el cronograma escrito en la lista, con los cambios del Protocolo 4: no descuenta los textiles en suspenso.</p></div>""",
-        productos=BUSCA.format(texto="Cronograma de cada producto en las listas del Anexo II-B, con los cambios del Protocolo 4 y todos los tratamientos de los productos que tienen más de uno. Los códigos son de la NALADISA 1996, la nomenclatura del Acuerdo. Para buscar por la NCM actual, escribí «ncm» antes del código. La NCM es una referencia, calculada por subpartida de 6 dígitos: no es la nomenclatura de Perú ni reemplaza el texto legal. Debajo de cada cronograma está la preferencia que registra la ALADI y, en lo que da Perú, la que registra su aduana (SUNAT). Para ver los casos en que las fuentes no coinciden, escribí «no coincide».", ej="maíz, 1005, carne, cupo, ncm 10059010"),
+        productos=BUSCA.format(texto="Cronograma de cada producto en las listas del Anexo II-B, con los cambios del Protocolo 4 y todos los tratamientos de los productos que tienen más de uno. Los códigos son de la NALADISA 1996, la nomenclatura del Acuerdo. Para buscar por la NCM actual, escribí «ncm» antes del código. La NCM es una referencia, calculada por subpartida de 6 dígitos: no es la nomenclatura de Perú ni reemplaza el texto legal. Debajo de cada cronograma está la preferencia que registra la ALADI y, en lo que da Perú, la que registra su aduana (SUNAT). Para ver solo los casos en que las fuentes no coinciden, marcá la casilla: se puede combinar con un código o un nombre. «Cobertura parcial» avisa que falta el arancel general de algunas subpartidas.", ej="maíz, 1005, carne, cupo, ncm 10059010"),
         script="""<script>
 const GC = {A:"var(--s1)", B:"var(--s4)", C:"var(--s3)", D:"#a4546b", N:"var(--line)"};
 const GT = {A:"var(--bg)", B:"#1d1a1c", C:"var(--bg)", D:"#fff", N:"inherit"};
 const NG = {A:"A: inmediata", B:"B: 100% en 2012", C:"C3: patrimonio histórico", D:"D5 y D6: 100% en 2017", N:"Otros"};
 const gr = c => /^(A|B[34]|C3\\.[a-h]|D[56])( ?\\(1\\))?$/.test(c) ? c[0] : "N";
 const cat = c => `<span class="cat" style="background:${GC[gr(c)]};color:${GT[gr(c)]}">${esc(c)}</span>`;
-const aladi = ([p, o, k], s) => `<div class="det">${k === "no" || k === "la ALADI registra preferencia" || (s && s[2] === "no") ? "<b>Las fuentes no coinciden.</b> " : ""}Según la ALADI: ${esc(p)}${k === "no" && o ? ". «" + esc(o) + "»" : ""}</div>` + (s ? `<div class="det">Según la SUNAT: ${esc(s[0])}${s[1] ? " (arancel general de Perú: " + esc(s[1]) + ")" : ""}</div>` : "");
+const aladi = ([p, o, k], s) => `<div class="det">${k === "no" || k === "la ALADI registra preferencia" || (s && s[2] === "no") ? "<b>Las fuentes no coinciden.</b> " : ""}Según la ALADI: ${esc(p)}${k === "no" && o ? ". «" + esc(o) + "»" : ""}</div>` + (s ? `<div class="det">Según la SUNAT: ${esc(s[0])}${s[1] ? " (arancel general de Perú: " + esc(s[1]) + ")" : ""}${s[3] ? ". Arancel general, " + esc(s[3]) : ""}</div>` : "");
 const lado = ([c, t, y, p, n, v, a, s]) => cat(c) + ` <span class="chica">${t === "Cronograma terminado" ? "100% desde " + y : esc(t) + (y ? "; 100% desde " + y + " según el cronograma" : "")}</span>` +
   v.map(([d, k, m, o]) => `<div class="det">• ${esc(d)}: ${cat(k)}${m ? " margen inicial " + esc(m) + "%" : ""}${o ? " · " + esc(o) : ""}</div>`).join("") +
   (p ? `<div class="det">${esc(p)}</div>` : "") + (n && !v.length ? `<div class="det">${esc(n)}</div>` : v.length && (t === "Programa suspendido" || n.includes("Cupo")) ? `<div class="det">${esc(n)}</div>` : "") + aladi(a, s);
 window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "Producto", "Perú da a Paraguay", "Paraguay da a Perú"],
+  filtro: {texto: "Solo donde las fuentes no coinciden", prueba: r => [r[3][6], r[4][6], r[3][7]].some(x => x[2] === "no" || x[2] === "la ALADI registra preferencia")},
   fila: r => [r[0], esc(r[2]) + `<div class="det">NCM actual (referencia): ${r[5] ? esc(r[5].split(" ").slice(0, 12).join(", ")) + (r[5].split(" ").length > 12 ? " y más" : "") : "sin correspondencia encontrada"}</div>`, lado(r[3]), lado(r[4])],
   listo: d => {
     d.forEach(r => { r[1] += r[5].split(" ").map(c => " ncm " + c).join(""); });
@@ -376,7 +427,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
     document.getElementById("ley").innerHTML = ["A","B","C","D","N"].map(g => `<span><i style="background:${GC[g]}"></i>${NG[g]}</span>`).join("");
   }};
 </script>""",
-        nota_busca="Busca en el Acuerdo, los anexos, los protocolos, las normas nacionales y las listas cortas. Las listas largas de productos se consultan en el buscador de productos o en su archivo, más abajo.",
+        nota_busca="Busca en {busca} de los {docs} documentos: el Acuerdo, los anexos, los protocolos, las normas nacionales y las listas cortas. Las otras {fuera_n} son listas largas. Las de Paraguay y Perú están en el buscador de productos; todas se pueden abrir desde acá: {fuera}.",
         nota_docs="Cada documento tiene su texto y el enlace al original oficial. Las fechas de firma, de protocolización y de entrada en vigor son distintas. Los documentos de Brasil y los antecedentes son informativos: no forman parte del Acuerdo.",
         ejemplo="Por ejemplo: zonas francas, medidas especiales, certificado de origen",
         grupos=["Acuerdo", "Programa de Liberación", "Anexos", "Protocolos adicionales", "Normas nacionales de incorporación", "Documentos técnicos de Brasil", "Antecedentes e información"],
@@ -389,12 +440,12 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
                    ("Requisitos específicos de origen Paraguay–Perú (Anexo V, Apéndice 2)", "tablas/requisitos_origen_paraguay_peru"),
                    ("Correspondencia de la NALADISA 1996 con la NCM actual (referencia)", "tablas/correlacion_naladisa96_ncm"),
                    ("Tratamiento por código de la NCM actual (referencia)", "tablas/preferencias_por_ncm")],
-        como="<p>Los textos del Acuerdo, los anexos y los protocolos se compararon con los archivos de la <b>ALADI</b>, que es la depositaria, y con las versiones en Word y Excel del <b>SICE</b> (OEA). Cuando no coinciden, vale la ALADI: por ejemplo, en los Artículos 20 y 38. Las listas escaneadas de la ALADI no se releyeron renglón por renglón: se miró el facsímil donde había diferencias. Queda sin revisar el anexo en portugués del Acta de Rectificación N° 1 (páginas 3 a 347), leído con OCR.</p>"
+        como="<p>Los textos del Acuerdo, los anexos y los protocolos se compararon con los archivos de la <b>ALADI</b>, que es la depositaria, y con las versiones en Word y Excel del <b>SICE</b> (OEA). Cuando no coinciden, vale la ALADI: por ejemplo, en los Artículos 20 y 38. Las listas escaneadas de la ALADI no se releyeron renglón por renglón: se miró el facsímil donde había diferencias. Los 217 tratamientos de los Apéndices VII y VIII sí se cotejaron uno por uno con el facsímil. Queda sin revisar el anexo en portugués del Acta de Rectificación N° 1 (páginas 3 a 347), leído con OCR.</p>"
              "<p>Las listas Paraguay–Perú tienen 6.524 códigos por lado. Se cotejaron código por código y cronograma por cronograma con la versión en portugués de Siscomex (Brasil). De ellos, 105 tienen dos o más tratamientos, según el producto: están en los Apéndices VII y VIII y suman 217 tratamientos en el texto original.</p>"
              "<p>Cómo leer el tratamiento: «100% desde» es el año en que termina el cronograma. «Programa suspendido» son textiles que solo conservan lo que tenían en el AAP.R N° 20; la nota de cada uno dice si estaba en ese acuerdo. «Producto excluido» es el que la lista deja fuera del Acuerdo. «Preferencia condicionada» son los productos del régimen agropecuario de Perú, con las condiciones de la llamada (1). El margen inicial es el de 2005.</p>"
-             "<p>La preferencia «según la ALADI» sale de su <a href=\"https://aam.aladi.org/accesoamercados/consolidado-de-preferencias-otorgadas-y-recibidas/\">consolidado de preferencias</a> (planillas de marzo de 2023) y, para el maíz, de su consulta en línea (23/12/2026). Se comparó código por código con el texto del Acuerdo. No coinciden en 180 textiles, en los dos sentidos: tienen requisito de origen en el Apéndice 2 del Anexo V, pero la ALADI los registra sin preferencia «hasta que se negocien los Requisitos Específicos de Origen». Tampoco coinciden, de Perú a Paraguay, en el maíz amarillo duro (95% con cupo) y en el aceite de almendra de palma del ítem 1513.21.10 (90%): el cronograma de los dos llega a 100% en 2017. La página muestra los datos de cada fuente y no define cuál se aplica.</p>"
-             "<p>«Según la SUNAT» es lo que registra la aduana de Perú para Paraguay en su <a href=\"http://www.aduanet.gob.pe/ol-ad-tg/ServletTGConsultaTablas\">tabla de convenios</a> (ALADLIBE, convenio 358, al 22/12/2026), con el arancel general de la tabla NANDTASA. Registra 100% en el maíz amarillo duro, en el aceite de almendra de palma, en 30 de los 180 textiles y en 346 textiles con el programa suspendido. La tabla no tiene fila vigente para 4.793 de los 6.524 códigos, entre ellos muchos que el Acuerdo y la ALADI ponen en 100%: que falte la fila no quiere decir que no haya preferencia. El arancel general no incluye otros cobros, como la franja de precios.</p>"
-             "<p>De los 712 textiles con el programa suspendido, la ALADI registra 100% en 14 de Perú a Paraguay y en 15 de Paraguay a Perú. El 100% no figura en el AAP.R N° 20: su <a href=\"http://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/apr/es/apr20/APR_020_Protocolo_Adecuacion.pdf\">lista consolidada</a> (Protocolo de Adecuación, 06/03/1995) no tiene textiles de Perú y tiene tres de Paraguay (6110.30.10, 6111.30.00 y 6113.00.30), con 44% para suéteres de fibras acrílicas. Los protocolos posteriores publicados por la ALADI, hasta 2006, prorrogan las preferencias. Por estas diferencias, su ficha (13/02/2026) cuenta 5.634 productos con preferencia en cada sentido y estas tablas, 5.800 con cronograma y sin suspensión.</p>"
+             "<p>La preferencia «según la ALADI» sale de su <a href=\"https://aam.aladi.org/accesoamercados/consolidado-de-preferencias-otorgadas-y-recibidas/\">consolidado de preferencias</a> (planillas de marzo de 2023) y, para el maíz, de su consulta en línea (23/12/2026). Se comparó código por código con el texto del Acuerdo. No coinciden en {disputa} textiles, en los dos sentidos: tienen requisito de origen en el Apéndice 2 del Anexo V, pero la ALADI los registra sin preferencia «hasta que se negocien los Requisitos Específicos de Origen». Tampoco coinciden, de Perú a Paraguay, en el maíz amarillo duro (95% con cupo) y en el aceite de almendra de palma del ítem 1513.21.10 (90%): el cronograma de los dos llega a 100% en 2017. La página muestra los datos de cada fuente y no define cuál se aplica.</p>"
+             "<p>«Según la SUNAT» es lo que registra la aduana de Perú para Paraguay en su <a href=\"http://www.aduanet.gob.pe/ol-ad-tg/ServletTGConsultaTablas\">tabla de convenios</a> (ALADLIBE, convenio 358, al 22/12/2026), con el arancel general de la tabla NANDTASA. Registra 100% en el maíz amarillo duro, en el aceite de almendra de palma, en {disputa_sunat} de los {disputa} textiles y en {sus_sunat} textiles con el programa suspendido. La tabla no tiene fila vigente para {sin_fila} de los {codigos} códigos, entre ellos muchos que el Acuerdo y la ALADI ponen en 100%: que falte la fila no quiere decir que no haya preferencia. El arancel general no es la preferencia ni incluye las condiciones, los cupos u otros cobros, como la franja de precios. «Cobertura parcial» quiere decir que falta el arancel de alguna subpartida nacional: pasa en {parcial} códigos ({parcial_cod}). En otros {sin_dato} no hay ningún arancel y el campo queda vacío.</p>"
+             "<p>Los {textiles} textiles (capítulos 50 a 63) se reparten en {con} con requisito de origen, {sus} con el programa suspendido y uno de ropa usada ({usado_cod}). De los {sus} suspendidos, de Perú a Paraguay la ALADI registra 100% en {sus_aladi_pe} y la SUNAT, en {sus_sunat}: {sus_sunat_sin} de esos {sus_sunat} no tienen preferencia para la ALADI y {sus_ambas} tienen 100% en las dos ({ambas_cod}). De Paraguay a Perú, la ALADI registra 100% en {sus_aladi_py}. El año que muestra el cronograma no dice si la preferencia se aplica. El 100% no figura en el AAP.R N° 20: su <a href=\"http://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/apr/es/apr20/APR_020_Protocolo_Adecuacion.pdf\">lista consolidada</a> (Protocolo de Adecuación, 06/03/1995) no tiene textiles de Perú y tiene tres de Paraguay (6110.30.10, 6111.30.00 y 6113.00.30), con 44% para suéteres de fibras acrílicas. Los protocolos posteriores publicados por la ALADI, hasta 2006, prorrogan las preferencias. </p><p>Por qué los totales no son iguales: la ficha de la ALADI (13/02/2026) cuenta 5.634 productos con preferencia en cada sentido. Su consolidado (marzo de 2023) tiene {aladi_pe} productos con algún margen de Perú a Paraguay y {aladi_py} con 100% de Paraguay a Perú. Estas tablas cuentan {crono} en cada sentido: los que tienen cronograma en el Acuerdo y no están en suspenso.</p>"
              "<p>La NCM se calculó en tres pasos: NALADISA 1996 a SA 2002 con la tabla de Naciones Unidas, SA 2002 a la NCM de 2002 y de ahí a la de noviembre de 2026 con las <a href=\"https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur\">correlaciones de la NCM</a>. Si a un código le llegan productos con tratamientos distintos, dice «Tratamiento mixto».</p>"
              "<p>Paraguay incorporó el Acuerdo con el Decreto 7.110 del 06/02/2006, según la ALADI. El texto de ese decreto no se encontró en la ALADI, el SICE ni el Ministerio de Industria y Comercio.</p>"),
     dict(
@@ -964,6 +1015,9 @@ def main():
     contingentes_ace72()
     print("JSON de productos:", productos_json())
     for a in ACUERDOS:
+        if a["carpeta"] == "ace58":
+            c = cifras_ace58()
+            a |= {k: con_cifras(a[k], c) for k in ("disposiciones", "productos", "nota_busca", "como")}
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
     urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "egipto", "israel", "india", "efta", "ue", "singapur", "sgp"]]

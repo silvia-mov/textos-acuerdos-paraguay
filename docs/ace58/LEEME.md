@@ -43,27 +43,32 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
 - `PERU_SUNAT_PREFERENCIA`, `PERU_SUNAT_ARANCEL_GENERAL` y `PERU_SUNAT_COINCIDE`: lo que registra la aduana de Perú para
   Paraguay (tablas ALADLIBE, convenio 358, y NANDTASA, al 22/12/2026). El detalle está en
   `tablas/sunat_preferencias_para_paraguay`. Faltan filas vigentes de 4.793 códigos: no quiere decir que no haya preferencia.
+- `PERU_SUNAT_COBERTURA_ARANCEL`: dice si el arancel general está completo, si falta el de alguna subpartida nacional
+  («cobertura parcial»: 29322910 y 29379992) o si no hay ningún dato («sin dato»: 09095000, 20032000, 26080000 y 29163500).
+  El arancel general, la preferencia, las condiciones y los cupos son datos distintos.
 - Una celda vacía es falta de dato, no 0 % ni 100 %. El margen inicial es histórico, no la preferencia de hoy.
-- Textiles (capítulos 50 a 63): 915 códigos; 202 tienen requisito de origen en el Apéndice 2 del Anexo V y 713 no. Para
-  los 713 el programa está en suspenso y solo se mantiene lo que tenían en el AAP.R N° 20. Según su lista consolidada
+- Textiles (capítulos 50 a 63): 915 códigos; 202 tienen requisito de origen en el Apéndice 2 del Anexo V, 712 no lo tienen y uno
+  (63090000) figura como bien usado. Para los 712 el programa está en suspenso y solo se mantiene lo que tenían en el AAP.R N° 20. Según su lista consolidada
   (Protocolo de Adecuación, 6/3/1995, archivo histórico de la ALADI), Perú no dio textiles y Paraguay dio 44 % a tres
-  (61103000, 61113000 y 61130000, solo suéteres de fibras acrílicas). Uno de los 713 (63090000) figura
-  como bien usado.
+  (61103000, 61113000 y 61130000, solo suéteres de fibras acrílicas).
 - NCM: `TIPO` se lee siempre de NALADISA a NCM. La correspondencia es por subpartida de 6 dígitos (NALADISA 1996, SA 2002
   de Naciones Unidas, NCM de 2002, NCM actual). `COINCIDENCIA_PARCIAL` marca las divisiones parciales. Es una referencia:
   no es la nomenclatura de Perú ni tiene valor legal.
 
 ## Pendiente o sin conciliar
 
-- Páginas 3 a 347 del Acta de Rectificación N° 1 (versión en portugués): leídas con OCR, sin revisar.
+- Páginas 3 a 347 del Acta de Rectificación N° 1 (versión en portugués): leídas con OCR, sin revisar. Los códigos de las líneas
+  1418 y 10526 no se leen completos: se dejan como salieron.
+- Apéndices VII y VIII: el texto viene del facsímil de la ALADI y sus 217 tratamientos se cotejaron uno por uno con él. No se
+  cotejaron con el Excel del SICE.
 - El texto del Acuerdo y la base de la ALADI no coinciden en 180 textiles con requisito de origen en el Apéndice 2 del
   Anexo V (los dos sentidos: la ALADI los registra sin preferencia) ni, de Perú a Paraguay, en 10059020 (maíz amarillo
   duro, 95 % con cupo) y 15132110 (90 %). Se muestran los datos de cada fuente.
 - La SUNAT registra 100 % en 10059020 y 15132110 (los dos desde 2017), en 30 de los 180 textiles y en 346 textiles con el programa
   suspendido (343 de ellos, sin preferencia para la ALADI). No encontré en esas fuentes la razón de la diferencia.
 - Además, la ALADI registra 100 % en 14 textiles suspendidos de Perú a Paraguay y 15 de Paraguay a Perú. Con eso se explica
-  que su ficha (13/02/2026) cuente 5.634 ítems con preferencia y estas tablas, 5.800 con cronograma y sin suspensión. En las
-  planillas, de Paraguay a Perú son 5.635.
+  que su ficha (13/02/2026) cuente 5.634 ítems con preferencia en cada sentido y estas tablas, 5.800 con cronograma y sin suspensión. En las
+  planillas (marzo de 2023) son 5.634 con algún margen de Perú a Paraguay y 5.635 con 100 % de Paraguay a Perú.
 - Entre la versión en español y la portuguesa hay diferencias que no tocan a Paraguay: Apéndice III 08062010, IV 02062910,
   V 35079016, VI 32061100 y 52114200. Se conserva el español.
 - Decreto 7.110 de Paraguay: citado por la ALADI (06/02/2006); no se encontró su texto en la ALADI, el SICE ni el MIC. El MIC

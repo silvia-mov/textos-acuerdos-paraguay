@@ -196,6 +196,12 @@ def comparar_sunat(d):
     tasa = {c: sorted({float(x) for v in g for x in v.split(" | ") if x}) for c, g in s.groupby("NALADISA_96").ARANCEL_GENERAL_PCT}
     d["SUNAT_PREFERENCIA"] = ["100%" if c in tasa else "sin fila vigente en la tabla" for c in d.NALADISA_96]
     d["SUNAT_ARANCEL_GENERAL"] = [" y ".join(f"{x:g}%" for x in tasa.get(c, [])).replace(".", ",") for c in d.NALADISA_96]
+    falta = {}  # subpartidas nacionales de cada código que no tienen arancel general en NANDTASA
+    for c, g in s.groupby("NALADISA_96"):
+        n = sorted(set(g.SUBPARTIDA_NACIONAL) - set(g.loc[g.ARANCEL_GENERAL_PCT != "", "SUBPARTIDA_NACIONAL"]))
+        if n:
+            falta[c] = ("cobertura parcial" if tasa[c] else "sin dato") + ": falta el arancel de " + ", ".join(n)
+    d["SUNAT_COBERTURA_ARANCEL"] = [falta.get(c, "completa" if c in tasa else "") for c in d.NALADISA_96]
     d["SUNAT_COINCIDE"] = ["" if c not in tasa else "no" if t in (SUSPENDIDO, EXCLUIDO, USADO) else "sí" for c, t in zip(d.NALADISA_96, d.TRATAMIENTO)]
 
 

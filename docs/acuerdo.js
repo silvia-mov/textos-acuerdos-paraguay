@@ -6,7 +6,7 @@ const junta = s => sinT(s).replace(/\s+/g, " ").trim();
 
 /* Lo común a los dos buscadores: carga con aviso y reintento, total anunciado (role=status) y botón «Ver más».
    buscar(texto) devuelve la lista de resultados; pintar(resultados visibles) los muestra. */
-function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada, errorCarga, espera}) {
+function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada, errorCarga, espera, filtro}) {
   const aviso = document.createElement("div"), pie = document.createElement("div");
   aviso.className = pie.className = "chica";
   aviso.setAttribute("role", "status");
@@ -29,8 +29,9 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
   function mostrar() {
     const v = junta(q.value);
     res = []; ver = paso; salida.innerHTML = ""; pie.replaceChildren(); aviso.textContent = "";
-    if (!v) return;
-    if (v.length < 3) { aviso.textContent = "Escribí al menos 3 letras o números."; return; }
+    const solo = filtro && filtro.checked;
+    if (!v && !solo) return;
+    if (v && v.length < 3) { aviso.textContent = "Escribí al menos 3 letras o números."; return; }
     if (estado === "cargando") { aviso.textContent = "Cargando… la búsqueda aparece sola cuando termine."; return; }
     if (estado === "error") { aviso.textContent = errorCarga; boton("Reintentar", cargar); return; }
     res = buscar(v);
@@ -44,6 +45,7 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
     if (n < res.length) boton(`Ver ${fmt(Math.min(paso, res.length - n))} más`, () => { ver += paso; dibujar(); if (pie.firstChild) pie.firstChild.focus({preventScroll: true}); });
     else pie.replaceChildren();
   }
+  if (filtro) filtro.addEventListener("change", mostrar);
   q.addEventListener("input", () => { clearTimeout(t0); t0 = setTimeout(mostrar, espera); });
   cargar();
 }
@@ -80,18 +82,25 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
   });
 })();
 
-/* Buscador de productos: window.PRODUCTOS = {archivo, columnas: [títulos], fila: r => [celdas HTML]}; código en r[0], descripción en r[1]. */
+/* Buscador de productos: window.PRODUCTOS = {archivo, columnas: [títulos], fila: r => [celdas HTML],
+   filtro (opcional): {texto, prueba: r => sí o no}, una casilla que se combina con lo escrito}; código en r[0], descripción en r[1]. */
 (function () {
   const cfg = window.PRODUCTOS, q = document.getElementById("q-prod");
   if (!cfg || !q) return;
   const t = document.getElementById("t-prod");
-  let P = [];
+  let P = [], filtro;
+  if (cfg.filtro) {
+    const l = document.createElement("label");
+    filtro = document.createElement("input"); filtro.type = "checkbox"; filtro.id = "f-prod";
+    l.className = "casilla"; l.append(filtro, " " + cfg.filtro.texto);
+    q.after(l);
+  }
   buscador({
-    q, salida: t.closest(".tw") || t, archivo: cfg.archivo, paso: 80, espera: 150,
+    q, filtro, salida: t.closest(".tw") || t, archivo: cfg.archivo, paso: 80, espera: 150,
     listo: d => { P = d; if (cfg.listo) cfg.listo(d); P.forEach(r => { r.busca = junta(r[1]); }); },
     buscar: v => {
       const dig = v.replace(/\D/g, ""), esCod = /^\d[\d.\s]*$/.test(v);
-      return P.filter(r => esCod ? r[0].replace(/\D/g, "").startsWith(dig) : r.busca.includes(v));
+      return P.filter(r => (!filtro || !filtro.checked || cfg.filtro.prueba(r)) && (esCod ? r[0].replace(/\D/g, "").startsWith(dig) : r.busca.includes(v)));
     },
     pintar: (el, res) => {
       el.innerHTML = '<table id="t-prod"><thead><tr>' + cfg.columnas.map(c => `<th>${c}</th>`).join("") + "</tr></thead><tbody>" +
