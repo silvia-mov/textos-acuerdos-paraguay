@@ -116,7 +116,7 @@ def desgravacion_peru():
     fin = t.iloc[-1]
     grafico("desgravacion_peru", "d3-lines",
             f"Con Perú, el libre comercio tardó once años y todavía no llegó: el {100 - fin['PERU_A_PARAGUAY_PCT_100']:.0f}% "
-            "de los productos sigue sin preferencia completa", w,
+            "de los productos no llega a 100% según los cronogramas", w,
             {"intro": f"% de los {n:,} productos del ACE 58 (NALADISA 1996) con 100% de preferencia cada año. ".replace(",", ".")
                       + "La línea sube de golpe en 2006, 2012 y 2017, cuando vencían los cronogramas.",
              "source-name": "ACE 58, Anexo II-B y Protocolo 4 (ALADI); cálculo propio",
@@ -126,8 +126,8 @@ def desgravacion_peru():
              "interpolation": "step-after", "labeling": "right", "label-colors": True, "label-margin": 170,
              "custom-range-y": ["0", "100"], "y-grid-format": "0%", "tooltip-number-format": "0.[0]%",
              "x-tick-format": "YYYY", "tooltip-x-format": "YYYY"},
-            f"Lo que falta es sobre todo textil: {textil} productos con el programa en suspenso entre Perú y Paraguay "
-            "(salvo el Apéndice 2 del Anexo V). Categorías: A inmediata (2006); B3 y B4 (2012); D5 y D6 (2017).")
+            f"Lo que falta es sobre todo textil: {textil} productos con el programa en suspenso entre Perú y Paraguay, "
+            "que conservan lo que tenían en el AAP.R N° 20. Categorías: A inmediata (2006); B3 y B4 (2012); D5 y D6 (2017).")
     return t
 
 
