@@ -33,7 +33,7 @@ P4_ART5 = ["28352500", "33041000", "33042000", "33043000", "33049100", "33049900
            "73079900"]
 AGRO = "Régimen agropecuario de Perú: ver las condiciones en la llamada (1) de la lista"
 CUPO = ("Cupo: el texto le asigna al maíz amarillo duro el cronograma D6, que termina en 2017, pero la ALADI "
-        "registra 95% con cupo; no aclara qué pasa fuera del cupo")
+        "registra 95% con cupo. La SUNAT registra 100% desde 2017, sin marca de cupo")
 ALADI = Path(__file__).resolve().parent / "datos" / "ace58" / "preferencias_aladi.csv"  # la arma ace58_aladi.py
 TEXTIL = ("Textil sin requisito de origen en el Apéndice 2 del Anexo V: el programa está en suspenso (Anexo II-B); "
           "si el producto estaba en el AAP.R N° 20, se mantienen esas preferencias y observaciones")
@@ -180,6 +180,16 @@ def comparar_aladi(act):
         d[["ALADI_PREFERENCIA", "ALADI_OBSERVACION", "ALADI_COINCIDE"]] = filas
 
 
+def comparar_sunat(d):
+    """Agrega a lo que da Perú la preferencia vigente en la tabla de la SUNAT. Sin fila no quiere decir sin preferencia."""
+    s = pd.read_csv(TABLAS / "sunat_preferencias_para_paraguay.csv", dtype=str, encoding="utf-8-sig").fillna("")
+    assert set(s.NALADISA_96) <= set(d.NALADISA_96) and set(s.PREFERENCIA_PCT) == {"100"}
+    tasa = {c: sorted({float(x) for v in g for x in v.split(" | ") if x}) for c, g in s.groupby("NALADISA_96").ARANCEL_GENERAL_PCT}
+    d["SUNAT_PREFERENCIA"] = ["100%" if c in tasa else "sin fila vigente en la tabla" for c in d.NALADISA_96]
+    d["SUNAT_ARANCEL_GENERAL"] = [" y ".join(f"{x:g}%" for x in tasa.get(c, [])).replace(".", ",") for c in d.NALADISA_96]
+    d["SUNAT_COINCIDE"] = ["" if c not in tasa else "no" if t in (SUSPENDIDO, EXCLUIDO, USADO) else "sí" for c, t in zip(d.NALADISA_96, d.TRATAMIENTO)]
+
+
 def guardar(d, nombre):
     ruta = TABLAS / f"{nombre}.csv"
     d.to_csv(ruta, index=False, encoding="utf-8-sig", lineterminator="\n")
@@ -205,10 +215,11 @@ def main():
     campos = ["CRONOGRAMA", "MARGEN_INICIAL", "CATEGORIA", "TRATAMIENTO", "CIEN_DESDE", "MARGEN_AL_FINAL_DEL_CRONOGRAMA",
               "PROTOCOLO", "NOTA", "CRONOGRAMA_ORIGINAL", "ALADI_PREFERENCIA", "ALADI_OBSERVACION", "ALADI_COINCIDE"]
     comparar_aladi(act)
+    comparar_sunat(act["Perú"])
     lados = []
     for pais, pre in (("Perú", "PERU"), ("Paraguay", "PARAGUAY")):
         x = act[pais].set_index("NALADISA_96")
-        lados.append(x[campos].rename(columns=lambda c: f"{pre}_{c}"))
+        lados.append(x[campos + [c for c in x if c.startswith("SUNAT_")]].rename(columns=lambda c: f"{pre}_{c}"))
     base = act["Perú"].set_index("NALADISA_96")[["DESCRIPCION"]]
     d = base.join(lados).reset_index()
     d["TEXTIL"] = ["" if not textil(c) else "con requisito de origen" if c in origen else "sin requisito de origen" for c in d.NALADISA_96]

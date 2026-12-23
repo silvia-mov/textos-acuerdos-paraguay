@@ -40,6 +40,9 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
 - `ALADI_PREFERENCIA`, `ALADI_OBSERVACION` y `ALADI_COINCIDE`: lo que registra la ALADI en su consolidado de preferencias
   (planillas de marzo de 2023; el maíz con cupo, de su consulta en línea del 23/12/2026) y si coincide con el texto. Es
   informativo: no reemplaza el Acuerdo.
+- `PERU_SUNAT_PREFERENCIA`, `PERU_SUNAT_ARANCEL_GENERAL` y `PERU_SUNAT_COINCIDE`: lo que registra la aduana de Perú para
+  Paraguay (tablas ALADLIBE, convenio 358, y NANDTASA, al 22/12/2026). El detalle está en
+  `tablas/sunat_preferencias_para_paraguay`. Faltan filas vigentes de 4.793 códigos: no quiere decir que no haya preferencia.
 - Una celda vacía es falta de dato, no 0 % ni 100 %. El margen inicial es histórico, no la preferencia de hoy.
 - Textiles (capítulos 50 a 63): 915 códigos; 202 tienen requisito de origen en el Apéndice 2 del Anexo V y 713 no. Para
   los 713 el programa está en suspenso y se mantiene lo que tenían en el AAP.R N° 20. Uno de los 713 (63090000) figura
@@ -53,7 +56,9 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
 - Páginas 3 a 347 del Acta de Rectificación N° 1 (versión en portugués): leídas con OCR, sin revisar.
 - El texto del Acuerdo y la base de la ALADI no coinciden en 180 textiles con requisito de origen en el Apéndice 2 del
   Anexo V (los dos sentidos: la ALADI los registra sin preferencia) ni, de Perú a Paraguay, en 10059020 (maíz amarillo
-  duro, 95 % con cupo) y 15132110 (90 %). Se muestran los dos datos.
+  duro, 95 % con cupo) y 15132110 (90 %). Se muestran los datos de cada fuente.
+- La SUNAT registra 100 % en 10059020 y 15132110 (los dos desde 2017), en 30 de los 180 textiles y en 346 textiles con el programa
+  suspendido (343 de ellos, sin preferencia para la ALADI). No encontré en esas fuentes la razón de la diferencia.
 - Además, la ALADI registra 100 % en 14 textiles suspendidos de Perú a Paraguay y 15 de Paraguay a Perú. Con eso se explica
   que su ficha (13/02/2026) cuente 5.634 ítems con preferencia y estas tablas, 5.800 con cronograma y sin suspensión. En las
   planillas, de Paraguay a Perú son 5.635.
@@ -67,6 +72,7 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
 
     python python/ace58_armar.py [carpeta con los PDF de la ALADI, para comprobar las páginas]
     python python/ace58_aladi.py <carpeta con las planillas del consolidado de la ALADI, en .xlsx>
+    python python/ace58_sunat.py <carpeta con ALADLIBE.zip y NANDTASA.zip de la SUNAT> <fecha AAAAMMDD>
     python python/ace58_listas.py
     python python/ace58_ncm.py <copia de nomenclaturas-y-correlaciones-del-mercosur>
     python python/paginas.py
