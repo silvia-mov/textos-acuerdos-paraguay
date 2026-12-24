@@ -13,7 +13,7 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
 
 ## Qué hay
 
-- `catalogo.csv/.xlsx`: 51 documentos, con fecha de firma, de protocolización y de vigencia, estado, enlace al original,
+- `catalogo.csv/.xlsx`: 52 documentos, con fecha de firma, de protocolización y de vigencia, estado, enlace al original,
   fuente del texto, rectificaciones y qué se verificó en cada uno.
 - `textos/`: un TXT por documento, en UTF-8. Las listas tienen las columnas separadas por tabulaciones. **Estos TXT son
   la fuente**: los programas los leen y no los reescriben.
@@ -71,8 +71,8 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
   planillas (marzo de 2023) son 5.634 con algún margen de Perú a Paraguay y 5.635 con 100 % de Paraguay a Perú.
 - Entre la versión en español y la portuguesa hay diferencias que no tocan a Paraguay: Apéndice III 08062010, IV 02062910,
   V 35079016, VI 32061100 y 52114200. Se conserva el español.
-- Decreto 7.110 de Paraguay: citado por la ALADI (06/02/2006); no se encontró su texto en la ALADI, el SICE ni el MIC. El MIC
-  lo cita como «7.110/05».
+- Decreto 7.110 de Paraguay (06/02/2006): copia escaneada del portal de decretos de la Presidencia, transcripta mirando la imagen y
+  comparada con una lectura con OCR. El MIC lo cita como «7.110/05».
 - Protocolo 1: la ALADI no informa la fecha de vigencia. Protocolo 6: sin vigencia informada.
 
 ## Cómo se arma
