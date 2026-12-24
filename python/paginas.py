@@ -249,7 +249,7 @@ def pagina(a):
 <header>
   <div class="wrap">
     <p class="migas"><a href="../">← Todos los acuerdos</a></p>
-    <div class="marca"><img src="../logo.svg" alt=""><span><b>Textos de los acuerdos comerciales de Paraguay</b><br><small>Ordenados, sin duplicados y buscables</small></span></div>
+    <div class="marca"><span><b>Textos de los acuerdos comerciales de Paraguay</b><br><small>Ordenados, sin duplicados y buscables</small></span></div>
     <h1>{a["h1"]}</h1>
     <p class="lead">{a["lead"]}</p>
     <div class="kpis">{kpis}</div>
@@ -597,8 +597,8 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
                    ("Normas con las que Paraguay incorporó el Acuerdo y sus protocolos", "tablas/normas_paraguay")],
         nota_docs="Cada documento lleva sus fechas (firma, depósito y la del encabezado), su vigencia según la ALADI, cómo se obtuvo el texto y el enlace al original. Los que dicen «leído con OCR, sin comprobar» estaban escaneados y pueden tener errores de lectura; ante cualquier duda, vale el original de la ALADI.",
         como="<p>Los textos salen de los 66 archivos que publica la <b>ALADI</b> para el ACE 36. 38 tienen texto y se leyeron con <code>pdftotext</code>; 28 son imágenes escaneadas (1.594 páginas).</p>"
-             "<p><b>Escaneados comprobados:</b> los Anexos 10 y 11, el Protocolo de Integración Física, el Protocolo 3, el anexo del Protocolo 26 y las Actas de Rectificación del Acuerdo y del Protocolo 1 se leyeron dos veces con OCR y se comprobaron con la imagen de cada página. Para otros cinco se usó una copia digital, comparada con dos lecturas del original: el Acuerdo (World Trade Institute), el Anexo 9 (<a href=\"https://senavex.gob.bo/wp-content/uploads/2020/04/04.-ANEXO-9.pdf\">SENAVEX de Bolivia</a>), el Protocolo 2 (<a href=\"https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2020-09/pdf%20segundo%20protocolo%20adicional.pdf\">Ministerio de Economía de Uruguay</a>) y los Protocolos 33 y 34 (Presidencia de Uruguay). Los requisitos específicos de origen de 1996 (Apéndices 1 y 2 del Anexo 9) se leyeron tres veces con OCR, se comprobaron con la imagen de cada página y sus 746 códigos coinciden con la <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/ace-36-mercosul-bolivia\">copia digital en portugués de Brasil</a>.</p>"
-             "<p><b>Escaneados sin comprobar:</b> las listas de productos de 1996 (Anexos 1 a 8) y las notas complementarias. Llevan un aviso en la lista y al comienzo del texto.</p>"
+             "<p><b>Escaneados comprobados:</b> los Anexos 10 y 11, el Protocolo de Integración Física, el Protocolo 3, el anexo del Protocolo 26, las notas complementarias a los artículos 5, 6 y 7 y las Actas de Rectificación del Acuerdo y del Protocolo 1 se leyeron dos veces con OCR y se comprobaron con la imagen de cada página. Para otros cinco se usó una copia digital, comparada con dos lecturas del original: el Acuerdo (World Trade Institute), el Anexo 9 (<a href=\"https://senavex.gob.bo/wp-content/uploads/2020/04/04.-ANEXO-9.pdf\">SENAVEX de Bolivia</a>), el Protocolo 2 (<a href=\"https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2020-09/pdf%20segundo%20protocolo%20adicional.pdf\">Ministerio de Economía de Uruguay</a>) y los Protocolos 33 y 34 (Presidencia de Uruguay). Los requisitos específicos de origen de 1996 (Apéndices 1 y 2 del Anexo 9) se leyeron tres veces con OCR, se comprobaron con la imagen de cada página y sus 746 códigos coinciden con la <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/ace-36-mercosul-bolivia\">copia digital en portugués de Brasil</a>.</p>"
+             "<p><b>Escaneados sin comprobar:</b> las listas de productos de 1996 (Anexos 1 a 8). Llevan un aviso en la lista y al comienzo del texto.</p>"
              "<p>Las listas de 1996 quedan como texto: no se pasaron a tablas porque sus cronogramas terminaron (el último, en 2014). La ficha de la ALADI (13/02/2026) cuenta 6.520 productos con preferencia sobre 6.524 (nomenclatura NALADISA 1996), con 100% de promedio, en los dos sentidos.</p>"
              "<p>Las fechas, la vigencia y las normas de cada protocolo salen de las fichas de la ALADI, consultadas el 24/12/2026.</p>"),
     dict(
@@ -1410,7 +1410,7 @@ def portada():
 <div class="aviso-top">Proyecto independiente. No representa ni cuenta con el respaldo de la ALADI, del MERCOSUR ni de ningún gobierno.</div>
 <header>
   <div class="wrap">
-    <div class="marca"><img src="logo.svg" alt=""><span><b>Textos de los acuerdos comerciales de Paraguay</b><br><small>Ordenados, sin duplicados y buscables</small></span></div>
+    <div class="marca"><span><b>Textos de los acuerdos comerciales de Paraguay</b><br><small>Ordenados, sin duplicados y buscables</small></span></div>
     <h1>Los acuerdos comerciales de Paraguay, <em>completos y en un solo lugar</em></h1>
     <p class="lead">Cada acuerdo con su texto, sus anexos y protocolos, tomados de la ALADI y pasados a texto, con buscadores y lo que tiene de especial para Paraguay.</p>
   </div>

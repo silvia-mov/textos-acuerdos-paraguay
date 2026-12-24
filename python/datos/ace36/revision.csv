@@ -1,9 +1,9 @@
 ID,LECTURA,REVISION
 acta_rectificacion_1,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 acuerdo,escaneado; texto comprobado,"escaneado: se usa la copia digital del World Trade Institute, comparada página por página con dos lecturas del original de la ALADI y corregida donde no coincidía"
-notas_art_5,OCR,"escaneado: leído con OCR, sin comprobar"
-notas_art_6,OCR,"escaneado: leído con OCR, sin comprobar"
-notas_art_7,OCR,"escaneado: leído con OCR, sin comprobar"
+notas_art_5,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
+notas_art_6,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
+notas_art_7,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 anexo_1,OCR,"escaneado: leído con OCR, sin comprobar"
 anexo_2_bo,OCR,"escaneado: leído con OCR, sin comprobar"
 anexo_2_mcs,OCR,"escaneado: leído con OCR, sin comprobar"
