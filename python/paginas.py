@@ -696,7 +696,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
                    ("Anexo I: lista de concesiones del MERCOSUR (9.424 líneas, en inglés)", "tablas/anexo_I_concesiones_del_mercosur"),
                    ("Anexo II: lista de concesiones de Israel (8.000 líneas, en inglés)", "tablas/anexo_II_concesiones_de_israel")],
         nota_docs="El texto se tomó de una copia en Word de la Ley N° 3.857, sin OCR. Ante cualquier duda, vale el original.",
-        nota_pdf='Las listas de concesiones también están en el <a href="http://www.sice.oas.org/Trade/MER_ISR/Index_s.asp">SICE (OEA)</a>. No encontré la Ley N° 3.857 en la Biblioteca y Archivo Central del Congreso (BACN).',
+        nota_pdf='Las listas de concesiones también están en el <a href="https://sice.oas.org/Trade/MER_ISR/Index_s.asp">SICE (OEA)</a>. No encontré la Ley N° 3.857 en la Biblioteca y Archivo Central del Congreso (BACN).',
         fuente_pie="Ley N° 3.857; listas de concesiones y fechas de vigencia: SICE (OEA)",
         como="<p>Se usó una copia en Word de la <b>Ley N° 3.857</b>, con la que Paraguay aprobó el Tratado: el texto en español de los 13 capítulos y sus anexos, "
              "pasado a texto con LibreOffice y separado por capítulos. La copia trae la sanción (15/9/2009) pero no la fecha de promulgación.</p>"
