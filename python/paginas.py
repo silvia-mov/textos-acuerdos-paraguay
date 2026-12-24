@@ -166,7 +166,7 @@ def documentos_ace58(orden):
     return "\n".join(out)
 
 
-ROTULOS = (("aladi.org", "Original ALADI (PDF)"), ("sice.oas.org", "Página del SICE"), ("tlc.gov.co", "Página del Ministerio de Comercio de Colombia"),
+ROTULOS = (("eur-lex.europa.eu", "Diario Oficial de la UE"), ("aladi.org", "Original ALADI (PDF)"), ("sice.oas.org", "Página del SICE"), ("tlc.gov.co", "Página del Ministerio de Comercio de Colombia"),
            ("gacetaoficial", "Gaceta Oficial"), ("gov.br", "Página de Siscomex"), ("justia.com", "Texto en Justia Paraguay"),
            ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"))
 
@@ -272,7 +272,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62", "ace76", "sacu", "india", "israel", "egipto", "efta") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -978,18 +978,26 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
             ("2 años", "sin subas para 4 líneas", "La Unión Europea no sube los aranceles de 2017 a cuatro productos de Paraguay, entre ellos las preparaciones a base de yerba mate.", "Artículo 2.4, apartado 5"),
             ("10 años", "para eliminar las tasas consulares", "Las formalidades consulares se eliminan en 3 años; Paraguay tiene 10.", "Artículo 2.6, apartado 3 y nota"),
             ("3 años", "para activar las compras públicas", "La cobertura de Paraguay en contratación pública se aplica solo si Paraguay notifica su consentimiento a la Unión Europea en un plazo de 3 años.", "Anexo 12-D, nota")],
+        productos=BUSCA.format(texto="Los cronogramas del Acuerdo, con el arancel del que parte cada producto. El año cero es el de inicio de la aplicación. "
+                               "Los códigos son los de cada lista: NC 2013 en la Unión Europea y NCM 2012 en el MERCOSUR.", ej="0202, stevia, yerba mate, 6109"),
+        script="""<script>
+window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Producto", "Quién da la preferencia", "Arancel de partida", "Qué prevé el cronograma"],
+  fila: r => [r[0], esc(r[1]), r[2] ? "Paraguay a la Unión Europea" : "Unión Europea a Paraguay", esc(r[3]), esc(r[4])]};
+</script>""",
         ejemplo="Por ejemplo: cupo, yerba mate, prueba de origen, salvaguardia, indicación geográfica",
         grupos=["Acuerdo", "Comercio de mercancías", "Listas arancelarias", "Reglas de origen", "Servicios y establecimiento",
                 "Contratación pública", "Propiedad intelectual", "Otros anexos"],
         descargas=[("Apéndice 2-A-1: cronograma de la Unión Europea (9.376 líneas, NC 2013)", "tablas/apendice_2_A_1_cronograma_ue"),
-                   ("Apéndice 2-A-2: cronograma del MERCOSUR con el tipo básico de cada país (10.029 líneas, NCM 2012)", "tablas/apendice_2_A_2_cronograma_mercosur")],
-        nota_docs="Textos tomados de la versión en español del Acuerdo, con texto digital (sin OCR). Ante cualquier duda, vale el original.",
-        nota_pdf="Los PDF originales no se publican aquí. La fecha de promulgación es la de la Biblioteca y Archivo Central del Congreso (BACN). Paraguay publicó el texto completo con la Ley N° 7.634 en la Gaceta Oficial N° 77 del 30/03/2026 (cuatro partes, 3.698 páginas), que termina, igual que el Diario Oficial de la UE (L 2026/184), en el Anexo 21-C.",
-        fuente_pie="Acuerdo Interino de Comercio, versión en español (EU/MERCOSUR/ITA/es); Ley N° 7.634/2026 (BACN); Resolución GMC N° 03/26",
-        como="<p>Se usó la versión en español del Acuerdo (documentos EU/MERCOSUR/ITA/es), una de sus lenguas auténticas: 14 PDF con texto digital, "
-             "pasados a texto con <code>pdftotext</code> y separados por capítulos y anexos.</p>"
-             "<p>Los cronogramas de desgravación (Apéndices 2-A-1 y 2-A-2, unas 2.200 páginas) se pasaron a tablas leyendo cada columna por su posición. "
-             "En el cronograma del MERCOSUR, cada país tiene su propio tipo básico (el arancel desde el que se desgrava) y una categoría común. "
+                   ("Apéndice 2-A-2: cronograma del MERCOSUR con el tipo básico de cada país (10.030 líneas, NCM 2012)", "tablas/apendice_2_A_2_cronograma_mercosur")],
+        nota_docs="Textos del Diario Oficial de la Unión Europea en español, con texto digital (sin OCR). Ante cualquier duda, vale el original.",
+        nota_pdf='El original es el <a href="https://eur-lex.europa.eu/eli/agree_internation/2026/184/oj/spa">Diario Oficial de la Unión Europea L 2026/184</a> del 27/02/2026. La fecha de promulgación de la Ley es la de la Biblioteca y Archivo Central del Congreso (BACN). Paraguay publicó el texto completo con la Ley N° 7.634 en la Gaceta Oficial N° 77 del 30/03/2026 (cuatro partes, 3.698 páginas).',
+        fuente_pie="Diario Oficial de la Unión Europea, L 2026/184 (27/02/2026), en español; Acuerdo Interino de Comercio, versión firmada en español (EU/MERCOSUR/ITA/es); versión en portugués (Siscomex); Ley N° 7.634/2026 (BACN); Resolución GMC N° 03/26",
+        como="<p>El español es una de las lenguas auténticas del Acuerdo. Los textos y los dos cronogramas salen del <b>Diario Oficial de la Unión Europea</b>, en su edición digital en español, "
+             "y se compararon palabra por palabra con la versión firmada (documentos EU/MERCOSUR/ITA/es). Las notas al pie van al final de cada documento.</p>"
+             "<p>Los códigos, los aranceles de partida y las categorías de los <b>cronogramas</b> se compararon además con la versión en portugués que publica Brasil en <b>Siscomex</b>. "
+             "Hay dos diferencias, señaladas en la última columna de la tabla del MERCOSUR: en 0102.29.11 el español pone 42 como arancel de partida de Argentina y Brasil, y el portugués, 2; "
+             "y el código 0102.39.11 está impreso con dos cifras de más en el español.</p>"
+             "<p>En el cronograma del MERCOSUR, cada país tiene su propio tipo básico (el arancel desde el que se desgrava) y una categoría común. "
              "Las fechas de firma y de aplicación provisional son las de la Resolución GMC N° 03/26.</p>"),
     dict(
         carpeta="singapur", sigla="Ley N° 7.522/2025", nombre="MERCOSUR–Singapur", socio="Singapur",

@@ -196,3 +196,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    import ue_revision
+    ue_revision.revisar()   # reemplaza los textos y cronogramas por los del Diario Oficial de la UE
