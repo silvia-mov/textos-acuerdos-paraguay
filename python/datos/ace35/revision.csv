@@ -4,9 +4,9 @@ acta_rectificacion_2,OCR,"escaneado: leído con OCR, sin comprobar"
 acta_rectificacion_3,OCR,"escaneado: leído con OCR, sin comprobar"
 acta_rectificacion_4,texto del PDF; páginas escaneadas,las páginas escaneadas se transcribieron y se comprobaron con la imagen y con dos lecturas con OCR
 acuerdo,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
-notas_art_5,OCR,"escaneado: leído con OCR, sin comprobar"
-notas_art_6,OCR,"escaneado: leído con OCR, sin comprobar"
-notas_art_7,OCR,"escaneado: leído con OCR, sin comprobar"
+notas_art_5,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
+notas_art_6,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
+notas_art_7,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 notas_paraguay,texto del SICE,tomado del SICE de la OEA
 anexo_1,OCR,"escaneado: leído con OCR, sin comprobar"
 anexo_10,OCR,"escaneado: leído con OCR, sin comprobar"
@@ -22,16 +22,16 @@ anexo_5,OCR,"escaneado: leído con OCR, sin comprobar"
 anexo_6,OCR,"escaneado: leído con OCR, sin comprobar"
 anexo_7,OCR,"escaneado: leído con OCR, sin comprobar"
 anexo_8,OCR,"escaneado: leído con OCR, sin comprobar"
-anexo_9,OCR,"escaneado: leído con OCR, sin comprobar"
+anexo_9,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 guia_brasil_ficha_tecnica,texto del documento,
 guia_brasil_manual_origen,texto del documento,
 guia_brasil_siscomex,texto del documento,
 ley_py_1038_1997,texto del documento,
 anexo_13,OCR,"escaneado: leído con OCR, sin comprobar"
-anexo_14,OCR,"escaneado: leído con OCR, sin comprobar"
+anexo_14,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 anexo_15,texto del SICE,tomado del SICE de la OEA
 anexo_15_pt,OCR,"escaneado: leído con OCR, sin comprobar"
-anexo_p,OCR,"escaneado: leído con OCR, sin comprobar"
+anexo_p,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 protocolo_01,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 protocolo_02,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 protocolo_03,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página

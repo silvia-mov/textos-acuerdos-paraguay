@@ -1,20 +1,17 @@
-[Nota de esta página: no forma parte del documento. Está escaneado y se leyó con OCR, sin comprobar palabra por palabra: puede tener errores de lectura. Ante cualquier duda, vale el original. Fuente: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace35/web/ACE_035_Anexo_9.pdf]
-[Fin de la nota. Desde aquí, el texto del documento.]
-
 ANEXO 9
-4 |
 
 TRATAMIENTO RECIPROCO ENTRE MERCOSUR Y CHILE -ANEXO 9-
 
-AO _ _—_—_—— — _—__ -_ __ __ —————,
-: ; 22222 REGIMEN DEL ACUERDO ------- :
-: : DESCRIPCION ; Pref. :
-: NALADI/ : Porc. :
-' /SA : y o” 2-0 BOS ERROVOA CO 10 No.--oo:
-: : A A — ——— Q _— —_—_——
-:1001 : TRIGO Y MORCAJO CTRANQUILLON). EE :
-:1001.90 :Los demás : :
-:1001.90.10:Trigo : ;
-:1001.90.20:Morcajo (tranquillón) ' :
-:1101 : HARINA DE TRIGO O DE MORCAJO CTRANQUILLON). : :
-107 DE TRIGO O DE MORCAJO CTRANQUILLON). : :
+NALADI/SA | DESCRIPCION | REGIMEN DEL ACUERDO: Pref. Porc. | REGIMEN DEL ACUERDO: OBSERVACION
+
+1001 | TRIGO Y MORCAJO (TRANQUILLON). | |
+
+1001.90 | Los demás | |
+
+1001.90.10 | Trigo | |
+
+1001.90.20 | Morcajo (tranquillón) | |
+
+1101 | HARINA DE TRIGO O DE MORCAJO (TRANQUILLON). | |
+
+1101.00.00 | HARINA DE TRIGO O DE MORCAJO (TRANQUILLON). | |
