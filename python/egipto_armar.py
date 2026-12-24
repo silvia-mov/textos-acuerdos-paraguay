@@ -7,6 +7,7 @@ import re
 import sys
 from pathlib import Path
 
+from egipto_revision import revisar
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -158,6 +159,8 @@ def main():
     print("egipto:", len(filas), "documentos;", len(m), "filas I.1;", len(e), "filas I.2")
     print("Paraguay en I.1:", m["CATEGORIA_PARAGUAY"].value_counts().to_dict())
     print("Paraguay en I.2:", e["CATEGORIA_PARAGUAY"].value_counts().to_dict())
+
+    revisar()   # textos cotejados, descripciones en español y buscador
 
 
 if __name__ == "__main__":

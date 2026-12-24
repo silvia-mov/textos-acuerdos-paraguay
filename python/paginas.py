@@ -272,7 +272,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62", "ace76", "sacu", "india", "israel") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62", "ace76", "sacu", "india", "israel", "egipto") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -775,10 +775,10 @@ window.PRODUCTOS = {archivo: "preferencias.json",
         descripcion="El Tratado de Libre Comercio entre el MERCOSUR y Egipto en español, tal como lo aprobó Paraguay por la Ley N° 5.563/2016, "
                     "con las listas de desgravación de ambas partes y la categoría que corresponde a Paraguay en cada producto.",
         h1="El tratado del MERCOSUR con <em>Egipto</em>, completo y en un solo lugar",
-        lead="El texto del Tratado de Libre Comercio, tomado de la Ley N° 5.563/2016 de Paraguay (Gaceta Oficial) y pasado a texto, "
-             "y las listas de desgravación de la Decisión CMC N° 26/10, con la categoría que rige para Paraguay en cada producto.",
+        lead="El texto en español del Tratado de Libre Comercio que aprobó Paraguay por la Ley N° 5.563/2016, con todos sus anexos, "
+             "y las listas de productos de ambas partes, con la categoría que rige para Paraguay en cada uno.",
         kpis=[("02/08/2010", "firmado en San Juan (Argentina)"), ("01/09/2017", "entra en vigor para los cuatro Estados Partes del MERCOSUR"),
-              ("27", "líneas en las que Egipto da a Paraguay un trato especial y diferenciado (yerba mate, jugos, despojos y sebo bovinos, entre otras)"),
+              ("51", "líneas en las que Egipto fija una categoría o un cupo propio para Paraguay (yerba mate, jugos, despojos y sebo bovinos, pollo, entre otras)"),
               kpi_uso("EG", "Egipto")],
         linea=[("07/07/2004", "Acuerdo Marco entre el MERCOSUR y Egipto, antecedente del Tratado.", False),
                ("02/08/2010", "Firma del Tratado en San Juan (Argentina); la Decisión CMC N° 26/10 aprueba su suscripción.", False),
@@ -791,25 +791,32 @@ window.PRODUCTOS = {archivo: "preferencias.json",
         disposiciones=[
             ("A a E", "cinco categorías de desgravación", "A: libre al entrar en vigor; B, C y D: en 4, 8 y 10 etapas anuales iguales; E: lo que decida el Comité Conjunto.", "Capítulo I, Artículo 11"),
             ("55%", "regla de origen más flexible para Paraguay", "Si el producto no cambia de partida, los materiales no originarios pueden llegar al 55% del precio ex-fábrica en Paraguay (45% para los demás).", "Capítulo II, Artículo 5, inciso 1 a) ii)"),
-            ("500 t", "cupo de pollo entero para Paraguay", "Egipto da a Paraguay un cupo de 500 toneladas de pollo entero, fresco o congelado, con el 30% del arancel NMF.", "Anexo I.2, partidas 0207.11 y 0207.12"),
+            ("500 t", "cupo de pollo entero para Paraguay", "Egipto da a Paraguay un cupo de 500 toneladas de pollo entero, fresco o congelado. La copia en español dice «con una reducción de 30% del arancel NMF» (el arancel general); la versión en inglés, «with a 30% of the MFN tariff rate».", "Anexo I.2, partidas 0207.11 y 0207.12"),
             ("Depósito", "Paraguay guarda el Tratado", "El Gobierno de Paraguay es el depositario: recibe las ratificaciones y comunica la entrada en vigor y los retiros.", "Capítulo V, Artículo 6")],
+        productos=BUSCA.format(texto="La categoría dice en cuántas etapas se eliminó el arancel. La última, la D, terminó el 1/9/2026: hoy A, B, C y D están libres de arancel. La E depende de lo que decida el Comité Conjunto. "
+                               "Lo que da Egipto usa el Sistema Armonizado de 2007; lo que da Paraguay, la NCM 2019, según la última consolidación que encontré.", ej="0903, yerba, soja, 1502"),
+        script=CATEGORIAS % ("Lo que decida el Comité Conjunto", "Egipto", "Egipto"),
         ejemplo="Por ejemplo: certificado de origen, salvaguardia, Comité Conjunto, árbitros",
         grupos=["Ley paraguaya", "Tratado", "Anexos", "Listas de desgravación"],
-        descargas=[("Anexo I.1: lo que el MERCOSUR otorga a Egipto (9.810 líneas NCM, con la categoría de Paraguay)", "tablas/anexo_1_1_mercosur_otorga_a_egipto"),
-                   ("Anexo I.2: lo que Egipto otorga al MERCOSUR (con la categoría para Paraguay)", "tablas/anexo_1_2_egipto_otorga_al_mercosur")],
-        nota_docs="El texto se tomó de la Ley N° 5.563/2016 publicada en la Gaceta Oficial y los anexos, de la copia en español del Ministerio de Relaciones Exteriores; ambos están escaneados y se leyeron con OCR: pueden tener errores de lectura (sobre todo en las tablas del Anexo II.4). Ante cualquier duda, vale el original.",
-        nota_pdf="El PDF de la Gaceta Oficial no se publica aquí. No lo encontré en la Biblioteca y Archivo Central del Congreso (BACN).",
-        fuente_pie="Ley N° 5.563/2016, Gaceta Oficial de la República del Paraguay (3/6/2016); listas: Decisión CMC N° 26/10 (MERCOSUR); fecha de vigencia: SICE (OEA)",
-        como="<p>Se usó la <b>Ley N° 5.563/2016</b>, publicada en la Gaceta Oficial del 3/6/2016: 39 páginas escaneadas con el texto del Tratado en español, "
-             "leídas con OCR (<code>tesseract</code>) y separadas por capítulos. Las fechas de sanción y promulgación (26/5/2016) se tomaron del ejemplar completo de esa Gaceta (pág. 712).</p>"
-             "<p>Los <b>Anexos II.1 a II.4</b> (certificado de origen, declaración del exportador, nota explicativa y requisitos específicos de origen) y <b>IV.1 y IV.2</b> "
-             "(código de conducta de los árbitros y reglas de procedimiento) se tomaron de la copia en español del <b>Ministerio de Relaciones Exteriores</b> "
-             "(74 páginas escaneadas, leídas con OCR). El Tratado no tiene Anexo III.</p>"
-             "<p>Las listas de desgravación (Anexos I.1 y I.2) se tomaron de los anexos oficiales de la <b>Decisión CMC N° 26/10</b>, que están en inglés "
-             "(el Tratado dice que, en caso de divergencia, prevalece el inglés); el Ministerio de Relaciones Exteriores tiene una copia escaneada en español, "
-             "de 596 páginas, que no se pasó a tabla. La columna <code>CATEGORIA_PARAGUAY</code> toma, en este orden, el trato especial "
-             "y diferenciado para Paraguay, la columna propia de Paraguay y la categoría común del MERCOSUR. Las fechas de la línea de tiempo para B, C y D "
-             "se calcularon con el Artículo 11 a partir de la entrada en vigor.</p>"),
+        descargas=[("Anexo I.1: lo que el MERCOSUR otorga a Egipto (9.810 líneas, NCM original)", "tablas/anexo_1_1_mercosur_otorga_a_egipto"),
+                   ("Anexo I.1 pasado a la NCM 2019 por la CCM (10.427 líneas)", "tablas/anexo_1_1_mercosur_otorga_a_egipto_ncm_2019"),
+                   ("Anexo I.2: lo que Egipto otorga al MERCOSUR", "tablas/anexo_1_2_egipto_otorga_al_mercosur"),
+                   ("Anexo II.4: requisitos específicos de origen (1.132 códigos)", "tablas/anexo_2_4_requisitos_especificos_de_origen")],
+        nota_docs="Los originales en español están escaneados y se leyeron con OCR, con doble control. Cada documento dice cómo se comprobó y lleva su enlace al original. Ante cualquier duda, vale el original.",
+        nota_pdf="Los PDF originales no se publican aquí: están en el sistema del Congreso (SILpy), <a href=\"https://silpy.congreso.gov.py/web/expediente/104078\">expediente S-151155</a>.",
+        fuente_pie="Congreso de Paraguay (SILpy), expediente S-151155 y Ley N° 5.563/2016; Gaceta Oficial N° 106 del 3/6/2016; Decisión CMC N° 26/10 y Acta CCM N° 03/2020 (MERCOSUR); fecha de vigencia: SICE (OEA)",
+        como="<p>El texto sale de la copia en español del Tratado que el Poder Ejecutivo mandó al <b>Congreso</b> con el proyecto de ley: 723 páginas escaneadas, con todos los anexos. "
+             "Se leyó con OCR tres veces y se compararon las lecturas palabra por palabra; los capítulos se compararon además con la <b>Ley N° 5.563/2016</b> de la Gaceta Oficial. "
+             "En el Anexo II.4, los 1.132 requisitos coinciden uno por uno con el texto oficial en inglés. El Tratado no tiene Anexo III.</p>"
+             "<p>Las <b>listas</b> (Anexos I.1 y I.2) salen de los anexos oficiales en inglés de la <b>Decisión CMC N° 26/10</b>, porque el Tratado dice que, en caso de divergencia, prevalece el inglés. "
+             "Las categorías se comprobaron con la copia en español y con la planilla que publica Brasil. En 12 líneas del Anexo I.2 la versión en inglés no trae categoría para Paraguay y la española sí: "
+             "se tomó de la española y la columna <code>NOTA</code> lo dice.</p>"
+             "<p>Las <b>descripciones en español</b> de esas dos listas se leyeron con OCR. Donde quedó una duda, la columna <code>NOTA</code> da la página del original. "
+             "A la copia del expediente le faltan 141 líneas del Anexo I.1 (códigos 3808 a 3824): su descripción es la de la lista de la CCM, cuando el código sigue igual.</p>"
+             "<p>La <b>Comisión de Comercio del MERCOSUR</b> pasó el Anexo I.1 a la NCM 2019. Entre los códigos que no cambiaron, la categoría para Paraguay es distinta en dos: "
+             "0208.40.00 (C en el Tratado, B en esa lista) y 8443.31.12 (A en el Tratado, D en esa lista). El buscador muestra la de la CCM.</p>"
+             "<p>La columna <code>CATEGORIA_PARAGUAY</code> toma, en este orden, el trato especial y diferenciado para Paraguay, la columna propia de Paraguay y la categoría común del MERCOSUR. "
+             "Las fechas de la línea de tiempo para B, C y D se calcularon con el Artículo 11 a partir de la entrada en vigor.</p>"),
     dict(
         carpeta="israel", sigla="Ley N° 3.857", nombre="MERCOSUR–Israel", socio="Israel",
         uso=uso.seccion("IL", "Israel", 2011, texto_extra=" El Tratado rige para Paraguay desde el 24/3/2010; los datos de la DNIT empiezan en 2011."),
