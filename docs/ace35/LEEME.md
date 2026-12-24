@@ -13,11 +13,11 @@ Textos y tablas del Acuerdo de Complementación Económica N° 35, armados con `
 ## Cómo se comprobaron los textos
 
 - PDF con texto: comparados con el PDF de la ALADI.
-- Acuerdo, notas complementarias (artículos 5, 6 y 7), Anexos 9 y 14, Integración Física, Protocolos 1 a 13 y páginas escaneadas de cinco actas de rectificación (la 4 del Acuerdo y las de los Protocolos
+- Acuerdo, notas complementarias (artículos 5, 6 y 7), Anexos 9, 13 y 14, Integración Física, Protocolos 1 a 13 y páginas escaneadas de cinco actas de rectificación (la 4 del Acuerdo y las de los Protocolos
   21, 31, 39 y 53): dos lecturas con OCR y control con la imagen de cada página.
 - Protocolo 66 (Acuerdo Comercial Chile–Paraguay): escaneado en la ALADI; se usa la copia digital del World Trade Institute,
   comparada página por página con dos lecturas del original de la ALADI.
-- 21 documentos escaneados siguen leídos con OCR sin comprobar (listas de 1996, actas 1 a 3, Anexos 13 y 15 en portugués,
+- 20 documentos escaneados siguen leídos con OCR sin comprobar (listas de 1996, actas 1 a 3, Anexo 15 en portugués,
   Protocolos 14, 61 y 64, y la Decisión 02/2024 Brasil–Chile): llevan un aviso.
 - Del SICE (OEA): Anexo 4, Anexo 12 (cuatro países), notas complementarias de Paraguay, Anexo 15 en español y listas del Anexo 10
   entre Chile y Paraguay.
