@@ -88,7 +88,7 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
 - Singapur: documentos 3702 y 3703 del MRE (tratados/1341) sin abrir (no urgente: comparado con la Gaceta N.º 212
   no falta ninguna sección). Listas arancelarias escaneadas (588 págs.): no pasarlas a tabla con OCR (muchos errores).
 - EFTA: seguir el trámite en el Senado hasta que salga la ley (al 18/12/2026 con dictámenes favorables, sin votar).
-- Taiwán: sin fecha de vigencia publicada de las Decisiones 5 y 6 ni del intercambio de notas de la 8 (la página lo dice).
+- Taiwán: sin fecha de vigencia publicada de la Decisión 5 (el MIC solo cita el Decreto 9.367/2018; la página lo dice).
 - India: listas solo en inglés en las fuentes revisadas (MRE, BACN, MEF de Uruguay, IMPO); la SICE no se pudo revisar.
 - Índice de acuerdos: 4 filas sin idioma porque no tienen archivo (Paraguay–Chile 2024, MERCOSUR–Ecuador,
   MERCOSUR–CAN y acuerdo automotor Argentina–Paraguay).

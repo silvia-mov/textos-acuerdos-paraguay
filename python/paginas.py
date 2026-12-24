@@ -168,7 +168,7 @@ def documentos_ace58(orden):
 
 ROTULOS = (("eur-lex.europa.eu", "Diario Oficial de la UE"), ("aladi.org", "Original ALADI (PDF)"), ("sice.oas.org", "Página del SICE"), ("tlc.gov.co", "Página del Ministerio de Comercio de Colombia"),
            ("gacetaoficial", "Gaceta Oficial"), ("gov.br", "Página de Siscomex"), ("justia.com", "Texto en Justia Paraguay"),
-           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("mre.gov.py", "Original en el MRE"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"), ("decretos.presidencia.gov.py", "Original en la Presidencia (PDF)"), ("mic.gov.py", "Original en el MIC (PDF)"))
+           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("mre.gov.py", "Original en el MRE"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"), ("decretos.presidencia.gov.py", "Original en la Presidencia (PDF)"), ("mic.gov.py", "Original en el MIC (PDF)"), ("fta.trade.gov.tw", "Original en el Ministerio de Asuntos Económicos de Taiwán (PDF)"))
 
 
 def documentos_ace59(orden, cat=None):
@@ -273,7 +273,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace18", "ace35", "ace36", "ace54", "ace55", "ace59", "ace62", "ace64", "ace13", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace18", "ace35", "ace36", "ace54", "ace55", "ace59", "ace62", "ace64", "ace13", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina", "taiwan") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -970,42 +970,49 @@ window.PRODUCTOS = {archivo: "preferencias.json",
              "Las diferencias están en la columna OBSERVACION de cada tabla.</p>"),
     dict(
         carpeta="taiwan", sigla="Ley N° 5.932/2017", nombre="Paraguay–Taiwán", socio="Taiwán",
-        titulo="Acuerdo de Cooperación Económica Paraguay–Taiwán: texto completo y listas",
-        descripcion="El Acuerdo de Cooperación Económica entre Paraguay y la República de China (Taiwán), con la lista de "
-                    "54 productos paraguayos que Taiwán libera de aranceles y las reglas de origen, tal como lo aprobó la Ley N° 5.932/2017.",
+        titulo="Acuerdo de Cooperación Económica Paraguay–Taiwán: textos y listas",
+        descripcion="El Acuerdo de Cooperación Económica entre Paraguay y la República de China (Taiwán), las ocho Decisiones de su Comité Conjunto "
+                    "y una tabla con todos los productos y su arancel.",
         h1="El acuerdo de Paraguay con <em>Taiwán</em>, completo y en un solo lugar",
-        lead="El texto del Acuerdo de Cooperación Económica, sus listas de productos y las reglas de origen, tomados de la Ley N° 5.932/2017 "
-             "(Biblioteca y Archivo Central del Congreso). Es un acuerdo bilateral de Paraguay, fuera de la ALADI y del MERCOSUR.",
-        kpis=[("12/07/2017", "firmado en Taipéi"), ("28/02/2018", "entra en vigor, según el Ministerio de Economía de Taiwán"),
-              ("54", "productos paraguayos que Taiwán libera de aranceles"), ("0", "rebajas de Paraguay: mantiene su arancel general (NMF)")],
+        lead="El Acuerdo de Cooperación Económica, sus listas de productos, las reglas de origen y las ocho Decisiones de su Comité Conjunto. "
+             "Es un acuerdo bilateral de Paraguay, fuera de la ALADI y del MERCOSUR.",
+        kpis=[("120", "códigos con rebaja en Taiwán para productos de Paraguay: 54 del Acuerdo y 66 que sumaron las Decisiones"),
+              ("60.000 t", "de azúcar de Paraguay por año entran a Taiwán sin arancel"),
+              ("14", "códigos con arancel fijado por Paraguay para productos de Taiwán, entre 0% y 17%")],
         linea=[("12/07/2017", "Firma del Acuerdo en Taipéi.", False),
-               ("4/10/2017", "El Congreso paraguayo sanciona la ley que lo aprueba.", True),
-               ("23/10/2017", "Se promulga la Ley N° 5.932 (publicada el 26/10/2017).", True),
-               ("28/02/2018", "Entra en vigor: Taiwán elimina el arancel a 38 productos y empieza a bajar el de otros 16 en 5 o 6 etapas anuales.", False),
+               ("23/10/2017", "Se promulga la Ley N° 5.932, que aprueba el Acuerdo.", True),
+               ("28/02/2018", "Entra en vigor el Acuerdo: Taiwán elimina el arancel de 38 productos y empieza a bajar el de otros 16 en 5 o 6 etapas anuales.", True),
                ("12/06/2018", "Decisiones N° 1 y 2 del Comité Conjunto: reglas de procedimiento y puntos de contacto.", False),
-               ("05/09/2019", "Rigen las Decisiones N° 3 (cupo de azúcar de 60.000 t) y N° 4 (30 productos nuevos en la lista de Taiwán), según el MIC.", False),
-               ("15/01/2022", "Rige la Decisión N° 7: arancel cero en Taiwán para 11 productos más, según el MIC.", False),
-               ("05/07/2025", "Entra en vigor la Decisión N° 8 del Comité Conjunto, con nuevas rebajas de Taiwán (harina de trigo, alcohol etílico, botellas de plástico, prendas, entre otros).", False)],
+               ("05/09/2019", "Rigen las Decisiones N° 3 (azúcar) y N° 4 (30 productos más en Taiwán) y la N° 6 (13 productos con arancel fijado por Paraguay), según el MIC.", False),
+               ("15/01/2022", "Rige la Decisión N° 7: arancel cero en Taiwán para 11 productos, entre ellos carne de cerdo y extractos de yerba mate.", False),
+               ("05/07/2025", "Rige la Decisión N° 8: 19 productos más en Taiwán, entre ellos miel, harina de trigo, alcohol etílico y prendas.", False)],
         disposiciones=[
-            ("54", "productos con arancel cero en Taiwán", "Taiwán elimina los derechos de importación de los productos de su lista: carne bovina, leche en polvo, madera contrachapada, calzado y otros.", "Acuerdo, Artículo 6, y Anexo I"),
-            ("NMF", "Paraguay no da rebajas", "Para los 19 productos de su lista, Paraguay solo se compromete a mantener el arancel que aplica a todos los miembros de la OMC.", "Acuerdo, Artículo 6"),
-            ("Carne", "enteramente paraguaya", "La carne bovina de la lista tiene que ser enteramente obtenida en Paraguay para tener la preferencia.", "Anexo I, Nota 1, y Anexo II, Artículo 3 a)"),
-            ("Comité Conjunto", "revisa y amplía la lista", "Debe actualizar el Anexo I a los 6 meses de la entrada en vigor y después, como máximo, cada 12 meses.", "Acuerdo, Artículos 6 y 23")],
+            ("0%", "arancel de Taiwán para casi toda su lista", "Las excepciones son la miel natural, que baja a 30%, 25% y 20% en tres años, y las galletas de arroz, con 10%. El azúcar tiene arancel cero hasta completar el cupo.", "Anexo I y Decisiones N° 3, 4, 7 y 8"),
+            ("NMF", "arancel de Paraguay en la lista original", "Para los 19 productos de su lista, Paraguay mantiene el arancel que aplica a todos los miembros de la OMC. Los beneficios se dan en el marco de su Lista de Excepciones del MERCOSUR, mientras siga vigente.", "Acuerdo, Artículo 6 y nota al pie 1"),
+            ("14", "productos con arancel fijado por Paraguay", "Las Decisiones suman los fideos de arroz, con 2%, y 13 productos industriales de Taiwán: bolsos, tejidos, acero, motores, monitores, relojes y lámparas, entre otros.", "Decisiones N° 5 y 6"),
+            ("Origen", "enteramente paraguayo", "La carne, la leche en polvo, la miel, la yerba mate de la Decisión N° 4 y el sésamo tienen la rebaja solo si son enteramente obtenidos en Paraguay.", "Anexo I, Nota 1; Anexo II, Artículo 3(a); Decisiones N° 4, 7 y 8"),
+            ("Cada año", "se revisan las listas", "El Comité Conjunto debe actualizar el Anexo I a los 6 meses de la entrada en vigor y, después, como máximo cada 12 meses.", "Acuerdo, Artículos 6 y 23")],
+        productos=BUSCA.format(texto="Todos los productos del Acuerdo y de sus Decisiones, con el arancel que fija el texto. Los códigos son los de cada país: Taiwán (su arancel de 2017 y, en la Decisión N° 8, el de 2022) y Paraguay.",
+                               ej="0201, yerba mate, azúcar, fideo"),
+        script="""<script>
+window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Producto", "Quién cobra el arancel", "Arancel", "De dónde sale"],
+  fila: r => [r[0], esc(r[1]), r[2] ? "Paraguay" : "Taiwán", esc(r[3]), esc(r[4])]};
+</script>""",
         ejemplo="Por ejemplo: certificado de origen, carne, cooperación, Comité Conjunto",
+        nota_busca="Busca en el Acuerdo, sus anexos y las ocho Decisiones.",
         grupos=["Acuerdo", "Ley paraguaya", "Anexo I: listas de productos", "Reglas de origen", "Decisiones del Comité Conjunto"],
-        descargas=[("Lista de productos de Taiwán (54, con cronogramas)", "tablas/lista_productos_taiwan"),
-                   ("Lista de productos de Paraguay (19)", "tablas/lista_productos_paraguay"),
-                   ("Productos que suman las Decisiones N° 3, 4, 7 y 8, con su arancel en 2025 (lista del MIC)", "tablas/decisiones_productos_taiwan")],
-        nota_docs="El Acuerdo y sus anexos se tomaron de la página de la ley en la BACN; las Decisiones del Comité Conjunto, de las copias firmadas que publica el Ministerio de Asuntos Económicos de Taiwán, leídas con OCR (pueden tener errores de lectura). Ante cualquier duda, vale el original.",
-        nota_pdf='El PDF original no se publica aquí: está en la <a href="https://www.bacn.gov.py/leyes-paraguayas/9829/">Biblioteca y Archivo Central del Congreso (BACN)</a>. El Ministerio de Industria y Comercio publica también el <a href="https://www.mic.gov.py/acuerdo-taiwan-py/">texto firmado</a>.',
-        fuente_pie="Ley N° 5.932/2017, Biblioteca y Archivo Central del Congreso de la Nación (BACN); fechas de vigencia: Ministerio de Economía de Taiwán",
-        como="<p>Se usó la <b>Ley N° 5.932/2017</b>, con la que Paraguay aprobó el Acuerdo. El texto, las dos listas del Anexo I y las reglas de origen (Anexo II) "
-             "se tomaron de la página de la ley en la BACN, que lo trae como texto, sin OCR.</p>"
-             "<p>La fecha de entrada en vigor (28/02/2018) y la de la Decisión N° 8 (05/07/2025) son las que publica el Ministerio de Economía de Taiwán. "
-             "Las <b>Decisiones N° 1 a 8 del Comité Conjunto</b> se tomaron de las copias firmadas en chino, inglés y español que publica el "
-             "<a href=\"https://fta.trade.gov.tw/fta_paraguay.aspx\">Ministerio de Asuntos Económicos de Taiwán</a> (solo la parte en español, leída con OCR). "
-             "Las fechas de vigencia de las Decisiones 3, 4, 7 y 8 son las de la <a href=\"https://www.mic.gov.py/lista-de-productos-de-la-republica-de-china-taiwan/\">lista del MIC</a>; "
-             "las de las Decisiones 5 y 6 no las encontré publicadas. La tabla de productos de las decisiones sigue esa lista del MIC. Los códigos de la lista de Taiwán son los de su arancel de 2017; uno figura con 7 dígitos en la ley (2309100).</p>"),
+        descargas=[("Todos los productos del Acuerdo y de las Decisiones (154 líneas), con el arancel del texto, la regla de origen, la vigencia y el arancel de 2025 según el MIC", "tablas/productos_del_acuerdo")],
+        nota_docs="La Ley y las Decisiones están escaneadas. Cada texto se comparó con dos lecturas con OCR y las dudas se resolvieron con la imagen de la página. Ante cualquier duda, vale el original.",
+        nota_pdf='Los PDF no se publican aquí. La Ley está en el <a href="https://www.mic.gov.py/acuerdo-taiwan-py/">Ministerio de Industria y Comercio (MIC)</a> y en la <a href="https://www.bacn.gov.py/leyes-paraguayas/9829/">Biblioteca y Archivo Central del Congreso (BACN)</a>; '
+                 'las Decisiones, en el <a href="https://fta.trade.gov.tw/fta_paraguay.aspx">Ministerio de Asuntos Económicos de Taiwán</a>.',
+        fuente_pie="Ley N° 5.932/2017 (MIC y BACN); Decisiones N° 1 a 8 (Ministerio de Asuntos Económicos de Taiwán); fechas de vigencia y arancel de 2025: MIC",
+        como="<p>El Acuerdo y sus anexos salen de la <b>Ley N° 5.932/2017</b>. Se partió del texto de la BACN y se comparó con la <a href=\"https://www.mic.gov.py/wp-content/uploads/2024/08/2017_Ley_5932_Acuerdo-Cooperacion-Economica-Taiwan.pdf\">Ley escaneada</a> que publica el MIC, "
+             "de donde se agregaron las letras de los incisos y las dos notas al pie que le faltaban.</p>"
+             "<p>Las <b>Decisiones N° 1 a 8</b> salen de las copias firmadas en chino, inglés y español que publica Taiwán (aquí, solo la parte en español). Los códigos y aranceles se compararon entre los tres idiomas. "
+             "En ese sitio no encontré una Decisión N° 9 hasta diciembre de 2026.</p>"
+             "<p>Las <b>fechas de vigencia</b> son las de las listas del MIC para <a href=\"https://www.mic.gov.py/lista-de-productos-de-la-republica-de-china-taiwan/\">Taiwán</a> y para "
+             "<a href=\"https://www.mic.gov.py/lista-de-productos-de-la-republica-de-py/\">Paraguay</a>, que también dan el arancel de 2025. Para la Decisión N° 5, el MIC no da fecha: dice que está vigente y cita el Decreto N° 9.367/2018. "
+             "Donde la lista del MIC no coincide con el texto firmado, la tabla lo dice en la columna OBSERVACION.</p>"),
     dict(
         carpeta="egipto", sigla="Ley N° 5.563/2016", nombre="MERCOSUR–Egipto", socio="Egipto",
         uso=uso.seccion("EG", "Egipto", 2017, texto_extra=" El Tratado rige desde el 1/9/2017; antes no había preferencias con Egipto."),
@@ -1371,7 +1378,7 @@ def portada():
                 ("israel", "Israel", "MERCOSUR–Israel", "Texto completo en español, las listas de concesiones y los cupos propios de Paraguay.", "Texto y listas"),
                 ("palestina", "Palestina", "MERCOSUR–Palestina", "Texto completo en español y listas de concesiones, con los cupos previstos para Paraguay (firmado en 2011, sin vigencia para Paraguay).", "Texto y listas"),
                 ("egipto", "Egipto", "MERCOSUR–Egipto", "Texto del Tratado en español y las listas de desgravación con la categoría de Paraguay.", "Texto y listas"),
-                ("taiwan", "Taiwán", "Paraguay–Taiwán", "Texto, la lista de 54 productos con arancel cero en Taiwán y las reglas de origen.", "Texto y listas"),
+                ("taiwan", "Taiwán", "Paraguay–Taiwán", "Texto, las ocho Decisiones del Comité Conjunto y el arancel de cada producto.", "Completo"),
                 ("sacu", "SACU", "MERCOSUR–Unión Aduanera de África del Sur", "Texto, 7 anexos y la preferencia de cada producto entre Paraguay y la SACU.", "Texto y preferencias")]
     cards = "".join(f'<a class="card" href="{c}/"><div class="n">{n}</div><h3>{t}</h3><p>{d}</p><span class="est">{s}</span></a>'
                     for c, n, t, d, s in tarjetas)

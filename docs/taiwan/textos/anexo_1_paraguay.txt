@@ -1,42 +1,22 @@
 Lista de Productos de la República del Paraguay
-Código SA
-Descripción del Producto
-28151100000
-Hidróxido de sodio “sosa o soda cáustica”,sólido.
-32151900000
-Tintas de imprenta, incl.. concentradas o sólidas (exc. Negras).
-34021300000
-Agentes de superficie orgánicos, no iónicos, incl.
-acondicionados para la venta al por menor (exc. jabones).
-39076000000
-Poli “tereftalato de etileno”, en formas primarias.
-39199000000
-Placas, láminas, hojas, cintas, tiras y demás formas planas, autoadhesivas, de plástico, incl. en rollos de anchura> 20 cm, sin trabajar o trabajadas solo en la superficie o solo cortadas en forma cuadrada o rectangular (exc. Revestimientos para suelos, paredes o techos de la partida 3918).
-39241000000
-Vajilla y demás artículos para servicio de mesa o de cocina, de plástico.
-39269090000
-Artículos de plástico y manufacturas de las demás materias de las partidas 39.01 a 39.14, n.c.o.p.
-48114190000
-Papel y cartón, autoadhesivos, en bobinas “rollos” o en hojas de forma cuadrada o rectangular (exc. Artículos de la partida 48.03, 48.09 o 48.10).
-64041100000
-Calzado de deporte, incl. calzado de tenis, baloncesto, gimnasia, entrenamiento y calzados simil..con suela de caucho o plástico y parte superior de materia textil.
-73269090000
-Manufacturas de hierro o acero, n.c.o.p.
-82055900000
-Herramientas de mano, de metal común, n.c.o.p.
-84145110000
-Bomba de aire o bomba de vacio, compresores> ventiladores de mesa, con motor eléctrico incorporado de potencia<=125 w suelo, pared, techo o ventana> Mesa.
-84145120000
-Ventiladores de cielo raso, de techo o de tejado, con motor eléctrico incorporado de potencia <= 125 w Bomba de aire o bomba de vacío, compresores> Ventiladores de mesa, suelo, pared, techo o ventana> Techo.
-84145190000
-Bomba de aire o bomba de vacio, compresores> Ventiladores de mesa, suelo, pared, techo o ventana> Otros.
-87120010000
-Bicicletas.
-87149990000
-Partes y accesorios de los vehículos de las partidas 87.11 a 87.13, n.c.o.p.
-95069100000
-Artículos y material para cultura física, gimnasia o atletismo.
-95069900000
-Artículos y material para deportes o juegos al aire libre, n.c.o.p. piscinas y piscinas infantiles.
-95073000000
-Carretes de pesca.
+
+Código SA | Descripción del Producto
+28151100000 | Hidróxido de sodio “sosa o soda cáustica”,sólido.
+32151900000 | Tintas de imprenta, incl.. concentradas o sólidas (exc. Negras).
+34021300000 | Agentes de superficie orgánicos, no iónicos, incl. acondicionados para la venta al por menor (exc. jabones).
+39076000000 | Poli “tereftalato de etileno”, en formas primarias.
+39199000000 | Placas, láminas, hojas, cintas, tiras y demás formas planas, autoadhesivas, de plástico, incl. en rollos de anchura> 20 cm, sin trabajar o trabajadas solo en la superficie o solo cortadas en forma cuadrada o rectangular (exc. Revestimientos para suelos, paredes o techos de la partida 3918).
+39241000000 | Vajilla y demás artículos para servicio de mesa o de cocina, de plástico.
+39269090000 | Artículos de plástico y manufacturas de las demás materias de las partidas 39.01 a 39.14, n.c.o.p.
+48114190000 | Papel y cartón, autoadhesivos, en bobinas “rollos” o en hojas de forma cuadrada o rectangular (exc. Artículos de la partida 48.03, 48.09 o 48.10).
+64041100000 | Calzado de deporte, incl. calzado de tenis, baloncesto, gimnasia, entrenamiento y calzados simil..con suela de caucho o plástico y parte superior de materia textil.
+73269090000 | Manufacturas de hierro o acero, n.c.o.p.
+82055900000 | Herramientas de mano, de metal común, n.c.o.p.
+84145110000 | Bomba de aire o bomba de vacio, compresores> ventiladores de mesa, con motor eléctrico incorporado de potencia<=125 w suelo, pared, techo o ventana> Mesa.
+84145120000 | Ventiladores de cielo raso, de techo o de tejado, con motor eléctrico incorporado de potencia <= 125 w Bomba de aire o bomba de vacío, compresores> Ventiladores de mesa, suelo, pared, techo o ventana> Techo.
+84145190000 | Bomba de aire o bomba de vacio, compresores> Ventiladores de mesa, suelo, pared, techo o ventana> Otros.
+87120010000 | Bicicletas.
+87149990000 | Partes y accesorios de los vehículos de las partidas 87.11 a 87.13, n.c.o.p.
+95069100000 | Artículos y material para cultura física, gimnasia o atletismo.
+95069900000 | Artículos y material para deportes o juegos al aire libre, n.c.o.p. piscinas y piscinas infantiles.
+95073000000 | Carretes de pesca.

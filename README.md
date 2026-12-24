@@ -28,7 +28,7 @@ Los acuerdos del MERCOSUR con países de la ALADI y, desde diciembre de 2026, lo
 | [ACE 72](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace72/) | MERCOSUR–Colombia | `docs/ace72/` |
 | [SACU](https://silvia-mov.github.io/textos-acuerdos-paraguay/sacu/) | MERCOSUR–Unión Aduanera de África del Sur (texto de la Ley N° 4.560/2012) | `docs/sacu/` |
 | [Singapur](https://silvia-mov.github.io/textos-acuerdos-paraguay/singapur/) | MERCOSUR–Singapur (texto de la Ley N° 7.522/2025 y cronogramas en tablas) | `docs/singapur/` |
-| [Taiwán](https://silvia-mov.github.io/textos-acuerdos-paraguay/taiwan/) | Paraguay–Taiwán (texto de la Ley N° 5.932/2017) | `docs/taiwan/` |
+| [Taiwán](https://silvia-mov.github.io/textos-acuerdos-paraguay/taiwan/) | Paraguay–Taiwán (Ley N° 5.932/2017 y Decisiones N° 1 a 8) | `docs/taiwan/` |
 | [Egipto](https://silvia-mov.github.io/textos-acuerdos-paraguay/egipto/) | MERCOSUR–Egipto (texto de la Ley N° 5.563/2016 y listas de la Decisión CMC N° 26/10) | `docs/egipto/` |
 | [Israel](https://silvia-mov.github.io/textos-acuerdos-paraguay/israel/) | MERCOSUR–Israel (texto de la Ley N° 3.857 y listas de concesiones en inglés) | `docs/israel/` |
 | [Palestina](https://silvia-mov.github.io/textos-acuerdos-paraguay/palestina/) | MERCOSUR–Palestina (firmado en 2011; sin vigencia para Paraguay; listas de concesiones en inglés) | `docs/palestina/` |

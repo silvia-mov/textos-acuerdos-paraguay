@@ -1,0 +1,85 @@
+“ANEXO I
+
+Lista de Productos de la República de China (Taiwán)
+
+Código SA | Descripción del producto | Nota
+02013010 | Carne deshuesada, de bovinos, fresca o refrigerada: Cuartos de calidad especial y de cortes de filetes (costilla, lomo, solomillo, cadera). | Ver Nota 1
+02013020 | Carne deshuesada, de bovinos, fresca o refrigerada: De primera calidad de espinilla o vástago, falda, pechuga, costilla, costillar. | Ver Nota 1
+02013090 | Otras carnes de animales, bovinos deshuesadas, de bovinos, frescas o refrigerada, los demás. | Ver Nota 1
+02023010 | Carne deshuesa, de bovinos, congelada: Cuartos de calidad especial de cortes de filetes (costilla, lomo, solomillo, cadera). | Ver Nota 1
+02023020 | Carne deshuesada, de bovinos, congelada: De primera calidad de espinilla o vástago, falda, pechuga, costilla, costillar. | Ver Nota 1
+02023090 | Otras carnes de animales bovinos deshuesadas, de bovinos, congeladas, los demás. | Ver Nota 1
+04022100 | Leche y nata “crema”, en polvo, gránulos o demás formas sólidas, con el contenido de materias grasas >1,5% en peso, sin adición de azúcar ni otro edulcorante. | Ver Nota 1 y Nota 2
+11081200 | Almidón de maíz.
+11081410 | Fécula de mandioca “yuca”, para usos alimenticios.
+11081420 | Fécula de mandioca “yuca” para usos no alimenticios.
+20091110 | Jugo de naranja, sin fermentar y sin adición de alcohol, incl, con adición de azúcar u otro edulcorante natural congelado.
+20091121 | Jugo de naranja, sin fermentar y sin adición de alcohol, incl, con adición de azúcar u otro edulcorante, concentrado, en envases mayores o iguales a 18 kg. congelado.
+20091122 | Jugo de naranja, sin fermentar y sin adición de alcohol, incl, con adición de azúcar u otro edulcorante, concentrado, en envases menores a 18 kg. congelado.
+20092911 | Otros jugos de toronjas o de pomelo, los demás, sin fermentar y sin adición de alcohol, en envases mayores o iguales a 18 kg.
+20092912 | Otros jugos de toronjas o de pomelo, los demás, sin fermentar y sin adición de alcohol, en envases menores a 18 kg.
+21012000 | Extractos, esencias y concentrados de té o de yerba mate y preparaciones a base de estos extractos, esencias o concentrados o a base de té o de yerba mate.
+2309100 | Alimentos para perros o gatos, acondicionados para la venta al por menor.
+23099090 | Otras preparaciones para los tipos utilizados para la alimentación de los animales (exc. Alimentos para perros o gatos, acondicionados para la venta al por menor).
+33011200 | Aceites esenciales de naranja.
+33012500 | Aceites esenciales de las demás mentas.
+33012990 | Otros aceites esenciales (exc. De agrios “cítricos”).
+34011100 | Jabón, productos y preparaciones orgánicos tensoactivos usados como jabón, en barras, panes, trozos o piezas troqueladas o moldeadas, y papel, guata, fieltro y telas sin tejer impregnados, recubiertos o revestidos de jabón o de detergentes, de tocador, incl. los medicinales.
+34011900 | Jabón, productos y preparaciones orgánicos tensoactivos usados como jabón, en barras, panes, trozos o piezas troqueladas o moldeadas, y papel, guata, fieltro y telas sin tejer impregnados, recubiertos o revestidos de jabón o de detergentes, (exc. de tocador, incl. los medicinales).
+44029000 | Carbón vegetal, incl. El de cáscaras o de huesos “carozos” de frutas, aunque esté aglomerado.
+44092900 | Madera incl., frisos para parqués, sin ensamblar, perfilados longitudinalmente con lengüetas, ranuras, rebajes, acanalados, biselados, con juntas en V, moldurados, redondeados o similares, en una o varias caras, cantos o extremos, incl. Cepillados, lijado o unidos por los extremos (exc. de madera coníferas y bambú).
+44121011 | Madera contrachapada y madera estratificada similar, de paneles, de tablillas, de bambú, que no contengan tableros de escamillas con las dos capas exteriores de madera de coníferas, que contengan por lo menos una capa de bambú y que no contengan capa de tablero de partículas.
+44121012 | Madera contrachapada y madera estratificada similar, de paneles, de tablillas, de bambú, que no contengan tableros de escamillas con las dos capas exteriores de madera de coníferas, que contengan por lo menos una capa de bambú y al menos una capa de tablero de partículas. | Ver Nota 3
+44121091 | Madera contrachapada y madera estratificada similar, de paneles, de tablillas, de bambú, que no contengan tableros de escamillas, madera contrachapada sin acabar, paneles chapados y madera laminada similar, con al menos una capa de bambú. | Ver Nota 3
+44121092 | Madera contrachapada y madera estratificada similar, de paneles, de tablillas, de bambú, que no contengan tableros de escamillas, madera contrachapada, paneles chapados y madera laminada similar, con al menos una capa de bambú. | Ver Nota 3
+44123110 | Madera contrachapada consistente de tableros de maderas de <= 6 mm, con madera tropical, madera contrachapada sin acabar (excepto la chapa de bambú), con al menos una capa exterior de madera tropical, que no exceda de 6 mm de grosor. | Ver Nota 3
+44123120 | Madera contrachapada consistente de tableros de maderas de <= 6 mm, con madera tropical, otros tableros contrachapados sin acabar (excepto la chapa de bambú), con al menos una capa exterior de madera tropical, que no exceda de 6 mm de grosor. | Ver Nota 3
+44123310 | Otros contrachapados sin terminar, con al menos una capa exterior de madera no coníferas de la especie aliso, ceniza, haya, abedul, cerezo, castaño, olmo, eucalipto, nogal, castaño de indias, lima, arce, roble, plátano, álamo y álamo temblón, robinia, tulipwood o nogal, con una capa que no exceda de 6mm de grosor. | Ver Nota 3
+44123320 | Otros contrachapados sin terminar, con al menos una capa exterior de madera no coníferas de la especie aliso, ceniza, haya, abedul, cerezo, castaño, álamo, eucalipto, nogal, castaño de indias, lima arce, roble, plátano, álamo y álamo temblón, robinia, tulipwood o nogal, con una capa que no exceda de 6mm de grosor. | Ver Nota 3
+44123410 | Otros contrachapados sin acabar (excepto, las chapas de bambú) con al menos una capa exterior de madera no conífera no especificada en la subpartída 4412.33. cada capa no excediendo de 6 mm de espesor. | Ver Nota 3
+44123420 | Otros contrachapados sin acabar (excepto, las chapas de bambú) con al menos una capa exterior de madera no conífera no especificada en la subpartída 4412.33. cada capa no excediendo de 6 mm de espesor. | Ver Nota 3
+44123910 | Otros contrachapados sin acabar (excepto, las chapas de bambú) con al menos una capa exterior de madera no conífera no especificada en la subpartída 4412.33. cada capa no excediendo de 6 mm de espesor.
+44123920 | Otros contrachapados sin acabar (excepto, las chapas de bambú) con al menos una capa exterior de madera no conífera no especificada en la subpartícula 4412.33. cada capa no excediendo de 6 mm de espesor.
+44129411 | Madera contrachapada constituida exclusivamente por hojas de madera de espesor unitario <= 6 mm.
+44129412 | Madera contrachapada constituida exclusivamente por hojas de madera de espesor unitario <=6 mm (exc madera contrachapada de las subpartidas 4412.31 y 4412.32, tableros de maderas llam. “densificadas”, tableros celulares, marquetería, madera taraceada y tableros reconocibles como partes de muebles).
+44129421 | Láminas de madera (exc. bambú, madera que consiste en láminas de <= 6 mm, láminas de maderas comprimidas, y láminas de madera identificadas, así como componentes de muebles, otros paneles, tablillas o láminas sin terminar, con al menos una capa exterior de madera no conífera. | Ver Nota 3
+44129422 | Láminas de madera (exc. bambú, madera que consiste en láminas de <= 6 mm, láminas de maderas comprimidas, y láminas de madera identificadas, así como componentes de muebles, otros tableros contrachapados, paneles chapados y maderas estratificada similar, con dos capas, exteriores de madera de coníferas, que no contengan ninguna capa de tableros de partículas. | Ver Nota 3
+44129931 | Láminas de madera (exc. bambú, madera que consiste en láminas de <=6 mm, láminas de maderas comprimidas, y láminas de madera identificadas, así como componentes de muebles, otros contrachapados, paneles chapados y maderas estratificada similar, con dos capas, exteriores de madera de coníferas, que al menos una capa de tablero de partículas.
+44129932 | Láminas de madera (exc. bambú, madera que consiste en láminas de <= 6 mm, láminas de maderas comprimidas, y láminas de madera identificadas, así como componentes de muebles, otros tableros contrachapados, paneles chapados y maderas estratificada similar, con dos capas, exteriores de madera de coníferas, que contengan al menos una capa de tableros de partículas. | Ver Nota 3
+44129940 | Madera chapada y madera estratificada similar, sin tableros de escamillas (exc. madera de las subpartidas 4412.29 y 4412.92, madera contrachapada, tableros de madera llam. “densificada”, tableros celulares, tableros para parqués, marquetería, madera taraceada y tableros reconocibles como partes de muebles), otros contrachapados, paneles chapados y madera laminada similar, con al menos una capa exterior de madera no conífera, que contenga por lo menos una capa de tablero de partículas. | Ver Nota 3
+44129951 | Madera chapada y madera estratificada similar, sin tableros de escamillas (exc. madera de las subpartidas 4412.29 y 4412.92, madera contrachapada, tableros de madera llam. “densificada”, tableros celulares, tableros para parqués, marquetería, madera taraceada y tableros reconocibles como partes de muebles), otros contrachapados sin acabados, paneles chapados y madera laminada similar, con al menos una capa exterior de madera no conífera. | Ver Nota 3
+44129952 | Madera chapada y madera estratificada similar, sin tableros de escamillas (exc. madera de las subpartidas 4412.29 y 4412.92, madera contrachapada, tableros de madera llam. “densificada”, tableros celulares, tableros para parqués, marquetería, madera taraceada y tableros reconocibles como partes de muebles), otros tableros contrachapados, paneles chapados y madera estrotificada similar, con al menos una capa exterior de madera no conífera. | Ver Nota 3
+44187300 | Madera chapada y madera estratificada similar, sin tableros de escamillas (exc. madera de las subpartidas 4412.29 y 4412.92, madera contrachapada, tableros de madera llam. “densificada”, tableros celulares, tableros para parqués, marquetería, madera taraceada y tableros reconocibles como parte de muebles), Paneles de suelo montados, de bambú o con al menos la capa superior (capa de desgaste) de bambú.
+44187400 | Madera chapada y madera estratificada similar, sin tableros de escamillas (exc. madera de las subpartidas 4412.29 y 4412.92, madera contrachapada, tableros de madera llam. “densificada”, tableros celulares, tableros para parqués, marquetería, madera taraceada y tableros reconocibles como parte de muebles), otros paneles de revestimiento de mosaico, de madera.
+44187500 | Otros paneles de revestimiento multicapa ensamblados, de madera, paneles de suelo montados, de bambú o con al menos la capa superior (capa de desgaste) de bambú.
+44187900 | Otros paneles de revestimiento de mosaico, de madera
+64031900 | Otros paneles de revestimiento montado, de madera, otros calzados deportivos, con suela exterior de caucho, plástico, cuero natural o regenerado y parte superior de cuero natural.
+64034000 | Panales, ensamblados, de madera (exc. para suelos de mosaico), otros calzados con puntera metálica de protección, con suela exterior de caucho, plástico, cuero natural o regenerado y parte superior de cuero.
+64039190 | Calzado de deporte con suela de caucho, plástico, cuero natural o regenerado y parte superior de cuero natural (exc. calzado de esquí y calzado para la práctica de “snowboard” “tabla para nieve”, así como calzado con patines fijos, para hielo o de ruedas).
+64039990 | Calzado con suela de caucho, plástico, cuero natural o regenerado y parte superior de cuero natural, con puntera metálica de protección (exc. calzado de deporte y calzado ortopédico).
+
+Nota 1: Para estas importaciones, los productos deberán ser originarios de la República del Paraguay exclusivamente en concordancia al Artículo 3 a) del Anexo II de este Acuerdo
+
+Nota 2: Para estas importaciones, sus derechos de importación deberán ser eliminados en 6 (seis) etapas anuales, iniciando en la fecha de la entrada en vigencia del presente Acuerdo, según la siguiente tabla, y posteriormente estarán exentos de cualquier derecho de importación.
+
+Código Tarifario (Tarifa de importación de 2017 de la Rep. de China (Taiwán)) | Año 1 | Año 2 | Año 3 | Año 4 | Año 5 | Año 6
+04022100 | 8,3 % | 6,7 % | 5,0 % | 3,3 % | 1,7 % | 0 %
+
+Nota 3: Para estas importaciones, sus derechos de importación deberán ser eliminados en 5 (cinco) etapas anuales, iniciando en las fechas de la entrada en vigencia del presente Acuerdo, según la siguiente tabla, y posteriormente estarán exentos de cualquier derecho de importación,
+
+Código Tarifario (Tarifa de importación de 2017 de la Rep. de China (Taiwán)) | Año 1 | Año 2 | Año 3 | Año 4 | El 1 de enero del Año 5
+44121012 | 10,0 % | 7,5 % | 5,0 % | 2,5 % | 0 %
+44121091 | 6,8 % | 5,1 % | 3,4 % | 1,7 % | 0 %
+44121092 | 10,0% | 7,5 % | 5,0 % | 2,5 % | 0 %
+44123110 | 6,8 % | 5,1 % | 3,4 % | 1,7 % | 0 %
+44123120 | 10,0 % | 7,5 % | 5,0 % | 2,5 % | 0 %
+44123310 | 6,8 % | 5,1 % | 3,4 % | 1,7 % | 0 %
+44123320 | 10,0% | 7,5 % | 5,0 % | 2,5 % | 0 %
+44123410 | 6,8 % | 5,1 % | 3,4 % | 1,7 % | 0 %
+44123420 | 10,0 % | 7,5 % | 5,0 % | 2,5 % | 0 %
+44129421 | 8 % | 6 % | 4 % | 2 % | 0 %
+44129422 | 10,0 % | 7,5 % | 5,0 % | 2,5 % | 0 %
+44129932 | 10,0 % | 7,5 % | 5,0 % | 2,5 % | 0 %
+44129940 | 10,0 % | 7,5 % | 5,0 % | 2,5 % | 0 %
+44129951 | 8 % | 6 % | 4 % | 2 % | 0 %
+44129952 | 10,0 % | 7,5 % | 5,0 % | 2,5 % | 0 %
