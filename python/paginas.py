@@ -272,7 +272,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62", "sacu", "india") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62", "sacu", "india", "israel") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -292,6 +292,14 @@ def pagina(a):
 </html>
 """
 
+
+CATEGORIAS = """<script>
+const cat = {A: "Libre desde la entrada en vigor", B: "Se eliminó en 4 etapas", C: "Se eliminó en 8 etapas", D: "Se eliminó en 10 etapas", E: "%s"};
+window.PRODUCTOS = {archivo: "preferencias.json",
+  columnas: ["Código", "Producto", "Quién da la preferencia", "Categoría para Paraguay"],
+  fila: r => [r[0], esc(r[1]), r[2] ? "Paraguay a %s" : "%s a Paraguay",
+    `<b>${esc(r[3])}</b><br><span class="chica">${cat[r[3]] || ""}${r[4] ? (cat[r[3]] ? ": " : "") + esc(r[4]) : ""}</span>`]};
+</script>"""
 
 BUSCA = """<h2>Buscá un producto</h2>
 <p class="chica">{texto}</p>
@@ -747,7 +755,7 @@ window.PRODUCTOS = {archivo: "preferencias.json",
             ("A a E", "cinco categorías de desgravación", "A: libre al entrar en vigor; B, C y D: en 4, 8 y 10 etapas anuales iguales; E: lo que decida el Comité Conjunto.", "Capítulo I, Artículo 11"),
             ("55%", "regla de origen más flexible para Paraguay", "Si el producto no cambia de partida, los materiales no originarios pueden llegar al 55% del precio ex-fábrica en Paraguay (45% para los demás).", "Capítulo II, Artículo 5, inciso 1 a) ii)"),
             ("500 t", "cupo de pollo entero para Paraguay", "Egipto da a Paraguay un cupo de 500 toneladas de pollo entero, fresco o congelado, con el 30% del arancel NMF.", "Anexo I.2, partidas 0207.11 y 0207.12"),
-            ("Depositario", "Paraguay guarda el Tratado", "El Gobierno de Paraguay es el depositario: recibe las ratificaciones y comunica la entrada en vigor y los retiros.", "Capítulo V, Artículo 6")],
+            ("Depósito", "Paraguay guarda el Tratado", "El Gobierno de Paraguay es el depositario: recibe las ratificaciones y comunica la entrada en vigor y los retiros.", "Capítulo V, Artículo 6")],
         ejemplo="Por ejemplo: certificado de origen, salvaguardia, Comité Conjunto, árbitros",
         grupos=["Ley paraguaya", "Tratado", "Anexos", "Listas de desgravación"],
         descargas=[("Anexo I.1: lo que el MERCOSUR otorga a Egipto (9.810 líneas NCM, con la categoría de Paraguay)", "tablas/anexo_1_1_mercosur_otorga_a_egipto"),
@@ -789,20 +797,25 @@ window.PRODUCTOS = {archivo: "preferencias.json",
             ("60%", "regla de origen más flexible para Paraguay", "Si el producto no cambia de partida, los materiales no originarios pueden llegar al 60% del precio ex-fábrica en Paraguay (50% para los demás).", "Capítulo IV, Artículo 5, párrafo 1 b)"),
             ("10%", "tolerancia en el cambio de partida", "Solo en el comercio de Paraguay y de Uruguay con Israel se admite hasta 10% de materiales que no cambian de partida (no en textiles, capítulos 50 a 63).", "Capítulo IV, Artículo 5, párrafos 2 y 3"),
             ("600 t", "cupo de carne bovina para Paraguay", "Israel da a Paraguay un cupo de 600 toneladas libres de arancel en carne bovina fresca o refrigerada, con requisitos kosher.", "Anexo II del Capítulo III, líneas 02011090, 02012090 y 02013090"),
-            ("Depositario", "Paraguay guarda el Tratado", "El Gobierno de Paraguay es el depositario: recibe las ratificaciones y comunica la entrada en vigor y los retiros.", "Capítulo XIII, Artículo 6")],
+            ("Depósito", "Paraguay guarda el Tratado", "El Gobierno de Paraguay es el depositario: recibe las ratificaciones y comunica la entrada en vigor y los retiros.", "Capítulo XIII, Artículo 6")],
+        productos=BUSCA.format(texto="La categoría dice en cuántas etapas se eliminó el arancel. Entre Paraguay e Israel la última, la D, terminó el 1/1/2019: hoy A, B, C y D están libres de arancel. La E tiene una condición propia. "
+                               "Los códigos siguen la nomenclatura de 2002 y no siempre coinciden con los actuales. Las listas están en inglés: conviene buscar por código.", ej="0201, 1507, 2304, honey"),
+        script=CATEGORIAS % ("Condición propia", "Israel", "Israel"),
         ejemplo="Por ejemplo: certificado de origen, kosher, salvaguardia, asistencia aduanera",
         grupos=["Ley paraguaya", "Tratado", "Anexos del Tratado", "Listas de concesiones"],
         descargas=[("Condiciones y cupos que Israel da a Paraguay (20 líneas)", "tablas/israel_condiciones_para_paraguay"),
                    ("Anexo I: lista de concesiones del MERCOSUR (9.424 líneas, en inglés)", "tablas/anexo_I_concesiones_del_mercosur"),
                    ("Anexo II: lista de concesiones de Israel (8.000 líneas, en inglés)", "tablas/anexo_II_concesiones_de_israel")],
-        nota_docs="El texto se tomó de una copia en Word de la Ley N° 3.857, sin OCR. Ante cualquier duda, vale el original.",
+        nota_docs="El texto se tomó de una copia en Word de la Ley N° 3.857, sin OCR, y se comparó con la copia en español que publica Uruguay. Ante cualquier duda, vale el original.",
         nota_pdf='Las listas de concesiones también están en el <a href="https://sice.oas.org/Trade/MER_ISR/Index_s.asp">SICE (OEA)</a>. No encontré la Ley N° 3.857 en la Biblioteca y Archivo Central del Congreso (BACN).',
         fuente_pie="Ley N° 3.857; listas de concesiones y fechas de vigencia: SICE (OEA)",
         como="<p>Se usó una copia en Word de la <b>Ley N° 3.857</b>, con la que Paraguay aprobó el Tratado: el texto en español de los 13 capítulos y sus anexos, "
              "pasado a texto con LibreOffice y separado por capítulos. La copia trae la sanción (15/9/2009) pero no la fecha de promulgación.</p>"
-             "<p>Las listas de concesiones (Anexos I y II del Capítulo III) no están en la ley. Se usó la versión en inglés, la única que encontré, "
-             "la misma que publica el SICE. El Tratado dice que, en caso de divergencia, prevalece el inglés. "
-             "La tabla de condiciones para Paraguay reúne las líneas de la lista de Israel que nombran a Paraguay.</p>"
+             "<p><b>Control:</b> los 13 capítulos y el Anexo I se compararon palabra por palabra con la copia en español que publica el "
+             "<a href=\"https://www.gub.uy/ministerio-economia-finanzas/politicas-y-gestion/mercosur-israel\">Ministerio de Economía y Finanzas de Uruguay</a>. Solo difieren en detalles de forma: erratas, números escritos también en letras y el bloque de firmas.</p>"
+             "<p>Las listas de concesiones (Anexos I y II del Capítulo III) no están en la ley. Se usó la versión en inglés, la única que encontré. "
+             "Los 17.424 códigos y sus categorías son iguales en las copias que publican Uruguay y <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-israel\">Brasil</a>. El Tratado dice que, en caso de divergencia, prevalece el inglés. "
+             "La categoría y las condiciones de Paraguay en español son una lectura de esta página; vale el texto en inglés de las columnas originales.</p>"
              "<p>Las fechas de entrada en vigor de cada país son las del SICE.</p>"),
     dict(
         carpeta="india", sigla="Ley N° 3.317/2007", nombre="MERCOSUR–India", socio="India", titulo_linea="De la firma a la entrada en vigor",
@@ -827,7 +840,7 @@ window.PRODUCTOS = {archivo: "preferencias.json",
             ("Depósito", "Paraguay guarda el Acuerdo por el MERCOSUR", "El Gobierno de Paraguay es el depositario por el MERCOSUR y notifica a los demás la fecha de entrada en vigor.", "Artículos 33 y 34"),
             ("30.000 t", "cupo de aceite de soja en bruto solo para Paraguay", "India da a Paraguay un cupo anual de 30.000 toneladas de aceite de soja en bruto con un margen de preferencia del 10%. Paraguay, a su vez, ofrece cupos de 250 t de coco seco y 100 t de semillas de comino.", "Anexo II, línea 14, y Anexo I, líneas 3 y 5"),
             ("Inglés", "el texto que prevalece", "El Acuerdo se firmó en español, portugués e inglés; en caso de duda, prevalece el inglés.", "Cierre del Acuerdo")],
-        productos=BUSCA.format(texto="La preferencia es la parte del arancel que se descuenta: con 100%, no se paga arancel. Los códigos son de 2002, cuando se armaron las listas, y no siempre coinciden con los actuales. "
+        productos=BUSCA.format(texto="La preferencia es la parte del arancel que se descuenta: con 100%, no se paga arancel. Los códigos siguen la nomenclatura de 2002 y no siempre coinciden con los actuales. "
                                "Las listas están en inglés: conviene buscar por código. Entre paréntesis va la traducción de los productos con cupo propio de Paraguay.", ej="1507, 4107, 2933, soja"),
         script="""<script>
 window.PRODUCTOS = {archivo: "preferencias.json",
@@ -944,7 +957,7 @@ window.PRODUCTOS = {archivo: "preferencias.json",
                ("15/09/2025", "La Gaceta Oficial N° 212 publica la Ley.", False),
                ("01/02/2026", "Entra en vigor para Paraguay, según el Ministerio de Relaciones Exteriores.", False)],
         disposiciones=[
-            ("Depositario", "Paraguay guarda el Acuerdo", "El Gobierno de la República del Paraguay actúa como depositario del Acuerdo.", "Capítulo 19"),
+            ("Depósito", "Paraguay guarda el Acuerdo", "El Gobierno de la República del Paraguay actúa como depositario del Acuerdo.", "Capítulo 19"),
             ("País por país", "cómo entra en vigor", "Entra en vigor el primer día del segundo mes después de que Singapur y al menos un Estado del MERCOSUR depositen su ratificación; para los demás, el primer día del segundo mes después de su propio depósito.", "Capítulo 19"),
             ("Indicaciones geográficas", "nombres paraguayos protegidos", "La lista de Paraguay incluye, entre otros, Chipa de Coronel Bogado, Chipa Barrero, Palmito Paraguayo y Naranja de Itapúa; esa parte rige cuando estén protegidos en Paraguay.", "Anexo 15A-1"),
             ("Categoría 0", "arancel cero desde el inicio", "Los bienes de la categoría «0» quedan libres de aranceles desde la entrada en vigor; las categorías 4, 8, 10 y 15 se desgravan en etapas anuales hasta el año indicado; la «X» queda excluida.", "Anexo 2-A")],

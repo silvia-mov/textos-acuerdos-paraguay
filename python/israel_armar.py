@@ -93,7 +93,8 @@ def main():
     pd.DataFrame(filas).to_csv(sal / "catalogo.csv", index=False, encoding="utf-8-sig")
     (sal / "textos.json").write_text(json.dumps(textos, ensure_ascii=False), encoding="utf-8")
     (sal / "indice.json").write_text(json.dumps([{k: v for k, v in t.items() if k != "texto"} for t in textos], ensure_ascii=False), encoding="utf-8")
-    print(f"israel: {len(filas)} documentos; MERCOSUR {nm}, Israel {ni}, condiciones para Paraguay {npy}")
+    import israel_revision
+    israel_revision.revisar()
 
 
 if __name__ == "__main__":
