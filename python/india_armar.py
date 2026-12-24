@@ -1,6 +1,7 @@
 """Arma docs/india: Acuerdo de Comercio Preferencial MERCOSUR–India, texto en español de la Ley N° 3.317/2007 (Paraguay),
 tomado de la página de la ley en la BACN (datos/india_bacn_ley3317.txt). La ley aprueba el Acuerdo de 2004; sus Anexos I a V
-(listas, origen, salvaguardias, controversias) se firmaron en 2005 y no figuran en ella.
+(listas, origen, salvaguardias, controversias) se firmaron en 2005. Los Anexos III a V se reemplazan después por un texto
+digital comprobado con el OCR de la ley (ver india_revision.py).
 Uso: python python/india_armar.py"""
 import json
 import re
@@ -86,7 +87,8 @@ def main():
     pd.DataFrame(filas).to_csv(sal / "catalogo.csv", index=False, encoding="utf-8-sig")
     (sal / "textos.json").write_text(json.dumps(textos, ensure_ascii=False), encoding="utf-8")
     (sal / "indice.json").write_text(json.dumps([{k: v for k, v in t.items() if k != "texto"} for t in textos], ensure_ascii=False), encoding="utf-8")
-    print("india:", len(filas), "documentos")
+    import india_revision
+    india_revision.revisar()
 
 
 if __name__ == "__main__":

@@ -168,7 +168,7 @@ def documentos_ace58(orden):
 
 ROTULOS = (("aladi.org", "Original ALADI (PDF)"), ("sice.oas.org", "Página del SICE"), ("tlc.gov.co", "Página del Ministerio de Comercio de Colombia"),
            ("gacetaoficial", "Gaceta Oficial"), ("gov.br", "Página de Siscomex"), ("justia.com", "Texto en Justia Paraguay"),
-           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"))
+           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"))
 
 
 def documentos_ace59(orden, cat=None):
@@ -189,7 +189,7 @@ def documentos_ace59(orden, cat=None):
                 continue
             if r.LECTURA.startswith("en tabla: "):
                 f = "tablas/" + r.LECTURA.removeprefix("en tabla: ")
-                li.append(f'<li><span><a href="{f}.xlsx" download>{e(r.TITULO)}</a><div class="det">{e(r.SINTESIS)}<br>lista · {r.PAGINAS} pág. · Tabla: {e(r.REVISION)}<br>'
+                li.append(f'<li><span><a href="{f}.xlsx" download>{e(r.TITULO)}</a><div class="det">{e(r.SINTESIS)}<br>lista{f" · {r.PAGINAS} pág." if r.PAGINAS else ""} · Tabla: {e(r.REVISION)}<br>'
                           f'<a href="{f}.csv" download>Descargar CSV{nombre}</a> · <a href="{f}.xlsx" download>Descargar Excel{nombre}</a> · {original}</div></span></li>')
                 continue
             fechas = " · ".join(f"{n}: {v}" for n, v in (("Firma", r.FECHA_FIRMA), ("Depósito en la ALADI", r.FECHA_DEPOSITO),
@@ -272,7 +272,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62", "sacu") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62", "sacu", "india") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -811,8 +811,10 @@ window.PRODUCTOS = {archivo: "preferencias.json",
         descripcion="El Acuerdo de Comercio Preferencial entre el MERCOSUR y la India en español, tal como lo aprobó Paraguay por la Ley N° 3.317/2007, con sus anexos y las listas de concesiones de ambas partes.",
         h1="El acuerdo del MERCOSUR con la <em>India</em>, completo y en un solo lugar",
         lead="El texto del Acuerdo de Comercio Preferencial, tomado de la Ley N° 3.317/2007 de Paraguay (Biblioteca y Archivo Central del Congreso). "
-             "Es un acuerdo de preferencias fijas sobre una lista limitada de productos, pensado como primer paso hacia el libre comercio.",
-        kpis=[("25/01/2004", "firmado en Nueva Delhi"), ("20/09/2007", "promulgada la Ley N° 3.317, que lo aprueba en Paraguay"),
+             "Y la preferencia de cada producto. Es un acuerdo de preferencias fijas sobre una lista limitada de productos, pensado como primer paso hacia el libre comercio.",
+        kpis=[("450", "productos en los que India da una preferencia (336 con 20%, 93 con 10% y 21 con 100%)"),
+              ("452", "productos en los que Paraguay da una preferencia a India (394 con 10%, 45 con 20% y 13 con 100%)"),
+              ("25/01/2004", "firmado en Nueva Delhi"), ("20/09/2007", "promulgada la Ley N° 3.317, que lo aprueba en Paraguay"),
               ("01/06/2009", "entra en vigor"), kpi_uso("IN", "India")],
         linea=[("25/01/2004", "Firma del Acuerdo en Nueva Delhi.", False),
                ("19/03/2005", "Se firma el Acta con los Anexos I a V (listas de concesiones, reglas de origen, salvaguardias y solución de controversias).", False),
@@ -825,19 +827,28 @@ window.PRODUCTOS = {archivo: "preferencias.json",
             ("Depósito", "Paraguay guarda el Acuerdo por el MERCOSUR", "El Gobierno de Paraguay es el depositario por el MERCOSUR y notifica a los demás la fecha de entrada en vigor.", "Artículos 33 y 34"),
             ("30.000 t", "cupo de aceite de soja en bruto solo para Paraguay", "India da a Paraguay un cupo anual de 30.000 toneladas de aceite de soja en bruto con un margen de preferencia del 10%. Paraguay, a su vez, ofrece cupos de 250 t de coco seco y 100 t de semillas de comino.", "Anexo II, línea 14, y Anexo I, líneas 3 y 5"),
             ("Inglés", "el texto que prevalece", "El Acuerdo se firmó en español, portugués e inglés; en caso de duda, prevalece el inglés.", "Cierre del Acuerdo")],
+        productos=BUSCA.format(texto="La preferencia es la parte del arancel que se descuenta: con 100%, no se paga arancel. Los códigos son de 2002, cuando se armaron las listas, y no siempre coinciden con los actuales. "
+                               "Las listas están en inglés: conviene buscar por código. Entre paréntesis va la traducción de los productos con cupo propio de Paraguay.", ej="1507, 4107, 2933, soja"),
+        script="""<script>
+window.PRODUCTOS = {archivo: "preferencias.json",
+  columnas: ["Código", "Producto", "Quién da la preferencia", "Preferencia"],
+  fila: r => [r[0], esc(r[1]), r[2] ? "Paraguay a India" : "India a Paraguay",
+    `<b>${r[3]}%</b>` + (r[4] ? `<br><span class="chica">Cupo de Paraguay: ${esc(r[4])}</span>` : "")]};
+</script>""",
         ejemplo="Por ejemplo: salvaguardia, reglas de origen, Comité Conjunto, antidumping",
         grupos=["Acuerdo", "Ley paraguaya", "Anexos", "Listas de concesiones"],
         descargas=[("Anexo I: lo que el MERCOSUR otorga a India (452 líneas, con los cupos de Paraguay)", "tablas/anexo_1_mercosur_otorga_a_india"),
                    ("Anexo II: lo que India otorga al MERCOSUR (450 líneas, con el cupo para Paraguay)", "tablas/anexo_2_india_otorga_al_mercosur")],
-        nota_docs="El Acuerdo se tomó de la página de la ley en la BACN; los Anexos III a V, del PDF de la ley en la BACN, leído con OCR (puede tener errores de lectura). Ante cualquier duda, vale el original.",
-        nota_pdf='El PDF original no se publica aquí: está en la <a href="https://www.bacn.gov.py/leyes-paraguayas/3367/">Biblioteca y Archivo Central del Congreso (BACN)</a>.',
-        fuente_pie="Ley N° 3.317/2007, Biblioteca y Archivo Central del Congreso de la Nación (BACN); fecha de vigencia: SICE (OEA)",
+        nota_docs="Cada documento tiene el enlace a su fuente y dice cómo se comprobó. Ante cualquier duda, vale el original.",
+        nota_pdf='El PDF de la ley no se publica aquí: está en la <a href="https://www.bacn.gov.py/leyes-paraguayas/3367/">Biblioteca y Archivo Central del Congreso (BACN)</a>.',
+        fuente_pie="Ley N° 3.317/2007, Biblioteca y Archivo Central del Congreso de la Nación (BACN); Ley 18.433 de Uruguay (IMPO); Ministerio de Economía y Finanzas de Uruguay; listas de Brasil (Siscomex); fecha de vigencia: SICE (OEA)",
         como="<p>Se usó la <b>Ley N° 3.317/2007</b>, con la que Paraguay aprobó el Acuerdo, tomada de la página de la ley en la BACN, que la trae como texto, sin OCR.</p>"
-             "<p>El PDF de la ley en la BACN (52 páginas) trae también el Acta del 19/03/2005 y los cinco anexos. Los <b>Anexos III, IV y V</b> (reglas de origen, salvaguardias "
-             "y solución de controversias) están en español y se leyeron con OCR.</p>"
-             "<p>Las listas de concesiones (<b>Anexos I y II</b>) están en inglés en la ley y en todas las fuentes oficiales que revisé (MRE, BACN, Ministerio de Economía de Uruguay, IMPO); "
-             "no las encontré en español. Las tablas se armaron con las copias con texto que publica el Ministerio de Economía y Finanzas de Uruguay, iguales a las de la ley. "
-             "La columna <code>SOLO_PARAGUAY</code> marca los cupos que rigen solo para Paraguay. La fecha de entrada en vigor es la del SICE.</p>"),
+             "<p>El PDF de la ley trae también el Acta del 19/03/2005 y los cinco anexos, escaneados. Los <b>Anexos III, IV y V</b> se tomaron del texto digital de la "
+             "<a href=\"https://www.impo.com.uy/bases/leyes-internacional/18433-2008/1\">ley de Uruguay</a> (Ley 18.433), que es el mismo documento, y se compararon palabra por palabra con la lectura de la ley de Paraguay. "
+             "La única diferencia de forma es que la ley de Paraguay escribe algunos números también en letras.</p>"
+             "<p>Las listas de concesiones (<b>Anexos I y II</b>) están en inglés en todas las fuentes que revisé en español (MRE, BACN, Ministerio de Economía de Uruguay, IMPO). "
+             "Las tablas salen de las copias con texto del Ministerio de Economía y Finanzas de Uruguay. Se compararon con las listas que publica <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-india\">Brasil</a>: "
+             "los 902 códigos y sus preferencias son iguales. La columna <code>SOLO_PARAGUAY</code> marca los cupos que rigen solo para Paraguay. La fecha de entrada en vigor es la del SICE.</p>"),
     dict(
         carpeta="efta", sigla="AELC (EFTA)", nombre="MERCOSUR–EFTA", socio="Islandia, Liechtenstein, Noruega y Suiza",
         titulo_linea="De la firma a la entrada en vigor",
@@ -961,7 +972,7 @@ def portada():
                 ("ue", "Unión Europea", "MERCOSUR–Unión Europea", "Acuerdo Interino de Comercio: texto completo y los cronogramas de desgravación en tablas, con el arancel de partida de Paraguay.", "Texto y listas"),
                 ("singapur", "Singapur", "MERCOSUR–Singapur", "Texto en español de la Ley N° 7.522/2025, vigente para Paraguay desde el 01/02/2026 (sin las listas arancelarias).", "Texto"),
                 ("efta", "EFTA", "MERCOSUR–EFTA", "Texto completo en español del acuerdo con Islandia, Liechtenstein, Noruega y Suiza (firmado en 2025, sin vigencia para Paraguay).", "Texto"),
-                ("india", "India", "MERCOSUR–India", "Texto del Acuerdo de Comercio Preferencial, de la Ley N° 3.317/2007.", "Texto"),
+                ("india", "India", "MERCOSUR–India", "Texto, 5 anexos y la preferencia de cada producto entre Paraguay e India.", "Texto y preferencias"),
                 ("israel", "Israel", "MERCOSUR–Israel", "Texto completo en español, las listas de concesiones y los cupos propios de Paraguay.", "Texto y listas"),
                 ("egipto", "Egipto", "MERCOSUR–Egipto", "Texto del Tratado en español y las listas de desgravación con la categoría de Paraguay.", "Texto y listas"),
                 ("taiwan", "Taiwán", "Paraguay–Taiwán", "Texto, la lista de 54 productos con arancel cero en Taiwán y las reglas de origen.", "Texto y listas"),

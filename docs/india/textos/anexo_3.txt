@@ -1,458 +1,241 @@
+[Nota de esta página: no forma parte del documento. La fórmula del artículo 5 se escribió en un solo renglón, según el original. Fuente: https://www.impo.com.uy/bases/leyes-internacional/18433-2008/1]
+[Fin de la nota. Desde aquí, el texto del documento.]
+
 ANEXO III
+
 REGLAS DE ORIGEN
 
-SECCION |
+SECCION I
+
 PROVISIONES GENERALES
 
-Artículo 1.
-Definiciones:'
+Artículo 1. Definiciones:1
+
 A los efectos de este Anexo:
 
-a) “capítulos”, "partidas" y “sub-partidas” se refiere a los capítulos, partidas y
-sub-partidas (código de dos, cuatro y seis dígitos respectivamente) utilizados en la
-nomenclatura que constituyen el Sistema Armonizado o “SA”;
+(a) "capítulos", "partidas" y "sub-partidas" se refiere a los capítulos, partidas y sub-partidas (código de dos, cuatro y seis dígitos respectivamente) utilizados en la nomenclatura que constituyen el Sistema Armonizado o "SA";
 
-b) “Precio CIF” se refiere al precio pagado al exportador por el producto cuando
-los bienes traspasan la rampa del buque en el puerto de importación. El exportador
-debe pagar los costos y fletes necesarios para entregar los bienes en el puerto de
-destino designado;
+(b) "Precio CIF" se refiere al precio pagado al exportador por el producto cuando los bienes traspasan la rampa del buque en el puerto de importación. El exportador debe pagar los costos y fletes necesarios para entregar los bienes en el puerto de destino designado;
 
-c) “clasificación” se refiere a la clasificación de un producto o material en una
-sub -partida específica del Sistema Armonizado a nivel de 6 dígitos y la respectiva
-nomenclatura nacional de las Partes Signatarias a nivel de 8 dígitos;
+(c) "clasificación" se refiere a la clasificación de un producto o material en una sub -partida específica del Sistema Armonizado a nivel de 6 dígitos y la respectiva nomenclatura nacional de las Partes Signatarias a nivel de 8 dígitos;
 
-d) “valor de aduana” se refiere al valor determinado de conformidad con el
-Artículo VIl del Acuerdo de Implementación del Artículo VIl del GATT de 1994
-(Acuerdo de Valorización Aduanera de la OMC);
+(d) "valor de aduana" se refiere al valor determinado de conformidad con el Artículo VII del Acuerdo de Implementación del Artículo VII del GATT de 1994 (Acuerdo de Valorización Aduanera de la OMC);
 
-e) “Precio FOB” se refiere al precio pagado al exportador por el producto
-cuando los bienes traspasan la rampa del buque en el puerto de embarque
-designado, momento a partir del cual el importador asume todos los costos,
-incluyendo los gastos necesarios del embarque;
+(e) "Precio FOB" se refiere al precio pagado al exportador por el producto cuando los bienes traspasan la rampa del buque en el puerto de embarque designado, momento a partir del cual el importador asume todos los costos, incluyendo los gastos necesarios del embarque;
 
-f) “bienes” se refiere tanto a materiales como a productos;
+(f) " bienes" se refiere tanto a materiales como a productos
 
-g) “Sistema Armonizado” se refiere a la nomenclatura, que componen el
-Sistema Armonizado de Designación y Codificación de Mercaderías, incluyendo los
-capítulos y su correspondiente código, notas de secciones y notas de capítulos así
-como las Normas Generales para su interpretación;
+(g) "Sistema Armonizado"; se refiere a la nomenclatura, que componen el Sistema Armonizado de Designación y Codificación de Mercaderías, incluyendo los capítulos y su correspondiente código, notas de secciones y notas de capítulos así como las Normas Generales para su interpretación;
 
-h) “fabricación” se refiere a cualquier tipo de elaboración o procesamiento,
-incluyendo montaje u operaciones específicas;
+(h) "fabricación" se refiere a cualquier tipo de elaboración o procesamiento, incluyendo montaje u operaciones específicas;
 
-i) “material” se refiere a materias primas, ingredientes, partes, componentes,
+(i) "material" se refiere a materias primas, ingredientes, partes, componentes, submontajes y/o bienes que se incorporan físicamente a otro bien o que se someten a un proceso para la producción de otro bien;
 
-submontajes y/o bienes que se incorporan físicamente a otro bien o que se someten
-a un proceso para la producción de otro bien;
+(j) "producto" se refiere al producto fabricado, aunque esté destinado para ser utilizado posteriormente en otro proceso de producción;
 
-1 La presente lista de definiciones no es exhaustiva. Se incluirán nuevas definiciones cuando sea IS /
+(k) El "territorio de India" se refiere al territorio de la República de la India incluyendo las aguas territoriales y el espacio aéreo de dichas aguas y demás zonas marítimas incluyendo la Zona Económica Exclusiva y la Plataforma Continental sobre la cual la República de la India tiene soberanía, derechos soberanos o jurisdicción exclusiva de conformidad con sus leyes en vigor, la Convención de las Naciones Unidas de 1982 sobre Derecho del Mar y el derecho internacional;
 
-da | yA Y —
+El "territorio" de los Estados Miembros del MERCOSUR, significa el territorio de los Estados Miembros del MERCOSUR incluyendo sus respectivas aguas territoriales y el espacio aéreo de dichas aguas y demás zonas marítimas incluyendo las Zonas Económicas Exclusivas y la Plataforma Continental sobre las cuales tienen, respectivamente, soberanía, derechos soberanos o jurisdicción exclusiva de conformidad con sus leyes vigentes, la Convención de las Naciones Unidas de 1982 sobre Derecho del Mar y el derecho internacional;
 
-j) “producto” se refiere al producto fabricado, aunque esté destinado para ser
-utilizado posteriormente en otro proceso de producción;
+(l) "valor de los materiales originarios" se refiere al valor de los materiales tal como se encuentra definido en el valor FOB.
 
-k) El “territorio de India” se refiere al territorio de la República de la India
-incluyendo las aguas territoriales y el espacio aéreo de dichas aguas y demás zonas
-marítimas incluyendo la Zona Económica Exclusiva y la Plataforma Continental
-sobre la cual la República de la India tiene soberanía, derechos soberanos o
-jurisdicción exclusiva de conformidad con sus leyes en vigor, la Convención de las
-Naciones Unidas de 1982 sobre Derecho del Mar y el derecho internacional;
+SECCION II
 
-El “territorio” de los Estados Miembros del MERCOSUR, significa el territorio de
-los Estados Miembros del MERCOSUR incluyendo sus respectivas aguas
-territoriales y el espacio aéreo de dichas aguas y demás zonas marítimas
-incluyendo las Zonas Económicas Exclusivas y la Plataforma Continental sobre las
-cuales tienen, respectivamente, soberanía, derechos soberanos o jurisdicción
-exclusiva de conformidad con sus leyes vigentes, la Convención de las Naciones
-Unidas de 1982 sobre Derecho del Mar y el derecho internacional;
-
-I) “valor de los materiales originarios” se refiere al valor de los materiales tal
-como se encuentra definido en el valor FOB.
-
-SECCION Il
 CRITERIOS DE BIENES ORIGINARIOS
 
-Artículo 2
-Requisitos Generales
+Artículo 2. Requisitos Generales
 
-1. Alos efectos de la implementación de este Acuerdo, los siguientes bienes serán
+1. A los efectos de la implementación de este Acuerdo, los siguientes bienes serán considerados como originarios de las Partes Signatarias:
 
-considerados como originarios de las Partes Signatarias:
+(a) Los bienes totalmente producidos u obtenidos en el territorio de las Partes Signatarias definidos en el Artículo 4 de este Anexo;
 
-mano.
+(b) Los bienes que no estén totalmente producidos en el territorio de la Parte Signataria, siempre que dichos productos sean elegibles en virtud del Artículo 3 o del Artículo 5 en consonancia con el Artículo 6 del presente Anexo.
 
-a) Los bienes totalmente producidos u obtenidos en el territorio de las Partes
-Signatarias definidos en el Artículo 4 de este Anexo;
+2. Lo establecido en el párrafo 1 anterior, excluyen bienes usados o de segunda mano.
 
-b) Los bienes que no estén totalmente producidos en el territorio de la Parte
-Signataria, siempre que dichos productos sean elegibles en virtud del Artículo 3 o
-del Artículo 5 en consonancia con el Artículo 6 del presente Anexo.
+Artículo 3. Acumulación de Origen
 
-2. Lo establecido en el párrafo 1 anterior, excluyen bienes usados o de segunda
-Artículo 3
+Los bienes originarios de cualquiera de las Partes Signatarias, cuando sean utilizados como insumo para un producto terminado en otra Parte Signataria, serán considerados como originarios de esta última Parte.
 
-Acumulación de Origen
+Artículo 4. Bienes totalmente producidos u obtenidos
 
-Los bienes originarios de cualquiera de las Partes Signatarias, cuando sean
+Los siguientes bienes serán considerados totalmente producidos u obtenidos en el territorio de cualquiera de las Partes Signatarias:
 
-utilizados como insumo para un producto terminado en otra Parte Signataria, serán
-considerados como originarios de ésta última Parte.
+(a) productos minerales extraídos del suelo o subsuelo de cualquiera de las Partes Signatarias, incluyendo su mar territorial, su plataforma continental o su zona económica exclusiva;
 
-Artículo 4
-Bienes totalmente producidos u obtenidos
+(b) plantas2 y productos vegetales cultivados, cosechados, recolectados u obtenidos allí, incluyendo el mar territorial, la plataforma continental o la zona económica exclusiva;
 
-Los siguientes bienes serán considerados totalmente producidos u obtenidos en el
+(c) animales vivos 3 nacidos y criados allí, incluyendo la acuicultura;
 
-territorio de cualquiera de las Partes Signatarias: 7
+(d) productos obtenidos de animales vivos tal como en el inciso (c) precedente;
 
-/dal
+(e) animales3 y productos obtenidos de la caza, trampa, recolección, pesca y captura; inclusive en las aguas territoriales, plataforma continental o zona económica exclusiva;
 
-To LL
+(f) desechos y desperdicios resultantes de la utilización, consumo o procesos de fabricación realizados en el territorio de cualquiera de las Partes, siempre que sean aptos únicamente para la recuperación de materia prima;
 
-a) productos minerales extraídos del suelo o subsuelo de cualquiera de las
-Partes Signatarias, incluyendo su mar territorial, su plataforma continental o su zona
-económica exclusiva;
+(g) los productos obtenidos del fondo del mar y del subsuelo más allá de los límites de la jurisdicción nacional son considerados:
 
-b) plantas? y productos vegetales cultivados, cosechados, recolectados u
-obtenidos allí, incluyendo el mar territorial, la plataforma continental o la zona
-económica exclusiva;
+* Totalmente obtenidos en el Estado que tiene los derechos de la explotación concedidos por la Autoridad Internacional de los Fondos Marinos.
 
-c) animales vivos * nacidos y criados allí, incluyendo la acuicultura;
-d) productos obtenidos de animales vivos 3 tal como en el inciso c) precedente;
+* Totalmente obtenido en el Estado que patrocina una persona física o jurídica que tiene derechos de explotación, concedido por la Autoridad Internacional de los Fondos Marinos.
 
-e) animales? y productos obtenidos de la caza, trampa, recolección, pesca y
-captura; inclusive en las aguas territoriales, plataforma continental o zona
-económica exclusiva;
+(h) bienes producidos en cualquiera de las Partes exclusivamente para los productos especificados en literales (a) a (g).
 
-f) desechos y desperdicios resultantes de la utilización, consumo o procesos de
-fabricación realizados en el territorio de cualquiera de las Partes, siempre que sean
-aptos únicamente para la recuperación de materia prima;
+Artículo 5. Productos que no son totalmente producidos u obtenidos
 
-g) los productos obtenidos del fondo del mar y del subsuelo más allá de los
-límites de la jurisdicción nacional son considerados:
+1.- A los efectos del Artículo. 2.I.(b), los productos listados en el Anexo I y Anexo II serán considerados originarios cuando el valor CIF de los materiales no originarios de países que no sean las Partes Signatarias o de origen indeterminado, utilizados en su fabricación, no exceda el 40% del valor FOB del producto final y el proceso final de fabricación sea realizado en el territorio de la Parte exportadora sujeto a lo establecido en el artículo 6.
 
-+ Totalmente obtenidos en el Estado que tiene los derechos de la
-explotación concedidos por la Autoridad Internacional de los Fondos Marinos.
+2.- A los efectos de la determinación del valor CIF de los materiales no originarios para países sin litoral marítimo, el puerto de destino de los productos no originarios importados será el primer puerto fluvial o marítimo localizado en cualquiera de las demás Partes Signatarias.
 
-e Totalmente obtenido en el Estado que patrocina una persona física o
-jurídica que tiene derechos de explotación, concedido por la Autoridad
-Internacional de los Fondos Marinos.
+3.- El valor de los materiales, las partes o productos no originarios será el siguiente:
 
-h) bienes producidos en cualquiera de las Partes exclusivamente para los
-productos especificados en literales a) a 9).
+i) El valor CIF al momento de la importación de los productos cuando ello pueda probarselo
 
-Artículo 5
-Productos que no son totalmente producidos u obtenidos
+ii) El primer precio establecido que se haya pagado por los productos de origen indeterminado en el territorio de la Parte Signataria donde se realice la elaboración o proceso
 
-4. Alos efectos del Artículo 2.1 b), los productos listados en el Anexo | y Anexo ll
+4.- La fórmula para el valor agregado del 60% es la siguiente:
 
-serán considerados originarios cuando el valor CIF de los materiales no originarios de
-países que no sean las Partes Signatarias o de origen indeterminado, utilizados en su
-fabricación, no exceda el 40% del valor FOB del producto final y el proceso final de
-fabricación sea realizado en el territorio de la Parte exportadora sujeto a lo establecido en
-el Artículo 6.
+[(Valor de importación de los materiales, partes o productos no originarios + Valor de materiales, partes o productos de origen indeterminado) / Precio FOB] x 100% ≤ 40%
 
-2. Alos efectos de la determinación del valor CIF de los materiales no originarios
+Artículo 6. Procesos u operaciones consideradas insuficientes para conferir carácter originario
 
-para países sin litoral marítimo, el puerto de destino de los productos no originarios
-importados será el primer puerto fluvial o marítimo localizado en cualquiera de las demás
-Partes Signatarias.
+En el caso de productos que tengan materiales no originarios, las operaciones que se indican a continuación se considerarán elaboraciones y transformaciones insuficientes para conferir el carácter de productos originarios, ya sea que se cumplan o no los requisitos del artículo 5:
 
-2 Plantas se refiere a todo el reino vegetal, incluyendo productos forestales, frutas, flores, vegetales, árboles, algas
-marinas y hongos.
+(a) las operaciones de preservación destinadas a garantizar la conservación de los productos en buen estado durante su transporte y almacenamiento tales como ventilación, secado, refrigeración, inmersión en agua salada o sulfurosa o en otras soluciones acuosas, extracción de las partes deterioradas y operaciones similares;
 
-3 Los animales a que se refieren los párrafos c), d) y e) abarcan todo el reino animal incluyendo mamiferos, aves,
+(b) la dilución en agua o en otra sustancia que no altere materialmente las características del producto;
 
-peces, crustáceos, moluscos y reptiles.
+(c) las operaciones simples tales como la remoción de polvo, cernido, tamizado, selección, clasificación, nivelado, equiparación, lavado, pintura, desgranado y descascarados, rebanado y corte;
 
-Y) 22/
+(d) simples cambios de embalaje, desarmado y armado de embalaje;
 
-3. El valor de los materiales, las partes o productos no originarios será el siguiente:
+(e) el simple envasado en botellas, frascos, bolsas, estuches y cajas o la colocación sobre tarjetas o tablero, y cualquier otra operación sencilla de envasado;
 
-i) El valor CIF al momento de la importación de los productos cuando ello
-pueda probarse: o
+(f) la colocación o impresión de marcas, etiquetas, logos y otros signos distintivos similares en los productos o en sus envases;
 
-ii) El primer precio establecido que se haya pagado por los productos de origen
-indeterminado en el territorio de la Parte Signataria donde se realice la elaboración o
-proceso.
+(g) la simple limpieza, inclusive la remoción de óxido, grasa, pintura u otros recubrimientos;
 
-4. La formula para el valor agregado del 60% es la siguiente:
+(h) el simple ensamblaje de partes para formar un producto completo o el desarmado del producto en partes, en concordancia con la Regla General 2a del Sistema Armonizado;
 
-Valor de importación de Valor de materiales, partes
-los materiales, partes o + oproductos de origen
+(i) sacrificio de animales;
 
-productos no originarios indeterminado 100% < 40%
+(j) simple mezclas de productos, siempre que las características del producto obtenido no sea esencialmente diferente de las de los productos mezclados
 
-Precio FOB
+(k) aplicación de aceites;
 
-Artículo 6
-Procesos u operaciones consideradas insuficientes para conferir carácter originario
+(l) la combinación de dos o más de las operaciones especificadas precedentemente.
 
-En el caso de productos que tengan materiales no originarios, las operaciones que
-se indican a continuación se considerarán elaboraciones y transformaciones insuficientes
-para conferir el carácter de productos originarios, ya sea que se cumplan o no los
-requisitos del Artículo 5:
+Artículo 7. Accesorios, repuestos y herramientas
 
-a) las operaciones de preservación destinadas a garantizar la conservación de
-los productos en buen estado durante su transporte y almacenamiento tales como
-ventilación, secado, refrigeración, inmersión en agua salada o sulfurosa o en otras
-soluciones acuosas, extracción de las partes deterioradas y operaciones similares;
+1. Los accesorios, repuestos o herramientas entregados con el bien que formen parte de los accesorios, repuestos o herramientas estándar del bien, serán considerados originarios si el bien es originario y no serán tomados en cuenta para determinar si los materiales originarios utilizados en la producción del bien son sometidos al cambio correspondiente en la clasificación arancelaria, siempre que:
 
-b) la dilución en agua o en otra sustancia que no altere materialmente las
-características del producto;
+a) los accesorios, repuestos o herramientas que no se facturen por separado del bien, aunque estuvieran detallados por separado en la factura;
 
-c) las operaciones simples tales como la remoción de polvo, cernido, tamizado,
-selección, clasificación, nivelado, equiparación, lavado, pintura, desgranado y
-descascarados, rebanado y corte;
+b) las cantidades y valor de los accesorios, repuestos o herramientas sean los habituales con relación al bien.
 
-d) simples cambios de embalaje, desarmado y armado de embalaje;
+2. Cada Parte Signataria dispondrá que si un bien está sujeto a un requisito de valor agregado, el valor de los accesorios, repuestos, o las herramientas será tenido en cuenta como material originario o no originario, según sea el caso, para calcular el valor agregado.
 
-e) el simple envasado en botellas, frascos, bolsas, estuches y cajas o la
-colocación sobre tarjetas o tablero, y cualquier otra operación sencilla de envasado;
+Artículo 8. Materiales Fungibles.
 
-f) la colocación o impresión de marcas, etiquetas, logos y otros signos
-distintivos similares en los productos o en sus envases;
+1. Con el fin de establecer si un producto es originario cuando en su fabricación se utilizan materiales fungibles originarios y no originarios, mezclados o combinados físicamente, el origen de tales materiales se puede determinar por cualquiera de los métodos de gestión de inventario aplicados por la Parte Signataria.
 
-g) la simple limpieza, inclusive la remoción de óxido, grasa, pintura u otros
-recubrimientos;
+2. Cuando surjan costos considerables o dificultades sustanciales para mantener inventarios separados de materiales originarios y no originarios que sean idénticos e intercambiables, las autoridades aduaneras podrán, a petición escrita de los interesados, autorizar el uso del método denominado "segregación contable" para administrar estos inventarios.
 
-h) el simple ensamblaje de partes para formar un producto completo o el
-desarmado del producto en partes, en concordancia con la Regla General 2a del
+3. Este método deberá garantizar que el número de productos obtenidos que pudieran ser considerados como "originarios" sea el mismo que se hubiera obtenido si los inventarios hubieran sido separados físicamente.
 
-Sistema Armonizado; /
-—
+4. Las autoridades aduaneras podrán conceder esta autorización, sujeto a cualquier condición que consideren apropiada.
 
-i) sacrificio de animales; WA Y
+5. Este método será registrado de acuerdo con los principios de contabilidad generalmente aceptados aplicables en el país en el cual el producto es fabricado.
 
-/dal
+6. El beneficiario de esta facilidad puede emitir o solicitar pruebas de origen, según sea el caso, para la cantidad de productos que puedan ser considerados como originarios. A petición de las autoridades aduaneras, los beneficiarios proporcionarán una declaración de cómo han sido administradas esas cantidades.
 
-j) simple mezclas de productos, siempre que las características del producto
-obtenido no sea esencialmente diferente de las de los productos mezclados;
+7. Las autoridades aduaneras vigilarán el uso de la autorización y podrán retirarla en cualquier momento si el beneficiario hiciere uso inapropiado de ella en cualquier forma o si no cumpliere con cualquiera de las otras condiciones establecidas en este Anexo.
 
-k) aplicación de aceites;
+Artículo 9. Conjuntos
 
-I) la combinación de dos o más de las operaciones especificadas
-precedentemente.
+Los conjuntos, según se definen en la Regla General 3 del Sistema Armonizado, se considerarán como originarios cuando todos los componentes del producto sean originarios. Sin embargo, cuando un conjunto esté compuesto de productos originarios y no originarios se considerará como originario en su conjunto, siempre que el valor CIF de los productos no originarios no exceda del 15 por ciento del precio FOB del conjunto.
 
-Artículo 7
-Accesorios, repuestos y herramientas
+Artículo 10. Envasado y Material para envasar para la venta al por menor
 
-1. Los accesorios, repuestos o herramientas entregados con el bien que formen
-parte de los accesorios, repuestos o herramientas estándar del bien, serán considerados
-originarios si el bien es originario y no serán tomados en cuenta para determinar si los
-materiales originarios utilizados en la producción del bien son sometidos al cambio
-correspondiente en la clasificación arancelaria, siempre que:
+1. Los envases y el material para envasado para la venta al por menor, cuando estén clasificados junto con el producto envasado, según la Regla General 5 (b) del Sistema Armonizado, no deberán ser tomados en cuenta a los efectos de determinar si todos los materiales no originarios usados en la fabricación de un producto satisfacen el criterio de cambio de clasificación arancelaria que corresponda a dicho producto.
 
-a) los accesorios, repuestos o herramientas que no se facturen por separado
-del bien, aunque estuvieran detallados por separado en la factura;
+2. Si el producto está sujeto a un criterio de porcentaje ad valorem, el valor de los envases y material para envasar para la venta al por menor será tomado en cuenta a los efectos de su calificación como originario, en caso que, a fines aduaneros, dichos envase reciban el mismo tratamiento.
 
-b) las cantidades y valor de los accesorios, repuestos o herramientas sean los
-habituales con relación al bien.
+Artículo 11. Contenedores y materiales de embalaje para el transporte
 
-2. Cada Parte Signataria dispondrá que si un bien está sujeto a un requisito de
-valor agregado, el valor de los accesorios, repuestos, o las herramientas será tenido
-en cuenta como material originario o no originario, según sea el caso, para calcular
-el valor agregado.
+Los contenedores y los materiales de embalaje utilizados exclusivamente para el transporte de un producto, no se tomarán en cuenta para la determinación del origen de ningún bien, de acuerdo con la Regla General 5
 
-Artículo 8
-Materiales Fungibles
+(b) del Sistema Armonizado.
 
-4. Con el fin de establecer si un producto es originario cuando en su fabricación se
-utilizan materiales fungibles originarios y no originarios, mezclados o combinados
-físicamente, el origen de tales materiales se puede determinar por cualquiera de los
-métodos de gestión de inventario aplicados por la Parte Signataria.
+Artículo 12. Elementos neutros o materiales indirectos
 
-2. Cuando surjan costos considerables o dificultades sustanciales para mantener
-inventarios separados de materiales originarios y no originarios que sean idénticos e
-intercambiables, las autoridades aduaneras podrán, a petición escrita de los interesados,
-autorizar el uso del método denominado "segregación contable" para administrar estos
-inventarios.
+1. Los "elementos neutros" o "materiales indirectos" se refiere a los bienes usados en la producción, la prueba o la inspección de bienes que no estén físicamente incorporados en ellos, o a bienes utilizados en el mantenimiento de edificios u operación del equipo asociadas con la producción de bienes, incluyendo:
 
-3. Este método deberá garantizar que el número de productos obtenidos que
-pudieran ser considerados como "originarios" sea el mismo que se hubiera obtenido si los
-inventarios hubieran sido separados fisicamente.
+(a) energía y combustible
 
-4. Las autoridades aduaneras podrán conceder esta autorización, sujeto a
-cualquier condición que consideren apropiada.
+(b) plantas y equipamientos
 
-5. Este método será registrado de acuerdo con los principios de contabilidad
-generalmente aceptados aplicables en el país en el cual el producto es fabricado.
+(c) herramientas, matrices, máquinas y moldes
 
-6. El beneficiario de esta facilidad puede emitir o solicitar pruebas de origen, según
-sea el caso, para la cantidad de productos que puedan ser considerados como originarios.
-A petición de las autoridades aduaneras, los beneficiarios proporcionarán una declaración
-de cómo han sido administradas esas cantidades.
+(d) Partes y materiales usados en el mantenimiento de plantas, equipos y edificios
 
-7. Las autoridades aduaneras vigilarán el uso de la autorización y podrán retirarla
-en cualquier momento si el beneficiario hiciere uso inapropiado de ella en cualquier forma o
-si no cumpliere con cualquiera de las otras condiciones establecidas en este Anexo.
+(e) bienes que no entran en la composición final del producto
 
-Artículo 9
-Conjuntos
+(f) guantes, gafas, calzado, ropa, equipo de seguridad e insumos
 
-Los conjuntos, según se definen en la Regla General 3 del Sistema Armonizado, se
-considerarán como originarios cuando todos los componentes del producto sean
-originarios. Sin embargo, cuando un conjunto esté compuesto de productos originarios y no
-originarios se considerará como originario en su conjunto, siempre que el valor CIF de los
-productos no originarios no exceda del 15 (quince) por ciento del precio FOB del conjunto.
+(g) equipos, aparatos y repuestos usados para probar o inspeccionar los bienes.
 
-Artículo 10
-Envasado y Material para envasar para la venta al por menor
+2. Cada Parte Signataria asegurará que los materiales indirectos serán considerados como materiales originarios sin tener en cuenta donde son producidos. Su valor será el costo registrado en los registros contables del productor o exportador.
 
-4. Los envases y el material para envasado para la venta al por menor, cuando
-estén clasificados junto con el producto envasado, según la Regla General 5 (b) del
-Sistema Armonizado, no deberán ser tomados en cuenta a los efectos de determinar si
-todos los materiales no originarios usados en la fabricación de un producto satisfacen el
-criterio de cambio de clasificación arancelaria que corresponda a dicho producto.
+Artículo 13. Transporte directo, Tránsito y Transbordo
 
-2. Si el producto está sujeto a un criterio de porcentaje ad valorem, el valor de los
-envases y material para envasar para la venta al por menor será tomado en cuenta a los
-efectos de su calificación como originario, en caso que, a fines aduaneros, dichos envase
-reciban el mismo tratamiento.
-
-Artículo 11
-Contenedores y materiales de embalaje para el transporte
-
-Los contenedores y los materiales de embalaje utilizados exclusivamente para el
-transporte de un producto, no se tomarán en cuenta para la determinación del origen de
-ningún bien, de acuerdo con la Regla General 5 b) del Sistema Armonizado.
-
-Artículo 12
-Elementos neutros o materiales indirectos
-
-41. Los “elementos neutros” o “materiales indirectos” se refiere a los bienes usados
-en la producción, la prueba o la inspección de bienes que no estén fisicamente
-
-incorporados en ellos, o a bienes utilizados en el mantenimiento de edificios u operación
-del equipo asociadas con la producción de bienes, incluyendo:
-
-a) energía y combustible DA
-. . —
-b) plantas y equipamientos
-
-c) herramientas, matrices, máquinas y moldes
-
-ss 14 4
-
-d) Partes y materiales usados en el mantenimiento de plantas, equipos y
-edificios
-
-e) bienes que no entran en la composición final del producto
-f) guantes, gafas, calzado, ropa, equipo de seguridad e insumos
-g) equipos, aparatos y repuestos usados para probar o inspeccionar los bienes.
-
-2. Cada Parte Signataria asegurará que los materiales indirectos serán
-considerados como materiales originarios sin tener en cuenta donde son producidos. Su
-valor será el costo registrado en los registros contables del productor o exportador.
-
-Artículo 13
-Transporte directo, Tránsito y Trasbordo
-
-A fin de que los bienes o productos originarios se beneficien del tratamiento
-preferencial establecido en el Acuerdo, deberán ser transportados directamente de la Parte
-Signataria Exportadora a la Parte Signataria Importadora. Los bienes o productos se
-consideran que son transportado directamente siempre que:
+A fin de que los bienes o productos originarios se beneficien del tratamiento preferencial establecido en el Acuerdo, deberán ser transportados directamente de la Parte Signataria Exportadora a la Parte Signataria Importadora. Los bienes o productos se consideran que son transportado directamente siempre que:
 
 1. Sean transportado a través del territorio de una o más Partes Signatarias;
 
-2. Se encuentren en tránsito, a través de un o más de territorios de terceros
-países, con o sin trasbordo o almacenamiento temporario en dicho territorio, bajo
-vigilancia de la autoridad aduanera de los mismos siempre que:
+2. Se encuentren en tránsito, a través de un o más de territorios de terceros países, con o sin trasbordo o almacenamiento temporario en dicho territorio, bajo vigilancia de la autoridad aduanera de los mismos siempre que:
 
-i) El tránsito estuviera justificado por razones geográficas o consideraciones
-relativas exclusivamente a requerimientos de transporte;
+i) El tránsito estuviera justificado por razones geográficas o consideraciones relativas exclusivamente a requerimientos de transporte;
 
-ii) No estuvieran destinadas al consumo, uso o empleo en el país de
-tránsito; y
+ii) No estuvieran destinadas al consumo, uso o empleo en el país de tránsito; y; iii) No sufran operaciones diferentes a la carga, descarga o cualquier otra operación destinadas a preservalos en buenas condiciones.
 
-iii) No sufran operaciones diferentes a la carga, descarga o cualquier otra
-operación destinadas a preservarlos en buenas condiciones.
+SECCION III
 
-SECCION !ll
 PRUEBA DE ORIGEN
 
-Artículo 14
-Certificación de Origen
+Artículo 14. Certificación de Origen
 
-4. El Certificado de Origen es el documento que certifica que los bienes cumplen
-los requisitos de origen según lo establecido en el presente Anexo, de modo que puedan
-beneficiarse del tratamiento arancelario preferencial según lo previsto en el Acuerdo. Dicho
-certificado será válido para una sola operación de importación relativas de uno o varios
-productos y su versión original será incluida en la documentación a ser presentada a las
-autoridades aduaneras de la Parte Signataria Importadora.
+1. El Certificado de Origen es el documento que certifica que los bienes cumplen los requisitos de origen según lo establecido en el presente Anexo, de modo que puedan beneficiarse del tratamiento arancelario preferencial según lo previsto en el Acuerdo. Dicho certificado será válido para una sola operación de importación relativas de uno o varios productos y su versión original será incluida en la documentación a ser presentada a las autoridades aduaneras de la Parte Signataria Importadora.
 
-2. La emisión y el control de los Certificados de Origen, estará bajo la
-responsabilidad de las autoridades gubernamentales de cada Parte Signataria. Los
-Certificados de Origen serán expedidos directamente por dichas a o mediante
-delegación de acuerdo a lo establecido el Artículo 16.5.
+2. La emisión y el control de los Certificados de Origen, estará bajo la responsabilidad de las autoridades gubernamentales de cada Parte Signataria. Los Certificados de Origen serán expedidos directamente por dichas autoridades o mediante delegación de acuerdo a lo establecido el Artículo 16.5.
 
-O 2
+3. El certificado mencionado en el párrafo anterior, deberá ser emitido en el formato acordado por las Partes Contratantes y deberá ser expedido en base a una declaración jurada del productor final de los bienes y a la respectiva factura comercial.
 
-/dal
+4. En todos los casos, el número de la factura comercial deberá indicarse en el campo del certificado de origen, reservado a tal efecto.
 
-3. El certificado mencionado en el párrafo anterior, deberá ser emitido en el formato
-acordado por las Partes Contratantes y deberá ser expedido en base a una declaración
-jurada del productor final de los bienes y a la respectiva factura comercial.
+Artículo 15. Operaciones realizadas por tercer operador
 
-4. En todos los casos, el número de la factura comercial deberá indicarse en el
-campo del certificado de origen, reservado a tal efecto.
+1. En el caso de que el bien sea facturado por un operador de un tercer país, sea éste o no una Parte Signataria, a los efectos de la emisión del certificado de origen, el productor final o el exportador del bien deberá presentar la primera factura comercial y una declaración jurada correspondiente al productor final, certificando que los bienes cumplen con los criterios del origen de este anexo. En los casos que la agregación del valor sea realizada solamente en una Parte Signataria se tomará en cuenta para el cálculo del valor agregado local.
 
-Artículo 15
-Operaciones realizadas por tercer operador
+2. El productor o el exportador del país de origen deberá informar en el respectivo certificado de origen, en el campo reservado para "observaciones", que el bien correspondiente a dicho certificado será facturado por un tercer operador, reproduciendo los siguientes datos de la factura comercial emitida por dicho operador: nombre, dirección, país, número y fecha.
 
-1. En el caso de que el bien sea facturado por un operador de un tercer país, sea
-éste o no una Parte Signataria, a los efectos de la emisión del certificado de origen, el
-productor final o el exportador del bien deberá presentar la primera factura comercial y una
-declaración jurada correspondiente al productor final, certificando que los bienes cumplen
-con los criterios del origen de este anexo. En los casos que la agregación del valor sea
-realizada solamente en una Parte Signataria se tomará en cuenta para el cálculo del valor
-agregado local.
+3. En caso de que no sea posible cumplir con los requisitos mencionados en Artículo 15.2, la factura comercial adjunta a la solicitud de importación deberá contener una Declaración Jurada indicando que la factura comercial se corresponde con el Certificado de Origen. La Declaración Jurada deberá especificar el número correspondiente y la fecha de emisión del certificado de origen y deberá ser firmada por el operador. En el caso de que no se cumpla este requisito, las autoridades aduaneras no aceptarán el certificado del origen y no concederán las preferencias arancelarias establecidas en este Acuerdo.
 
-2. El productor o el exportador del país de origen deberá informar en el respectivo
-certificado de origen, en el campo reservado para "observaciones", que el bien
-correspondiente a dicho certificado será facturado por un tercer operador, reproduciendo
-los siguientes datos de la factura comercial emitida por dicho operador: nombre, dirección,
-país, número y fecha.
+Artículo 16. Emisión del Certificado de Origen
 
-3. En caso de que no sea posible cumplir con los requisitos mencionados en
-Artículo 15.2, la factura comercial adjunta a la solicitud de importación deberá contener una
-Declaración Jurada indicando que la factura comercial se corresponde con el Certificado de
-Origen. La Declaración Jurada deberá especificar el número correspondiente y la fecha de
-emisión del certificado de origen y deberá ser firmada por el operador. En el caso de que
-no se cumpla este requisito, las autoridades aduaneras no aceptarán el certificado del
-origen y no concederán las preferencias arancelarias establecidas en este Acuerdo.
-
-Artículo 16
-Emisión del Certificado de Origen
-
-4. Para la emisión de un Certificado de Origen, el productor final o exportador del
-bien deberá presentar la correspondiente factura comercial y una solicitud conteniendo la
-Declaración Jurada del productor final que acredite que tales bienes cumplen con el criterio
-de origen de este Anexo, así como los documentos necesarios que respalden dicha
-declaración.
-
-La Declaración Jurada deberá contener como mínimo los siguientes datos:
+1. Para la emisión de un Certificado de Origen, el productor final o exportador del bien deberá presentar la correspondiente factura comercial y una solicitud conteniendo la Declaración Jurada del productor final que acredite que tales bienes cumplen con el criterio de origen de este Anexo, así como los documentos necesarios que respalden dicha declaración. La Declaración Jurada deberá contener como mínimo los siguientes datos
 
 1) Nombre, denominación o razón social del productor o exportador;
+
 2) Domicilio legal;
 
 3) Descripción del producto a exportar y su clasificación arancelaria;
 
 4) Valor FOB del producto a exportar;
 
-5) Información relativa al bien a ser exportado que debe “ey
-e
+5) Información relativa al bien a ser exportado que debe indicar: i. materiales, componentes y/o partes originarias de la Parte Signataria exportadora
 
-se 70
-
-“7
-
-i) materiales, componentes y/o partes originarias de la Parte
-Signataria exportadora;
-
-ii) materiales, componentes y/o partes originarias de otras Partes
-Signatarias indicando:
+ii. materiales, componentes y/o partes originarias de otras Partes Signatarias indicando:
 
 a) origen;
 
@@ -460,364 +243,162 @@ b) clasificación arancelaria
 
 c) valor CIF en dólares estadounidense;
 
-d) Porcentaje con relación al valor total del producto final.
-
-iii) materiales, componentes y/o partes no-originarias de Partes
-Signatarias, indicando:
+d) Porcentaje con relación al valor total del producto final. iii. materiales, componentes y/o partes no-originarias de Partes Signatarias, indicando:
 
 a) país exportador;
 
 b) clasificación arancelaria;
 
-c) Valor CIF en dólares estadounidenses;
+c) Valor CIF en dólares estadounidenses
 
 d) Porcentaje con relación al valor total del producto final.
-iv) Descripción del proceso productivo.
 
-2. La descripción de los bienes en la declaración jurada de origen que acredita el
-cumplimiento de los requisitos de origen establecidos en el presente Anexo se
-corresponderá con la respectiva clasificación arancelaria, así como también con la
-descripción de los bienes en la factura comercial y en el Certificado de Origen.
+iv. Descripción del proceso productivo.
 
-3. En caso de que los bienes sean exportados con regularidad y su proceso de
-fabricación así como sus materiales no sean modificados, la Declaración Jurada del
-productor podrá tener validez por un período de hasta 180 (ciento ochenta) días contados a
-partir de la fecha de la emisión del certificado.
+2. La descripción de los bienes en la declaración jurada de origen que acredita el cumplimiento de los requisitos de origen establecidos en el presente Anexo se corresponderá con la respectiva clasificación arancelaria, así como también con la descripción de los bienes en la factura comercial y en el Certificado de Origen.
 
-4. El Certificado de Origen será emitido a más tardar 5 (cinco) días hábiles
-después de la presentación de la solicitud y tendrá validez por un período de 180 (ciento
-ochenta) días contados a partir de la fecha de su emisión, y podrá ser extendida por el
-tiempo que sea necesario, si los bienes están bajo un régimen suspensivo de importación
-que implique el depósito de bienes y no permita ninguna alteración de los mismos.
+3. En caso de que los bienes sean exportados con regularidad y su proceso de fabricación así como sus materiales no sean modificados, la Declaración Jurada del productor podrá tener validez por un período de hasta ciento ochenta (180) días contados a partir de la fecha de la emisión del certificado.
 
-5. El Certificado de Origen será firmado y emitido por autoridades gubernamentales
-a ser designados por las Partes Signatarias, los que podrán delegar la firma y emisión de
-los certificados de origen a otras autoridades gubernamentales o a entidades de nivel
-superior habilitadas.
+4. El Certificado de Origen será emitido a más tardar cinco (5) días hábiles después de la presentación de la solicitud y tendrá validez por un período de ciento ochenta (180) días contados a partir de la fecha de su emisión, y podrá ser extendida por el tiempo que sea necesario, si los bienes están bajo un régimen suspensivo de importación que implique el depósito de bienes y no permita ninguna alteración de los mismos.
 
-6. Los certificados de origen no serán emitidos antes de la fecha de emisión de la
-factura comercial que ampara la operación, sí no en la misma fecha o dentro de los 60
+5. El Certificado de Origen será firmado y emitido por autoridades gubernamentales a ser designados por las Partes Signatarias, los que podrán delegar la firma y emisión de los certificados de origen a otras autoridades gubernamentales o a entidades de nivel superior habilitadas.
 
-(sesenta) días siguientes. 'á
-A F AA
+6. Los certificados de origen no serán emitidos antes de la fecha de emisión de la factura comercial que ampara la operación, sí no en la misma fecha o dentro de los sesenta (60) días siguientes.
 
-/dal
+7. La parte requiriente y los organismos o entidades certificantes deberán mantener los documentos respaldatorios de los certificados de origen por un período mínimo de cinco (5) años contados a partir de su emisión. Los organismos o entidades certificantes deberán enumerar los certificados emitidos por los mismos en orden correlativo.
 
-7. La parte requiriente y los organismos o entidades certificantes deberán mantener
-los documentos respaldatorios de los certificados de origen por un periodo mínimo de 5
-(cinco) años contados a partir de su emisión. Los organismos o entidades certificantes
-deberán enumerar los certificados emitidos por los mismos en orden correlativo.
-
-8. Los organismos o entidades certificantes deberán conservar un registro
-permanente de todos los certificados de origen emitidos que contendrán al menos el
-número de certificado, el nombre de la parte requirente y la fecha de su emisión.
+8. Los organismos o entidades certificantes deberán conservar un registro permanente de todos los certificados de origen emitidos que contendrán al menos el número de certificado, el nombre de la parte requirente y la fecha de su emisión.
 
 SECCION IV
+
 VERIFICACION Y CONTROL DE LOS CERTIFICADOS DE ORIGEN
 
-Artículo 17
-
-1. Sin perjuicio de la presentación de un certificado de origen en las condiciones
-establecidas por el presente Reglamento de Origen, la autoridad competente de la Parte
-Signataria importadora, podrá, en caso de duda razonable, requerir a la autoridad
-competente de la Parte Signataria exportadora, información adicional necesaria con la
-finalidad de verificar la autenticidad del certificado y la veracidad de la información que en
-él consta, lo que no impedirá la aplicación de las respectivas legislaciones nacionales en
-materia de ilícitos aduaneros.
-
-2. El cumplimiento de los requerimientos de información adicional, de acuerdo a lo
-establecido en este artículo, debe limitarse a los registros y documentos disponibles en las
-reparticiones oficiales o en las entidades habilitadas para la emisión de certificados de
-origen. Asimismo, podrá solicitarse copia de la documentación requerida para la emisión
-del certificado. Lo dispuesto en este Artículo no limita los intercambios de información
-previstos en los Acuerdos de Cooperación Aduanera.
-
-3. Las razones para dudar de la autenticidad del certificado o de la veracidad de su
-fecha deberán ser expresadas en forma clara y concreta. A estos efectos, las consultas se
-efectuarán por intermedio de una única dependencia de la autoridad competente
-designada por cada Parte Signataria.
-
-4. Las autoridades competentes de la Parte Signataria importadora no
-suspenderán las operaciones de importación de los bienes. Sin embargo, podrá requerir
-una garantía en cualquiera de sus modalidades, para preservar los intereses fiscales, como
-condición previa para completar las operaciones de importación.
-
-5. El monto de la garantía, cuando ésta fuera exigida, no podrá superar el valor de
-los gravámenes aduaneros aplicables a la importación del producto desde terceros países,
-de acuerdo con la legislación del país importador.
-
-Artículo 18
-
-Las autoridades competentes de la Parte Signataria exportadora deberán proveer la
-información solicitada en virtud del Artículo 17, dentro de los 30 (treinta) días, contados a
-
-partir de la fecha de recepción de la solicitud.
--—
-
-/dal
-
-Artículo 19
-
-La información obtenida al amparo de las disposiciones del presente Capítulo tendrá
-carácter confidencial y será utilizada a los efectos de aclarar la cuestión investigada por la
-autoridad competente de la Parte Signataria importadora, así como durante la investigación
-y el proceso judicial.
+Artículo 17.
 
-Artículo 20
-
-En los casos en que la información solicitada al amparo del Artículo 17 no sea
-proporcionada dentro del plazo establecido en el Artículo 18, o sea insuficiente para
-clarificar las dudas sobre el origen del producto, la autoridad competente de la Parte
-Signataria importadora podrá iniciar una investigación sobre el caso dentro del plazo de 60
-(sesenta) días, contados a partir de la fecha de solicitud de la información. En caso de que
-la información sea satisfactoria, las autoridades deberán liberar al importador de la garantía
-prevista en el Artículo 17 en un plazo máximo de 30 (treinta) días.
-
-Artículo 21
-
-1. Una vez iniciada la investigación, la autoridad competente de la Parte Signataria
-importadora no suspenderá las operaciones de importación referentes a bienes idénticos
-del mismo exportador o productor. Sin embargo, podrá requerir una garantía en cualquiera
-de sus modalidades, para preservar los intereses fiscales, como condición previa para
-completar las operaciones de importación.
-
-2. El monto de la garantía, cuando fuera exigida, será establecido en los términos
-previstos en el Artículo 17.
-
-Artículo 22
-
-La autoridad competente de la Parte Signataria importadora deberá notificar
-inmediatamente el inicio de la investigación de origen al importador y a la autoridad
-competente de la Parte Signataria exportadora, de conformidad con los procedimientos
-previstos en el Artículo 23.
-
-Artículo 23
-
-Durante el proceso de investigación, la autoridad competente de la Parte Signataria
-importadora podrá:
-
-a) Requerir, a través de la autoridad competente de la Parte Signataria
-exportadora, nueva información y copia de la documentación en posesión de quien
-haya emitido el certificado de origen objeto de investigación de acuerdo al Artículo
-17, necesarias para verificar la autenticidad del mismo y la veracidad de las
-informaciones contenidas en él. En dicha solicitud deberá ser indicado el número y
-la fecha de emisión del certificado de origen objeto de investigación.
-
-b) Cuando se trate de verificar el valor de contenido local o regional, el
-productor o exportador deberá facilitar el acceso a cualquier información o
-documentación necesarias que permitan establecer el valor CIF de importación de
-los bienes no originarios utilizados en la producción del Se) bjeto de
-investigación.
-
-/dal ADA
-
-c) Cuando se trate de verificar las características de ciertos procesos
-productivos requeridos como requisitos específicos de origen, el exportador o
-productor deberá facilitar el acceso a cualquier información y documentación que
-permitan constatar dichos procesos.
+1. Sin perjuicio de la presentación de un certificado de origen en las condiciones establecidas por el presente Reglamento de Origen, la autoridad competente de la Parte Signataria importadora, podrá, en caso de duda razonable, requerir a la autoridad competente de la Parte Signataria exportadora, información adicional necesaria con la finalidad de verificar la autenticidad del certificado y la veracidad de la información que en él consta, lo que no impedirá la aplicación de las respectivas legislaciones nacionales en materia de ilícitos aduaneros.
 
-d) Enviar a la autoridad competente de la Parte Signataria exportadora un
-cuestionario escrito para el exportador o el productor, indicando el certificado de
-origen objeto de investigación.
+2. El cumplimiento de los requerimientos de información adicional, de acuerdo a lo establecido en este artículo, debe limitarse a los registros y documentos disponibles en las reparticiones oficiales o en las entidades habilitadas para la emisión de certificados de origen. Asimismo, podrá solicitarse copia de la documentación requerida para la emisión del certificado. Lo dispuesto en este Artículo no limita los intercambios de información previstos en los Acuerdos de Cooperación Aduanera.
 
-e) Solicitar que las autoridades competentes de la Parte Signataria exportadora
-faciliten las visitas a las instalaciones del productor, con el objetivo de examinar los
-procesos productivos así como los equipos y herramientas utilizados en la
-producción del bien objeto de investigación.
+3. Las razones para dudar de la autenticidad del certificado o de la veracidad de su fecha deberán ser expresadas en forma clara y concreta. A estos efectos, las consultas se efectuarán por intermedio de una única dependencia de la autoridad competente designada por cada Parte Signataria.
 
-f) Las autoridades competentes de la Parte Signataria exportadora
-acompañarán a las autoridades de la Parte Signataria importadora en su visita, la
-cual podrá incluir la participación de especialistas que actuarán en condición de
-observadores. Los especialistas deberán ser identificados previamente, deberán ser
-neutrales y no deberán tener intereses en la investigación. La Parte Signataria
-exportadora podrá negar la participación de tales especialistas cuando los mismos
-representen los intereses de las empresas o entidades involucradas en la
-investigación.
+4. Las autoridades competentes de la Parte Signataria importadora no suspenderán las operaciones de importación de los bienes. Sin embargo, podrá requerir una garantía en cualquiera de sus modalidades, para preservar los intereses fiscales, como condición previa para completar las operaciones de importación.
 
-g) Concluida la visita, los participantes firmarán una minuta, en la que se
-consigne que la misma transcurrió de acuerdo a las condiciones establecidas en el
-presente Capítulo. Además deberá constar en la minuta la siguiente información:
-fecha y local de realización de la visita; identificación de los certificados de origen
-que condujeron a la investigación; identificación de los bienes objeto de
-investigación; identificación de los participantes con indicación del órgano o entidad
-que representan y un informe de la visita realizada.
-
-h) La Parte Signataria exportadora podrá solicitar el aplazamiento de una visita
-de verificación por un plazo no superior a 30 (treinta) días.
-
-i) Llevar a cabo otros procedimientos que acuerden las Partes Signatarias
-involucradas en el caso bajo investigación.
+5. El monto de la garantía, cuando ésta fuera exigida, no podrá superar el valor de los gravámenes aduaneros aplicables a la importación del producto desde terceros países, de acuerdo con la legislación del país importador. Artículo 18.
 
-Artículo 24
+Las autoridades competentes de la Parte Signataria exportadora deberán proveer la información solicitada en virtud del Artículo 17, dentro de los treinta (30) días, contados a partir de la fecha de recepción de la solicitud.
 
-Las autoridades competentes de la Parte Signataria exportadora deberán brindar la
+Artículo 19.
 
-información y documentación solicitadas en aplicación de los literales a) y b) del Artículo 23
-en un plazo de 30 (treinta) días contados a partir de la fecha de recibida la solicitud.
-
-Artículo 25
-
-Con relación a los procedimientos previstos en el Artículo 23, la autoridad
-
-competente de la Parte Signataria importadora podrá solicitar a la autoridad competente de
-la Parte exportadora la participación o asesoramiento de especialistas sobre la materia
-
-objeto de investigación. EDS
-re | TE
-
-Artículo 26
-
-En los casos en que la información o documentación requerida a la autoridad
-competente de la Parte Signataria exportadora no fuera suministrada en el plazo
-estipulado, o si la respuesta no contuviera informaciones o documentación suficientes para
-determinar la autenticidad o veracidad del certificado de origen objeto de investigación, o
-aún, si no hubiera conformidad para la realización de la visita por parte de los productores,
-las autoridades competertes de la Parte Signataria importadora podrán considerar que los
-productos objeto de investigación no cumplen los requisitos de origen pudiendo, en
-consecuencia, denegar el tratamiento arancelario preferencial a los productos a que hace
-referencia el certificado de origen objeto de la investigación iniciada en los términos del
-Artículo 20, dando por concluida la investigación.
-
-Artículo 27
-
-4. Las autoridades competentes de la Parte Signataria importadora se
-comprometen a realizar todos los esfuerzos para concluir las investigaciones en un plazo
-no superior a 90 (noventa) días contados a partir de la fecha de recibidas las informaciones
-obtenidas al amparo del Artículo 23.
+La información obtenida al amparo de las disposiciones del presente Capítulo tendrá carácter confidencial y será utilizada a los efectos de aclarar la cuestión investigada por la autoridad competente de la Parte Signataria importadora, así como durante la investigación y el proceso judicial.
 
-2. En el caso que se consideren necesarias nuevas acciones de investigación o la
-presentación de información adicional, la autoridad competente de la Parte Signataria
-importadora deberá comunicar el hecho a la autoridad competente de la Parte Signataria
-exportadora. El plazo para la realización de esas nuevas acciones o para la presentación
-de las informaciones adicionales no deberá extenderse por más de 90 (noventa) días,
-contados a partir de la fecha de recibidas las informaciones iniciales solicitadas al amparo
-del Artículo 23.
+Artículo 20.
 
-3. Si en un plazo de 90 (noventa) días contados a partir del inicio de la investigación
-no se hubiera concluido la misma, se liberarán las garantías aplicadas al importador.
+En los casos en que la información solicitada al amparo del Artículo 17 no sea proporcionada dentro del plazo establecido en el Artículo 18, o sea insuficiente para clarificar las dudas sobre el origen del producto, la autoridad competente de la Parte Signataria importadora podrá iniciar una investigación sobre el caso dentro del plazo de 60 días, contados a partir de la fecha de solicitud de la información. En caso de que la información sea satisfactoria, las autoridades deberán liberar al importador de la garantía prevista en el Artículo 17 en un plazo máximo de treinta (30) días.
 
-Artículo 28
+Artículo 21.
 
-4. Las autoridades competentes de la Parte Signataria importadora comunicarán al
-importador y a la autoridad competente de la Parte Signataria exportadora la conclusión del
-proceso de investigación, así como las razones que determinaron dicha decisión.
+1. Una vez iniciada la investigación, la autoridad competente de la Parte Signataria importadora no suspenderá las operaciones de importación referentes a bienes idénticos del mismo exportador o productor. Sin embargo, podrá requerir una garantía en cualquiera de sus modalidades, para preservar los intereses fiscales, como condición previa para completar las operaciones de importación
 
-2. La autoridad competente de la Parte Signataria importadora garantizará a la
-autoridad competente de la Parte Signataria exportadora el acceso a los archivos de la
-investigación, de acuerdo con su legislación.
+2. El monto de la garantía, cuando fuera exigida, será establecido en los términos previstos en el Artículo 17.
 
-Artículo 29
+Artículo 22.
 
-Durante el proceso de investigación se tomarán en cuenta eventuales
-modificaciones en las condiciones de producción efectuadas por las empresas bajo
-investigación.
+La autoridad competente de la Parte Signataria importadora deberá notificar inmediatamente el inicio de la investigación de origen al importador y a la autoridad competente de la Parte Signataria exportadora, de conformidad con los procedimientos previstos en el Artículo 23. Artículo 23.
 
-Artículo 30
+Durante el proceso de investigación, la autoridad competente de la Parte Signataria importadora podrá:
 
-Concluida la investigación con la calificación de origen del bien y la validación del
-criterio de origen invocado en el certificado de origen, serán liberadas a favor del
-importador las garantías exigidas de acuerdo a los Artículos 17 y 21, en un plazo no
-superior a 30 (treinta) días.
+a) Requerir, a través de la autoridad competente de la Parte Signataria exportadora, nueva información y copia de la documentación en posesión de quien haya emitido el certificado de origen objeto de investigación de acuerdo al Artículo 17, necesarias para verificar la autenticidad del mismo y la veracidad de las informaciones contenidas en él. En dicha solicitud deberá ser indicando el número y la fecha de emisión del certificado de origen objeto de investigación.
 
-Ñ FT y z/
+b) Cuando se trate de verificar el valor de contenido local o regional, el productor o exportador deberá facilitar el acceso a cualquier información o documentación necesarias que permitan establecer el valor CIF de importación de los bienes no originarios utilizados en la producción del producto objeto de investigación.
 
-Artículo 31
+c) Cuando se trate de verificar las características de ciertos procesos productivos requeridos como requisitos específicos de origen, el exportador o productor deberá facilitar el acceso a cualquier información y documentación que permitan constatar dichos procesos.
 
-4. Una vez que la investigación establezca que no se cumple con el criterio de la
-norma de origen de los bienes consignados en el certificado de origen, los derechos serán
-cobrados como si los bienes fueran importados desde terceros países y se aplicarán las
-sanciones previstas en el presente acuerdo y/o las previstas en la legislación vigente en
-cada Parte Signataria.
+d) Enviar a la autoridad competente de la Parte Signataria exportadora un cuestionario escrito para el exportador o el productor, indicando el certificado de origen objeto de investigación;
 
-2. En tal caso, las autoridades competentes de la Parte Signataria importadora
-podrán denegar el tratamiento arancelario preferencial para las nuevas importaciones
-referentes a bienes idénticos del mismo productor, hasta que quede claramente
-demostrado que fueron modificadas las condiciones de producción para cumplir con las
-reglas de origen del presente Anexo.
+e) Solicitar que las autoridades competentes de la Parte Signataria exportadora faciliten las visitas a las instalaciones del productor, con el objetivo de examinar los procesos productivos así como los equipos y herramientas utilizados en la producción del bien objeto de investigación.
 
-3. Una vez que las autoridades competentes de la Parte Signataria exportadora
-hayan remitido la información para demostrar que fueron modificadas las condiciones de
-producción, la autoridad competente de la Parte Signataria importadora tendrá 45
-(cuarenta y cinco) días a partir de la fecha de recibida dicha información para comunicar su
-decisión al respecto, o hasta un máximo de 90 (noventa) días en caso que sea necesaria
-una nueva visita de verificación a las instalaciones del productor conforme al Artículo 23 c).
+f) Las autoridades competentes de la Parte Signataria exportadora acompañarán a las autoridades de la Parte Signataria importadora en su visita, la cual podrá incluir la participación de especialistas que actuarán en condición de observadores. Los especialistas deberán ser identificados previamente, deberán ser neutrales y no deberán tener intereses en la investigación. La Parte Signataria exportadora podrá negar la participación de tales especialistas cuando los mismos representen los intereses de las empresas o entidades involucradas en la investigación.
 
-4. En caso de que las autoridades competentes de la Parte Signataria importadora
-y exportadora no se pongan de acuerdo respecto a que se ha demostrado que se han
-modificado las condiciones de producción, quedarán habilitadas a recurrir al sistema de
-solución de controversias establecido a partir del Artículo 29 del presente Acuerdo.
+g) Concluida la visita, los participantes firmarán una minuta, en la que se consigne que la misma transcurrió de acuerdo a las condiciones establecidas en el presente Capitulo. Además deberá constar en la minuta la siguiente información: fecha y local de realización de la visita; identificación de los certificados de origen que condujeron a la investigación; identificación de los bienes objeto de investigación; identificación de los participantes con indicación del órgano o entidad que representan y un informe de la visita realizada.
 
-Artículo 32
+h) La Parte Signataria exportadora podrá solicitar el aplazamiento de una visita de verificación por un plazo no superior a treinta (30) días.
 
-4. Una Parte Signataria podrá solicitar a otra Parte Signataria que investigue el
-origen de un producto importado por esta última desde otra Parte Signataria, siempre que
-haya fundados motivos para sospechar que dicho producto está sufriendo la competencia
-de productos importados que no cumplen con el Régimen de Origen del Acuerdo y que
-tienen tratamiento arancelario preferencial.
+i) Llevar a cabo otros procedimientos que acuerden las Partes Signatarias involucradas en el caso bajo investigación.
 
-2. A tales efectos, la autoridad competente de la Parte Signataria que solicita la
-investigación aportará a la autoridad competente de la Parte Signataria importadora, la
-información relevante del caso en un plazo de 45 (cuarenta y cinco) días contados a partir
-de la fecha de solicitud. Recibida esta información, la Parte Signataria importadora podrá
-accionar los procedimientos previstos en el presente Anexo, poniéndolo en conocimiento
-de la Parte Signataria que solicitó el inicio de la investigación.
+Artículo 24.
 
-Artículo 33
+Las autoridades competentes de la Parte Signataria exportadora deberán brindar la información y documentación solicitadas en aplicación de los literales a) y b) del Artículo 23 en un plazo de treinta (30) días contados a partir de la fecha de recibida la solicitud.
 
-Los procedimientos de control y verificación de origen previstos en el presente
-Anexo, podrán aplicarse, inclusive, a los bienes liberados para consumo.
+Artículo 25.
 
-Artículo 34
+Con relación a los procedimientos previstos en el Artículo 23, la autoridad competente de la Parte Signataria importadora podrá solicitar a la autoridad competente de la Parte exportadora la participación o asesoramiento de especialistas sobre la materia objeto de investigación. Artículo 26.
 
-Dentro de 60 (sesenta) días, contados desde que se recibió la comunicación
-prevista en el Artículo 28 o en el tercer párrafo del Artículo 31, en caso que la medida sea
-considerada inconsistente, la Parte Signataria Exportadora podrá presentar una consulta
-ante la Comisión Administradora del Acuerdo, exponiendo los motivos técnicos y los
-fundamentos normativos que indicarían que la medida adoptada por las autoridades
-competentes de la Parte Signataria importadora no se ajusta al presente Anexo; y/o
-solicitar un dictamen técnico a fin de determinar si el producto en cuestión cumple con la
+En los casos en que la información o documentación requerida a la autoridad competente de la Parte Signataria exportadora no fuera suministrada en el plazo estipulado, o si la respuesta no contuviera informaciones o documentación suficientes para determinar la autenticidad o veracidad del certificado de origen objeto de investigación, o aún, si no hubiera conformidad para la realización de la visita por parte de los productores, las autoridades competentes de la Parte Signataria importadora podrán considerar que los productos objeto de investigación no cumplen los requisitos de origen pudiendo, en consecuencia, denegar el tratamiento arancelario preferencial a los productos a que hace referencia el certificado de origen objeto de la investigación iniciada en los términos del Artículo 20, dando por concluida la investigación. Artículo 27.
 
-regla de origen del Acuerdo. > eL/,
-/dal VA (0
+1. Las autoridades competentes de la Parte Signataria importadora se comprometen a realizar todos los esfuerzos para concluir las investigaciones en un plazo no superior a noventa (90) días contados a partir de la fecha de recibidas las informaciones obtenidas al amparo del Artículo 23.
 
-ET
+2. En el caso que se consideren necesarias nuevas acciones de investigación o la presentación de información adicional, la autoridad competente de la Parte Signataria importadora deberá comunicar el hecho a la autoridad competente de la Parte Signataria exportadora. El plazo para la realización de esas nuevas acciones o para la presentación de las informaciones adicionales no deberá extenderse por más de noventa (90) días, contados a partir de la fecha de recibidas las informaciones iniciales solicitadas al amparo del Artículo 23.
 
-Artículo 35
+3. Si en un plazo de noventa (90) días contados a partir del inicio de la investigación no se hubiera concluido la misma, se liberarán las garantías aplicadas al importador.
 
-Los plazos establecidos en el presente Anexo serán calculados en base a días
-consecutivos contados a partir del día siguiente al de los hechos o acontecimientos a los
-que se refieran.
+Artículo 28.
+
+1. Las autoridades competentes de la Parte Signataria importadora comunicarán al importador y a la autoridad competente de la Parte Signataria exportadora la conclusión del proceso de investigación, así como las razones que determinaron dicha decisión.
+
+2. La autoridad competente de la Parte Signataria importadora garantizará a la autoridad competente de la Parte Signataria exportadora el acceso a los archivos de la investigación, de acuerdo con su legislación. Artículo 29.
+
+Durante el proceso de investigación se tomarán en cuenta eventuales modificaciones en las condiciones de producción efectuadas por las empresas bajo investigación.
+
+Artículo 30.
+
+Concluida la investigación con la calificación de origen del bien y la validación del criterio de origen invocado en el certificado de origen, serán liberadas a favor del importador las garantías exigidas de acuerdo a los Artículos 17 y 21, en un plazo no superior a treinta (30) días. Artículo 31.
+
+1. Una vez que la investigación establezca que no se cumple con el criterio de la norma de origen de los bienes consignados en el certificado de origen, los derechos serán cobrados como si los bienes fueran importados desde terceros países y se aplicarán las sanciones previstas en el presente acuerdo y/o las previstas en la legislación vigente en cada Parte Signataria.
+
+2. En tal caso, las autoridades competentes de la Parte Signataria importadora podrán denegar el tratamiento arancelario preferencial para las nuevas importaciones referentes a bienes idénticos del mismo productor, hasta que quede claramente demostrado que fueron modificadas las condiciones de producción para cumplir con las reglas de origen del presente Anexo.
+
+3. Una vez que las autoridades competentes de la Parte Signataria exportadora hayan remitido la información para demostrar que fueron modificadas las condiciones de producción, la autoridad competente de la Parte Signataria importadora tendrá cuarenta y cinco (45) días a partir de la fecha de recibida dicha información para comunicar su decisión al respecto, o hasta un máximo de noventa (90) días en caso que sea necesaria una nueva visita de verificación a las instalaciones del productor conforme al Artículo 23 (c).
+
+4. En caso de que las autoridades competentes de la Parte Signataria importadora y exportadora no se pongan de acuerdo respecto a que se ha demostrado que se han modificado las condiciones de producción, quedarán habilitadas a recurrir al sistema de solución de controversias establecido a partir del Artículo 29 del presente Acuerdo.
+
+Artículo 32.
+
+1. Una Parte Signataria podrá solicitar a otra Parte Signataria que investigue el origen de un producto importado por esta última desde otra Parte Signataria, siempre que haya fundados motivos para sospechar que dicho producto está sufriendo la competencia de productos importados que no cumplen con el Régimen de Origen del Acuerdo y que tienen tratamiento arancelario preferencial.
+
+2. A tales efectos, la autoridad competente de la Parte Signataria que solicita la investigación aportará a la autoridad competente de la Parte Signataria importadora, la información relevante del caso en un plazo de cuarenta y cinco (45) días contados a partir de la fecha de solicitud. Recibida esta información, la Parte Signataria importadora podrá accionar los procedimientos previstos en el presente Anexo, poniéndolo en conocimiento de la Parte Signataria que solicitó el inicio de la investigación.
+
+Artículo 33.
+
+Los procedimientos de control y verificación de origen previstos en el presente Anexo, podrán aplicarse, inclusive, a los bienes liberados para consumo.
+
+Artículo 34.
+
+Dentro de sesenta (60) días, contados desde que se recibió la comunicación prevista en el Artículo 28 ó en el tercer párrafo del Artículo 31, en caso que la medida sea considerada inconsistente, la Parte Signataria Exportadora podrá presentar una consulta ante la Comisión Administradora del Acuerdo, exponiendo los motivos técnicos y los fundamentos normativos que indicarían que la medida adoptada por las autoridades competentes de la Parte Signataria importadora no se ajusta al presente Anexo; y/o solicitar un dictamen técnico a fin de determinar si el producto en cuestión cumple con la regla de origen del Acuerdo
+
+Artículo 35.
+
+Los plazos establecidos en el presente Anexo serán calculados en base a días consecutivos contados a partir del día siguiente al de los hechos o acontecimientos a los que se refieran.
 
 Zonas Francas
-Artículo 36
 
-4. Las disposiciones establecidas en el presente Anexo se aplicarán a las Zonas
-Francas y a las Zonas Aduaneras Especiales y las autoridades competentes de cada Parte
-Signataria serán responsables del control de origen con respecto a las actividades
-comprendidas en el presente artículo.
+Artículo 36.
 
-2. Los Estados Partes del MERCOSUR y la India tomarán todas las medidas
-necesarias para garantizar que los productos comercializados con un certificado de origen,
-que durante su transporte usen una Zona Franca ubicada en su territorio, no sean
-sustituidos por otros bienes y no sean sometidos a otras operaciones que aquellas
-destinadas a prevenir su deterioro.
+1. Las disposiciones establecidas en el presente Anexo se aplicarán a las Zonas Francas y a las Zonas Aduaneras Especiales y las autoridades competentes de cada Parte Signataria serán responsables del control de origen con respecto a las actividades comprendidas en el presente Artículo.
 
-3. Cuando los bienes originarios de las Partes Signatarias se importen a una Zona
-Franca con el certificado de origen mencionado en el Artículo 16 y se fraccionen, las
-entidades certificantes habilitadas o las instituciones mencionadas en el Artículo 16.5
-podrán emitir un nuevo certificado de origen basado en el original por la cantidad requerida
-hasta cubrir la cantidad total de bienes.
+2. Los Estados Partes del MERCOSUR y la India tomarán todas las medidas necesarias para garantizar que los productos comercializados con un certificado de origen, que durante su transporte usen una Zona Franca ubicada en su territorio, no sean sustituidos por otros bienes y no sean sometidos a otras operaciones que aquellas destinadas a prevenir su deterioro.
+
+3. Cuando los productos originarios de las Partes Signatarias se importen a una Zona Franca con el certificado de origen mencionado en el Artículo 16 y se fraccionen, las entidades certificantes habilitadas o las instituciones mencionadas en el Artículo 16.5 podrán emitir un nuevo certificado de origen basado en el original por la cantidad requerida hasta cubrir la cantidad total de bienes.
 
 Revisión
-Artículo 37
 
-No más de tres años después de la entrada en vigor del Acuerdo, o en el caso de
-una ampliación de la cobertura de productos, la Comisión Conjunta revisará la aplicación
-del presente Anexo y, según corresponda, propondrá a las Partes Signatarias enmiendas a
-los criterios de determinación del origen. Dicha revisión podrá ser iniciada conjuntamente
-con la negociación para profundizar o ampliar las preferencias arancelarias del presente
-Acuerdo, o en cualquier momento, a solicitud de una de las Partes, a fin de abordar
-dificultades específicas que enfrenten los exportadores con los criterios de origen
-existentes o cualquier otro tema de clasificación arancelaria.”
+Artículo 37.
 
-“
+No más de tres años después de la entrada en vigor del Acuerdo, o en el caso de una ampliación de la cobertura de productos, la Comisión Conjunta revisará la aplicación del presente Anexo y, según corresponda, propondrá a las Partes Signatarias enmiendas a los criterios de determinación del origen. Dicha revisión podrá ser iniciada conjuntamente con la negociación para profundizar o ampliar las preferencias arancelarias del presente Acuerdo, o en cualquier momento, a solicitud de una de las Partes, a fin de abordar dificultades específicas que enfrenten los exportadores con los criterios de origen existentes o cualquier otro tema de clasificación arancelaria.
+
+Notas al pie del Anexo III
+
+1. La presente lista no es exhaustiva. Se incluirán nuevas definiciones cuando sea necesario.
+
+2. Plantas se refiere a todo el reino vegetal, incluyendo productos forestales, frutas, flores, vegetales, árboles, algas marinas y hongos.
+
+3. Los animales a que se refieren los párrafos (c), (d) y (e) abarca todo el reino animal incluyendo mamíferos, aves, peces, crustáceos, moluscos y reptiles.
