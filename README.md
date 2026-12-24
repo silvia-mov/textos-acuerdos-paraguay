@@ -20,6 +20,7 @@ Los acuerdos del MERCOSUR con países de la ALADI y, desde diciembre de 2026, lo
 | [ACE 62](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace62/) | MERCOSUR–Cuba | `docs/ace62/` |
 | [ACE 54](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace54/) | MERCOSUR–México (acuerdo marco, sin listas) | `docs/ace54/` |
 | [ACE 64](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace64/) | Paraguay–Venezuela (firmado en 2008; la ALADI no informa su entrada en vigor) | `docs/ace64/` |
+| [ACE 74](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace74/) | Brasil–Paraguay, sector automotor (734 productos y cupos) | `docs/ace74/` |
 | [ACE 76](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace76/) | MERCOSUR–Panamá | `docs/ace76/` |
 | [ACE 72](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace72/) | MERCOSUR–Colombia | `docs/ace72/` |
 | [SACU](https://silvia-mov.github.io/textos-acuerdos-paraguay/sacu/) | MERCOSUR–Unión Aduanera de África del Sur (texto de la Ley N° 4.560/2012) | `docs/sacu/` |

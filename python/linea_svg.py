@@ -87,6 +87,7 @@ def svg(linea, socio="", leyenda="Barra clara: antes de regir · barra oscura: v
         v = [d for d, f, t, py in lst if corta(t) in ("Vigencia", "Aplicación provisional") and "Decisi" not in t and "Protocolo" not in t]
         return min(v) if v else None
     comun = vig(filas.get("Acuerdo", []))
+    fin = X(HOY) if max(d for d, *_ in ev) > HOY else X1  # con fechas futuras, la barra oscura termina hoy
     s, y = [], 14
     for n in nombres:
         lst = sorted(filas[n])
@@ -105,7 +106,7 @@ def svg(linea, socio="", leyenda="Barra clara: antes de regir · barra oscura: v
         s.append(f'<text x="0" y="{yc + 4:.0f}" class="pa {cls}">{e("Todos" if n == "Acuerdo" else n)}</text>')
         s.append(f'<rect x="{X0}" y="{yc - 4:.0f}" width="{X1 - X0}" height="8" class="tr"/>')
         if v:
-            s.append(f'<rect x="{X(v):.1f}" y="{yc - 4:.0f}" width="{X1 - X(v):.1f}" height="8" class="vg {cls}"/>')
+            s.append(f'<rect x="{X(v):.1f}" y="{yc - 4:.0f}" width="{fin - X(v):.1f}" height="8" class="vg {cls}"/>')
         for d, f, t, x, tx, lab, k in pos:
             ty = yc + (k * 15 - 4 if k < 0 else k * 15 + 8)
             s.append(f'<line x1="{x:.1f}" y1="{yc - 8:.0f}" x2="{x:.1f}" y2="{yc + 8:.0f}" class="mk {cls}"><title>{e(f)}: {e(t)}</title></line>')

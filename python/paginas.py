@@ -272,7 +272,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace36", "ace54", "ace59", "ace62", "ace64", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace36", "ace54", "ace59", "ace62", "ace64", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -715,6 +715,46 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 96", "Có
              "<p><b>Vigencia:</b> la <a href=\"http://www2.aladi.org/nsfaladi/textacdos.nsf/0f226c9002f6aebf03257491004226fe/2df8425dd5723492032576aa0040dc09?OpenDocument\">ficha de la ALADI</a> dice «No se cuenta con información» para Paraguay y para la entrada en vigor. "
              "El <a href=\"http://www2.aladi.org/biblioteca/Publicaciones/ALADI/Secretaria_General/SEC_di/3200/3242.pdf\">informe ALADI/SEC/di 3242</a> (12/02/2025) lo cuenta entre los que no entraron en vigor. "
              "Tampoco encontré un proyecto de ley que lo apruebe en el <a href=\"https://silpy.congreso.gov.py/web/\">sistema de información del Congreso</a> (SILpy, búsqueda del 24/12/2026).</p>"),
+    dict(
+        carpeta="ace74", sigla="ALADI/AAP.CE/74", nombre="Brasil–Paraguay (sector automotor)", socio="Brasil", titulo_linea="De la firma al cupo de maquila de 2027",
+        titulo="ACE 74 Brasil–Paraguay: acuerdo automotor, cupos y lista de 734 productos",
+        descripcion="El ACE 74 (Brasil–Paraguay, sector automotor), vigente desde el 28/09/2020: texto completo, 734 productos con su requisito de origen y los cupos de autopartes y maquila.",
+        h1="El acuerdo automotor de Paraguay con <em>Brasil</em>, completo y en un solo lugar",
+        lead="Vehículos, máquinas agrícolas y viales, y autopartes: 734 productos que se comercian sin arancel entre los dos países si cumplen el requisito de origen. "
+             "Las autopartes hechas en Paraguay bajo el régimen de maquila tienen reglas y cupos propios, que cambian el 1 de enero de 2027.",
+        kpis=[("28/09/2020", "entra en vigor"), ("734", "productos: 641 autopartes y 93 vehículos y máquinas"),
+              ("100%", "de preferencia en los dos sentidos si se cumple el origen (Paraguay completó su cronograma en 2023)"),
+              ("USD 680 millones", "cupo de 2026 para autopartes de Paraguay con 48% de contenido regional")],
+        linea=[("11/02/2020", "Se firman en Asunción el ACE 74 y su primer protocolo.", False),
+               ("28/09/2020", "Entran en vigor los dos. Brasil da 100% de preferencia desde este día (Paraguay: Decretos N° 4.087 y N° 4.088).", True),
+               ("01/01/2023", "Paraguay llega a 100% de preferencia en los 734 productos.", True),
+               ("01/01/2024", "Cupo compartido para maquila: las autopartes hechas bajo este régimen pasan a usar el cupo del Artículo 7.", True),
+               ("01/01/2027", "Cupo propio para las autopartes de maquila: USD 750 millones por año.", True)],
+        disposiciones=[
+            ("Maquila", "autopartes hechas en Paraguay", "Hasta el 31/12/2023 entraban a Brasil sin cupo. Del 01/01/2024 al 31/12/2026 usan el cupo del Artículo 7. Desde el 01/01/2027 tienen uno propio de USD 750 millones por año, con 50% de contenido regional o el requisito específico de la lista.", "Primer Protocolo, Artículo 12"),
+            ("48%", "de contenido regional en 2026", "Las autopartes de Paraguay que no llegan al requisito de la lista pueden entrar a Brasil con un contenido regional menor, dentro de un cupo anual: USD 620 millones con 45% en 2025 y USD 680 millones con 48% en 2026. El cuadro termina en 2026.", "Primer Protocolo, Artículo 7"),
+            ("3.000 autos", "por año, en cada sentido", "Los autos de la partida 87.03 pueden cumplir con 35% de contenido regional dentro de un cupo de 3.000 unidades por año, desde 2021.", "Primer Protocolo, Artículo 8"),
+            ("10.000 unidades", "de vehículos híbridos, eléctricos y otros", "Es un cupo anual en cada sentido, con 35% de contenido regional. Para lo hecho en Paraguay el mínimo empezó en 30% en 2020 y llegó a 35% en 2024.", "Primer Protocolo, Artículo 9"),
+            ("Tasas consulares", "exención que da Paraguay", "Luego del octavo año de vigencia, Paraguay exime de las tasas consulares a los productos automotores originarios de Brasil.", "Primer Protocolo, Artículo 19"),
+            ("Sin zonas francas", "qué queda afuera", "El Protocolo no se aplica a productos fabricados en zonas francas y solo cubre bienes nuevos.", "Primer Protocolo, Artículos 2 y 28")],
+        productos=BUSCA.format(texto="Los 734 productos del Anexo I. Con el requisito de origen cumplido, la preferencia hoy es 100% en los dos sentidos. Muchos se llaman «Los demás»: en ese caso conviene buscar por los primeros números del código (NCM 2017).", ej="cinturones, 8708, cables"),
+        script="""<script>
+window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NCM 2017", "Producto", "Grupo", "Arancel base de Paraguay", "Requisito de origen"],
+  fila: r => [r[0], esc(r[1]), r[3], r[4] + "%", esc(r[5])]};
+</script>""",
+        ejemplo="Por ejemplo: maquila, certificado de origen digital, vehículos usados",
+        grupos=["Acuerdo", "Primer Protocolo Adicional"],
+        nota_busca="Busca en el acuerdo marco, en el Primer Protocolo Adicional y en sus anexos (no en la lista de productos).",
+        nota_docs="Cada documento lleva su enlace al original, las fechas de la ficha de la ALADI y cómo se obtuvo el texto. En la ALADI encontré un solo protocolo adicional (consulta del 24/12/2026).",
+        descargas=[("Lista de 734 productos: arancel base, cronograma y requisito de origen (NCM 2017)", "tablas/productos_ace_74"),
+                   ("Cupos y contenido regional mínimo por año", "tablas/cupos_y_origen_ace_74")],
+        fuente_pie="ALADI (textos oficiales y fichas de vigencia, consultadas el 24/12/2026) y Siscomex de Brasil (control de la lista)",
+        como="<p>Los PDF de la <b>ALADI</b>, depositaria del acuerdo, están escaneados. Los textos se leyeron dos veces con OCR y las diferencias se resolvieron con la imagen de la página. Los cuadros de cupos se copiaron mirando la imagen.</p>"
+             "<p><b>Control de la lista:</b> cada celda se leyó tres veces. Los códigos, aranceles, cronogramas y requisitos de origen de los 734 productos se compararon uno a uno con la planilla en portugués de <a href=\"https://www.gov.br/siscomex/pt-br\">Siscomex</a> (Brasil): coinciden todos. "
+             "Las descripciones son las del PDF en español, con sus propias palabras.</p>"
+             "<p><b>Arancel base y cronograma:</b> son los que figuran en el Anexo I para las importaciones de Paraguay. Con el cronograma A la preferencia es 100% desde 2020, con el B desde 2022 y con el C desde 2023. Si Paraguay baja un arancel, el nuevo reemplaza al arancel base (Anexo I).</p>"
+             "<p><b>Reglas de origen:</b> el Artículo 14 remite al régimen de origen del MERCOSUR o al que lo sustituya. La <a href=\"http://www2.aladi.org/SitioALADI/documentos/FichasDescriptivasAcuerdos/FD_AAP.CE_74_automotor_Brasil_Paraguay.pdf\">ficha descriptiva de la ALADI</a> indica cuál se aplica.</p>"
+             "<p>El Protocolo rige por tiempo indefinido o hasta que el sector automotor se incorpore al régimen general del MERCOSUR (Artículo 23).</p>"),
     dict(
         carpeta="ace76", sigla="ALADI/AAP.CE/76", nombre="MERCOSUR–Panamá", socio="Panamá", titulo_linea="Del acuerdo regional al acuerdo con el MERCOSUR",
         titulo="ACE 76 MERCOSUR–Panamá: texto y preferencias que ya rigen con Paraguay",
@@ -1200,6 +1240,7 @@ def portada():
                 ("ace62", "ACE 62", "MERCOSUR–Cuba", "Texto, anexos y la preferencia de cada producto entre Paraguay y Cuba.", "Texto y preferencias"),
                 ("ace54", "ACE 54", "MERCOSUR–México", "Acuerdo marco vigente desde 2006: objetivos y reglas para negociar, sin listas de productos.", "Texto"),
                 ("ace64", "ACE 64", "Paraguay–Venezuela", "Texto y lista de 47 productos de Paraguay (firmado en 2008; la ALADI no informa su entrada en vigor).", "Texto y lista"),
+                ("ace74", "ACE 74", "Brasil–Paraguay, sector automotor", "Texto, 734 productos con su requisito de origen y los cupos de autopartes, autos y maquila.", "Texto y lista"),
                 ("ace76", "ACE 76", "MERCOSUR–Panamá", "Acuerdo marco vigente desde 2026 y las preferencias que ya rigen entre Panamá y Paraguay por la ALADI.", "Texto y preferencias"),
                 ("ue", "Unión Europea", "MERCOSUR–Unión Europea", "Acuerdo Interino de Comercio: texto completo y los cronogramas de desgravación en tablas, con el arancel de partida de Paraguay.", "Texto y listas"),
                 ("singapur", "Singapur", "MERCOSUR–Singapur", "Texto en español de la Ley N° 7.522/2025, vigente para Paraguay desde el 01/02/2026, y el cronograma de cada producto.", "Texto y listas"),
@@ -1218,7 +1259,7 @@ def portada():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Textos de los acuerdos comerciales de Paraguay</title>
-<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36, 59, 62, 54, 64 y 76), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
+<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36, 59, 62, 54, 64, 74 y 76), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="{URL}">
 <meta property="og:type" content="website">
@@ -1450,7 +1491,7 @@ def main():
             a |= {k: con_cifras(a[k], c) for k in ("disposiciones", "productos", "nota_busca", "como")}
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace64", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace64", "ace74", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")
