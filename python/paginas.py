@@ -168,7 +168,7 @@ def documentos_ace58(orden):
 
 ROTULOS = (("eur-lex.europa.eu", "Diario Oficial de la UE"), ("aladi.org", "Original ALADI (PDF)"), ("sice.oas.org", "Página del SICE"), ("tlc.gov.co", "Página del Ministerio de Comercio de Colombia"),
            ("gacetaoficial", "Gaceta Oficial"), ("gov.br", "Página de Siscomex"), ("justia.com", "Texto en Justia Paraguay"),
-           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("mre.gov.py", "Original en el MRE"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"), ("decretos.presidencia.gov.py", "Original en la Presidencia (PDF)"))
+           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("mre.gov.py", "Original en el MRE"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"), ("decretos.presidencia.gov.py", "Original en la Presidencia (PDF)"), ("mic.gov.py", "Original en el MIC (PDF)"))
 
 
 def documentos_ace59(orden, cat=None):
@@ -185,7 +185,8 @@ def documentos_ace59(orden, cat=None):
             ficha = f'<a href="{e(r.ENLACE_FICHA)}">Ficha de la ALADI{nombre}</a>' if r.ENLACE_FICHA else ""
             pag = f"{r.PAGINAS} pág." if r.PAGINAS else ""
             if r.LECTURA.startswith("no transcripta"):
-                li.append(f'<li><span>{e(r.TITULO)}<div class="det">no transcripta · {original}</div></span></li>')
+                det = " · ".join(x for x in ("no transcripta", e(r.VIGENCIA), original, ficha if r.VIGENCIA else "") if x)
+                li.append(f'<li><span>{e(r.TITULO)}<div class="det">{det}</div></span></li>')
                 continue
             if r.LECTURA.startswith("en tabla: "):
                 f = "tablas/" + r.LECTURA.removeprefix("en tabla: ")
@@ -272,7 +273,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace36", "ace54", "ace55", "ace59", "ace62", "ace64", "ace13", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace18", "ace35", "ace36", "ace54", "ace55", "ace59", "ace62", "ace64", "ace13", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -384,6 +385,43 @@ def dw(cid, titulo, alto=480, nota=""):
 
 
 ACUERDOS = [
+    dict(
+        carpeta="ace18", sigla="ALADI/AAP.CE/18", nombre="MERCOSUR (Argentina, Brasil, Paraguay y Uruguay)", socio="MERCOSUR", titulo_linea="De la firma al régimen de origen de hoy",
+        titulo="ACE 18: el acuerdo del MERCOSUR en la ALADI, reglas de origen y protocolos",
+        descripcion="El ACE 18 entre Argentina, Brasil, Paraguay y Uruguay: texto del acuerdo, régimen de origen vigente, requisitos por producto en NCM 2022 e índice de sus protocolos.",
+        h1="El acuerdo del <em>MERCOSUR</em> en la ALADI y sus reglas de origen",
+        lead="El ACE 18 registra en la ALADI el libre comercio entre Argentina, Brasil, Paraguay y Uruguay. "
+             "<b>Hoy la preferencia es del 100% para todos los productos, menos el azúcar y el sector automotor.</b> Para usarla, el producto tiene que cumplir el régimen de origen.",
+        kpis=[("29/11/1991", "se firma y entra en vigor"), ("100%", "de preferencia, menos en el azúcar y el sector automotor"),
+              ("60%", "de materiales de afuera del MERCOSUR puede usar Paraguay en los productos con asterisco, hasta 2038"),
+              ("222", "protocolos adicionales en el índice de la ALADI")],
+        linea=[("29/11/1991", "Entra en vigor el ACE 18, suscrito ese mismo día.", False),
+               ("31/12/1994", "El programa de rebajas llega al 100%, salvo las listas de excepciones.", False),
+               ("31/12/1995", "Fin previsto de la lista de excepciones de Paraguay.", True),
+               ("27/06/2015", "Empieza a regir el Protocolo 77, que reúne las normas de origen anteriores.", False),
+               ("04/03/2024", "Decreto N° 1.271: Paraguay incorpora el nuevo régimen de origen.", True),
+               ("18/07/2024", "Empiezan a regir los Protocolos 218 y 219: es el régimen de origen de hoy.", False),
+               ("20/12/2025", "Empieza a regir el Protocolo 221: la lista de requisitos pasa a la NCM 2022.", False)],
+        titulo_disp="Qué hay que saber hoy",
+        disposiciones=[
+            ("60%", "margen especial para Paraguay", "En los productos marcados con asterisco, Paraguay puede usar hasta 60% de materiales no originarios, hasta el 31/12/2038. Para Uruguay es 50% hasta el 31/12/2032.", "Protocolo N° 219, artículo 1 de la Decisión CMC N° 06/23"),
+            ("585", "renglones con requisito de origen", "La lista dice qué debe cumplir cada producto: cambiar de clasificación, no pasar un máximo de materiales importados o seguir un proceso. Está en Excel, con códigos NCM 2022.", "Protocolo N° 221"),
+            ("12 meses", "vale la prueba de origen", "Puede ser un certificado, en papel o digital, o una declaración de origen del exportador o productor.", "Protocolo N° 218, artículos 27 y 30"),
+            ("Azúcar", "sigue afuera", "El sector azucarero no tiene la preferencia del 100%. El Protocolo N° 9, de 1994, encarga a un grupo de trabajo definir un régimen de adecuación.", "Ficha descriptiva de la ALADI y Protocolo N° 9"),
+            ("Autos", "tienen sus propias reglas", "Paraguay comercia vehículos y autopartes con Argentina por el <a href=\"../ace13/\">ACE 13</a> y con Brasil por el <a href=\"../ace74/\">ACE 74</a>.", "Ficha descriptiva de la ALADI"),
+            ("Tres", "protocolos esperan entrar en vigor", "El N° 223 cambia dos renglones de la lista de origen, el N° 224 cambia las rebajas por abastecimiento y el N° 225 los certificados derivados.", "Fichas de la ALADI, consultadas el 24/12/2026")],
+        ejemplo="Por ejemplo: declaración de origen, zona franca, acumulación",
+        grupos=["Acuerdo y administración", "Régimen de origen", "Firmados y todavía sin vigencia", "Otros protocolos de origen, incluidos los derogados (solo enlaces)", "Zonas francas y depósitos (solo enlaces)",
+                "Rebajas de arancel por abastecimiento (solo enlaces)", "Regímenes especiales de importación (solo enlaces)", "Otros temas (solo enlaces)"],
+        nota_busca="Busca en el acuerdo, el régimen de origen, los protocolos transcriptos y el decreto de Paraguay. No busca en los protocolos que solo tienen enlace.",
+        nota_docs="Están completos los textos del acuerdo, del régimen de origen que se aplica hoy y de los tres protocolos sin vigencia. Los demás llevan su enlace al original y lo que informa la ficha de la ALADI.",
+        descargas=[("Requisitos específicos de origen por producto: 585 renglones, NCM 2022 (Protocolo N° 221)", "tablas/requisitos_especificos_de_origen_ncm_2022"),
+                   ("Índice del ACE 18: 222 protocolos, 9 actas y 234 apéndices, con norma del MERCOSUR, tema, fechas, incorporación de Paraguay y enlaces", "tablas/protocolos_ace_18")],
+        fuente_pie="ALADI (textos oficiales, fichas de vigencia y ficha descriptiva) y Ministerio de Industria y Comercio (Decreto N° 1.271/2024), consultados el 24/12/2026",
+        como="<p>Los protocolos salen de los PDF digitales de la <b>ALADI</b>, depositaria del acuerdo. Se leyeron dos veces con métodos distintos y se compararon palabra por palabra. El texto de 1991, el protocolo N° 18 y el decreto están escaneados: se transcribieron mirando la imagen y se compararon con lecturas con OCR.</p>"
+             "<p><b>Preferencia:</b> la dice la <a href=\"http://www2.aladi.org/SitioALADI/documentos/FichasDescriptivasAcuerdos/FD_AAP.CE_18_Argentina_Brasil_Paraguay_Uruguay.pdf\">ficha descriptiva de la ALADI</a>, actualizada el 13/02/2026: 100% para todos los productos, menos el sector azucarero y el automotor.</p>"
+             "<p><b>Vigencia:</b> es la de la <a href=\"https://www2.aladi.org/nsfaladi/textacdos.nsf/0f226c9002f6aebf03257491004226fe/40195bdb96bbb527032577420060ee26?OpenDocument\">ficha de la ALADI</a> de cada protocolo. Muchas fichas antiguas no la informan, y el índice lo dice. En el índice no encontré los protocolos N° 10, 15 y 29.</p>"
+             "<p><b>Decreto N° 1.271:</b> está en la <a href=\"https://www.mic.gov.py/wp-content/uploads/2025/06/DECRETO1271_compressed-1_compressed.pdf\">página del Ministerio de Industria y Comercio</a>.</p>"),
     dict(
         carpeta="ace35", uso=uso.seccion("CL", "Chile", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011. La caída de 2012 también aparece en el BCP "
                     "(USD 192 millones): ese año la carne paraguaya tuvo mercados cerrados por la fiebre aftosa."), sigla="ALADI/AAP.CE/35", nombre="MERCOSUR–Chile", socio="Chile",
@@ -1325,6 +1363,7 @@ def portada():
                 ("ace13", "ACE 13", "Argentina–Paraguay, sector automotor", "Texto, 653 productos con su requisito de origen y el cupo de autopartes hasta 2025.", "Texto y lista"),
                 ("ace74", "ACE 74", "Brasil–Paraguay, sector automotor", "Texto, 734 productos con su requisito de origen y los cupos de autopartes, autos y maquila.", "Texto y lista"),
                 ("ace76", "ACE 76", "MERCOSUR–Panamá", "Acuerdo marco vigente desde 2026 y las preferencias que ya rigen entre Panamá y Paraguay por la ALADI.", "Texto y preferencias"),
+                ("ace18", "ACE 18", "MERCOSUR: Argentina, Brasil, Paraguay y Uruguay", "Texto, régimen de origen vigente, requisito de origen de cada producto e índice de 222 protocolos.", "Texto y origen"),
                 ("ue", "Unión Europea", "MERCOSUR–Unión Europea", "Acuerdo Interino de Comercio: texto completo y los cronogramas de desgravación en tablas, con el arancel de partida de Paraguay.", "Texto y listas"),
                 ("singapur", "Singapur", "MERCOSUR–Singapur", "Texto en español de la Ley N° 7.522/2025, vigente para Paraguay desde el 01/02/2026, y el cronograma de cada producto.", "Texto y listas"),
                 ("efta", "EFTA", "MERCOSUR–EFTA", "Texto completo en español y listas de productos del acuerdo con Islandia, Liechtenstein, Noruega y Suiza (firmado en 2025, sin vigencia para Paraguay).", "Texto y listas"),
@@ -1342,7 +1381,7 @@ def portada():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Textos de los acuerdos comerciales de Paraguay</title>
-<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36, 59, 62, 54, 55, 64, 13, 74 y 76), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
+<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36, 59, 62, 54, 55, 64, 13, 74, 76 y 18), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="{URL}">
 <meta property="og:type" content="website">
@@ -1574,7 +1613,7 @@ def main():
             a |= {k: con_cifras(a[k], c) for k in ("disposiciones", "productos", "nota_busca", "como")}
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace55", "ace64", "ace13", "ace74", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace55", "ace64", "ace18", "ace13", "ace74", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")

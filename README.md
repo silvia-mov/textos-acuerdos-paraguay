@@ -13,6 +13,7 @@ Los acuerdos del MERCOSUR con países de la ALADI y, desde diciembre de 2026, lo
 
 | Acuerdo | Socios | Carpeta |
 |---|---|---|
+| [ACE 18](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace18/) | MERCOSUR: Argentina, Brasil, Paraguay y Uruguay (texto, régimen de origen vigente e índice de protocolos) | `docs/ace18/` |
 | [ACE 35](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace35/) | MERCOSUR–Chile | `docs/ace35/` |
 | [ACE 36](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace36/) | MERCOSUR–Bolivia | `docs/ace36/` |
 | [ACE 58](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace58/) | MERCOSUR–Perú | `docs/ace58/` |
