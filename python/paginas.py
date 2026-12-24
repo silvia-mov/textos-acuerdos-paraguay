@@ -168,7 +168,7 @@ def documentos_ace58(orden):
 
 ROTULOS = (("eur-lex.europa.eu", "Diario Oficial de la UE"), ("aladi.org", "Original ALADI (PDF)"), ("sice.oas.org", "Página del SICE"), ("tlc.gov.co", "Página del Ministerio de Comercio de Colombia"),
            ("gacetaoficial", "Gaceta Oficial"), ("gov.br", "Página de Siscomex"), ("justia.com", "Texto en Justia Paraguay"),
-           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("mre.gov.py", "Original en el MRE"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"))
+           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("mre.gov.py", "Original en el MRE"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"), ("decretos.presidencia.gov.py", "Original en la Presidencia (PDF)"))
 
 
 def documentos_ace59(orden, cat=None):
@@ -272,7 +272,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace36", "ace54", "ace59", "ace62", "ace64", "ace13", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace36", "ace54", "ace55", "ace59", "ace62", "ace64", "ace13", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -680,6 +680,43 @@ window.PRODUCTOS = {archivo: "preferencias.json",
         como="<p>Los dos textos salen de los PDF digitales de la <b>ALADI</b>, depositaria del acuerdo, y se compararon palabra por palabra con ellos.</p>"
              "<p>El texto del ACE 54 que publica la ALADI ya incluye la rectificación de 2003. El Acta se deja aparte para que se vea qué cambió.</p>"
              "<p>La fecha de vigencia y la norma de Paraguay son las de la <a href=\"http://www2.aladi.org/nsfaladi/textacdos.nsf/0f226c9002f6aebf03257491004226fe/6c4982455f815da30325789300485baf?OpenDocument\">ficha de la ALADI</a>. El texto del Decreto N° 6.643 no lo encontré en la búsqueda web del 24/12/2026.</p>"),
+    dict(
+        carpeta="ace55", sigla="ALADI/AAP.CE/55", nombre="MERCOSUR–México (sector automotor)", socio="México", titulo_linea="De la firma a la vigencia para Paraguay",
+        titulo="ACE 55 MERCOSUR–México: sector automotor, texto y situación de Paraguay",
+        descripcion="El ACE 55 (MERCOSUR–México), acuerdo del sector automotor vigente para Paraguay desde el 01/02/2011: texto completo, régimen de origen, protocolos y qué dice sobre Paraguay.",
+        h1="El acuerdo automotor del MERCOSUR con <em>México</em> y qué dice sobre Paraguay",
+        lead="El ACE 55 fija reglas comunes para vehículos, máquinas y autopartes nuevos. El acceso a cada mercado se define en un apéndice por país. "
+             "<b>El de Paraguay con México dice «Reservado para uso futuro»: no tiene lista de productos ni preferencias.</b>",
+        kpis=[("01/02/2011", "entra en vigor entre Paraguay y México"), ("Sin lista", "el apéndice de Paraguay con México está reservado para uso futuro"),
+              ("51", "líneas de productos en el Anexo I, repartidas en siete grupos (sin las autopartes)")],
+        linea=[("27/09/2002", "Se firma el ACE 55 en Montevideo.", False),
+               ("01/01/2003", "Entra en vigor entre México y los demás países del MERCOSUR.", False),
+               ("10/07/2007", "Primer Protocolo Adicional: cambia los plazos del libre comercio. La ALADI dice que no entró en vigor para Paraguay.", False),
+               ("31/12/2010", "Decreto N° 5.935: Paraguay dispone la vigencia del acuerdo.", True),
+               ("01/02/2011", "Entra en vigor entre Paraguay y México.", True),
+               ("28/02/2011", "Segundo Protocolo Adicional: el certificado de origen vale 365 días.", False),
+               ("09/09/2011", "Tercer y Cuarto Protocolo Adicional: nuevos plazos y reglas que siguen desde julio de 2011.", False)],
+        titulo_disp="Qué dispone el acuerdo",
+        disposiciones=[
+            ("Reservado", "el apéndice de Paraguay con México", "El Apéndice III se incorporará cuando terminen las negociaciones entre los dos países. En la ALADI no encontré un texto posterior que lo complete.", "Artículo 17 y Apéndice III"),
+            ("2011", "fin de la transición prevista en 2002", "El texto original preveía llegar al libre comercio el 30/06/2011 y, mientras tanto, aplicar los apéndices de cada país. Los protocolos de 2007 y 2011 cambiaron los plazos; la ALADI no informa que rijan para Paraguay.", "Artículo 5"),
+            ("Ocho grupos", "qué productos cubre", "Automóviles, vehículos hasta 8.845 kg, vehículos de más de 8.845 kg, ómnibus, carrocerías, remolques, máquinas agrícolas y viales, y autopartes. Siempre nuevos.", "Artículo 3 y Anexo I"),
+            ("Origen", "cuánto debe ser de la región", "Para los vehículos, el contenido regional mínimo es 60% en Argentina y Brasil, 50% en Uruguay y 30% en México. El anexo no nombra un porcentaje para Paraguay.", "Anexo II, Artículo 6, párrafo 2"),
+            ("Usados", "se pueden restringir", "Cada país puede mantener prohibiciones o restricciones a la importación de bienes usados.", "Artículo 4"),
+            ("Cuarto Protocolo", "vuelve a nombrar a Paraguay", "Dice que el paso al libre comercio entre Paraguay y México se fijará cuando terminen esas negociaciones. La ALADI no informa su vigencia para Paraguay.", "Cuarto Protocolo, Artículo 3")],
+        despues_uso='<p>El acuerdo marco entre el MERCOSUR y México está en la página del <a href="../ace54/">ACE 54</a>. Los otros acuerdos automotores de Paraguay son el <a href="../ace13/">ACE 13</a> (Argentina) y el <a href="../ace74/">ACE 74</a> (Brasil).</p>',
+        ejemplo="Por ejemplo: Paraguay, contenido regional, bienes usados",
+        grupos=["Acuerdo y anexos", "Decreto de Paraguay", "Protocolos y actas del acuerdo", "Apéndices de Argentina, Brasil y Uruguay con México (solo enlaces)"],
+        nota_busca="Busca en el acuerdo, el régimen de origen, los protocolos, las actas y el decreto de Paraguay.",
+        nota_docs="Cada documento lleva su enlace al original y las fechas de la ficha de la ALADI. Los apéndices de Argentina, Brasil y Uruguay con México no se aplican a Paraguay: se enlazan al original y no se transcribieron.",
+        descargas=[("Productos del Anexo I: 51 líneas en siete grupos (NALADISA 2002). Es la cobertura del acuerdo, no una lista de preferencias de Paraguay", "tablas/productos_anexo_i_ace_55")],
+        fuente_pie="ALADI (textos oficiales, fichas de vigencia y ficha descriptiva) y Presidencia de la República del Paraguay (Decreto N° 5.935/2010), consultadas el 24/12/2026",
+        como="<p>Los textos salen de los PDF digitales de la <b>ALADI</b>, depositaria del acuerdo. Se leyeron dos veces con métodos distintos y se compararon palabra por palabra. La lista del Anexo I se comparó con los códigos y las palabras del PDF.</p>"
+             "<p>El <b>Decreto N° 5.935</b> está escaneado en el <a href=\"https://decretos.presidencia.gov.py/\">portal de decretos de la Presidencia</a>. Se transcribió mirando la imagen y se comparó con una lectura con OCR.</p>"
+             "<p><b>Vigencia:</b> la fecha para Paraguay es la de la <a href=\"https://www2.aladi.org/nsfaladi/textacdos.nsf/0f226c9002f6aebf03257491004226fe/66471eca652fa28203257893004d50fb?OpenDocument\">ficha de la ALADI</a>. También la da el <a href=\"https://sidof.segob.gob.mx/notas/docFuente/5602072\">Diario Oficial de México</a>. "
+             "La ficha pone 2011 como año del decreto; el original dice 31 de diciembre de 2010.</p>"
+             "<p><b>Preferencias:</b> la <a href=\"https://www2.aladi.org/SitioALADI/documentos/FichasDescriptivasAcuerdos/FD_AAP.CE_55_Argentina_Brasil_M%C3%A9xico_Paraguay_Uruguay.pdf\">ficha descriptiva de la ALADI</a>, actualizada el 13/02/2026, "
+             "trae cuadros de preferencias de México con Argentina, Brasil y Uruguay, y ninguno con Paraguay.</p>"),
     dict(
         carpeta="ace64", sigla="ALADI/AAP.CE/64", nombre="Paraguay–Venezuela", socio="Venezuela", titulo_linea="Fechas del acuerdo",
         titulo="ACE 64 Paraguay–Venezuela: texto y lista de productos",
@@ -1283,6 +1320,7 @@ def portada():
                 ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto"),
                 ("ace62", "ACE 62", "MERCOSUR–Cuba", "Texto, anexos y la preferencia de cada producto entre Paraguay y Cuba.", "Texto y preferencias"),
                 ("ace54", "ACE 54", "MERCOSUR–México", "Acuerdo marco vigente desde 2006: objetivos y reglas para negociar, sin listas de productos.", "Texto"),
+                ("ace55", "ACE 55", "MERCOSUR–México, sector automotor", "Texto y origen. Vigente para Paraguay desde 2011; su apéndice con México está reservado para uso futuro, sin lista de productos.", "Texto"),
                 ("ace64", "ACE 64", "Paraguay–Venezuela", "Texto y lista de 47 productos de Paraguay (firmado en 2008; la ALADI no informa su entrada en vigor).", "Texto y lista"),
                 ("ace13", "ACE 13", "Argentina–Paraguay, sector automotor", "Texto, 653 productos con su requisito de origen y el cupo de autopartes hasta 2025.", "Texto y lista"),
                 ("ace74", "ACE 74", "Brasil–Paraguay, sector automotor", "Texto, 734 productos con su requisito de origen y los cupos de autopartes, autos y maquila.", "Texto y lista"),
@@ -1304,7 +1342,7 @@ def portada():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Textos de los acuerdos comerciales de Paraguay</title>
-<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36, 59, 62, 54, 64, 13, 74 y 76), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
+<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36, 59, 62, 54, 55, 64, 13, 74 y 76), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="{URL}">
 <meta property="og:type" content="website">
@@ -1536,7 +1574,7 @@ def main():
             a |= {k: con_cifras(a[k], c) for k in ("disposiciones", "productos", "nota_busca", "como")}
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace64", "ace13", "ace74", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace55", "ace64", "ace13", "ace74", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")

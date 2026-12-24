@@ -19,6 +19,7 @@ Los acuerdos del MERCOSUR con países de la ALADI y, desde diciembre de 2026, lo
 | [ACE 59](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace59/) | MERCOSUR–Colombia, Ecuador y Venezuela | `docs/ace59/` |
 | [ACE 62](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace62/) | MERCOSUR–Cuba | `docs/ace62/` |
 | [ACE 54](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace54/) | MERCOSUR–México (acuerdo marco, sin listas) | `docs/ace54/` |
+| [ACE 55](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace55/) | MERCOSUR–México, sector automotor (el apéndice de Paraguay está reservado para uso futuro) | `docs/ace55/` |
 | [ACE 64](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace64/) | Paraguay–Venezuela (firmado en 2008; la ALADI no informa su entrada en vigor) | `docs/ace64/` |
 | [ACE 13](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace13/) | Argentina–Paraguay, sector automotor (653 productos y cupo de autopartes) | `docs/ace13/` |
 | [ACE 74](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace74/) | Brasil–Paraguay, sector automotor (734 productos y cupos) | `docs/ace74/` |

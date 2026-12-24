@@ -1,0 +1,52 @@
+﻿LITERAL_ARTICULO_3,GRUPO,CODIGO_NALADISA_2002,TITULO_DE_LA_LISTA,DESCRIPCION,OBSERVACION
+a,Automóviles,8703.21.00,"- Los demás vehículos con motor de émbolo (pistón) alternativo, de encendido por chispa:",-- De cilindrada inferior o igual a 1.000 cm³.,
+a,Automóviles,8703.22.00,"- Los demás vehículos con motor de émbolo (pistón) alternativo, de encendido por chispa:",-- De cilindrada superior a 1.000 cm³ pero inferior o igual a 1.500 cm³.,
+a,Automóviles,8703.23.00,"- Los demás vehículos con motor de émbolo (pistón) alternativo, de encendido por chispa:",-- De cilindrada superior a 1.500 cm³ pero inferior o igual a 3.000 cm³.,
+a,Automóviles,8703.24.00,"- Los demás vehículos con motor de émbolo (pistón) alternativo, de encendido por chispa:",-- De cilindrada superior a 3.000 cm³.,
+a,Automóviles,8703.31.00,"- Los demás vehículos con motor de émbolo (pistón), de encendido por compresión (Diesel o semi-Diesel):",-- De cilindrada inferior o igual a 1.500 cm³.,
+a,Automóviles,8703.32.00,"- Los demás vehículos con motor de émbolo (pistón), de encendido por compresión (Diesel o semi-Diesel):",-- De cilindrada superior a 1.500 cm³ pero inferior o igual a 2.500 cm³.,
+a,Automóviles,8703.33.00,"- Los demás vehículos con motor de émbolo (pistón), de encendido por compresión (Diesel o semi-Diesel):",-- De cilindrada superior a 2.500 cm³.,
+a,Automóviles,8703.90.00,,- Los demás.,
+b,Vehículos de peso total con carga máxima inferior o igual a 8 845 kg,8704.21.00,"- Los demás, con motor de émbolo (pistón), de encendido por compresión (Diesel o semi-Diesel):",-- De peso total con carga máxima inferior o igual a 5 t.,
+b,Vehículos de peso total con carga máxima inferior o igual a 8 845 kg,8704.22.00,"- Los demás, con motor de émbolo (pistón), de encendido por compresión (Diesel o semi-Diesel):",-- De peso total con carga máxima superior a 5 t pero inferior o igual a 20 t.,Únicamente aquéllos de peso total con carga máxima inferior o igual a 8 845 kg –ocho mil ochocientos cuarenta y cinco kilogramos-
+b,Vehículos de peso total con carga máxima inferior o igual a 8 845 kg,8704.31.00,"- Los demás, con motor de émbolo (pistón), de encendido por chispa:",-- De peso total con carga máxima inferior o igual a 5 t.,
+b,Vehículos de peso total con carga máxima inferior o igual a 8 845 kg,8704.32.00,"- Los demás, con motor de émbolo (pistón), de encendido por chispa:",-- De peso total con carga máxima superior a 5 t.,Únicamente aquéllos de peso total con carga máxima inferior o igual a 8 845 kg –ocho mil ochocientos cuarenta y cinco kilogramos-
+b,Vehículos de peso total con carga máxima inferior o igual a 8 845 kg,8706.00.00,,"Chasis de vehículos automóviles de las partidas 87.01 a 87.05, equipados con su motor.","Únicamente chasis para vehículos automóviles de los ítem 8704.21.00, 8704.22.00*, 8704.31.00 u 8704.32.00,* incluidos en este apartado. * De peso total con carga inferior o igual a 8 845 kg –ocho mil ochocientos cuarenta y cinco kilogramos."
+b,Vehículos de peso total con carga máxima inferior o igual a 8 845 kg,8707.90.00,,- Las demás.,"Únicamente carrocerías para los vehículos automóviles de los ítem 8704.21.00, 8704.22.00*, 8704.31.00 u 8704.32.00*, incluidos en este apartado. * De peso total con carga inferior o igual a 8 845 kg. –ocho mil ochocientos cuarenta y cinco kilogramos."
+c,Vehículos de peso total con carga máxima superior a 8 845 kg,8701.20.00,,- Tractores de carretera para semirremolques.,
+c,Vehículos de peso total con carga máxima superior a 8 845 kg,8704.10.00,,- Volquetes automotores concebidos para utilizarlos fuera de la red de carreteras.,
+c,Vehículos de peso total con carga máxima superior a 8 845 kg,8704.22.00,"- Los demás, con motor de émbolo (pistón), de encendido por comresión (Diesel o semi-Diesel):",-- De peso total con carga máxima superior a 5 t pero inferior o igual a 20 t.,Únicamente aquéllos de peso total con carga máxima superior a 8 845 kg –ocho mil ochocientos cuarenta y cinco kilogramos-
+c,Vehículos de peso total con carga máxima superior a 8 845 kg,8704.23.00,"- Los demás, con motor de émbolo (pistón), de encendido por comresión (Diesel o semi-Diesel):",-- De peso total con carga máxima superior a 20 t.,
+c,Vehículos de peso total con carga máxima superior a 8 845 kg,8704.32.00,"- Los demás, con motor de émbolo (pistón), de encendido por chispa:",-- De peso total con carga máxima superior a 5 t.,Únicamente aquéllos de peso total con carga máxima superior a 8 845 kg –ocho mil ochocientos cuarenta y cinco kilogramos-
+c,Vehículos de peso total con carga máxima superior a 8 845 kg,8704.90.00,,- Los demás.,
+c,Vehículos de peso total con carga máxima superior a 8 845 kg,8706.00.00,,"Chasis de vehículos automóviles de las partidas 87.01 a 87.05, equipados con su motor.","Únicamente chasis para vehículos automóviles de los ítem 8701.20.00, 8704.10.00, 8704.22.00,* 8704.23.00, 8704.32.00* u 8704.90.00, incluidos en este apartado. * De peso total con carga superior a 8 845 kg. –ocho mil ochocientos cuarenta y cinco kilogramos."
+c,Vehículos de peso total con carga máxima superior a 8 845 kg,8707.90.00,,- Las demás.,"Únicamente carrocerías para los vehículos automóviles de los ítem 8701.20.00, 8704.10.00, 8704.22.00,* 8704.23.00, 8704.32.00* u 8704.90.00, incluidos en este apartado. * De peso total con carga superior a 8 845 kg. –ocho mil ochocientos cuarenta y cinco kilogramos."
+d,Ómnibus,8702.10.00,,"- Con motor de émbolo (pistón), de encendido por compresión (Diesel o semi-Diesel).",
+d,Ómnibus,8702.90.00,,- Los demás.,
+d,Ómnibus,8706.00.00,,"Chasis de vehículos automóviles de las partidas 87.01 a 87.05, equipados con su motor.",Únicamente chasis para vehículos automóviles de los ítem 8702.10.00 u 8702.90.00
+d,Ómnibus,8707.90.00,,- Las demás.,Únicamente carrocerías para los vehículos automóviles de los ítem 8702.10.00 u 8702.90.00
+e,Carrocerías,8707.10.00,,- De vehículos de la partida 87.03.,
+f,Remolques y semirremolques,8716.20.00,,"- Remolques y semirremolques, autocargadores o autodescargadores, para uso agrícola.",
+f,Remolques y semirremolques,8716.31.00,- Los demás remolques y semirremolques para transporte de mercancías:,-- Cisternas.,
+f,Remolques y semirremolques,8716.39.00,- Los demás remolques y semirremolques para transporte de mercancías:,-- Los demás.,
+f,Remolques y semirremolques,8716.40.00,,- Los demás remolques y semirremolques.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8424.81.10,- Los demás aparatos: --Para agricultura u horticultura,Manuales o de pedal.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8429.11.00,- Topadoras frontales (<bulldozers>) y topadoras angulares (<angledozers>):,-- De orugas.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8429.19.00,- Topadoras frontales (<bulldozers>) y topadoras angulares (<angledozers>):,-- Las demás.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8429.20.00,,- Niveladoras.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8429.30.00,,- Traíllas (”scrapers”).,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8429.40.00,,- Compactadoras y apisonadoras (aplanadoras).,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8429.51.00,"- Palas mecánicas, excavadoras, cargadoras y palas cargadoras:",-- Cargadoras y palas cargadoras de carga frontal.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8429.52.00,"- Palas mecánicas, excavadoras, cargadoras y palas cargadoras:",-- Máquinas cuya superestructura pueda girar 360°.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8429.59.00,"- Palas mecánicas, excavadoras, cargadoras y palas cargadoras:",-- Las demás.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8430.31.00,"- Cortadoras y arrancadoras, de carbón o rocas, y máquinas de hacer túneles o galerías:",-- Autopropulsadas.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8430.41.00,- Las demás máquinas de sondeo o perforación:,-- Autopropulsadas.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8430.50.00,,"- Las demás máquinas y aparatos, autopropulsados.",
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8433.51.00,- Las demás máquinas y aparatos de cosechar; máquinas y aparatos de trillar:,-- Cosechadoras-trilladoras.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8433.52.00,- Las demás máquinas y aparatos de cosechar; máquinas y aparatos de trillar:,-- Las demás máquinas y aparatos de trillar.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8433.53.00,- Las demás máquinas y aparatos de cosechar; máquinas y aparatos de trillar:,-- Máquinas de cosechar raíces o tubérculos.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8433.59.00,- Las demás máquinas y aparatos de cosechar; máquinas y aparatos de trillar:,-- Los demás.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8479.10.00,,"- Máquinas y aparatos para obras públicas, la construcción o trabajos análogos.",
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8701.10.00,,- Motocultores.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8701.30.00,,- Tractores de orugas.,
+g,"Tractores agrícolas, cosechadoras, maquinaria agrícola y maquinaria vial autopropulsadas",8701.90.00,,- Los demás.,
