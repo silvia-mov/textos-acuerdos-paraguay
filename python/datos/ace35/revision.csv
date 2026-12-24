@@ -45,10 +45,10 @@ protocolo_10,escaneado; texto comprobado,escaneado: leído dos veces con OCR y c
 protocolo_11,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 protocolo_12,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 protocolo_13,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
-protocolo_14,OCR,"escaneado: leído con OCR, sin comprobar"
-protocolo_14_anexo_1,OCR,"escaneado: leído con OCR, sin comprobar"
-protocolo_14_anexo_2,OCR,"escaneado: leído con OCR, sin comprobar"
-protocolo_14_anexo_3,OCR,"escaneado: leído con OCR, sin comprobar"
+protocolo_14,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
+protocolo_14_anexo_1,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
+protocolo_14_anexo_2,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
+protocolo_14_anexo_3,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 protocolo_15,texto del PDF,comprobado con el PDF de la ALADI
 protocolo_16,texto del PDF,comprobado con el PDF de la ALADI
 protocolo_17,texto del PDF,comprobado con el PDF de la ALADI
