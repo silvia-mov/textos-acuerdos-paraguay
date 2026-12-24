@@ -58,7 +58,7 @@ protocolo_22,texto del PDF,texto leído del PDF
 protocolo_23,texto del PDF,texto leído del PDF
 protocolo_24,texto del PDF,texto leído del PDF
 protocolo_25,texto del PDF,texto leído del PDF
-protocolo_26,texto del PDF; anexo con OCR,"los artículos salen del texto del PDF; el anexo está escaneado y se leyó con OCR, sin comprobar"
+protocolo_26,texto del PDF; anexo comprobado,"los artículos salen del texto del PDF; el anexo está escaneado: se comprobó con la imagen de cada página y con dos lecturas con OCR. No se copiaron los sellos ni las firmas; de los dos mapas se copiaron los textos"
 protocolo_27,texto del PDF,texto leído del PDF
 protocolo_28,texto del PDF,texto leído del PDF
 protocolo_29,texto del PDF,texto leído del PDF
