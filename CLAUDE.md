@@ -45,7 +45,7 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
 ## Qué hay y cómo se arma
 
 - Acuerdos (una carpeta por acuerdo en `docs/`): ACE 35 (Chile), ACE 36 (Bolivia), ACE 58 (Perú), ACE 59 (Colombia,
-  Ecuador, Venezuela), ACE 72 (Colombia), SACU (Ley 4.560/2012), Singapur (Ley 7.522/2025, vigente para PY desde
+  Ecuador, Venezuela), ACE 62 (Cuba), ACE 72 (Colombia), SACU (Ley 4.560/2012), Singapur (Ley 7.522/2025, vigente para PY desde
   01/02/2026; listas sin pasar a tabla), Taiwán (Ley 5.932/2017 + Decisiones 1 a 8 del Comité Conjunto), Egipto
   (Ley 5.563/2016 + listas Dec. CMC 26/10), Israel (Ley 3.857/2010; listas en inglés), India (Ley 3.317/2007),
   EFTA (traducción oficial argentina; sin vigencia para PY), Unión Europea (Acuerdo Interino, Ley 7.634/2026).

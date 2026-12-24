@@ -167,11 +167,11 @@ def documentos_ace58(orden):
 
 
 ROTULOS = (("aladi.org", "Original ALADI (PDF)"), ("sice.oas.org", "Página del SICE"), ("tlc.gov.co", "Página del Ministerio de Comercio de Colombia"),
-           ("gacetaoficial", "Gaceta Oficial"), ("gov.br", "Página de Siscomex"))
+           ("gacetaoficial", "Gaceta Oficial"), ("gov.br", "Página de Siscomex"), ("justia.com", "Texto en Justia Paraguay"))
 
 
 def documentos_ace59(orden, cat=None):
-    """Documentos del ACE 59 (y del 72): texto, original, fechas con su nombre, vigencia y advertencias."""
+    """Documentos del ACE 59 (y del 62 y 72): texto, original, fechas con su nombre, vigencia y advertencias."""
     if cat is None:
         cat = pd.read_csv(DOCS / "ace59" / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")
     out = []
@@ -266,7 +266,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"]) if carpeta == "ace59" else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace59", "ace62") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -557,6 +557,57 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
         como="<p>Se tomaron los 66 archivos que publica la <b>ALADI</b> para el ACE 59. Se pasaron a texto el Acuerdo, sus anexos, los protocolos y todas las listas en las que participa Paraguay. Las 30 listas entre otros países (por ejemplo, Colombia–Argentina) figuran en el catálogo como «no transcriptas».</p>"
              "<p>El Acuerdo, sus anexos y las listas de preferencias se tomaron de las planillas y páginas del <b>SICE (OEA)</b> y se comprobaron con los PDF de la ALADI o con su consolidado de preferencias (planillas de 2023). La planilla del SICE con la lista de Ecuador está incompleta: desde el código 39045000 se leyó el PDF de la ALADI con un programa y cada fila se comprobó con el consolidado y con la imagen. Del Protocolo 10 se comprobaron con la imagen los 533 códigos y sus aranceles; faltan los artículos y las descripciones. El catálogo dice qué se comprobó en cada uno.</p>"
              "<p>En las tablas de Ecuador, la preferencia es la rebaja sobre el arancel, no el arancel que se paga. Cuando varios productos comparten un cupo, la cantidad es una sola para todos: la columna CUPO_GRUPO indica cuáles son, para no sumarla varias veces. Si la ALADI deja vacío el campo de preferencia, no se lo toma como 0%.</p>"),
+    dict(
+        carpeta="ace62", sigla="ALADI/AAP.CE/62", nombre="MERCOSUR–Cuba", socio="Cuba", titulo_linea="De la firma a las preferencias completas",
+        uso=uso.seccion("CU", "Cuba", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011. Son montos chicos: un solo envío puede cambiar mucho el porcentaje de un año a otro."),
+        titulo="ACE 62 MERCOSUR–Cuba: texto completo, anexos y preferencias de Paraguay",
+        descripcion="El ACE 62 (MERCOSUR–Cuba) ordenado y buscable: texto del Acuerdo, ocho anexos, cinco actas de rectificación y la preferencia de cada producto entre Paraguay y Cuba.",
+        h1="El acuerdo del MERCOSUR con <em>Cuba</em>, completo y en un solo lugar",
+        lead="El texto oficial del Acuerdo de Complementación Económica N° 62, tomado de la ALADI, y la preferencia que Paraguay y Cuba se dan en cada producto. "
+             "No abarca todo el comercio: vale solo para los productos de sus dos listas.",
+        kpis=[("2.653", "productos en los que Cuba da una preferencia a Paraguay (2.171 llegan al 100%)"),
+              ("1.242", "productos en los que Paraguay da una preferencia a Cuba (1.111 llegan al 100%)"), kpi_uso("CU", "Cuba")],
+        linea=[("21/07/2006", "Firma del Acuerdo en Córdoba (Argentina).", False),
+               ("02/07/2007", "Entra en vigor entre Argentina y Cuba.", False),
+               ("02/07/2007", "Entra en vigor entre Brasil y Cuba.", False),
+               ("03/09/2008", "Entra en vigor entre Uruguay y Cuba.", False),
+               ("24/02/2009", "Entra en vigor entre Paraguay y Cuba (Decreto N° 1.570/2009).", True),
+               ("01/01/2011", "Terminan los cronogramas del Anexo III: las preferencias con cronograma 1 quedan en el 100%.", False)],
+        disposiciones=[
+            ("60%", "de insumos de otros países, como máximo", "Si el proceso no cambia de partida, los materiales de terceros países pueden llegar al 60% del valor FOB del producto. Para los demás países el tope es 50%.", "Anexo IV, artículo 4, inciso d)"),
+            ("Puerto fluvial", "también sirve para calcular el origen", "Para Paraguay, el valor CIF de los insumos se puede medir en un puerto marítimo o fluvial de cualquiera de las Partes Signatarias.", "Anexo IV, artículo 5"),
+            ("50%", "para el ensamblaje o montaje, desde 2011", "Paraguay y Cuba tuvieron un tope más alto al principio: 60% hasta 2008 y 55% en 2009 y 2010. Argentina, Brasil y Uruguay tuvieron 50% desde el inicio.", "Anexo IV, artículo 4, inciso e)"),
+            ("67", "productos de la lista de Cuba sin preferencia para Paraguay", "Están marcados con la letra «E»: por ejemplo, azúcar de caña, café tostado, mostaza, helados y cigarrillos.", "Anexo II y Anexo III, inciso k)")],
+        productos=BUSCA.format(texto="La preferencia es la parte del arancel que se descuenta: con 100%, no se paga arancel. Se muestra el nivel final, que rige desde 2011 como máximo, y debajo el cronograma. "
+                               "Los códigos son de la NALADISA 2002, la nomenclatura del Acuerdo, y no siempre coinciden con la NCM actual. Muchas descripciones son cortas, como «Los demás»: conviene buscar por código.", ej="carne, 0201, soja, tabaco, papel"),
+        script="""<script>
+const lado = (c, f, o) => {
+  if (!c) return '<span class="chica">No está en la lista</span>';
+  const t = c === "E" ? "<b>Sin preferencia</b>" : f ? `<b>${f}%</b>` : "<b>Sin definir</b>";
+  const d = c === "E" ? "Letra E" : c === "2" ? "El texto dice «2», sin la letra. Todos los cronogramas 2 terminan en 90%" : /^\\d+%?$/.test(c) ? "Preferencia fija" : "Cronograma " + c.replace("/", " o ");
+  const n = /^preferencia fija$/i.test(o) ? "" : o;
+  return `${t}<br><span class="chica">${esc(d)}${n ? "<br>" + esc(n) : ""}</span>`;
+};
+window.PRODUCTOS = {archivo: "preferencias.json",
+  columnas: ["Código", "Producto", "Cuba da a Paraguay", "Paraguay da a Cuba"],
+  fila: r => [r[0], esc(r[1]), lado(r[2], r[3], r[4]), lado(r[5], r[6], r[7])]};
+</script>""",
+        ejemplo="Por ejemplo: salvaguardia, certificado de origen, Comisión Administradora, denuncia",
+        grupos=["Acuerdo", "Anexos", "Actas de Rectificación", "Norma de Paraguay"],
+        nota_busca="Busca en el Acuerdo, los anexos de texto corrido, las actas y el decreto (no en las listas de productos).",
+        nota_docs="Cada documento tiene el enlace a su original. En el índice de la ALADI encontré el Acuerdo y cinco Actas de Rectificación; no encontré protocolos adicionales. Ante cualquier duda, vale el original.",
+        descargas=[("Preferencias entre Paraguay y Cuba, producto por producto (3.094 productos)", "tablas/preferencias_paraguay_cuba"),
+                   ("Anexo I: lo que cada país del MERCOSUR otorga a Cuba (1.242 productos)", "tablas/anexo_i_mercosur_otorga_a_cuba"),
+                   ("Anexo II: lo que Cuba otorga a cada país del MERCOSUR (2.720 productos)", "tablas/anexo_ii_cuba_otorga_al_mercosur"),
+                   ("Anexo III: los 70 cronogramas, con la preferencia de cada año", "tablas/cronogramas_anexo_iii")],
+        como='<p>El texto es el del <b>Acuerdo Rectificado</b> que publica la <a href="https://www2.aladi.org/nsfaladi/textacdos.nsf/4d5c18e55622e1040325749000756112/f85abd0d9bde5004032578af005a1727?OpenDocument">ALADI</a>, '
+             "su depositaria. Los PDF ya traen el texto: no hizo falta OCR. Las actas se copiaron de su ficha en la ALADI.</p>"
+             "<p>Las tablas salen de leer los cuadros de los Anexos I y II con un programa. La columna de preferencia final se calculó con los cronogramas del Anexo III.</p>"
+             "<p><b>Control:</b> la cantidad de productos con preferencia coincide con la <a href=\"https://www2.aladi.org/SitioALADI/documentos/FichasDescriptivasAcuerdos/FD_AAP.CE_62_Argentina_Brasil_Cuba_Paraguay_Uruguay.pdf\">ficha descriptiva</a> "
+             "de la ALADI para los cuatro países, en los dos sentidos. La preferencia de Paraguay y Cuba se comparó además, producto por producto, con el consolidado de preferencias de la ALADI (2023). Hay dos diferencias:</p>"
+             "<ul><li><b>4818.30.00</b> (manteles y servilletas), lo que da Paraguay: el Anexo I dice solo «2», sin la letra del cronograma. Todos los cronogramas 2 terminan en 90%, pero la ALADI registra 2%. Aquí queda sin definir.</li>"
+             "<li><b>2921.19.00</b> (monoetilamina y trietilamina), lo que da Cuba: el Anexo II usa ese código y la ALADI lo registra como 2921.19.10. La preferencia es la misma, 100%.</li></ul>"
+             "<p>El Acuerdo dejó sin efecto las preferencias de los acuerdos anteriores de cada país del MERCOSUR con Cuba: ACE 43, 44, 45 y 52 (artículo 29). Dura por tiempo indefinido (artículo 32).</p>"),
     dict(
         carpeta="sacu", sigla="Ley N° 4.560/2012", nombre="MERCOSUR–SACU", socio="la SACU",
         uso=uso.seccion("ZA", "Sudáfrica", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011. Botsuana, Lesoto, Namibia y Esuatini no figuran en estos datos."),
@@ -863,6 +914,7 @@ def portada():
                 ("ace58", "ACE 58", "MERCOSUR–Perú", "Texto y cronograma de cada producto entre Paraguay y Perú.", "Texto y preferencias"),
                 ("ace36", "ACE 36", "MERCOSUR–Bolivia", "Texto, anexos y 34 protocolos.", "Texto"),
                 ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto"),
+                ("ace62", "ACE 62", "MERCOSUR–Cuba", "Texto, anexos y la preferencia de cada producto entre Paraguay y Cuba.", "Texto y preferencias"),
                 ("ue", "Unión Europea", "MERCOSUR–Unión Europea", "Acuerdo Interino de Comercio: texto completo y los cronogramas de desgravación en tablas, con el arancel de partida de Paraguay.", "Texto y listas"),
                 ("singapur", "Singapur", "MERCOSUR–Singapur", "Texto en español de la Ley N° 7.522/2025, vigente para Paraguay desde el 01/02/2026 (sin las listas arancelarias).", "Texto"),
                 ("efta", "EFTA", "MERCOSUR–EFTA", "Texto completo en español del acuerdo con Islandia, Liechtenstein, Noruega y Suiza (firmado en 2025, sin vigencia para Paraguay).", "Texto"),
@@ -879,7 +931,7 @@ def portada():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Textos de los acuerdos comerciales de Paraguay</title>
-<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36 y 59), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
+<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36, 59 y 62), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="{URL}">
 <meta property="og:type" content="website">
@@ -1111,7 +1163,7 @@ def main():
             a |= {k: con_cifras(a[k], c) for k in ("disposiciones", "productos", "nota_busca", "como")}
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "sacu", "taiwan", "egipto", "israel", "india", "efta", "ue", "singapur", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "sacu", "taiwan", "egipto", "israel", "india", "efta", "ue", "singapur", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")
