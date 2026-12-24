@@ -18,6 +18,7 @@ Los acuerdos del MERCOSUR con países de la ALADI y, desde diciembre de 2026, lo
 | [ACE 58](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace58/) | MERCOSUR–Perú | `docs/ace58/` |
 | [ACE 59](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace59/) | MERCOSUR–Colombia, Ecuador y Venezuela | `docs/ace59/` |
 | [ACE 62](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace62/) | MERCOSUR–Cuba | `docs/ace62/` |
+| [ACE 76](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace76/) | MERCOSUR–Panamá | `docs/ace76/` |
 | [ACE 72](https://silvia-mov.github.io/textos-acuerdos-paraguay/ace72/) | MERCOSUR–Colombia | `docs/ace72/` |
 | [SACU](https://silvia-mov.github.io/textos-acuerdos-paraguay/sacu/) | MERCOSUR–Unión Aduanera de África del Sur (texto de la Ley N° 4.560/2012) | `docs/sacu/` |
 | [Singapur](https://silvia-mov.github.io/textos-acuerdos-paraguay/singapur/) | MERCOSUR–Singapur (texto de la Ley N° 7.522/2025, sin listas arancelarias) | `docs/singapur/` |

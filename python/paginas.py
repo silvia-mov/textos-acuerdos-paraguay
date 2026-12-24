@@ -272,7 +272,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62", "sacu", "india", "israel") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62", "ace76", "sacu", "india", "israel") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -638,6 +638,43 @@ window.PRODUCTOS = {archivo: "preferencias.json",
              "<li><b>2921.19.00</b> (monoetilamina y trietilamina), lo que da Cuba: el Anexo II usa ese código y la ALADI lo registra como 2921.19.10. La preferencia es la misma, 100%.</li></ul>"
              "<p>El Acuerdo dejó sin efecto las preferencias de los acuerdos anteriores de cada país del MERCOSUR con Cuba: ACE 43, 44, 45 y 52 (artículo 29). Dura por tiempo indefinido (artículo 32).</p>"),
     dict(
+        carpeta="ace76", sigla="ALADI/AAP.CE/76", nombre="MERCOSUR–Panamá", socio="Panamá", titulo_linea="Del acuerdo regional al acuerdo con el MERCOSUR",
+        titulo="ACE 76 MERCOSUR–Panamá: texto y preferencias que ya rigen con Paraguay",
+        descripcion="El ACE 76 (MERCOSUR–Panamá), acuerdo marco vigente desde el 28/01/2026, y las preferencias que Panamá y Paraguay se dan por los acuerdos regionales de la ALADI.",
+        h1="El acuerdo del MERCOSUR con <em>Panamá</em>, completo y en un solo lugar",
+        lead="El ACE 76 es un acuerdo marco de ocho artículos: fija objetivos y reglas para negociar, y no tiene listas de productos. "
+             "Las preferencias entre Panamá y Paraguay vienen de dos acuerdos regionales de la ALADI, que también están aquí.",
+        kpis=[("06/12/2024", "firmado en Montevideo"), ("28/01/2026", "entra en vigor para todas las Partes"),
+              ("155", "productos de Paraguay que Panamá libera por completo (acuerdo regional AR.AM N° 3)"),
+              ("34%", "rebaja del arancel que Panamá da a Paraguay en los demás productos, salvo una lista de 960 (acuerdo regional AR.PAR N° 4)")],
+        linea=[("02/02/2012", "Panamá adhiere a los acuerdos regionales AR.AM N° 3 y AR.PAR N° 4 de la ALADI.", False),
+               ("23/10/2012", "Rige entre Panamá y Paraguay el AR.AM N° 3: arancel cero en Panamá para 155 productos (Paraguay: Decreto N° 9.942).", True),
+               ("03/12/2012", "Rige entre Panamá y Paraguay la Preferencia Arancelaria Regional, AR.PAR N° 4 (Paraguay: Decreto N° 9.943).", True),
+               ("06/12/2024", "Se firma el ACE 76 en Montevideo.", False),
+               ("18/12/2025", "Paraguay aprueba el ACE 76 (Decreto N° 5.170, Gaceta Oficial N° 309) y lo comunica a la ALADI el 29/12/2025.", True),
+               ("28/01/2026", "Entra en vigor el ACE 76 para todas las Partes.", True)],
+        disposiciones=[
+            ("Sin listas", "el ACE 76 no baja aranceles por sí solo", "Reúne los acuerdos que Panamá tenga o firme con cada Estado Parte y con el MERCOSUR, y prevé negociaciones periódicas para ampliarlos. En la ALADI no encontré un acuerdo bilateral de este tipo entre Panamá y Paraguay.", "ACE 76, Artículo 2; consulta de acuerdos de la ALADI (24/12/2026)"),
+            ("155", "productos libres en Panamá", "Panamá eliminó por completo los gravámenes de una nómina de productos originarios de Paraguay: semillas de girasol, fécula de mandioca, aceites, dulces, calzado y muebles, entre otros.", "AR.AM N° 3, adhesión de Panamá, Artículo 2 y Anexo"),
+            ("34%", "lo que Panamá rebaja a Paraguay", "Es el porcentaje que un país de desarrollo intermedio, como Panamá, da a un país mediterráneo de menor desarrollo económico relativo, como Paraguay. Quedan fuera 960 productos.", "AR.PAR N° 4, Segundo Protocolo Adicional, Artículo 5; adhesión de Panamá, Anexo"),
+            ("12%", "lo que Paraguay rebaja a Panamá", "Es el porcentaje que un país de menor desarrollo económico relativo da a uno de desarrollo intermedio, salvo su propia lista de excepciones, que no está en esta página.", "AR.PAR N° 4, Segundo Protocolo Adicional, Artículo 5")],
+        productos=BUSCA.format(texto="Los 155 productos de Paraguay que Panamá libera por completo (AR.AM N° 3). Los códigos son NALADISA 2007.", ej="girasol, mandioca, muebles"),
+        script="""<script>
+window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 2007", "Producto", "Panamá da a Paraguay"],
+  fila: r => [r[0], esc(r[1]), "100% de rebaja: arancel cero"]};
+</script>""",
+        ejemplo="Por ejemplo: Área de Libre Comercio, Comisión Administradora, adhesión",
+        grupos=["Acuerdo del MERCOSUR", "Preferencias que ya rigen entre Panamá y Paraguay"],
+        nota_busca="Busca en el ACE 76 y en las dos adhesiones de Panamá (no en las listas de productos).",
+        nota_docs="Cada documento lleva su enlace al original, la fecha de vigencia según la ficha de la ALADI y cómo se comprobó el texto.",
+        nota_pdf="Los PDF originales no se publican aquí: están en la ALADI (ALADI/AAP.CE/76, ALADI/AR.AM/3 y ALADI/AR.PAR/4).",
+        descargas=[("Nómina de 155 productos que Panamá libera a Paraguay (NALADISA 2007)", "tablas/panama_libera_a_paraguay_ar_am_3"),
+                   ("Lista de 960 productos que Panamá dejó fuera de la Preferencia Arancelaria Regional (NALADI/NCCA)", "tablas/panama_excepciones_ar_par_4")],
+        fuente_pie="ALADI (textos oficiales y fichas de vigencia, consultadas el 24/12/2026); IMPO, Uruguay (texto digital del ACE 76)",
+        como="<p>El PDF del ACE 76 en la <b>ALADI</b> está escaneado. Se usó el texto digital que publicó Uruguay (<b>IMPO</b>, Decreto N° 59/025) y se lo comparó palabra por palabra con dos lecturas del PDF de la ALADI: no hay diferencias, fuera de los errores de lectura.</p>"
+             "<p>Los protocolos de adhesión de Panamá y sus listas salen de los PDF digitales de la ALADI. La lista de excepciones tiene 960 filas, las mismas que cuenta el Protocolo.</p>"
+             "<p>Los porcentajes de la Preferencia Arancelaria Regional son los del <a href=\"http://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/Regionales/es/04/AR_PAR_004_002.pdf\">Segundo Protocolo Adicional del AR.PAR N° 4</a>, leídos en la imagen de la página 2. La rebaja se calcula sobre el arancel general.</p>"),
+    dict(
         carpeta="sacu", sigla="Ley N° 4.560/2012", nombre="MERCOSUR–SACU", socio="la SACU", titulo_linea="De la firma a la vigencia",
         uso=uso.seccion("ZA", "Sudáfrica", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011. Botsuana, Lesoto, Namibia y Esuatini no figuran en estos datos."),
         titulo="Acuerdo MERCOSUR–SACU: texto completo y anexos en español",
@@ -982,6 +1019,7 @@ def portada():
                 ("ace36", "ACE 36", "MERCOSUR–Bolivia", "Texto, anexos y 34 protocolos.", "Texto"),
                 ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto"),
                 ("ace62", "ACE 62", "MERCOSUR–Cuba", "Texto, anexos y la preferencia de cada producto entre Paraguay y Cuba.", "Texto y preferencias"),
+                ("ace76", "ACE 76", "MERCOSUR–Panamá", "Acuerdo marco vigente desde 2026 y las preferencias que ya rigen entre Panamá y Paraguay por la ALADI.", "Texto y preferencias"),
                 ("ue", "Unión Europea", "MERCOSUR–Unión Europea", "Acuerdo Interino de Comercio: texto completo y los cronogramas de desgravación en tablas, con el arancel de partida de Paraguay.", "Texto y listas"),
                 ("singapur", "Singapur", "MERCOSUR–Singapur", "Texto en español de la Ley N° 7.522/2025, vigente para Paraguay desde el 01/02/2026 (sin las listas arancelarias).", "Texto"),
                 ("efta", "EFTA", "MERCOSUR–EFTA", "Texto completo en español del acuerdo con Islandia, Liechtenstein, Noruega y Suiza (firmado en 2025, sin vigencia para Paraguay).", "Texto"),
@@ -998,7 +1036,7 @@ def portada():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Textos de los acuerdos comerciales de Paraguay</title>
-<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36, 59 y 62), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
+<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36, 59, 62 y 76), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="{URL}">
 <meta property="og:type" content="website">
@@ -1230,7 +1268,7 @@ def main():
             a |= {k: con_cifras(a[k], c) for k in ("disposiciones", "productos", "nota_busca", "como")}
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "sacu", "taiwan", "egipto", "israel", "india", "efta", "ue", "singapur", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace76", "sacu", "taiwan", "egipto", "israel", "india", "efta", "ue", "singapur", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")
