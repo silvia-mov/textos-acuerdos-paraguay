@@ -166,15 +166,21 @@ def documentos_ace58(orden):
     return "\n".join(out)
 
 
-def documentos_ace59(orden):
-    """Documentos del ACE 59: texto, original de la ALADI, fechas con su nombre, vigencia y advertencias."""
-    cat = pd.read_csv(DOCS / "ace59" / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")
+ROTULOS = (("aladi.org", "Original ALADI (PDF)"), ("sice.oas.org", "Página del SICE"), ("tlc.gov.co", "Página del Ministerio de Comercio de Colombia"),
+           ("gacetaoficial", "Gaceta Oficial"), ("gov.br", "Página de Siscomex"))
+
+
+def documentos_ace59(orden, cat=None):
+    """Documentos del ACE 59 (y del 72): texto, original, fechas con su nombre, vigencia y advertencias."""
+    if cat is None:
+        cat = pd.read_csv(DOCS / "ace59" / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")
     out = []
     for g in orden:
         ds, li = cat[cat.GRUPO == g], []
         for r in ds.itertuples():
             nombre = f'<span class="oculto"> {e(r.TITULO)}</span>'
-            original = f'<a href="{e(r.ENLACE_ORIGINAL)}">{"Original ALADI (PDF)" if r.ENLACE_ORIGINAL.endswith(".pdf") else "Página de Siscomex"}{nombre}</a>'
+            rotulo = next((n for d, n in ROTULOS if d in r.ENLACE_ORIGINAL), "")
+            original = f'<a href="{e(r.ENLACE_ORIGINAL)}">{rotulo}{nombre}</a>' if r.ENLACE_ORIGINAL else ""
             ficha = f'<a href="{e(r.ENLACE_FICHA)}">Ficha de la ALADI{nombre}</a>' if r.ENLACE_FICHA else ""
             pag = f"{r.PAGINAS} pág." if r.PAGINAS else ""
             if r.LECTURA.startswith("no transcripta"):
@@ -993,7 +999,7 @@ def contingentes_ace72():
     tarjetas = [
         (f"{uso.num(100 * cc / (cc + cs), 0)}%", "Carne bovina deshuesada, despojos, carne salada y tripas",
          f"Vendió {t(cc + cs)} t a Colombia entre 2019 y 2026 y solo {t(cc)} t con el acuerdo.",
-         "Cupo de 3.299 t, con 2% más por año (unas 3.789 t en 2026), compartido con todo el MERCOSUR. Fuera del cupo: 25% de preferencia fija."),
+         "Cupo de 3.299 t, con 2% más por año (unas 3.789 t en 2026), compartido con todo el MERCOSUR. Fuera del cupo, preferencia fija: 25% para la carne y los despojos; 14,3% para las tripas y estómagos (partida 0504)."),
         ("100%", "Preparaciones y conservas de carne",
          f"Vendió {t(pc + ps)} t entre 2023 y 2025, todas con el acuerdo: mucho más que el cupo.",
          "Cupo de 4.538 kg por año, solo para Paraguay. Lo que pasa del cupo entra con 70% de preferencia fija."),
@@ -1054,8 +1060,46 @@ def aranceles_ace72():
     p.write_text(h[:i] + sec + h[i:], encoding="utf-8")
 
 
+LINEA_ACE72 = [
+    ("18/10/2004", "El MERCOSUR firma con Colombia, Ecuador y Venezuela el ACE 59, antecedente del ACE 72.", False),
+    ("21/07/2017", "Firma del ACE 72 en Mendoza (se depositó en la ALADI el 04/10/2017).", False),
+    ("20/12/2017", "Entra en vigor entre Colombia y Argentina.", False),
+    ("20/12/2017", "Entra en vigor entre Colombia y Brasil.", False),
+    ("01/01/2018", "Todas las categorías llegan al 100% (en diciembre de 2017, las categorías B, C, D y E daban 92%, 93%, 94% y 95%).", False),
+    ("11/06/2018", "Entra en vigor entre Colombia y Uruguay.", False),
+    ("23/07/2018", "Se firma el Primer Protocolo Adicional, sobre servicios (sin vigor, según la ALADI).", False),
+    ("14/01/2019", "Decreto N° 1113: Paraguay incorpora el Acuerdo a su ordenamiento jurídico.", True),
+    ("29/01/2019", "Entra en vigor entre Colombia y Paraguay, con todas las preferencias ya al 100%.", True),
+    ("04/09/2019", "Primera reunión de la Comisión Administradora del ACE 72, en Bogotá.", False),
+    ("07/07/2021", "Acta de Rectificación (fórmula del contenido regional en los acuerdos automotores).", False),
+    ("01/12/2021", "Segunda reunión de la Comisión Administradora del ACE 72.", False),
+    ("29/04/2022", "Se firman los Protocolos Segundo (Brasil–Colombia) y Tercero (Argentina–Colombia), sobre el certificado de origen. Paraguay no participa.", False),
+    ("28/07/2022", "Se firma el Cuarto Protocolo Adicional (zonas francas, Brasil–Colombia). Paraguay no participa.", False),
+    ("17/07/2023", "Empieza la aplicación provisional del Segundo Protocolo Adicional (Brasil–Colombia).", False),
+    ("26/10/2023", "Entra en vigor el Cuarto Protocolo Adicional (Brasil–Colombia).", False),
+    ("30/09/2024", "Colombia denuncia el Apéndice 5.1 (automotor Brasil–Colombia).", False),
+    ("06/11/2025", "Declaración de cancilleres (Brasil y Colombia): se suspenden por un año, desde el 09/09/2025, los efectos de la denuncia del Apéndice 5.1.", False),
+    ("11/06/2026", "Colombia deposita en la ALADI la revocatoria de la denuncia del Apéndice 5.1 (nota del 29/05/2026).", False)]
+
+
+def linea_ace72():
+    """Línea de tiempo y lista de documentos (python/ace72_revision.py deja los datos en indice.json)."""
+    p = DOCS / "ace72" / "index.html"
+    h = p.read_text(encoding="utf-8")
+    i, j = h.index('<div class="tlx">'), h.index("</table></details>") + len("</table></details>")
+    assert i < j
+    h = h[:i] + linea_svg.svg(LINEA_ACE72, "Colombia") + linea_svg.tabla(LINEA_ACE72) + h[j:]
+    d = pd.DataFrame(json.loads((DOCS / "ace72" / "indice.json").read_text(encoding="utf-8"))).rename(columns=str.upper)
+    d["LISTA"] = d.TABLA.map({True: "sí", False: ""})
+    d["SINTESIS"] = d["LECTURA"] = ""
+    lista = documentos_ace59(["Acuerdo", "Rectificaciones y protocolos", "Normas de Paraguay", "Contingentes", "Guías de otros países"], d)
+    i, j = h.index('<div id="docs">'), h.index("<h2>Cómo se armó</h2>")
+    p.write_text(h[:i] + f'<div id="docs">\n{lista}\n</div>\n\n' + h[j:], encoding="utf-8")
+
+
 def main():
     kpi_ace72()
+    linea_ace72()
     uso_ace72()
     bilaterales_ace72()
     aranceles_ace72()

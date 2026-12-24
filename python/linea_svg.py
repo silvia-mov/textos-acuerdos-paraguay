@@ -32,7 +32,7 @@ def fila(texto, py, socio):
 
 def corta(t):
     """Etiqueta breve para el gráfico; el texto completo queda en la tabla."""
-    r = [(r"empieza a regir el ACE 72", "Colombia: ACE 72"), (r"Terminan las negociaciones", "Fin de la negociación"), (r"Acuerdo Marco", "Acuerdo Marco"),
+    r = [(r"Comisión Administradora del ACE 72", "Reunión"), (r"Declaración de cancilleres", "Suspensión"), (r"empieza a regir el ACE 72", "Colombia: ACE 72"), (r"Terminan las negociaciones", "Fin de la negociación"), (r"Acuerdo Marco", "Acuerdo Marco"),
          (r"Entendimiento", "Entendimiento"), (r"Acta con los Anexos", "Acta y anexos"), (r"Acta de Rectificación", "Acta de rectificación"),
          (r"ACE 59, antecedente", "ACE 59"), (r"Protocolo Adicional|Protocolos Segundo", "Protocolos"), (r"Primeras ventas", "Primeras ventas"),
          (r"Grupo Mercado Común", "Res. GMC"), (r"Gaceta", "Gaceta"), (r"Mensaje|envía", "Mensaje al Senado"),

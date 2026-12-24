@@ -16,6 +16,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ace72_catalogo_fuente import C  # noqa: E402
+import ace72_revision  # noqa: E402
 import ace72_tablas_pdf as tpdf  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -76,6 +77,7 @@ def main(entrada, carpeta_pdf):
     d = pd.read_csv(SALIDA / "tablas" / "preferencias_paraguay_colombia.csv", dtype=str).fillna("")
     (SALIDA / "preferencias.json").write_text(json.dumps(d.values.tolist(), ensure_ascii=False), encoding="utf-8")
     print(len(cat), "archivos;", len(textos), "textos")
+    ace72_revision.revisar()
 
 
 def unir_paraguay(carpeta):

@@ -9,6 +9,63 @@ Entendimiento entre los Gobiernos de la República Argentina y
 
 1340
 
+ENTENDIMIENTO ENTRE LOS GOBIERNOS DE LA REPÚBLICA ARGENTINA Y DE
+    LA REPÚBLICA DE COLOMBIA RELATIVO AL SECTOR AUTOMOTOR
+
+El Gobierno de la República Argentina y el Gobierno de la República de Colombia, en
+adelante, “las Partes”,
+
+Reconociendo la importancia de promover el comercio y fortalecer la integración
+productiva entre las Partes,
+
+Convencidos de la importancia de atender los desafíos de las Partes en su desarrollo
+industrial,
+
+Reiterando la conveniencia de promover el desarrollo de la industria automotriz y
+sectores asociados,
+
+                                          CONVIENEN:
+
+Artículo 1°.- Otorgar un margen de preferencia de 100% a los vehículos incluidos para
+las cuotas anuales de importación señaladas en los Artículos 2° y 3° del presente
+Entendimiento. Lo mencionado anteriormente no contradice lo dispuesto en los
+Apéndices 1 y 2 del Anexo II y en el Apéndice 2 del Anexo IV del Acuerdo de
+Complementación Económica a suscribir entre los Gobiernos de la República Argentina,
+República Federativa del Brasil, de la República del Paraguay y de la República Oriental
+Del Uruguay, Estados Partes del MERCOSUR que suscriben el Acuerdo y la República
+de Colombia (en adelante, el “Acuerdo").
+
+Para fines de la determinación del Valor de Contenido Regional (VCR) de los vehículos
+amparados en el presente Entendimiento, se aplicará la siguiente fórmula:
+
+                       Valor de Materiales no Originarios (CIF)
+            VCR = { 1 - ----------------------------------------------------} x 100
+                                        Precio FOB
+
+La clasificación arancelaria de los vehículos amparados en el presente Entendimiento,
+se regirá por la Nomenclatura del Sistema Armonizado de Designación y Codificación
+de Mercancías, en su versión regional NALADISA 96 y sus futuras actualizaciones, las
+cuales no modificarán el ámbito y las condiciones de acceso acordadas, para lo cual la
+Comisión Administradora definirá la fecha de puesta en vigencia de dichas
+actualizaciones.
+
+Artículo 2°.- Aplicar la preferencia arancelaria señalada en el Artículo 1°, a los
+vehículos señalados en el presente artículo, limitada a las cuotas indicadas en el
+siguiente cuadro, cumpliendo con el correspondiente porcentaje de VCR:
+
+                                        Cuotas anuales
+
+      PERIODO                        ARGENTINA                                COLOMBIA
+        Año 1                      2.000 unidades                           2.000 unidades
+        Año 2                      6.000 unidades                           6.000 unidades
+        Año 3                      8.000 unidades                           8.000 unidades
+        Año 4                      12.000 unidades                         12.000 unidades
+
+TESTADO: "{", NO VALE
+INTERLINEADO: "{", VALE
+
+                                                1341
+
                                     Ámbito de aplicación y VCR
 
    NALADISA
