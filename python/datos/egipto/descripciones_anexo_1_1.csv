@@ -111,10 +111,10 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 03019510,Para reproducción,
 03019590,Los demás,
 03019911,"Tilapias (Oreochromis spp., Sarotherodon spp., Danakilia spp., sus híbridos)",
-03019912,"Esturiones (<i>Acipenser baerii, Acipenser gueldenstaedtii, Acipenser persicus,</i> <i>Acipenser stellatus</i>)",
+03019912,"Esturiones (Acipenser baerii, Acipenser gueldenstaedtii, Acipenser persicus, Acipenser stellatus)",
 03019919,Los demás,
 03019991,"Tilapias (Oreochromis spp., Sarotherodon spp., Danakilia spp., sus híbridos)",
-03019992,"Esturiones (<i>Acipenser baerii, Acipenser gueldenstaedtii, Acipenser persicus,</i> <i>Acipenser stellatus</i>)",
+03019992,"Esturiones (Acipenser baerii, Acipenser gueldenstaedtii, Acipenser persicus, Acipenser stellatus)",
 03019999,Los demás,
 03021100,"Truchas (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache y Oncorhynchus chrysogaster)",
 03021200,"Salmones del Pacífico (Oncorhynchus nerka, Oncorhynchus gorbuscha. Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou y Oncorhynchus rhodurus). salmones del Atlánuco (Salmo salar) y salmones del","revisar en el original, pág. 57"
@@ -152,15 +152,15 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 03026941,Sábalos (Prochilodus spp),
 03026942,"Tilapias (Orcochromas spp.. Tilapia spp, Sarotherodon spp, Danakilia spp.. sus híbridos)","revisar en el original, pág. 59"
 03026943,Surubíes (Pseudoplatystoma spp),
-03026944,"Tarariras (<i>Hoplias malabaricus £ H. cf, lacerdae</i>)",
-03026945,Bogas (<i>Leporinus spp.),
+03026944,"Tarariras (Hoplias malabaricus £ H. cf, lacerdae)",
+03026945,Bogas (Leporinus spp.),
 03026946,Lisas (Mugil spp),
 03026947,Arapaimas (Arapaima gigas),
-03026948,Pescadillas (<i>Cynoscion spp.),
+03026948,Pescadillas (Cynoscion spp.),
 03026949,Anchoitas (Engraulis anchoita),
 03026951,«Piramutabas» (Brachyplatistor 1 vaillianti),"revisar en el original, pág. 59"
-03026952,Douradas (Brachyplatistoma flavicans</i>),
-03026953,Pacúes (<i>Piaractus mesopotamicus),
+03026952,Douradas (Brachyplatistoma flavicans),
+03026953,Pacúes (Piaractus mesopotamicus),
 03026954,Tambaquíes (Colossoma macropomum),
 03026955,Tambacúes (híbridos de tambaquíes y pacúes),
 03026990,Los demás,
@@ -203,11 +203,11 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 03037600,Anguilas (Anguilla spp.),
 03037700,"Róbalos (Dicentrarchus labrax, Dicentrarchus punctatus)",
 03037800,"Merluzas (Merluccius spp.,Urophycis spp.)",
-03037910,Corvinas (Micropogonias furnieri</i>),
+03037910,Corvinas (Micropogonias furnieri),
 03037920,Pescadillas (Cynoscion spp.),
 03037932,"Agujas (Istiophorus spp., Tetrapturus spp., Makaira spp.)",
 03037933,Pargos (Lutjanus purpureus),
-03037934,Rapes (<i>Lophius gastrophysus),
+03037934,Rapes (Lophius gastrophysus),
 03037941,Chernas (Polyprion americanus),
 03037942,Meros (Acanthistius spp.),
 03037943,Lisas (Mugil spp.),
@@ -215,17 +215,17 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 03037945,Pejerreyes (Atherinidae spp.),
 03037946,Merluzas de cola (Macruronus magellanicus),
 03037947,Nototenias (Patagonothoten sp],"revisar en el original, pág. 61"
-03037948,Bagres de canal (Ictalurus punctatus</i>),
+03037948,Bagres de canal (Ictalurus punctatus),
 03037951,Sábalos (Prochilodus spp.),
 03037952,"Tilapias (Oreochromis spp., Tilapia spp., Sarotherodon spp., Danakilia spp., sus híbridos)",
 03037953,Surubíes (Pseudoplatystoma spp.),
-03037954,Tarariras (<i>Hoplias malabaricus $ H. cf. Lacerdae),"revisar en el original, pág. 61"
+03037954,Tarariras (Hoplias malabaricus $ H. cf. Lacerdae),"revisar en el original, pág. 61"
 03037955,Bogas (Leporinus spp.),
 03037956,Arapaimas (Arapaima gigas),
 03037957,Anchoitas (Engraulis anchoita),
-03037961,«Piramutabas» (Brachyplatistoma vaillantii</i>),
+03037961,«Piramutabas» (Brachyplatistoma vaillantii),
 03037962,Douradas (Brachyplatistoma flavicans),
-03037963,Pacúes (<i>Piaractus mesopotamicus),
+03037963,Pacúes (Piaractus mesopotamicus),
 03037964,Tambaquíes (Colossoma macropomum),
 03037965,Tambacúes (híbridos de tambaquíes y pacúes),
 03037990,Los demás,
@@ -248,7 +248,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 03042960,Bagre de canal (Ictalurus puntactus),
 03042970,De tiburón azul (Prionace glauca,
 03042990,Los demás,
-03049100,Peces espada (Xiphias gladius</i>),
+03049100,Peces espada (Xiphias gladius),
 03049211,Cachetes,
 03049212,Collares,
 03049219,Los demás,
@@ -329,7 +329,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 04061090,Los demás,
 04062000,"Queso de cualquier tipo, rallado o en polvo",
 04063000,"Queso fundido, excepto el rallado o en polvo",
-04064000,Queso de pasta azul y demás quesos que presenten vetas producidas por Penicillium roqueforti</i>,
+04064000,Queso de pasta azul y demás quesos que presenten vetas producidas por Penicillium roqueforti,
 04069010,"Con un contenido de humedad interior al 36,0 % en peso (pasta dura)",
 04069020,"Con un contenido de humedad superior o igual al 36,0 % pero inferior al 46,0 %, en peso (pasta semidura)",
 04069030,"Con un contenido de humedad superior o igual al 46,0 % pero inferior al 55,0 %, en peso (pasta blanda)",
@@ -747,7 +747,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 15091000,Virgen,
 15099010,Refinado,
 15099090,Los demás,
-15100000,"B>Los demás aceites y sus fracciones obtenidos exclusivamente de aceituna, incluso refinados, pero sin modificar químicamente, y mezclas de estos aceites o fracciones con los aceites o fracciones de la partida 15.09.</b>",
+15100000,"B>Los demás aceites y sus fracciones obtenidos exclusivamente de aceituna, incluso refinados, pero sin modificar químicamente, y mezclas de estos aceites o fracciones con los aceites o fracciones de la partida 15.09.",
 15111000,Aceite en bruto,
 15119000,Los demás,
 15121110,De girasol,
@@ -909,7 +909,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 20058000,Maíz dulce (Zea mays var. saccharata),
 20059100,Brotes de bambú,
 20059900,Las demás,
-20060000,"B>Hortalizas, frutas u otros frutos o sus cortezas y demás partes de plantas, confitados con azúcar (almibarados, glaseados o escarchados).</b>",
+20060000,"B>Hortalizas, frutas u otros frutos o sus cortezas y demás partes de plantas, confitados con azúcar (almibarados, glaseados o escarchados).",
 20071000,Preparaciones homogeneizadas,
 20079100,De agrios (cítricos),
 20079910,Jaleas y mermeladas,
@@ -1215,7 +1215,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 27040010,Coques,
 27040090,Los demás,
 27050000,"GAS DE HULLA, GAS DE AGUA, GAS POBRE Y GASES SIMILARES, EXCEPTO EL",
-27060000,"B>Alquitranes de hulla, lignito o turba y demás alquitranes minerales, aunque estén deshidratados o descabezados, incluidos los alquitranes reconstituidos.</b>",
+27060000,"B>Alquitranes de hulla, lignito o turba y demás alquitranes minerales, aunque estén deshidratados o descabezados, incluidos los alquitranes reconstituidos.",
 27071000,Benzol (benceno),
 27072000,Toluol (tolueno),
 27073000,Xilol (xilenos),
@@ -1825,7 +1825,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 29051100,Metanol (alcohol metílico),
 29051210,Alcohol propílico,
 29051220,Alcohol isopropílico,
-29051300,Butan-1-ol (alcohol <i>n-</i>butílico),
+29051300,Butan-1-ol (alcohol n-butílico),
 29051410,Alcohol isobutílico (2-metil-1-propanol),
 29051420,Alcohol sec-butílico (2-butanol),
 29051430,Alcohol ter-butílico (2-metil-2-propanol),
@@ -1886,7 +1886,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 29071300,"Octilfenol, nonilfenol y sus isómeros; sales de estos productos",
 29071510,Beta,
 29071590,Los demás,
-29071910,"2,6-Di-<i>ter-</i>butil-<i>p-</i>cresol y sus sales",
+29071910,"2,6-Di-ter-butil-p-cresol y sus sales",
 29071920,O,
 29071930,P-ter,
 29071940,Xilenoles y sus sales,
@@ -2616,7 +2616,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 29309084,"1,2-Bis(2-cloroetiltio)etano",
 29309085,"1,3-Bis(2-cloroetiltio)-n-propano",
 29309086,"1,4-Bis(2-cloroetiltio)-n-butano",
-29309087,"1,5-Bis(2-cloroetiltio)-<i>n</i>-pentano",
+29309087,"1,5-Bis(2-cloroetiltio)-n-pentano",
 29309088,Óxido de bis(2-cloroetiltiometilo),
 29309089,Óxido de bis(2-cloroetiltioetilo),
 29309091,Captán,
@@ -3404,7 +3404,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 30039031,Permetrina; nitrato de propatilo; benzoato de bencilo; dioctilsulfosuccinato de sodio,
 30039032,Ácido cólico; ácido deoxicólico; sal magnésica del ácido dehidrocólico,
 30039033,"Ácido glucónico, sus sales o sus ésteres",
-30039034,Ácido <i>o</i>-acetilsalicílico; <i>o</i>-acetilsalicilato de aluminio; salicilato de metilo; diclorvós,
+30039034,Ácido o-acetilsalicílico; o-acetilsalicilato de aluminio; salicilato de metilo; diclorvós,
 30039035,Lactofosfato de calcio,
 30039036,"Ácido láctico, sus sales o sus ésteres; ácido 4-(4-hidroxifenoxi)-3,5-diiodofenilacético",
 30039037,"Ácido fumárico, sus sales o sus ésteres",
@@ -4033,7 +4033,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 38089111,Que contengan bromometano (bromuro de metilo) o bromoclorometano,descripción de la lista de la CCM (NCM 2019)
 38089119,Los demás,descripción de la lista de la CCM (NCM 2019)
 38089120,"Presentados de otro modo, que contengan bromometano (bromuro de metilo) o bromoclorometano",descripción de la lista de la CCM (NCM 2019)
-38089191,A base de acefato o de <i>Bacillus thuringiensis</i>,descripción de la lista de la CCM (NCM 2019)
+38089191,A base de acefato o de Bacillus thuringiensis,descripción de la lista de la CCM (NCM 2019)
 38089192,A base de cipermetrinas o permetrina,descripción de la lista de la CCM (NCM 2019)
 38089193,A base de dicrotofós,descripción de la lista de la CCM (NCM 2019)
 38089194,A base de disulfotón,descripción de la lista de la CCM (NCM 2019)
@@ -4152,9 +4152,9 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 38170020,Mezclas de alquilnaftalenos,descripción de la lista de la CCM (NCM 2019)
 38180010,De silicio,descripción de la lista de la CCM (NCM 2019)
 38180090,Los demás,descripción de la lista de la CCM (NCM 2019)
-38190000,"B>Líquidos para frenos hidráulicos y demás líquidos preparados para transmisiones hidráulicas, sin aceites de petróleo ni de mineral bituminoso o con un contenido inferior al 70 % en peso de dichos aceites.</b>",descripción de la lista de la CCM (NCM 2019)
-38200000,B>Preparaciones anticongelantes y líquidos preparados para descongelar.</b>,descripción de la lista de la CCM (NCM 2019)
-38210000,"B>Medios de cultivo preparados para el desarrollo o mantenimiento de microorganismos (incluidos los virus y organismos similares) o de células vegetales, humanas o animales.</b>",descripción de la lista de la CCM (NCM 2019)
+38190000,"B>Líquidos para frenos hidráulicos y demás líquidos preparados para transmisiones hidráulicas, sin aceites de petróleo ni de mineral bituminoso o con un contenido inferior al 70 % en peso de dichos aceites.",descripción de la lista de la CCM (NCM 2019)
+38200000,B>Preparaciones anticongelantes y líquidos preparados para descongelar.,descripción de la lista de la CCM (NCM 2019)
+38210000,"B>Medios de cultivo preparados para el desarrollo o mantenimiento de microorganismos (incluidos los virus y organismos similares) o de células vegetales, humanas o animales.",descripción de la lista de la CCM (NCM 2019)
 38220010,"Reactivos para la determinación de componentes de la sangre u orina sobre soporte de papel, en rollos, sin soporte adicional hidrófobo, no aptos para su uso directo",descripción de la lista de la CCM (NCM 2019)
 38220090,Los demás,descripción de la lista de la CCM (NCM 2019)
 38231100,Ácido esteárico,descripción de la lista de la CCM (NCM 2019)
@@ -4732,7 +4732,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 41079290,Los demás,
 41079910,De bovino (incluido el búfalo),
 41079990,Los demás,
-41120000,"B>Cueros preparados después del curtido o secado y cueros y pieles apergaminados, de ovino, depilados, incluso divididos, excepto los de la partida 41.14.</b>",
+41120000,"B>Cueros preparados después del curtido o secado y cueros y pieles apergaminados, de ovino, depilados, incluso divididos, excepto los de la partida 41.14.",
 41131010,"Curtidos al cromo, acabados",
 41131090,Los demás,
 41132000,De porcino,
@@ -5003,7 +5003,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 48062000,Papel resistente a las grasas («greaseproof»),
 48063000,Papel vegetal (papel calco),
 48064000,Papel cristal y demás papeles calandrados transparentes o traslúcidos,
-48070000,"B>Papel y cartón obtenidos por pegado de hojas planas, sin estucar ni recubrir en la superficie y sin impregnar, incluso reforzados interiormente, en bobinas (rollos) o en hojas.</b>",
+48070000,"B>Papel y cartón obtenidos por pegado de hojas planas, sin estucar ni recubrir en la superficie y sin impregnar, incluso reforzados interiormente, en bobinas (rollos) o en hojas.",
 48081000,"Papel y cartón corrugados, incluso perforados",
 48082000,"Papel Kraft para sacos (bolsas), rizado («crepé») o plisado, incluso gofrado, estampado o perforado",
 48083000,"Los demás papeles Kraft, («crepés») o plisados, incluso g “ados,","revisar en el original, pág. 212"
@@ -5424,7 +5424,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 54041919,Los demás,
 54041990,Los demás,
 54049000,Las demás,
-54050000,"B>Monofilamentos artificiales de título superior o igual a 67 decitex y cuya mayor dimensión de la sección transversal sea inferior o igual a 1 mm; tiras y formas similares (por ejemplo, paja artificial) de materia textil artificial, de anchura aparente inferior o igual a 5 mm.</b>",
+54050000,"B>Monofilamentos artificiales de título superior o igual a 67 decitex y cuya mayor dimensión de la sección transversal sea inferior o igual a 1 mm; tiras y formas similares (por ejemplo, paja artificial) de materia textil artificial, de anchura aparente inferior o igual a 5 mm.",
 54060010,Hilados de filamentos sintéticos,
 54060020,Hilados de filamentos artificiales,
 54071011,De aramidas,
@@ -5630,7 +5630,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 56050010,Con metal precioso,
 56050020,"Entorchados, excepto con metal precioso",
 56050090,Los demás,
-56060000,"B>Hilados entorchados, tiras y formas similares de las partidas 54.04 ó 54.05, entorchadas (excepto los de la partida 56.05 y los hilados de crin entorchados); hilados de chenilla; hilados «de cadeneta».</b>",
+56060000,"B>Hilados entorchados, tiras y formas similares de las partidas 54.04 ó 54.05, entorchadas (excepto los de la partida 56.05 y los hilados de crin entorchados); hilados de chenilla; hilados «de cadeneta».",
 56072100,Cordeles para atar o engavillar,
 56072900,Los demás,
 56074100,Cordeles para atar o engavillar,
@@ -5711,7 +5711,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 58079000,Los demás,
 58081000,Trenzas en pieza,
 58089000,Los demás,
-58090000,"B>Tejidos de hilos de metal y tejidos de hilados metálicos o de hilados textiles metalizados de la partida 56.05, de los tipos utilizados en prendas de vestir, tapicería o usos similares, no expresados ni comprendidos en otra parte.</b>",
+58090000,"B>Tejidos de hilos de metal y tejidos de hilados metálicos o de hilados textiles metalizados de la partida 56.05, de los tipos utilizados en prendas de vestir, tapicería o usos similares, no expresados ni comprendidos en otra parte.",
 58101000,Bordados químicos o aéreos y bordados con fondo recortado,
 58109100,De algodón,
 58109200,De fibras sintéticas o artificiales,
@@ -6328,7 +6328,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 70052100,"Coloreados en la masa, opacificados, chapados o simplemente desbastados",
 70052900,Los demás,
 70053000,Vidrio armado,
-70060000,"B>Vidrio de las partidas 70.03, 70.04 ó 70.05, curvado, biselado, grabado, taladrado, esmaltado o trabajado de otro modo, pero sin enmarcar ni combinar con otras materias.</b>",
+70060000,"B>Vidrio de las partidas 70.03, 70.04 ó 70.05, curvado, biselado, grabado, taladrado, esmaltado o trabajado de otro modo, pero sin enmarcar ni combinar con otras materias.",
 70071100,"De dimensiones y formatos que permitan su empleo en automóviles, aeronaves, barcos u otros vehículos",
 70071900,Los demás,
 70072100,"De dimensiones y formatos que permitan su empleo en automóviles,",
@@ -7109,7 +7109,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 82057000,"Tornillos de banco, prensas de carpintero y similares",
 82058000,"Yunques; fraguas portátiles; muelas de mano o pedal, con bastidor",
 82059000,Juegos de artículos de dos o más de las subpartidas anteriores,
-82060000,"B>Herramientas de dos o más de las partidas 82.02 a 82.05, acondicionadas en juegos para la venta al por menor.</b>",
+82060000,"B>Herramientas de dos o más de las partidas 82.02 a 82.05, acondicionadas en juegos para la venta al por menor.",
 82071300,Con parte operante de cermet,
 82071900,"Los demás, incluidas las partes",
 82072000,Hileras de extrudir o de trefilar (estirar)* metal,
@@ -8976,7 +8976,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 86080011,Mecánicos,
 86080012,Electromecánicos,
 86080090,Los demás,
-86090000,B>Contenedores (incluidos los contenedores cisterna y los contenedores depósito) especialmente concebidos y equipados para uno o varios medios de transporte.</b>,
+86090000,B>Contenedores (incluidos los contenedores cisterna y los contenedores depósito) especialmente concebidos y equipados para uno o varios medios de transporte.,
 87011000,Motocultores,
 87012000,Tractores de carretera para semirremolques,
 87013000,Tractores de orugas,
@@ -9139,7 +9139,7 @@ NCM,DESCRIPCION_ES,NOTA_DE_LECTURA
 88032000,Trenes de aterrizaje y sus partes,
 88033000,Las demás partes para aviones o helicópteros,
 88039000,Las demás,
-88040000,"B>Paracaídas, incluidos los dirigibles, planeadores (parapentes) o de aspas giratorias; sus partes y accesorios.</b>",
+88040000,"B>Paracaídas, incluidos los dirigibles, planeadores (parapentes) o de aspas giratorias; sus partes y accesorios.",
 88051000,"Aparatos y dispositivos para lanzamiento de aeronaves, y sus",
 88052100,Simuladores de combate aéreo y sus partes,
 88052900,Los demás,

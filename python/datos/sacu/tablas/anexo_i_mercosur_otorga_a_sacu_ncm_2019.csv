@@ -1,0 +1,1101 @@
+﻿NCM_2019,DESCRIPCION,NOTA,PREFERENCIA_ARGENTINA,PREFERENCIA_BRASIL,PREFERENCIA_PARAGUAY,PREFERENCIA_URUGUAY,NCM_2009_CORRELACIONADA
+0101.21.00,Reproductores de raza pura,,100,100,100,100,0101.10.10
+0101.30.00,Asnos,Solamente para reproductores de raza pura,50,50,50,50,0101.10.90
+0103.10.00,Reproductores de raza pura,,100,100,100,100,0103.10.00
+0104.10.11,Preñadas o con cría al pie,,100,100,100,100,0104.10.11
+0104.10.19,Los demás,,100,100,100,100,0104.10.19
+0104.10.90,Los demás,,100,100,100,100,0104.10.90
+0104.20.10,Reproductores de raza pura,,100,100,100,100,0104.20.10
+0104.20.90,Los demás,,100,100,100,100,0104.20.90
+0105.11.10,"De líneas puras o híbridas, para reproducción",,100,100,100,100,0105.11.10
+0105.11.90,Los demás,,100,100,100,100,0105.11.90
+0105.12.00,Pavos (gallipavos),,100,100,100,100,0105.12.00
+0105.94.00,Aves de la especie Gallus domesticus,Solamente de peso inferior o igual a 2.000g,50,50,50,50,0105.94.00
+0105.99.00,Los demás,,50,50,50,50,0105.99.00
+0106.13.00,Camellos y demás camélidos (Camelidae),,50,50,50,50,0106.19.00
+0106.14.00,Conejos y liebres,,50,50,50,50,0106.19.00
+0106.19.00,Los demás,,50,50,50,50,0106.19.00
+0106.20.00,Reptiles (incluidas las serpientes y tortugas de mar),,50,50,50,50,0106.20.00
+0106.33.10,"Avestruces (Struthio camelus), para reproducción",,100,100,100,100,0106.39.10
+0106.33.90,Los demás,,50,50,50,50,0106.39.90
+0106.39.00,Las demás,,50,50,50,50,0106.39.90
+0106.41.00,Abejas,,50,50,50,50,0106.90.00
+0106.49.00,Los demás,,50,50,50,50,0106.90.00
+0106.90.00,Los demás,,50,50,50,50,0106.90.00
+0201.10.00,En canales o medias canales,,25,25,25,25,0201.10.00
+0203.11.00,En canales o medias canales,,25,25,25,25,0203.11.00
+0203.12.00,"Piernas, paletas, y sus trozos, sin deshuesar",,25,25,25,25,0203.12.00
+0203.21.00,En canales o medias canales,,25,25,25,25,0203.21.00
+0203.22.00,"Piernas, paletas, y sus trozos, sin deshuesar",,25,25,25,25,0203.22.00
+0204.43.00,Deshuesadas,,25,25,25,25,0204.43.00
+0205.00.00,"Carne de animales de las especies caballar, asnal o mular, fresca, refrigerada o congelada.",,25,25,25,25,0205.00.00
+0206.21.00,Lenguas,,25,25,25,25,0206.21.00
+0206.22.00,Hígados,,25,25,25,25,0206.22.00
+0206.90.00,"Los demás, congelados",,25,25,25,25,0206.90.00
+0208.10.00,De conejo o liebre,,25,25,25,25,0208.10.00
+0210.11.00,"Jamones, paletas, y sus trozos, sin deshuesar",,25,25,25,25,0210.11.00
+0302.23.00,Lenguados (Solea spp.),,10,10,10,10,0302.23.00
+0302.24.00,Rodaballos (turbots) (Psetta maxima),,10,10,10,10,0302.29.00
+0302.29.00,Los demás,,10,10,10,10,0302.29.00
+0302.44.00,"Caballas (Scomber scombrus, Scomber australasicus, Scomber japonicus)",,0,25,25,0,0302.64.00
+0302.89.37,Arapaimas (Arapaima gigas),,100,100,100,100,0302.69.47
+0302.89.41,«Piramutabas» (Brachyplatystoma vaillantii),,100,100,100,100,0302.69.51
+0302.89.42,Douradas (Brachyplatystoma flavicans),,100,100,100,100,0302.69.52
+0302.89.44,Tambaquíes (Colossoma macropomum),,100,100,100,100,0302.69.54
+0302.89.45,Tambacúes (híbridos de tambaquíes y pacúes),,100,100,100,100,0302.69.55
+0303.24.10,Bagres de canal (Ictalurus punctatus),,100,100,100,100,0303.79.48
+0303.34.00,Rodaballos (turbots) (Psetta maxima),,25,25,25,25,0303.39.00
+0303.39.00,Los demás,,25,25,25,25,0303.39.00
+0303.53.00,"Sardinas (Sardina pilchardus, Sardinops spp.), sardinelas (Sardinella spp.) y espadines (Sprattus sprattus)",,100,100,25,100,0303.71.00
+0303.54.00,"Caballas (Scomber scombrus, Scomber australasicus, Scomber japonicus)",,25,25,25,25,0303.74.00
+0303.89.10,Corvinas (Micropogonias furnieri),,25,25,25,25,0303.79.10
+0303.89.20,Pescadillas (Cynoscion spp.),,25,25,25,25,0303.79.20
+0303.89.33,Rapes (Lophius gastrophysus),,100,100,100,100,0303.79.34
+0303.89.56,Arapaimas (Arapaima gigas),,100,100,100,100,0303.79.56
+0303.89.61,«Piramutabas» (Brachyplatystoma vaillantii),,100,100,100,100,0303.79.61
+0303.89.62,Douradas (Brachyplatystoma flavicans),,100,100,100,100,0303.79.62
+0303.89.64,Tambaquíes (Colossoma macropomum),,100,100,100,100,0303.79.64
+0303.89.65,Tambacúes (híbridos de tambaquíes y pacúes),,100,100,100,100,0303.79.65
+0304.62.10,Bagres de canal (Ictalurus punctatus),,100,100,100,100,0304.29.60
+0304.74.00,"Merluzas (Merluccius spp., Urophycis spp.)",Solamente para merluzas (Merluccius spp.),0,25,25,0,0304.29.10
+0306.11.10,Enteras,,50,50,50,50,0306.11.10
+0306.11.90,Las demás,,50,50,50,50,0306.11.90
+0306.31.00,"Langostas (Palinurus spp., Panulirus spp., Jasus spp.)",,50,50,50,50,0306.21.00
+0306.91.00,"Langostas (Palinurus spp., Panulirus spp., Jasus spp.)",,50,50,50,50,0306.21.00
+0307.11.00,"Vivas, frescas o refrigeradas",,25,25,25,25,0307.10.00
+0307.12.00,Congeladas,,25,25,25,25,0307.10.00
+0307.19.00,Las demás,,25,25,25,25,0307.10.00
+0407.11.00,De gallina de la especie Gallus domesticus,,100,100,100,100,0407.00.11
+0407.19.00,Los demás,,100,100,100,100,0407.00.19
+0501.00.00,"Cabello en bruto, incluso lavado o desgrasado; desperdicios de cabello.",,25,25,25,25,0501.00.00
+0502.10.11,"Lavadas, blanqueadas o desgrasadas, incluso teñidas",,25,25,25,25,0502.10.11
+0502.10.19,Las demás,,25,25,25,25,0502.10.19
+0502.10.90,Los demás,,25,25,25,25,0502.10.90
+0502.90.10,Pelos,,25,25,25,25,0502.90.10
+0502.90.20,Desperdicios,,25,25,25,25,0502.90.20
+0504.00.12,De ovino,,25,25,25,25,0504.00.12
+0504.00.19,Las demás,,25,25,25,25,0504.00.19
+0505.10.00,Plumas de las utilizadas para relleno; plumón,,25,25,25,25,0505.10.00
+0506.90.00,Los demás,,25,25,25,25,0506.90.00
+0601.20.00,"Bulbos, cebollas, tubérculos, raíces y bulbos tuberosos, turiones y rizomas, en vegetación o en flor; plantas y raíces de achicoria",,100,100,100,100,0601.20.00
+0602.10.00,Esquejes sin enraizar e injertos,,100,100,100,100,0602.10.00
+0602.40.00,"Rosales, incluso injertados",,100,100,100,100,0602.40.00
+0701.10.00,Para siembra,,100,100,100,100,0701.10.00
+0701.90.00,Las demás,,100,100,100,100,0701.90.00
+0703.10.11,Para siembra,,100,100,100,100,0703.10.11
+0703.10.21,Para siembra,,100,100,100,100,0703.10.21
+0703.20.10,Para siembra,,100,100,100,100,0703.20.10
+0703.90.10,Para siembra,,100,100,100,100,0703.90.10
+0705.11.00,Repolladas,,100,100,100,100,0705.11.00
+0705.19.00,Las demás,,100,100,100,100,0705.19.00
+0706.10.00,Zanahorias y nabos,,100,100,100,100,0706.10.00
+0709.99.11,Para siembra,,100,100,100,100,0709.90.11
+0713.10.10,Para siembra,,100,100,100,100,0713.10.10
+0713.20.10,Para siembra,,100,100,100,100,0713.20.10
+0713.31.10,Para siembra,,100,100,100,100,0713.31.10
+0713.50.10,Para siembra,,100,100,100,100,0713.50.10
+0803.10.00,Plátanos «plantains»,,50,50,50,50,0803.00.00
+0803.90.00,Los demás,,50,50,50,50,0803.00.00
+0804.40.00,Aguacates (paltas)*,,50,50,50,50,0804.40.00
+0804.50.20,Mangos,,25,25,25,25,0804.50.20
+0806.20.00,"Secas, incluidas las pasas",,10,10,10,10,0806.20.00
+0810.20.00,"Frambuesas, zarzamoras, moras y moras-frambuesa",,25,25,25,25,0810.20.00
+0810.40.00,"Arándanos rojos, mirtilos y demás frutos del género Vaccinium",,25,25,25,25,0810.40.00
+0902.10.00,Té verde (sin fermentar) presentado en envases inmediatos con un contenido inferior o igual a 3 kg,,50,50,50,50,0902.10.00
+0902.20.00,Té verde (sin fermentar) presentado de otra forma,,50,50,50,50,0902.20.00
+0903.00.10,Simplemente canchada,,50,50,50,50,0903.00.10
+0903.00.90,Las demás,,50,50,50,50,0903.00.90
+0904.21.00,"Secos, sin triturar ni pulverizar",,25,25,25,25,0904.20.00
+0904.22.00,Triturados o pulverizados,,25,25,25,25,0904.20.00
+0908.21.00,Sin triturar ni pulverizar,,25,25,25,25,0908.20.00
+0908.22.00,Triturado o pulverizado,,25,25,25,25,0908.20.00
+0909.21.00,Sin triturar ni pulverizar,,50,50,50,50,0909.20.00
+0909.22.00,Trituradas o pulverizadas,,50,50,50,50,0909.20.00
+0910.11.00,Sin triturar ni pulverizar,,25,25,25,25,0910.10.00
+0910.12.00,Triturado o pulverizado,,25,25,25,25,0910.10.00
+0910.30.00,Cúrcuma,,25,25,25,25,0910.30.00
+0910.91.00,Mezclas previstas en la Nota 1 b) de este Capítulo,,25,25,25,25,0910.91.00
+0910.99.00,Las demás,Solamente para Tomillo; hojas de laurel y curri,25,25,25,25,0910.99.00
+1001.11.00,Para siembra,,100,100,100,100,1001.10.10
+1005.10.00,Para siembra,,100,100,100,100,1005.10.00
+1008.10.10,Para siembra,,100,100,100,100,1008.10.10
+1008.10.90,Los demás,,25,25,25,25,1008.10.90
+1008.30.10,Para siembra,,100,100,100,100,1008.30.10
+1008.40.10,Para siembra,,100,100,100,100,1008.90.10
+1008.40.90,Los demás,,50,50,50,50,1008.90.90
+1008.50.10,Para siembra,,100,100,100,100,1008.90.10
+1008.50.90,Las demás,,50,50,50,50,1008.90.90
+1008.60.10,Para siembra,,100,100,100,100,1008.90.10
+1008.60.90,Los demás,,50,50,50,50,1008.90.90
+1008.90.10,Para siembra,,100,100,100,100,1008.90.10
+1008.90.90,Los demás,,50,50,50,50,1008.90.90
+1102.90.00,Las demás,Excepto para harina de arroz y harina de centeno,50,50,50,50,1102.90.00
+1202.30.00,Para siembra,,100,100,100,100,1202.20.10
+1202.41.00,Con cáscara,,25,25,25,25,1202.10.00
+1204.00.10,Para siembra,,100,100,100,100,1204.00.10
+1205.10.10,Para siembra,,100,100,100,100,1205.10.10
+1205.10.90,Las demás,,50,50,50,50,1205.10.90
+1205.90.10,Para siembra,,100,100,100,100,1205.90.10
+1205.90.90,Las demás,,50,50,50,50,1205.90.90
+1207.10.10,Para siembra,,100,100,100,100,1207.99.19
+1207.21.00,Para siembra,,100,100,100,100,1207.20.10
+1207.29.00,Las demás,,25,25,25,25,1207.20.90
+1207.30.10,Para siembra,,100,100,100,100,1207.99.11
+1207.30.90,Las demás,,25,25,25,25,1207.99.92
+1207.60.90,Las demás,,25,25,25,25,1207.99.99
+1207.70.10,Para siembra,,100,100,100,100,1207.99.19
+1207.91.10,Para siembra,,100,100,100,100,1207.91.10
+1207.99.10,Para siembra,,100,100,100,100,1207.99.19
+1209.10.00,Semillas de remolacha azucarera,,100,100,100,100,1209.10.00
+1209.29.00,Las demás,,100,100,100,100,1209.29.00
+1209.91.00,Semillas de hortalizas,,100,100,100,100,1209.91.00
+1211.90.90,Los demás,"Preferencia del 25% para 1)Raíces de regaliz; 2) Materias vegetales de las especies principalmente utilizadas para relleno (por ejemplo: ceiba pentandra (“kapok”), crin vegetal, zostera (crin marina), incluso en capas con o sin soporte de otras materias; y 3) Materias primas vegetales, de las especies principalmente utilizadas en tintorería o curtido.",50,50,50,50,1211.90.90; 1404.90.90
+1213.00.00,"Paja y cascabillo de cereales, en bruto, incluso picados, molidos, prensados o en «pellets».",,50,50,50,50,1213.00.00
+1214.90.00,Los demás,,50,50,50,50,1214.90.00
+1301.90.90,Los demás,,50,50,50,50,1301.90.90
+1302.11.10,Concentrados de paja de adormidera,,25,25,25,25,1302.11.10
+1302.11.90,Los demás,,25,25,25,25,1302.11.90
+1302.19.30,"De Ginkgo biloba, seco",,100,100,100,100,1302.19.30
+1302.19.40,Valepotriatos,,100,100,100,100,1302.19.40
+1302.19.50,De ginseng,,100,100,100,100,1302.19.50
+1302.19.60,Silimarina,,10,10,10,10,1302.19.60
+1302.39.10,Carraghenina (musgo de Irlanda),,50,50,50,50,1302.39.10
+1302.39.90,Los demás,,50,50,50,50,1302.39.90
+1404.20.10,En bruto,,25,25,25,25,1404.20.10
+1404.20.90,Los demás,,25,25,25,25,1404.20.90
+1404.90.90,Los demás,"Solamente para: 1) materias vegetales de las especies principalmente utilizadas para relleno (por ejemplo: ceiba pentandra (“kapok”), crin vegetal, zostera (crin marina), incluso en capas con o sin soporte de otras materias y 2) Materias primas vegetales, de las especies principalmente utilizadas en tintorería o curtido.",25,25,25,25,1404.90.90
+1503.00.00,"Estearina solar, aceite de manteca de cerdo, oleoestearina, oleomargarina y aceite de sebo, sin emulsionar, mezclar ni preparar de otro modo.",,50,50,50,50,1503.00.00
+1511.10.00,Aceite en bruto,,25,25,25,25,1511.10.00
+1513.21.20,De babasú,,50,50,50,50,1513.21.20
+1515.90.90,Los demás,Excepto para Aceite de tung en estado otro que no sea bruto ni refinado,25,25,25,25,1515.90.90
+1604.13.90,Los demás,"Solamente para ""sardinela en lata"" (Sardinops ocellata/sagax)",0,75,25,0,1604.13.90
+1702.90.00,"Los demás, incluido el azúcar invertido y demás azúcares y jarabes de azúcar, con un contenido de fructosa sobre producto seco de 50 % en peso",,50,50,50,50,1702.90.00
+1903.00.00,"Tapioca y sus sucedáneos preparados con fécula, en copos, grumos, granos perlados, cerniduras o formas similares.",,50,50,50,50,1903.00.00
+2004.90.00,Las demás hortalizas y las mezclas de hortalizas,,100,100,100,100,2004.90.00
+2008.20.10,"En agua edulcorada, incluido el jarabe",,10,10,10,10,2008.20.10
+2008.40.10,"En agua edulcorada, incluido el jarabe",,10 (somente para BLNs),100,50,10 (somente para BLNs),2008.40.10
+2008.70.10,"En agua edulcorada, incluido el jarabe",,10 (somente para BLNs),25,25,10 (somente para BLNs),2008.70.10
+2008.97.10,"En agua edulcorada, incluido el jarabe",,10 (somente para BLNs),50,50,10 (somente para BLNs),2008.92.10
+2009.90.00,Mezclas de jugos,,10,25,0,0,2009.90.00
+2301.20.10,De pescado,,0,25,25,0,2301.20.10
+2301.20.90,Los demás,,25,25,25,25,2301.20.90
+2302.30.10,Moyuelo,,25,25,25,25,2302.30.10
+2302.30.90,Los demás,,25,25,25,25,2302.30.90
+2303.30.00,Heces y desperdicios de cervecería o de destilería,,25,25,25,25,2303.30.00
+2306.90.90,Los demás,,25,25,25,25,2306.90.90
+2308.00.00,"Materias vegetales y desperdicios vegetales, residuos y subproductos vegetales, incluso en «pellets», de los tipos utilizados para la alimentación de los animales, no expresados ni comprendidos en otra parte.",,25,25,25,25,2308.00.00
+2309.90.40,Preparaciones que contengan diclazuril,,100,100,100,100,2309.90.40
+2401.20.90,Los demás,,10,10,10,10,2401.20.90
+2501.00.11,Sal marina,,100,100,100,100,2501.00.11
+2501.00.19,Las demás,,100,100,100,100,2501.00.19
+2501.00.20,Sal de mesa,,50,50,50,50,2501.00.20
+2701.11.00,Antracitas,,100,100,100,100,2701.11.00
+2701.12.00,Hulla bituminosa,,100,100,100,100,2701.12.00
+2701.19.00,Las demás hullas,,100,100,100,100,2701.19.00
+2701.20.00,"Briquetas, ovoides y combustibles sólidos similares, obtenidos de la hulla",,100,100,100,100,2701.20.00
+2707.10.00,Benzol (benceno),,100,100,100,100,2707.10.00
+2707.20.00,Toluol (tolueno),,100,100,100,100,2707.20.00
+2707.30.00,Xilol (xilenos),,100,100,100,100,2707.30.00
+2707.40.00,Naftaleno,,100,100,100,100,2707.40.00
+2707.50.10,"Mezclas que contengan trimetilbencenos y etiltoluenos, como componentes mayoritarios",,100,100,100,100,2707.50.00
+2707.50.90,Las demás,,100,100,100,100,2707.50.00
+2707.91.00,Aceites de creosota,,100,100,100,100,2707.91.00
+2707.99.10,Cresoles,,100,100,100,100,2707.99.10
+2707.99.90,Los demás,,100,100,100,100,2707.99.90
+2809.10.00,Pentóxido de difósforo,,100,100,100,100,2809.10.00
+2809.20.20,Ácidos metafosfóricos,,100,100,100,100,2809.20.20
+2809.20.30,Ácido pirofosfórico,,100,100,100,100,2809.20.30
+2809.20.90,Los demás,,100,100,100,100,2809.20.90
+2819.10.00,Trióxido de cromo,,25,25,25,25,2819.10.00
+2822.00.10,Tetraóxido de tricobalto (óxido salino de cobalto),,25,25,25,25,2822.00.10
+2834.10.10,De sodio,,100,100,100,100,2834.10.10
+2834.10.90,Los demás,,100,100,100,100,2834.10.90
+2834.21.10,Con un contenido de KNO3 inferior o igual al 98 % en peso,,100,100,100,100,2834.21.10
+2834.29.30,De aluminio,,100,100,100,100,2834.29.30
+2834.29.40,De litio,,100,100,100,100,2834.29.40
+2835.29.90,Los demás,,25,25,25,25,2835.29.90
+2841.50.15,Cromato de cinc,,50,50,50,50,2841.50.15
+2841.50.16,Cromato de plomo,,50,50,50,50,2841.50.16
+2852.10.19,Los demás,,100,100,100,100,2852.00.19
+2852.10.29,Los demás,,100,100,100,100,2852.00.29
+2901.10.00,Saturados,,100,100,100,100,2901.10.00
+2901.21.00,Etileno,,100,100,100,100,2901.21.00
+2901.22.00,Propeno (propileno),,100,100,100,100,2901.22.00
+2901.23.00,Buteno (butileno) y sus isómeros,,100,100,100,100,2901.23.00
+2901.24.10,"Buta-1,3-dieno",,100,100,100,100,2901.24.10
+2901.24.20,Isopreno,,100,100,100,100,2901.24.20
+2901.29.00,Los demás,,100,100,100,100,2901.29.00
+2905.12.10,Alcohol propílico,,100,100,100,100,2905.12.10
+2905.14.30,Alcohol ter-butílico (2-metil-2-propanol),,100,100,100,100,2905.14.30
+2905.17.10,Alcohol laurílico,,100,100,100,100,2905.17.10
+2905.17.20,Alcohol Cetílico,,100,100,100,100,2905.17.20
+2905.17.30,Alcohol Estearílico,,100,100,100,100,2905.17.30
+2905.19.11,n-Decanol,,100,100,100,100,2905.19.11
+2905.19.19,Los demás,,100,100,100,100,2905.19.19
+2905.19.21,Etilato de magnesio,,100,100,100,100,2905.19.21
+2905.19.22,Metilato de sodio,,100,100,100,100,2905.19.22
+2905.19.29,Los demás,,100,100,100,100,2905.19.29
+2905.19.94,"Tetrahidrolinalol (3,7-dimetiloctan-3-ol)",,100,100,100,100,2905.19.94
+2905.19.95,"3,3-Dimetilbutan-2-ol (alcohol pinacolílico)",,100,100,100,100,2905.19.95
+2905.19.99,Los demás,,100,100,100,100,2905.19.99
+2905.22.10,Linalol,,100,100,100,100,2905.22.10
+2905.22.30,"Dihidromircenol (2,6-dimetil-7-octen-2-ol)",,100,100,100,100,2905.22.30
+2905.29.10,Alcohol alílico,,100,100,100,100,2905.29.10
+2905.29.90,Los demás,,100,100,100,100,2905.29.90
+2905.39.90,Los demás,,100,100,100,100,2905.39.90
+2905.41.00,"2-Etil-2-(hidroximetil)propano-1,3-diol (trimetilolpropano)",,100,100,100,100,2905.41.00
+2905.49.00,Los demás,,100,100,100,100,2905.49.00
+2905.51.00,Etclorvinol (DCI),,100,100,100,100,2905.51.00
+2905.59.10,Hidrato de cloral,,100,100,100,100,2905.59.10
+2905.59.90,Los demás,,100,100,100,100,2905.59.90
+2907.12.00,Cresoles y sus sales,,100,100,100,100,2907.12.00
+2907.15.10,beta-Naftol y sus sales,,100,100,100,100,2907.15.10
+2907.15.90,Los demás,,100,100,100,100,2907.15.90
+2907.19.10,"2,6-Di-ter-butil-p-cresol y sus sales",,100,100,100,100,2907.19.10
+2907.19.20,o-Fenilfenol y sus sales,,100,100,100,100,2907.19.20
+2907.19.30,p-ter-Butilfenol y sus sales,,100,100,100,100,2907.19.30
+2907.19.40,Xilenoles y sus sales,,100,100,100,100,2907.19.40
+2907.19.90,Los demás,,100,100,100,100,2907.19.90
+2907.21.00,Resorcinol y sus sales,,100,100,100,100,2907.21.00
+2907.22.00,Hidroquinona y sus sales,,100,100,100,100,2907.22.00
+2907.29.00,Los demás,,100,100,100,100,2907.29.00
+2914.19.10,Forona,,100,100,100,100,2914.19.10
+2914.19.21,Acetilacetona,,100,100,100,100,2914.19.21
+2914.19.22,Acetonilacetona,,100,100,100,100,2914.19.22
+2914.19.30,Metilhexilcetona,,100,100,100,100,2914.19.30
+2914.19.40,Pseudoiononas,,100,100,100,100,2914.19.40
+2914.22.10,Ciclohexanona,,100,100,100,100,2914.22.10
+2914.22.20,Metilciclohexanonas,,100,100,100,100,2914.22.20
+2914.23.10,Iononas,,100,100,100,100,2914.23.10
+2914.23.20,Metiliononas,,100,100,100,100,2914.23.20
+2914.29.10,Carvona,,10,10,10,10,2914.29.10
+2914.29.20,l-Mentona,,100,100,100,100,2914.29.20
+2914.29.90,Las demás,,100,100,100,100,2914.29.90
+2914.31.00,Fenilacetona (fenilpropan-2-ona),,100,100,100,100,2914.31.00
+2914.39.90,Las demás,,100,100,100,100,2914.39.90
+2914.40.91,Benzoína,,100,100,100,100,2914.40.91
+2914.40.99,Las demás,,100,100,100,100,2914.40.99
+2914.50.10,Nabumetona,,100,100,100,100,2914.50.10
+2914.50.20,"1,8-Dihidroxi-3-metil-9-antrona y su forma enólica (crisarobina o «chrysarobin»)",,10,10,10,10,2914.50.20
+2914.50.90,Las demás,,100,100,100,100,2914.50.90
+2914.61.00,Antraquinona,,100,100,100,100,2914.61.00
+2914.69.10,Lapachol,,100,100,100,100,2914.69.10
+2914.69.20,Menadiona,,100,100,100,100,2914.69.20
+2914.71.00,Clordecona (ISO),,100,100,100,100,2914.70.19
+2914.79.11,1-Cloro-5-hexanona,,100,100,100,100,2914.70.11
+2914.79.19,Los demás,,100,100,100,100,2914.70.19
+2914.79.21,Bisulfito sódico de menadiona,,100,100,100,100,2914.70.21
+2914.79.22,Ácido 2-hidroxi-4-metoxibenzofenona-5-sulfónico (sulisobenzona),,10,10,10,10,2914.70.22
+2914.79.29,Los demás,,100,100,100,100,2914.70.29
+2914.79.90,Los demás,,100,100,100,100,2914.70.90
+2915.12.90,Las demás,,100,100,100,100,2915.12.90
+2915.13.10,De geranilo,,10,10,10,10,2915.13.10
+2915.13.90,Los demás,,100,100,100,100,2915.13.90
+2915.39.10,Acetato de linalilo,,100,100,100,100,2915.39.10
+2915.39.31,De n-propilo,,100,100,100,100,2915.39.31
+2915.39.41,De decilo,,100,100,100,100,2915.39.41
+2915.39.42,De hexenilo,,100,100,100,100,2915.39.42
+2915.39.51,De bencestrol,,100,100,100,100,2915.39.51
+2915.39.52,De dienoestrol,,100,100,100,100,2915.39.52
+2915.39.53,De hexestrol,,100,100,100,100,2915.39.53
+2915.39.54,De mestilbol,,100,100,100,100,2915.39.54
+2915.39.55,De estilbestrol,,100,100,100,100,2915.39.55
+2915.39.61,De tricloro-alfa-feniletilo,,100,100,100,100,2915.39.61
+2915.39.62,De triclorometilfenilcarbinol,,100,100,100,100,2915.39.62
+2915.39.63,Diacetato de etilenglicol (diacetato de etileno),,100,100,100,100,2915.39.63
+2915.39.91,De 2-ter-butilciclohexilo,,100,100,100,100,2915.39.91
+2915.39.92,De bornilo,,100,100,100,100,2915.39.92
+2915.39.93,De dimetilbencilcarbinilo,,100,100,100,100,2915.39.93
+2915.39.94,Bis(p-acetoxifenil)ciclohexilidenmetano (ciclofenil),,100,100,100,100,2915.39.94
+2915.40.90,Los demás,,100,100,100,100,2915.40.90
+2915.50.10,Ácido propiónico,,100,100,100,100,2915.50.10
+2915.50.20,Sales,,10,10,10,10,2915.50.20
+2915.50.30,Ésteres,,100,100,100,100,2915.50.30
+2915.60.11,Ácidos butanoicos y sus sales,,100,100,100,100,2915.60.11
+2915.60.12,Butanoato de etilo,,100,100,100,100,2915.60.12
+2915.60.19,Los demás,,100,100,100,100,2915.60.19
+2915.60.21,Ácido piválico,,100,100,100,100,2915.60.21
+2915.60.29,Los demás,,100,100,100,100,2915.60.29
+2915.90.10,Cloruro de cloroacetilo,,100,100,100,100,2915.90.10
+2915.90.31,Ácido mirístico,,100,100,100,100,2915.90.31
+2915.90.32,Ácido caprílico,,100,100,100,100,2915.90.32
+2915.90.39,Los demás,,100,100,100,100,2915.90.39
+2915.90.41,Ácido láurico,,100,100,100,100,2915.90.41
+2915.90.90,Los demás,,100,100,100,100,2915.90.90
+2917.19.30,"Ácido fumárico, sus sales y sus ésteres",,25,25,25,25,2917.19.30
+2918.13.20,Ésteres,,100,100,100,100,2918.13.20
+2918.17.00,"Ácido 2,2-difenil-2-hidroxiacético (ácido bencílico)",,100,100,100,100,2918.19.41
+2918.18.00,Clorobencilato (ISO),,100,100,100,100,2918.18.00
+2918.19.10,Bromopropilato,,100,100,100,100,2918.19.10
+2918.19.21,Ursodiol (ácido ursodeoxicólico),,100,100,100,100,2918.19.21
+2918.19.22,Ácido quenodeoxicólico,,100,100,100,100,2918.19.22
+2918.19.30,Ácido 12-hidroxiesteárico,,10,10,10,10,2918.19.30
+2918.19.42,Sales,,100,100,100,100,2918.19.42
+2918.19.43,Ésteres,,100,100,100,100,2918.19.43
+2918.19.90,Los demás,,100,100,100,100,2918.19.90
+2918.22.19,Las demás,,100,100,100,100,2918.22.19
+2918.22.20,Ésteres,,100,100,100,100,2918.22.20
+2918.29.10,Ácidos hidroxinaftoicos,,100,100,100,100,2918.29.10
+2918.29.21,Ácido p-hidroxibenzoico,,100,100,100,100,2918.29.21
+2918.29.29,Los demás,,100,100,100,100,2918.29.29
+2918.29.30,"Ácido gálico, sus sales y sus ésteres",,100,100,100,100,2918.29.30
+2918.29.90,Los demás,,100,100,100,100,2918.29.90
+2918.30.10,Ketoprofeno,,100,100,100,100,2918.30.10
+2918.30.20,Butirilacetato de metilo,,100,100,100,100,2918.30.20
+2918.30.39,Las demás,,100,100,100,100,2918.30.39
+2918.30.40,Acetilacetato de 2-nitrometilbencilideno,,100,100,100,100,2918.30.40
+2918.30.90,Los demás,,100,100,100,100,2918.30.90
+2918.91.00,"2,4,5-T (ISO) (ácido 2,4,5-triclorofenoxiacético), sus sales y sus ésteres",,100,100,100,100,2918.91.00
+2918.99.19,Los demás,,100,100,100,100,2918.99.19
+2918.99.29,Los demás,,100,100,100,100,2918.99.29
+2918.99.30,Acifluorfen sódico,,100,100,100,100,2918.99.30
+2918.99.40,Naproxeno,,100,100,100,100,2918.99.40
+2918.99.50,"Ácido 3-(2-cloro-alfa,alfa,alfa-trifluoro-p-toliloxi)benzoico",,100,100,100,100,2918.99.50
+2918.99.60,Diclofop-Metilo,,100,100,100,100,2918.99.60
+2918.99.99,Los demás,,100,100,100,100,2918.99.99
+2921.11.12,Sales,,100,100,100,100,2921.11.12
+2921.11.29,Las demás,,100,100,100,100,2921.11.29
+2921.11.39,Las demás,,100,100,100,100,2921.11.39
+2921.12.00,"Clorhidrato de 2-cloroetil (N,N-dimetilamina)",,100,100,100,100,2921.19.92
+2921.13.00,"Clorhidrato de 2-cloroetil (N,N-dietilamina)",,100,100,100,100,2921.19.92
+2921.14.00,"Clorhidrato de 2-cloroetil (N,N-diisopropilamina)",,100,100,100,100,2921.19.92
+2921.19.13,Bis(2-cloroetil)etilamina,,100,100,100,100,2921.19.13
+2921.19.14,Triclormetina (DCI) (tris(2-cloroetil)amina),,100,100,100,100,2921.19.14
+2921.19.19,Los demás,,100,100,100,100,2921.19.19
+2921.19.29,Las demás,,100,100,100,100,2921.19.29
+2921.19.39,Las demás,,100,100,100,100,2921.19.39
+2921.19.91,Clormetina (DCI) (bis(2-cloroetil)metilamina),,100,100,100,100,2921.19.91
+2921.19.92,"N,N-Dialquil-2-cloroetilamina, con grupos alquilo de C1 a C3 y sus sales protonadas",,100,100,100,100,2921.19.92
+2921.19.94,"N,N-Dimetilcetilamina",,100,100,100,100,2921.19.99
+2921.19.99,Los demás,,100,100,100,100,2921.19.99
+2921.21.00,Etilendiamina y sus sales,,100,100,100,100,2921.21.00
+2921.29.10,Dietilentriamina y sus sales,,100,100,100,100,2921.29.10
+2921.29.20,Trietilentetramina y sus sales,,100,100,100,100,2921.29.20
+2921.29.90,Los demás,,100,100,100,100,2921.29.90
+2921.30.19,Las demás,,100,100,100,100,2921.30.19
+2921.30.20,Propilhexedrina,,100,100,100,100,2921.30.20
+2921.30.90,Los demás,,100,100,100,100,2921.30.90
+2921.42.11,Ácido sulfanílico y sus sales,,100,100,100,100,2921.42.11
+2921.42.19,Los demás,,100,100,100,100,2921.42.19
+2921.42.29,Las demás,,100,100,100,100,2921.42.29
+2921.42.31,4-Nitroanilina,,100,100,100,100,2921.42.31
+2921.42.39,Las demás,,100,100,100,100,2921.42.39
+2921.42.41,5-Cloro-2-nitroanilina,,100,100,100,100,2921.42.41
+2921.42.49,Las demás,,100,100,100,100,2921.42.49
+2921.42.90,Los demás,,100,100,100,100,2921.42.90
+2921.43.19,Las demás,,100,100,100,100,2921.43.19
+2921.43.21,3-Nitro-4-toluidina y sus sales,,100,100,100,100,2921.43.21
+2921.43.23,4-Cloro-2-toluidina,,100,100,100,100,2921.43.23
+2921.43.29,Los demás,,100,100,100,100,2921.43.29
+2921.44.10,Difenilamina y sus sales,,100,100,100,100,2921.44.10
+2921.44.29,Los demás,,100,100,100,100,2921.44.29
+2921.45.00,"1-Naftilamina (alfa-naftilamina), 2-naftilamina (beta-naftilamina), y sus derivados; sales de estos productos",,100,100,100,100,2921.45.00
+2921.46.10,Anfetamina y sus sales,,100,100,100,100,2921.46.10
+2921.46.20,Benzfetamina y sus sales,,100,100,100,100,2921.46.20
+2921.46.30,Dexanfetamina y sus sales,,100,100,100,100,2921.46.30
+2921.46.40,Etilanfetamina y sus sales,,100,100,100,100,2921.46.40
+2921.46.50,Fencanfamina y sus sales,,100,100,100,100,2921.46.50
+2921.46.60,Fentermina y sus sales,,100,100,100,100,2921.46.60
+2921.46.70,Lefetamina y sus sales,,100,100,100,100,2921.46.70
+2921.46.80,Levanfetamina y sus sales,,100,100,100,100,2921.46.80
+2921.46.90,Mefenorex y sus sales,,100,100,100,100,2921.46.90
+2921.49.10,Clorhidrato de fenfluramina,,100,100,100,100,2921.49.10
+2921.49.21,"2,4-Xilidina y sus sales",,100,100,100,100,2921.49.21
+2921.49.22,Pendimetalina,,100,100,100,100,2921.49.22
+2921.49.29,Los demás,,100,100,100,100,2921.49.29
+2921.49.31,Sulfato de tranilcipromina,,10,10,10,10,2921.49.31
+2921.49.39,Las demás,,100,100,100,100,2921.49.39
+2921.49.90,Los demás,,100,100,100,100,2921.49.90
+2921.51.11,m-Fenilendiamina y sus sales,,100,100,100,100,2921.51.11
+2921.51.19,Los demás,,100,100,100,100,2921.51.19
+2921.51.20,Derivados sulfonados de las fenilendiaminas y de sus derivados; sales de estos productos,,100,100,100,100,2921.51.20
+2921.51.35,N-Fenil-p-fenilendiamina (4-aminodifenilamina) y sus sales,,100,100,100,100,2921.51.35
+2921.51.39,Los demás,,100,100,100,100,2921.51.39
+2921.51.90,Los demás,,100,100,100,100,2921.51.90
+2921.59.11,"3,3'-Diclorobencidina",,100,100,100,100,2921.59.11
+2921.59.19,Los demás,,100,100,100,100,2921.59.19
+2921.59.29,Los demás,,100,100,100,100,2921.59.29
+2921.59.32,"Ácido 4,4'-diaminodifenilamino-2-sulfónico y sus sales",,100,100,100,100,2921.59.32
+2921.59.39,Los demás,,100,100,100,100,2921.59.39
+2921.59.90,Los demás,,100,100,100,100,2921.59.90
+2924.11.00,Meprobamato (DCI),,100,100,100,100,2924.11.00
+2924.12.10,Fluoroacetamida,,100,100,100,100,2924.12.10
+2924.12.20,Fosfamidón,,100,100,100,100,2924.12.20
+2924.19.11,2-Cloro-N-metilacetoacetamida,,100,100,100,100,2924.19.11
+2924.19.19,Los demás,,100,100,100,100,2924.19.19
+2924.19.29,Las demás,,100,100,100,100,2924.19.29
+2924.19.31,Acrilamida,,100,100,100,100,2924.19.31
+2924.19.32,Metacrilamidas,,100,100,100,100,2924.19.32
+2924.19.39,Los demás,,100,100,100,100,2924.19.39
+2924.19.49,Los demás,,100,100,100,100,2924.19.49
+2924.19.91,"N,N'-Dimetilurea",,100,100,100,100,2924.19.91
+2924.19.92,Carisoprodol,,100,100,100,100,2924.19.92
+2924.19.99,Los demás,,100,100,100,100,2924.19.99
+2924.21.11,Hexanitrocarbanilidas,,100,100,100,100,2924.21.11
+2924.21.19,Los demás,,100,100,100,100,2924.21.19
+2924.21.90,Los demás,,100,100,100,100,2924.21.90
+2924.23.00,Ácido 2-acetamidobenzoico (ácido N-acetilantranílico) y sus sales,,100,100,100,100,2924.23.00
+2924.24.00,Etinamato (DCI),,100,100,100,100,2924.24.00
+2924.29.12,4-Aminoacetanilida,,100,100,100,100,2924.29.12
+2924.29.15,"2,5-Dimetoxiacetoanilida",,10,10,10,10,2924.29.15
+2924.29.19,Los demás,,100,100,100,100,2924.29.19
+2924.29.20,Anilidas de los ácidos hidroxinaftoicos y sus derivados; sales de estos productos,,100,100,100,100,2924.29.20
+2924.29.31,Carbaril,,100,100,100,100,2924.29.31
+2924.29.32,Propoxur,,100,100,100,100,2924.29.32
+2924.29.39,Los demás,,100,100,100,100,2924.29.39
+2924.29.41,Teclozán,,100,100,100,100,2924.29.41
+2924.29.43,Atenolol; metolaclor,,100,100,100,100,2924.29.43
+2924.29.44,Ácido ioxáglico,,100,100,100,100,2924.29.44
+2924.29.45,Iodamida,,100,100,100,100,2924.29.45
+2924.29.46,Cloruro del ácido p-acetamidobencenosulfónico,,10,10,10,10,2924.29.46
+2924.29.47,Ácido ioxitalámico,,100,100,100,100,2924.29.49
+2924.29.49,Los demás,,100,100,100,100,2924.29.49
+2924.29.59,Los demás,,100,100,100,100,2924.29.59
+2924.29.64,Iobitridol,,100,100,100,100,2924.29.69
+2924.29.69,Los demás,,100,100,100,100,2924.29.69
+2924.29.91,Aspartamo,,100,100,100,100,2924.29.91
+2924.29.92,Diflubenzurón,,100,100,100,100,2924.29.92
+2924.29.93,Metalaxil,,100,100,100,100,2924.29.93
+2924.29.94,Triflumurón,,100,100,100,100,2924.29.94
+2924.29.99,Los demás,,100,100,100,100,2924.29.99
+2931.10.00,Tetrametilplomo y tetraetilplomo,,100,100,100,100,2931.00.90
+2931.20.00,Compuestos de tributilestaño,,100,100,100,100,2931.00.49
+2931.39.11,"Etefón; difenilfosfonato(4,4'-bis[(dimetoxifosfinil)metil]difenilo)",,100,100,100,100,2931.00.31
+2931.39.15,Glufosinato de amonio,,100,100,100,100,2931.00.35
+2931.39.16,Hidrogenofosfonato de bis(2-etilhexilo),,100,100,100,100,2931.00.36
+2931.90.21,Bis(trimetilsilil)urea,,100,100,100,100,2931.00.21
+2931.90.29,Los demás,,100,100,100,100,2931.00.29
+2931.90.41,Acetato de trifenilestaño,,100,100,100,100,2931.00.41
+2931.90.42,Tetraoctilestaño,,100,100,100,100,2931.00.42
+2931.90.43,Cihexatín,,10,10,10,10,2931.00.43
+2931.90.44,Hidróxido de trifenilestaño,,100,100,100,100,2931.00.44
+2931.90.49,Los demás,,100,100,100,100,2931.00.49
+2931.90.51,Ácido metilarsínico y sus sales,,100,100,100,100,2931.00.51
+2931.90.52,2-Clorovinil-dicloroarsina,,100,100,100,100,2931.00.52
+2931.90.53,Bis(2-clorovinil)cloroarsina,,100,100,100,100,2931.00.53
+2931.90.54,Tris(2-clorovinil)arsina,,100,100,100,100,2931.00.54
+2931.90.59,Los demás,,100,100,100,100,2931.00.59
+2931.90.69,Los demás,,100,100,100,100,2931.00.69
+2931.90.90,Los demás,,100,100,100,100,2931.00.90
+2933.11.11,Dipirona,,100,100,100,100,2933.11.11
+2933.11.12,Magnopirol (dipirona magnésica),,100,100,100,100,2933.11.12
+2933.11.19,Los demás,,100,100,100,100,2933.11.19
+2933.11.20,"Metileno-bis(4-metilamino-1-fenil-2,3-dimetil)pirazolona",,100,100,100,100,2933.11.20
+2933.11.90,Los demás,,100,100,100,100,2933.11.90
+2933.19.11,Fenilbutazona cálcica,,100,100,100,100,2933.19.11
+2933.19.19,Las demás,,100,100,100,100,2933.19.19
+2933.19.90,Los demás,,100,100,100,100,2933.19.90
+2933.21.10,Iprodiona,,100,100,100,100,2933.21.10
+2933.21.29,Las demás,,100,100,100,100,2933.21.29
+2933.21.90,Los demás,,100,100,100,100,2933.21.90
+2933.29.11,2-Metil-5-nitroimidazol,,100,100,100,100,2933.29.11
+2933.29.19,Los demás,,100,100,100,100,2933.29.19
+2933.29.23,Clorhidrato de clonidina,,100,100,100,100,2933.29.23
+2933.29.24,Nitrato de isoconazol,,100,100,100,100,2933.29.24
+2933.29.25,Clotrimazol,,100,100,100,100,2933.29.25
+2933.29.29,Los demás,,100,100,100,100,2933.29.29
+2933.29.40,4-Metil-5-hidroximetilimidazol y sus sales,,10,10,10,10,2933.29.40
+2933.29.91,Imidazol,,100,100,100,100,2933.29.91
+2933.29.92,Histidina y sus sales,,100,100,100,100,2933.29.92
+2933.29.93,Ondansetrón y sus sales,,100,100,100,100,2933.29.93
+2933.29.94,1-Hidroxietil-2-undecanoilimidazolina,,10,10,10,10,2933.29.94
+2933.29.95,1-Hidroxietil-2-(8-heptadecenoil)imidazolina,,10,10,10,10,2933.29.95
+2933.29.99,Los demás,,100,100,100,100,2933.29.99
+2933.31.10,Piridina,,100,100,100,100,2933.31.10
+2933.31.20,Sales,,100,100,100,100,2933.31.20
+2933.32.00,Piperidina y sus sales,,100,100,100,100,2933.32.00
+2933.33.11,Alfentanilo,,100,100,100,100,2933.33.11
+2933.33.12,Anileridina,,100,100,100,100,2933.33.12
+2933.33.19,Los demás,,100,100,100,100,2933.33.19
+2933.33.21,Bezitramida,,100,100,100,100,2933.33.21
+2933.33.29,Los demás,,100,100,100,100,2933.33.29
+2933.33.30,Cetobemidona y sus sales,,100,100,100,100,2933.33.30
+2933.33.41,Difenoxilato,,100,100,100,100,2933.33.41
+2933.33.42,Clorhidrato de difenoxilato,,10,10,10,10,2933.33.42
+2933.33.49,Los demás,,100,100,100,100,2933.33.49
+2933.33.51,Difenoxina,,100,100,100,100,2933.33.51
+2933.33.52,Dipipanona,,100,100,100,100,2933.33.52
+2933.33.59,Los demás,,100,100,100,100,2933.33.59
+2933.33.61,Fenciclidina,,100,100,100,100,2933.33.61
+2933.33.62,Fenoperidina,,100,100,100,100,2933.33.62
+2933.33.63,Fentanilo,,100,100,100,100,2933.33.63
+2933.33.69,Los demás,,100,100,100,100,2933.33.69
+2933.33.71,Metilfenidato,,100,100,100,100,2933.33.71
+2933.33.72,Pentazocina,,100,100,100,100,2933.33.72
+2933.33.79,Los demás,,100,100,100,100,2933.33.79
+2933.33.81,Petidina,,100,100,100,100,2933.33.81
+2933.33.82,Intermedio A de la petidina,,100,100,100,100,2933.33.82
+2933.33.83,Pipradrol,,100,100,100,100,2933.33.83
+2933.33.84,Clorhidrato de petidina,,10,10,10,10,2933.33.84
+2933.33.89,Los demás,,100,100,100,100,2933.33.89
+2933.33.91,Piritramida,,100,100,100,100,2933.33.91
+2933.33.92,Propiram,,100,100,100,100,2933.33.92
+2933.33.93,Trimeperidina,,100,100,100,100,2933.33.93
+2933.33.99,Los demás,,100,100,100,100,2933.33.99
+2933.39.12,Droperidol,,10,10,10,10,2933.39.12
+2933.39.13,Ácido niflúmico,,100,100,100,100,2933.39.13
+2933.39.14,Haloxifop (ácido (RS)-2-(4-(3-cloro-5-trifluorometil-2-piridiloxi)fenoxi)propiónico),,100,100,100,100,2933.39.14
+2933.39.15,Haloperidol,,100,100,100,100,2933.39.15
+2933.39.19,Los demás,,100,100,100,100,2933.39.19
+2933.39.21,Picloram,,100,100,100,100,2933.39.21
+2933.39.22,Clorpirifós,,100,100,100,100,2933.39.22
+2933.39.23,Malato ácido de cleboprida (malato de cleboprida),,10,10,10,10,2933.39.23
+2933.39.29,Los demás,,100,100,100,100,2933.39.29
+2933.39.32,Biperideno y sus sales,,100,100,100,100,2933.39.32
+2933.39.33,Ácido isonicotínico,,100,100,100,100,2933.39.33
+2933.39.34,"5-Etil-2,3-dicarboxipiridina (5-EPDC)",,100,100,100,100,2933.39.34
+2933.39.36,Quinuclidin-3-ol,,100,100,100,100,2933.39.36
+2933.39.39,Los demás,,100,100,100,100,2933.39.39
+2933.39.45,Maleato de pirilamina,,10,10,10,10,2933.39.45
+2933.39.46,Omeprazol,,100,100,100,100,2933.39.46
+2933.39.47,Bencilato de 3-quinuclidinilo,,100,100,100,100,2933.39.47
+2933.39.49,Los demás,,100,100,100,100,2933.39.49
+2933.39.89,Los demás,,100,100,100,100,2933.39.89
+2933.39.91,Clorhidrato de fenazopiridina,,100,100,100,100,2933.39.91
+2933.39.92,Isoniazida,,100,100,100,100,2933.39.92
+2933.39.93,3-Cianopiridina,,100,100,100,100,2933.39.93
+2933.39.94,"4,4'-Bipiridina",,100,100,100,100,2933.39.94
+2933.39.99,Los demás,,100,100,100,100,2933.39.99
+2933.41.10,Levorfanol,,100,100,100,100,2933.41.10
+2933.41.20,Sales,,100,100,100,100,2933.41.20
+2933.49.11,"Ácido 2,3-quinolindicarboxílico",,100,100,100,100,2933.49.11
+2933.49.12,Rosoxacín,,100,100,100,100,2933.49.12
+2933.49.19,Los demás,,100,100,100,100,2933.49.19
+2933.49.20,Oxamniquina,,100,100,100,100,2933.49.20
+2933.49.30,Broxiquinolina,,100,100,100,100,2933.49.30
+2933.49.40,Ésteres del levorfanol,,100,100,100,100,2933.49.40
+2933.49.90,Los demás,,100,100,100,100,2933.49.90
+2933.52.00,Malonilurea (ácido barbitúrico) y sus sales,,100,100,100,100,2933.52.00
+2933.53.11,Alobarbital y sus sales,,100,100,100,100,2933.53.11
+2933.53.12,Amobarbital y sus sales,,100,100,100,100,2933.53.12
+2933.53.21,Barbital y sus sales,,100,100,100,100,2933.53.21
+2933.53.22,Butalbital y sus sales,,100,100,100,100,2933.53.22
+2933.53.23,Butobarbital y sus sales,,100,100,100,100,2933.53.23
+2933.53.30,Ciclobarbital y sus sales,,100,100,100,100,2933.53.30
+2933.53.40,Fenobarbital y sus sales,,100,100,100,100,2933.53.40
+2933.53.50,Metilfenobarbital y sus sales,,100,100,100,100,2933.53.50
+2933.53.60,Pentobarbital y sus sales,,100,100,100,100,2933.53.60
+2933.53.71,Secbutabarbital y sus sales,,100,100,100,100,2933.53.71
+2933.53.72,Secobarbital y sus sales,,100,100,100,100,2933.53.72
+2933.53.80,Vinilbital y sus sales,,100,100,100,100,2933.53.80
+2933.54.00,Los demás derivados de la malonilurea (ácido barbitúrico); sales de estos productos,,100,100,100,100,2933.54.00
+2933.55.10,Loprazolam y sus sales,,100,100,100,100,2933.55.10
+2933.55.20,Meclocualona y sus sales,,100,100,100,100,2933.55.20
+2933.55.30,Metacualona y sus sales,,100,100,100,100,2933.55.30
+2933.55.40,Zipeprol y sus sales,,100,100,100,100,2933.55.40
+2933.59.11,Oxatomida,,100,100,100,100,2933.59.11
+2933.59.12,Praziquantel,,10,10,10,10,2933.59.12
+2933.59.13,Norfloxacina y su nicotinato,,100,100,100,100,2933.59.13
+2933.59.19,Los demás,,100,100,100,100,2933.59.19
+2933.59.22,Terbacil,,100,100,100,100,2933.59.22
+2933.59.23,Fluorouracilo,,100,100,100,100,2933.59.23
+2933.59.29,Los demás,,100,100,100,100,2933.59.29
+2933.59.31,Propiltiouracilo,,10,10,10,10,2933.59.31
+2933.59.32,Diazinón,,100,100,100,100,2933.59.32
+2933.59.33,Pirazofós,,100,100,100,100,2933.59.33
+2933.59.34,Azatioprina,,10,10,10,10,2933.59.34
+2933.59.39,Los demás,,100,100,100,100,2933.59.39
+2933.59.42,Aciclovir,,100,100,100,100,2933.59.42
+2933.59.43,Tosilatos de dipiridamol,,100,100,100,100,2933.59.43
+2933.59.44,Nicarbazina,,10,10,10,10,2933.59.44
+2933.59.49,Los demás,,100,100,100,100,2933.59.49
+2933.59.99,Los demás,,100,100,100,100,2933.59.99
+2933.61.00,Melamina,,100,100,100,100,2933.61.00
+2933.69.11,"2,4,6-Triclorotriazina (cloruro cianúrico)",,100,100,100,100,2933.69.11
+2933.69.12,Mercaptodiclorotriazina,,100,100,100,100,2933.69.12
+2933.69.15,Cianazina,,100,100,100,100,2933.69.15
+2933.69.16,Anilazina,,100,100,100,100,2933.69.16
+2933.69.19,Los demás,,100,100,100,100,2933.69.19
+2933.69.22,Hexazinona,,100,100,100,100,2933.69.22
+2933.69.23,Metribuzin,,100,100,100,100,2933.69.23
+2933.69.29,Los demás,,100,100,100,100,2933.69.29
+2933.69.99,Los demás,,100,100,100,100,2933.69.99
+2933.72.10,Clobazam,,100,100,100,100,2933.72.10
+2933.72.20,Metiprilona,,100,100,100,100,2933.72.20
+2933.79.10,Piracetam,,100,100,100,100,2933.79.10
+2933.79.90,Las demás,,100,100,100,100,2933.79.90
+2933.91.12,Camazepam,,100,100,100,100,2933.91.12
+2933.91.13,Clonazepam,,100,100,100,100,2933.91.13
+2933.91.14,Clorazepato,,100,100,100,100,2933.91.14
+2933.91.15,Clordiazepóxido,,10,10,10,10,2933.91.15
+2933.91.19,Las demás,,100,100,100,100,2933.91.19
+2933.91.21,Delorazepam,,100,100,100,100,2933.91.21
+2933.91.23,Estazolam,,100,100,100,100,2933.91.23
+2933.91.29,Las demás,,100,100,100,100,2933.91.29
+2933.91.31,Fludiazepam,,100,100,100,100,2933.91.31
+2933.91.32,Flunitrazepam,,100,100,100,100,2933.91.32
+2933.91.33,Flurazepam,,100,100,100,100,2933.91.33
+2933.91.34,Halazepam,,100,100,100,100,2933.91.34
+2933.91.39,Las demás,,100,100,100,100,2933.91.39
+2933.91.41,Loflazepato de etilo,,100,100,100,100,2933.91.41
+2933.91.42,Lorazepam,,100,100,100,100,2933.91.42
+2933.91.43,Lormetazepam,,100,100,100,100,2933.91.43
+2933.91.49,Las demás,,100,100,100,100,2933.91.49
+2933.91.52,Medazepam,,100,100,100,100,2933.91.52
+2933.91.59,Las demás,,100,100,100,100,2933.91.59
+2933.91.61,Nimetazepam,,100,100,100,100,2933.91.61
+2933.91.62,Nitrazepam,,100,100,100,100,2933.91.62
+2933.91.63,Nordazepam,,100,100,100,100,2933.91.63
+2933.91.64,Oxazepam,,10,10,10,10,2933.91.64
+2933.91.69,Las demás,,100,100,100,100,2933.91.69
+2933.91.71,Pinazepam,,100,100,100,100,2933.91.71
+2933.91.72,Pirovalerona,,100,100,100,100,2933.91.72
+2933.91.73,Prazepam,,100,100,100,100,2933.91.73
+2933.91.79,Las demás,,100,100,100,100,2933.91.79
+2933.91.81,Temazepam,,100,100,100,100,2933.91.81
+2933.91.82,Tetrazepam,,100,100,100,100,2933.91.82
+2933.91.83,Triazolam,,10,10,10,10,2933.91.83
+2933.91.89,Las demás,,100,100,100,100,2933.91.89
+2933.92.00,Azinfos-metil (ISO),,100,100,100,100,2933.99.99
+2933.99.11,Pirazinamida,,10,10,10,10,2933.99.11
+2933.99.12,Clorhidrato de amilorida,,100,100,100,100,2933.99.12
+2933.99.13,Pindolol,,100,100,100,100,2933.99.13
+2933.99.19,Los demás,,100,100,100,100,2933.99.19
+2933.99.20,Cuya estructura contenga un ciclo diazepina (incluso hidrogenado),,100,100,100,100,2933.99.20
+2933.99.31,Dibenzoazepina (iminoestilbeno),,100,100,100,100,2933.99.31
+2933.99.33,Clorhidrato de clomipramina,,100,100,100,100,2933.99.33
+2933.99.34,Molinate (hexahidroazepin-1-carbotioato de S-etilo),,100,100,100,100,2933.99.34
+2933.99.35,Hexametilenimina,,100,100,100,100,2933.99.35
+2933.99.39,Los demás,,100,100,100,100,2933.99.39
+2933.99.41,Clemastina y sus derivados; sales de estos productos,,100,100,100,100,2933.99.41
+2933.99.45,Buflomedil y sus derivados; sales de estos productos,,100,100,100,100,2933.99.45
+2933.99.47,Ketorolac trometamina,,100,100,100,100,2933.99.47
+2933.99.49,Los demás,,100,100,100,100,2933.99.49
+2933.99.51,Benomil,,100,100,100,100,2933.99.51
+2933.99.59,Los demás,,100,100,100,100,2933.99.59
+2933.99.61,Triadimenol,,100,100,100,100,2933.99.61
+2933.99.62,Triadimefón,,100,100,100,100,2933.99.62
+2933.99.63,"Triazofós (fosforotioato de O,O-dietilo O-(1-fenil-1H-1,2,4-triazol-3-ilo))",,100,100,100,100,2933.99.63
+2933.99.69,Los demás,,100,100,100,100,2933.99.69
+2933.99.91,Azinfós etílico,,100,100,100,100,2933.99.91
+2933.99.92,Ácido nalidíxico,,100,100,100,100,2933.99.92
+2933.99.99,Los demás,,100,100,100,100,2933.99.99
+2934.10.10,Fentiazac,,100,100,100,100,2934.10.10
+2934.10.30,Tiabendazol,,100,100,100,100,2934.10.30
+2934.10.90,Los demás,,100,100,100,100,2934.10.90
+2934.20.90,Los demás,,100,100,100,100,2934.20.90
+2934.30.10,Maleato de metotrimeprazina (maleato de levomepromazina),,100,100,100,100,2934.30.10
+2934.30.30,Prometazina,,100,100,100,100,2934.30.30
+2934.30.90,Los demás,,100,100,100,100,2934.30.90
+2934.91.11,Aminorex y sus sales,,100,100,100,100,2934.91.11
+2934.91.12,Brotizolam y sus sales,,100,100,100,100,2934.91.12
+2934.91.21,Clotiazepam,,100,100,100,100,2934.91.21
+2934.91.22,Cloxazolam,,10,10,10,10,2934.91.22
+2934.91.23,Dextromoramida,,100,100,100,100,2934.91.23
+2934.91.29,Las demás,,100,100,100,100,2934.91.29
+2934.91.31,Fendimetrazina y sus sales,,100,100,100,100,2934.91.31
+2934.91.32,Fenmetrazina y sus sales,,100,100,100,100,2934.91.32
+2934.91.33,Haloxazolam y sus sales,,100,100,100,100,2934.91.33
+2934.91.42,Mesocarb,,100,100,100,100,2934.91.42
+2934.91.49,Las demás,,100,100,100,100,2934.91.49
+2934.91.50,Oxazolam y sus sales,,100,100,100,100,2934.91.50
+2934.91.60,Pemolina y sus sales,,100,100,100,100,2934.91.60
+2934.91.70,Sufentanil y sus sales,,100,100,100,100,2934.91.70
+2934.99.11,Morfolina y sus sales,,100,100,100,100,2934.99.11
+2934.99.12,Pirenoxina sódica (catalín sódico),,100,100,100,100,2934.99.12
+2934.99.13,Nimorazol,,100,100,100,100,2934.99.13
+2934.99.14,"Anhídrido isatoico (2H-3,1-benzoxazina-2,4-(1H)-diona)",,100,100,100,100,2934.99.14
+2934.99.19,Los demás,,100,100,100,100,2934.99.19
+2934.99.22,Zidovudina (AZT),,10,10,10,10,2934.99.22
+2934.99.23,Timidina,,100,100,100,100,2934.99.23
+2934.99.25,Citarabina,,100,100,100,100,2934.99.25
+2934.99.26,Oxadiazón,,100,100,100,100,2934.99.26
+2934.99.27,Estavudina,,10,10,10,10,2934.99.27
+2934.99.29,Los demás,,100,100,100,100,2934.99.29
+2934.99.32,Clorhidrato de prazosina,,100,100,100,100,2934.99.32
+2934.99.34,Ácidos nucleicos y sus sales,,10,10,10,10,2934.99.34
+2934.99.39,Los demás,,100,100,100,100,2934.99.39
+2934.99.41,Tiofeno,,100,100,100,100,2934.99.41
+2934.99.42,Ácido 6-aminopenicilánico,,50,50,50,50,2934.99.42
+2934.99.43,Ácido 7-aminocefalosporánico,,100,100,100,100,2934.99.43
+2934.99.44,Ácido 7-aminodesacetoxicefalosporánico,,100,100,100,100,2934.99.44
+2934.99.45,Clormezanona,,10,10,10,10,2934.99.45
+2934.99.46,9-(N-Metil-4-piperidiniliden)tioxanteno,,10,10,10,10,2934.99.46
+2934.99.49,Los demás,,100,100,100,100,2934.99.49
+2934.99.51,Tebutiurón,,100,100,100,100,2934.99.51
+2934.99.54,Tioconazol,,100,100,100,100,2934.99.54
+2934.99.59,Los demás,,100,100,100,100,2934.99.59
+2934.99.69,Los demás,,100,100,100,100,2934.99.69
+2934.99.91,Timolol,,100,100,100,100,2934.99.91
+2934.99.99,Los demás,,100,100,100,100,2934.99.99
+2939.80.00,Los demás,,100,100,100,100,"Correlação com 36 códigos, todos cobertos no acordo c/ pref. 100%"
+3002.15.10,Interferón beta; peg interferón alfa-2-a,Solamente para peg interferón alfa-2-a,100,100,100,100,3004.90.95 (peg interferon alfa-2-a); 3002.10.36 (interferon beta)
+3003.20.62,Daunorubicina,,100,100,100,100,3003.20.62
+3003.20.63,Idarubicina; pirarubicina,,100,100,100,100,3003.20.63
+3003.20.72,Actinomicinas,,100,100,100,100,3003.20.72
+3003.20.91,Mitomicina,,100,100,100,100,3003.20.91
+3003.20.93,Bleomicinas o sus sales,,100,100,100,100,3003.20.93
+3003.20.94,Imipenem,,100,100,100,100,3003.20.94
+3003.39.11,Somatotropina,,100,100,100,100,3003.39.11
+3003.39.16,Somatostatina o sus sales,,100,100,100,100,3003.39.16
+3003.39.17,Buserelina o su acetato,,100,100,100,100,3003.39.17
+3003.39.18,Triptorelina o sus sales,,100,100,100,100,3003.39.18
+3003.39.19,Leuprolide o su acetato,,100,100,100,100,3003.39.19
+3003.39.21,LH-RH (gonadorelina),,100,100,100,100,3003.39.21
+3003.39.24,Timosinas,,100,100,100,100,3003.39.24
+3003.39.25,Octreotida,,100,100,100,100,3003.39.25
+3003.39.26,Goserelina o su acetato,,100,100,100,100,3003.39.26
+3003.39.36,Acetato de megestrol; formestano; fulvestrant,,100,100,100,100,3003.39.36
+3003.39.91,"Sal sódica o éster metílico del ácido 9,11,15-trihidroxi-16-(3-clorofenoxi)prosta-5,13-dien-1-oico (derivado de la prostaglandina F2-alfa)",,100,100,100,100,3003.39.91
+3003.49.10,Vimblastina; vincristina; derivados de estos productos; topotecan o su clorhidrato,,100,100,100,100,3003.40.10
+3003.90.17,Ácido retinoico (tretinoína),,100,100,100,100,3003.90.17
+3003.90.21,Estreptoquinasa,,100,100,100,100,3003.90.21
+3003.90.22,L-Asparaginasa,,100,100,100,100,3003.90.22
+3003.90.23,Deoxirribonucleasa,,100,100,100,100,3003.90.23
+3003.90.38,Etretinato; fosfestrol o sus sales de di o tetrasodio,,100,100,100,100,3003.90.38
+3003.90.48,Clorambucil; clormetina (DCI) o su clorhidrato; melfalano; toremifene o su citrato,,100,100,100,100,3003.90.48
+3003.90.58,"Aminoglutetimida; carmustina; deferoxamina (desferrioxamina B) o sus sales, derivados de estos productos; lomustina",,100,100,100,100,3003.90.58
+3003.90.78,Altretamina; bortezomib; clorhidrato de erlotinib; dacarbacina; disoproxilfumarato de tenofovir; enfuvirtida; fluspirileno; letrozol; lopinavir; mesilato de imatinib; nelfinavir o su mesilato; nevirapine; pemetrexed; saquinavir; sulfato de abacavir; sulfato de atazanavir; sulfato de indinavir; temozolomida; tioguanina; tiopental sódico; trietilentiofosforamida; trimetrexato; uracil y tegafur; verteporfin,,100,100,100,100,3003.90.78
+3003.90.88,Amprenavir; aprepitanto; delavirdina o su mesilato; efavirenz; emtricitabina; etopósido; everolimus; fosamprenavir cálcico; fosfato de fludarabina; gemcitabina o su clorhidrato; raltitrexida; ritonavir; sirolimus; tacrolimus; temsirolimus; tenipósido,,100,100,100,100,3003.90.88
+3003.90.95,Busulfano; dexormaplatino; dietilestilbestrol o su dipropionato; enloplatino; iproplatino; lobaplatino; miboplatino; miltefosina; mitotano; ormaplatino; procarbazina o su clorhidrato; propofol; sebriplatino; zeniplatino,,100,100,100,100,3003.90.95
+3004.20.62,Daunorubicina,,100,100,100,100,3004.20.62
+3004.20.63,Idarubicina; pirarubicina,,100,100,100,100,3004.20.63
+3004.20.72,Actinomicinas,,100,100,100,100,3004.20.72
+3004.20.91,Mitomicina,,100,100,100,100,3004.20.91
+3004.20.93,Bleomicinas o sus sales,,100,100,100,100,3004.20.93
+3004.20.94,Imipenem,,100,100,100,100,3004.20.94
+3004.39.11,Somatotropina,,100,100,100,100,3004.39.11
+3004.39.16,Somatostatina o sus sales,,100,100,100,100,3004.39.16
+3004.39.17,Buserelina o su acetato,,100,100,100,100,3004.39.17
+3004.39.18,Triptorelina o sus sales,,100,100,100,100,3004.39.18
+3004.39.19,Leuprolide o su acetato,,100,100,100,100,3004.39.19
+3004.39.21,LH-RH (gonadorelina),,100,100,100,100,3004.39.21
+3004.39.24,Timosinas,,100,100,100,100,3004.39.24
+3004.39.26,Octreotida,,100,100,100,100,3004.39.26
+3004.39.27,Goserelina o su acetato,,100,100,100,100,3004.39.27
+3004.39.36,Acetato de megestrol; formestano; fulvestrant,,100,100,100,100,3004.39.36
+3004.39.91,"Sal sódica o éster metílico del ácido 9,11,15-trihidroxi-16-(3- clorofenoxi) prosta-5,13-dien-1-oico (derivado de la prostaglandina F2-alfa)",,100,100,100,100,3004.39.91
+3004.49.10,Vimblastina; vincristina; derivados de estos productos; topotecan o su clorhidrato,,100,100,100,100,3004.40.10
+3004.50.60,Ácido retinoico (tretinoína),,100,100,100,100,3004.50.60
+3004.90.11,Estreptoquinasa,,100,100,100,100,3004.90.11
+3004.90.12,L-Asparaginasa,,100,100,100,100,3004.90.12
+3004.90.13,Deoxirribonucleasa,,100,100,100,100,3004.90.13
+3004.90.27,"Nitroglicerina, de administración por vía transdérmica",,100,100,100,100,3004.90.27
+3004.90.28,Etretinato; fosfestrol o sus sales de di o tetrasodio,,100,100,100,100,3004.90.28
+3004.90.38,Clorambucil; clormetina (DCI) o su clorhidrato; melfalano; toremifene o su citrato,,100,100,100,100,3004.90.38
+3004.90.48,"Aminoglutetimida; carmustina; deferoxamina (desferrioxamina B) o sus sales, derivados de estos productos; lomustina",,100,100,100,100,3004.90.48
+3004.90.58,Ácido clodrónico o su sal disódica; estreptozocina; fotemustina,,100,100,100,100,3004.90.58
+3004.90.68,Altretamina; bortezomib; clorhidrato de erlotinib; dacarbazina; disoproxilfumarato de tenofovir; enfuvirtida; fluspirileno; letrozol; lopinavir; mesilato de imatinib; nelfinavir o su mesilato; nevirapine; pemetrexed; saquinavir; sulfato de abacavir; sulfato de atazanavir; sulfato de indinavir; temozolomida; tioguanina; tiopental sódico; trietilentiofosforamida; trimetrexato; uracil y tegafur; verteporfin,,100,100,100,100,3004.90.68
+3004.90.78,Amprenavir; aprepitanto; delavirdina o su mesilato; efavirenz; emtricitabina; etopósido; everolimus; fosamprenavir cálcico; fosfato de fludarabina; gemcitabina o su clorhidrato; raltitrexida; ritonavir; sirolimus; tacrolimus; temsirolimus; tenipósido,,100,100,100,100,3004.90.78
+3004.90.95,Busulfano; dexormaplatino; dietilestilbestrol o su dipropionato; enloplatino; iproplatino; lobaplatino; miboplatino; miltefosina; mitotano; ormaplatino; procarbazina o su clorhidrato; propofol; sebriplatino; zeniplatino,,100,100,100,100,3004.90.95
+3201.90.11,De gambir,,100,100,100,100,3201.90.11
+3206.20.00,Pigmentos y preparaciones a base de compuestos de cromo,,25,25,25,25,3206.20.00
+3301.12.90,Los demás,,10,10,10,10,3301.12.90
+3301.19.90,Los demás,Solamente para Aceite esencial de bergamota,10,10,10,10,3301.19.90
+3301.25.20,De «mentha spearmint» (Mentha viridis L.),,100,100,100,100,3301.25.20
+3301.25.90,Las demás,,100,100,100,100,3301.25.90
+3301.29.11,De citronela,,25,25,25,25,3301.29.11
+3301.29.12,De cedro,,100,100,100,100,3301.29.12
+3301.29.13,De palo santo (Bulnesia sarmientoi),,10,10,10,10,3301.29.13
+3301.29.15,De palo de rosa,,25,25,25,25,3301.29.15
+3301.29.16,De palma rosa,,25,25,25,25,3301.29.16
+3301.29.17,De coriandro,,25,25,25,25,3301.29.17
+3301.29.18,De cabreúva,,10,10,10,10,3301.29.18
+3301.29.19,De eucalipto,,25,25,25,25,3301.29.19
+3301.29.90,Los demás,,100,100,100,100,3301.29.90
+3301.90.40,Oleorresinas de extracción,,50,50,50,50,3301.90.40
+3306.10.00,Dentífricos,,100,100,0,0,3306.10.00
+3402.11.10,Dibutilnaftalensulfato de sodio,,100,100,0,0,3402.11.10
+3402.11.20,N-Metil-N-oleoiltaurato de sodio,,100,100,0,0,3402.11.20
+3402.20.00,Preparaciones acondicionadas para la venta al por menor,,0,100,0,0,3402.20.00
+3402.90.11,Conteniendo exclusivamente productos no iónicos,,0,100,0,0,3402.90.11
+3402.90.19,Las demás,,0,100,0,0,3402.90.19
+3402.90.21,Soluciones o emulsiones hidroalcohólicas de (1-perfluoroalquil-2-acetoxi)propil betaína,,0,100,0,0,3402.90.21
+3402.90.22,A base de nonanoiloxibencenosulfonato de sodio,,0,100,0,0,3402.90.22
+3402.90.23,Soluciones o emulsiones hidroalcohólicas de sulfonatos de perfluoroalquiltrimetilamonio y de perfluoroalquilacrilamida,,0,100,0,0,3402.90.23
+3402.90.29,Las demás,,0,100,0,0,3402.90.29
+3402.90.31,A base de nonilfenol etoxilado,,0,100,0,0,3402.90.31
+3402.90.39,Las demás,,0,100,0,0,3402.90.39
+3402.90.90,Las demás,,0,100,0,0,3402.90.90
+3503.00.11,"De oseína, de pureza superior o igual al 99,98 % en peso",,100,100,100,100,3503.00.11
+3802.90.30,Atapulgita,,100,100,100,100,3802.90.30
+3802.90.50,Bauxita,,100,100,100,100,3802.90.50
+3815.12.20,Con tamaño de partícula inferior a 500 micrómetros,,10,10,10,10,3815.12.20
+3824.71.10,Que contengan triclorotrifluoroetanos,,100,100,100,100,3824.71.10
+3824.74.10,Que contengan clorodifluorometano y pentafluoroetano,,100,100,100,100,3824.74.10
+3824.74.20,Que contengan clorodifluorometano y clorotetrafluoroetano,,100,100,100,100,3824.74.20
+3824.78.10,Que contengan tetrafluoroetano y pentafluroetano,,100,100,100,100,3824.78.10
+3824.99.12,Con un contenido de cianocobalamina inferior o igual al 55 % en peso,,100,100,100,100,3824.90.12
+3824.99.13,De la fabricación de primicina amónica,,100,100,100,100,3824.90.13
+3824.99.14,"Senduramicina sódica, de la fabricación de senduramicina",,100,100,100,100,3824.90.14
+3824.99.15,"Maduramicina amónica, en solución alcohólica, de la fabricación de maduramicina",,100,100,100,100,3824.90.15
+3824.99.21,Ácidos grasos dimerizados; preparaciones que contengan ácidos grasos dimerizados,,100,100,100,100,3824.90.21
+3824.99.22,Preparaciones que contengan estearoilbenzoilmetano y palmitoilbenzoilmetano; preparaciones que contengan caprilato y caprato de propilenglicol,,100,100,100,100,3824.90.22
+3824.99.24,Ésteres de alcoholes grasos de C12 a C20 del ácido metacrílico y sus mezclas; ésteres de ácidos monocarboxílicos de C10 ramificados con glicerol,,100,100,100,100,3824.90.24
+3824.99.25,"Mezclas de ésteres dimetílicos de los ácidos adípico, glutárico y succínico; mezclas de ácidos dibásicos de C11 y C12; ácidos nafténicos, sus sales insolubles en agua y sus ésteres",,100,100,100,100,3824.90.25
+3824.99.33,"Que contengan polietilenaminas y dietilentriaminas, aptas para la coagulación de látex",,100,100,100,100,3824.90.33
+3824.99.36,Reticulantes para siliconas,,100,100,100,100,3824.90.36
+3824.99.43,"A base de trimetil-3,9-dietildecano",,100,100,100,100,3824.90.43
+3824.99.51,Antiespumantes que contengan fosfato de tributilo en solución de alcohol isopropílico,,100,100,100,100,3824.90.51
+3824.99.54,Retardantes de llama que contengan mezclas de fosfatos de trifenilo isopropilados,,100,100,100,100,3824.90.54
+3824.99.73,Preparación a base de carburo de volframio (tungsteno) con níquel como aglomerante; bromuro de hidrógeno en solución,,100,100,100,100,3824.90.73
+3824.99.74,"Preparaciones a base de hidróxido de níquel o cadmio, de óxido de cadmio u óxido ferroso férrico, aptas para la fabricación de acumuladores alcalinos",,100,100,100,100,3824.90.74
+3824.99.75,Preparaciones utilizadas en la elaboración de medios de cultivo; intercambiadores de iones para el tratamiento de aguas; preparaciones a base de zeolitas artificiales,,100,100,100,100,3824.90.75
+3824.99.76,Compuestos absorbentes a base de metal para perfeccionar el vacío en los tubos o válvulas eléctricas,,100,100,100,100,3824.90.76
+3824.99.77,Abonos foliares que contengan cinc o manganeso,,100,100,100,100,3824.90.77
+3824.99.78,"Preparaciones a base de óxido de aluminio y óxido de circonio, con un contenido de óxido de circonio superior o igual al 20 % en peso; preparación de óxido de aluminio con óxido de lantano",,100,100,100,100,3824.90.78
+3824.99.82,Halquinol; tetraclorohidroxiglicina de aluminio y zirconio,,100,100,100,100,3824.90.82
+3824.99.83,"Triisocianato de tiofosfato de fenilo o de trifenilmetano, en solución de cloruro de metileno o de acetato de etilo; preparaciones a base de tetraacetiletilendiamina (TAED), en gránulos",,100,100,100,100,3824.90.83
+3907.10.31,Polidextrosa,,100,100,100,100,3907.10.31
+3907.10.41,Polidextrosa,,100,100,100,100,3907.10.41
+3907.10.42,"Los demás, en polvo que pase por un tamiz con abertura de malla de 0,85 mm en proporción superior al 80 % en peso",,100,100,100,100,3907.10.42
+3907.10.49,Los demás,,100,100,100,100,3907.10.49
+3907.20.12,Sin carga,,100,100,100,100,3907.20.12
+3907.20.20,Politetrametilenoeterglicol,,100,100,100,100,3907.20.20
+3907.99.12,"Los demás, en las formas previstas en la Nota 6 a) de este Capítulo",,100,100,100,100,3907.99.12
+3907.99.19,Los demás,,100,100,100,100,3907.99.19
+4014.10.00,Preservativos,,10,10,10,10,4014.10.00
+4101.20.00,"Cueros y pieles enteros, sin dividir, de peso unitario inferior o igual a 8 kg para los secos, a 10 kg para los salados secos y a 16 kg para los frescos, salados verdes (húmedos) o conservados de otro modo",,100,100,100,100,4101.20.10
+4101.90.20,Divididos con la flor,,100,100,100,100,4101.20.20
+4101.90.30,Divididos sin la flor,,100,100,100,100,4101.20.30
+4102.21.00,Piquelados,,100,100,100,100,4102.21.00
+4102.29.00,Los demás,,100,100,100,100,4102.29.00
+4103.20.00,De reptil,,100,100,100,100,4103.20.00
+4103.90.00,Los demás,,25,25,25,25,4103.90.00
+4301.80.00,"Las demás pieles, enteras, incluso sin la cabeza, cola o patas","Para De foca, entera, con o sin cabeza, cola o patas",25,25,25,25,4301.80.00
+4301.90.00,"Cabezas, colas, patas y demás trozos utilizables en peletería",,25,25,25,25,4301.90.00
+4420.10.00,"Estatuillas y demás objetos de adorno, de madera",,50,50,50,50,4420.10.00
+4420.90.00,Los demás,,50,50,50,50,4420.90.00
+4703.11.00,De coníferas,,50,50,50,50,4703.11.00
+4703.19.00,Distinta de la de coníferas,,50,50,50,50,4703.19.00
+4703.21.00,De coníferas,,50,50,50,50,4703.21.00
+4802.54.91,"Fabricado principalmente con pasta blanqueada o con pasta obtenida por procedimiento mecánico, de peso inferior a 19 g/m2",,100,100,100,100,4802.54.91
+4802.61.91,"De peso inferior o igual a 57 g/m2, con un contenido de fibras de madera obtenidas por procedimiento mecánico superior o igual al 65 % en peso del contenido total de fibra","Solamente para papel propio para producción de papel carbono (papel químico), fabricado principalmente a partir de pasta blanqueada o pasta obtenida por un proceso mecánico, de peso inferior a 19g/m2",100,100,100,100,4802.61.91
+4802.61.92,Kraft,"Solamente para papel propio para producción de papel carbono (papel químico), fabricado principalmente a partir de pasta blanqueada o pasta obtenida por un proceso mecánico, de peso inferior a 19g/m2",100,100,100,100,4802.61.92
+4802.61.99,Los demás,"Solamente para papel propio para producción de papel carbono (papel químico), fabricado principalmente a partir de pasta blanqueada o pasta obtenida por un proceso mecánico, de peso inferior a 19g/m2",100,100,100,100,4802.61.99
+4802.62.91,"De peso inferior o igual a 57 g/m2, con un contenido de fibras de madera obtenidas por procedimiento mecánico superior o igual al 65 % en peso del contenido total de fibra","Solamente para papel propio para producción de papel carbono (papel químico), fabricado principalmente a partir de pasta blanqueada o pasta obtenida por un proceso mecánico, de peso inferior a 19g/m2",100,100,100,100,4802.62.91
+4802.62.92,Kraft,"Solamente para papel propio para producción de papel carbono (papel químico), fabricado principalmente a partir de pasta blanqueada o pasta obtenida por un proceso mecánico, de peso inferior a 19g/m2",100,100,100,100,4802.62.92
+4802.62.99,Los demás,"Solamente para papel propio para producción de papel carbono (papel químico), fabricado principalmente a partir de pasta blanqueada o pasta obtenida por un proceso mecánico, de peso inferior a 19g/m2",100,100,100,100,4802.62.99
+4802.69.91,"De peso inferior o igual a 57 g/m2, con un contenido de fibras de madera obtenidas por procedimiento mecánico superior o igual al 65 % en peso del contenido total de fibra","Solamente para papel propio para producción de papel carbono (papel químico), fabricado principalmente a partir de pasta blanqueada o pasta obtenida por un proceso mecánico, de peso inferior a 19g/m2",100,100,100,100,4802.69.91
+4802.69.92,Kraft,"Solamente para papel propio para producción de papel carbono (papel químico), fabricado principalmente a partir de pasta blanqueada o pasta obtenida por un proceso mecánico, de peso inferior a 19g/m2",100,100,100,100,4802.69.92
+4802.69.99,Los demás,"Solamente para papel propio para producción de papel carbono (papel químico), fabricado principalmente a partir de pasta blanqueada o pasta obtenida por un proceso mecánico, de peso inferior a 19g/m2",100,100,100,100,4802.69.99
+4804.31.10,De rigidez dieléctrica superior o igual a 600 V (método ASTM D 202 o equivalente),,100,100,100,100,4804.31.10
+4804.39.10,De rigidez dieléctrica superior o igual a 600 V (método ASTM D 202 o equivalente),,100,100,100,100,4804.39.10
+4805.40.10,"De peso superior a 15 g/m2 pero inferior o igual a 25 g/m2 y con un contenido de fibras sintéticas termosoldables superior o igual al 20 % pero inferior o igual al 30 %, en peso, del contenido total de fibra",,100,100,100,100,4805.40.10
+4810.13.82,Baritados (estucados con óxido o sulfato de bario),,100,100,100,100,4810.13.82
+4810.14.82,Baritados (estucados con óxido o sulfato de bario),,100,100,100,100,4810.14.82
+4810.19.82,Baritados (estucados con óxido o sulfato de bario),,100,100,100,100,4810.19.82
+4810.99.10,"En tiras o en bobinas (rollos) de anchura inferior o igual a 15 cm o en hojas en las que ningún lado sea superior a 360 mm, medidos sin plegar",,10,10,10,10,4810.99.10
+4810.99.90,Los demás,,10,10,10,10,4810.99.90
+4902.10.00,Que se publiquen cuatro veces por semana como mínimo,,100,100,100,100,4902.10.00
+4902.90.00,Los demás,,100,100,100,100,4902.90.00
+5003.00.90,Los demás,,50,50,50,50,5003.00.90
+5007.90.00,Los demás tejidos,,25,25,25,25,5007.90.00
+5101.11.10,"De finura superior o igual a 22,05 micrómetros pero inferior o igual a 32,6 micrómetros",,50,50,50,50,5101.11.10
+5101.11.90,Las demás,,50,50,50,50,5101.11.90
+5101.19.00,Las demás,,25,25,25,25,5101.19.00
+5101.21.00,Lana esquilada,,25,25,25,25,5101.21.00
+5101.29.00,Las demás,,25,25,25,25,5101.29.00
+5101.30.00,Carbonizada,,50,50,50,50,5101.30.00
+5102.19.00,Los demás,,25,25,25,25,5102.19.00
+5102.20.00,Pelo ordinario,,25,25,25,25,5102.20.00
+5103.10.00,Borras del peinado de lana o pelo fino,,50,50,50,50,5103.10.00
+5103.20.00,Los demás desperdicios de lana o pelo fino,,25,25,25,25,5103.20.00
+5103.30.00,Desperdicios de pelo ordinario,,25,25,25,25,5103.30.00
+5201.00.10,Sin desmotar,,25,25,25,25,5201.00.10
+5202.91.00,Hilachas,,25,25,25,25,5202.91.00
+5206.22.00,"De título inferior a 714,29 decitex pero superior o igual a 232,56 decitex (superior al número métrico 14 pero inferior o igual al número métrico 43)",,10,10,10,10,5206.22.00
+5206.42.00,"De título inferior a 714,29 decitex pero superior o igual a 232,56 decitex, por hilo sencillo (superior al número métrico 14 pero inferior o igual al número métrico 43, por hilo sencillo)",,10,10,10,10,5206.42.00
+5209.42.10,Con hilados teñidos en «índigo blue» según Colour Index 73000,,10,10,10,10,5209.42.10
+5209.42.90,Los demás,,10,10,10,10,5209.42.90
+5402.11.00,De aramidas,,100,100,100,100,5402.11.00
+5402.19.10,De nailon,,10,25,25,10,5402.19.10
+5402.19.90,Los demás,,10,25,25,10,5402.19.90
+5402.20.00,"Hilados de alta tenacidad de poliésteres, incluso texturados",,10,25,25,10,5402.20.00
+5402.31.11,Teñidos,,10,25,25,10,5402.31.11
+5402.31.19,Los demás,,10,25,25,10,5402.31.19
+5402.31.90,Los demás,,10,25,25,10,5402.31.90
+5402.32.11,Multifilamento con efecto antiestático permanente de título superior a 110 tex,,10,25,25,10,5402.32.11
+5402.32.19,Los demás,,10,25,25,10,5402.32.19
+5402.32.90,Los demás,,10,25,25,10,5402.32.90
+5402.33.10,Crudos,,10,25,25,10,5402.33.00
+5402.33.20,Teñidos,,10,25,25,10,5402.33.00
+5402.33.90,Los demás,,10,25,25,10,5402.33.00
+5402.34.00,De polipropileno,,10,25,25,10,5402.34.00
+5402.39.00,Los demás,,10,25,25,10,5402.39.00
+5402.44.00,De elastómeros,Para De aramidas 100%,10,25,25,10,5402.44.00
+5402.45.10,De aramidas,,100,100,100,100,5402.45.10
+5402.45.20,De nailon,,10,25,25,10,5402.45.20
+5402.45.90,Los demás,,10,25,25,10,5402.45.90
+5402.46.00,"Los demás, de poliésteres parcialmente orientados",,10,25,25,10,5402.46.00
+5402.47.10,Crudos,,10,25,25,10,5402.47.00
+5402.47.20,Teñidos,,10,25,25,10,5402.47.00
+5402.47.90,Los demás,,10,25,25,10,5402.47.00
+5402.48.00,"Los demás, de polipropileno",,10,25,25,10,5402.48.00
+5402.49.90,Los demás,,10,25,25,10,5402.49.90
+5402.51.10,De aramidas,,100,100,100,100,5402.51.10
+5402.51.90,Los demás,,10,25,25,10,5402.51.90
+5402.52.00,De poliésteres,,10,25,25,10,5402.52.00
+5402.53.00,De polipropileno,,10,25,25,10,5402.59.00
+5402.59.00,Los demás,,10,25,25,10,5402.59.00
+5402.61.10,De aramidas,,100,100,100,100,5402.61.10
+5402.61.90,Los demás,,10,25,25,10,5402.61.90
+5402.62.00,De poliésteres,,10,25,25,10,5402.62.00
+5402.63.00,De polipropileno,,10,25,25,10,5402.69.00
+5402.69.00,Los demás,,10,25,25,10,5402.69.00
+5603.12.10,De polietileno de alta densidad,,10,10,10,10,5603.12.10
+5603.12.30,De poliéster,,10,10,10,10,5603.12.90
+5603.12.40,De polipropileno,,10,10,10,10,5603.12.90
+5603.12.50,De rayón viscosa,,10,10,10,10,5603.12.90
+5603.12.90,Las demás,,10,10,10,10,5603.12.90
+5603.13.10,De polietileno de alta densidad,,10,10,10,10,5603.13.10
+5603.13.30,De poliéster,,10,10,10,10,5603.13.90
+5603.13.40,De polipropileno,,10,10,10,10,5603.13.90
+5603.13.50,De rayón viscosa,,10,10,10,10,5603.13.90
+5603.13.90,Las demás,,10,10,10,10,5603.13.90
+5902.10.10,"Impregnadas, recubiertas o revestidas con caucho",,10,25,25,10,5902.10.10
+5902.10.90,Las demás,,10,25,25,10,5902.10.90
+5902.20.00,De poliésteres,,10,25,25,10,5902.20.00
+5902.90.00,Las demás,,10,25,25,10,5902.90.00
+5910.00.00,"Correas transportadoras o de transmisión, de materia textil, incluso impregnadas, recubiertas, revestidas o estratificadas con plástico o reforzadas con metal u otra materia.",,10,25,25,10,5910.00.00
+6103.42.00,De algodón,,10,25,10,0,6103.42.00
+6104.52.00,De algodón,,10,25,10,0,6104.52.00
+6104.62.00,De algodón,,10,25,10,0,6104.62.00
+6109.10.00,De algodón,,10,25,10,0,6109.10.00
+6109.90.00,De las demás materias textiles,,10,25,10,0,6109.90.00
+6114.20.00,De algodón,,10,25,10,0,6114.20.00
+6203.42.00,De algodón,,10,25,10,10,6203.42.00
+6204.62.00,De algodón,,10,25,10,10,6204.62.00
+6802.91.00,"Mármol, travertinos y alabastro",,100,100,100,100,6802.91.00
+6802.93.10,Bolas para molinos,,100,100,100,100,6802.93.10
+6802.93.90,Los demás,,100,100,100,100,6802.93.90
+6803.00.00,Pizarra natural trabajada y manufacturas de pizarra natural o aglomerada.,,100,100,100,100,6803.00.00
+6804.22.11,Aglomerados con resina,,50,50,50,50,6804.22.11
+6804.22.19,Los demás,,50,50,50,50,6804.22.19
+6806.90.90,Los demás,,50,50,50,50,6806.90.90
+6811.40.00,Que contengan amianto (asbesto),"Para placas onduladas, demás placas, paneles, losetas, tejas y artículos similares, tubos, conductos, y sus accesorios",50,50,50,50,6811.40.00
+6811.81.00,Placas onduladas,,50,50,50,50,6811.81.00
+6811.82.00,"Las demás placas, paneles, losetas, tejas y artículos similares",,50,50,50,50,6811.82.00
+6811.89.00,Las demás manufacturas,"Solamente tubos, conductos, y sus accesorios",50,50,50,50,6811.83.00
+6902.10.11,"Ladrillos o placas, con un contenido de trióxido de dicromo superior al 90 % en peso",,25,25,25,25,6902.10.11
+6909.12.20,Guías de agujas para cabezales de impresión,,100,100,100,100,6909.12.20
+6909.19.20,Guías de agujas para cabezales de impresión,,100,100,100,100,6909.19.20
+6909.19.30,"Colmena de cerámica a base de alúmina (Al2O3), sílice (SiO2) y óxido de magnesio (MgO), de depuradores por conversión catalítica de gases de escape de vehículos",,100,100,100,100,6909.19.30
+7220.20.10,"De anchura inferior o igual a 23 mm y espesor inferior o igual a 0,1 mm",,100,100,100,100,7220.20.10
+7222.40.10,De altura superior o igual a 80 mm,,100,100,100,100,7222.40.10
+7302.10.10,"De acero, de peso lineal superior o igual a 44,5 kg/m",,100,100,100,100,7302.10.10
+8202.99.10,"Rectas, sin dentar, para aserrar piedras",,10,10,10,10,8202.99.10
+8212.20.20,Esbozos en fleje,,10,10,10,10,8212.20.20
+8412.90.10,De propulsores a reacción,,10,10,10,10,8412.90.10
+8419.50.22,De grafito,,10,10,10,10,8419.50.22
+8419.50.29,Los demás,,10,10,10,10,8419.50.29
+8428.31.00,Especialmente concebidos para el interior de minas u otros trabajos subterráneos,,10,10,10,10,8428.31.00
+8428.39.30,"De pinzas laterales, de los tipos utilizados para el transporte de diarios",,100,100,100,100,8428.39.30
+8428.60.00,Teleféricos (incluidos las telesillas y los telesquís); mecanismos de tracción para funiculares,,10,10,10,10,8428.60.00
+8428.90.10,De los tipos utilizados para el desembarco de botes salvavidas motorizados o provistos de dispositivos de inclinación,,10,10,10,10,8428.90.10
+8428.90.20,"Transportadores-elevadores (transelevadores) automáticos, de desplazamiento horizontal sobre guías",,100,100,100,100,8428.90.20
+8428.90.30,"Máquina utilizada en la formación de pilas de periódicos, dispuestos en sentido alternado, de capacidad superior o igual a 80.000 ejemplares/h",,100,100,100,100,8428.90.30
+8430.20.00,Quitanieves,,100,100,100,100,8430.20.00
+8430.31.10,Cortadoras de carbón o de roca,,100,100,100,100,8430.31.10
+8430.31.90,Las demás,,10,10,10,10,8430.31.90
+8430.39.10,Cortadoras de carbón o de roca,,100,100,100,100,8430.39.10
+8430.39.90,Las demás,,10,10,10,10,8430.39.90
+8430.41.30,"Máquinas de sondeo, rotativas",,100,100,100,100,8430.41.30
+8430.49.20,"Máquinas de sondeo, rotativas",,100,100,100,100,8430.49.20
+8430.69.11,Con capacidad de carga superior a 4 m3,,100,100,100,100,8430.69.11
+8431.43.10,De máquinas de sondeo rotativas,,100,100,100,100,8431.43.10
+8431.49.21,Cabinas,,100,100,100,100,8431.49.21
+8431.49.22,Orugas,,100,100,100,100,8431.49.29
+8431.49.23,Depósitos de combustible y demás recipientes,,100,100,100,100,8431.49.29
+8431.49.29,Las demás,,100,100,100,100,8431.49.29
+8443.32.99,Las demás,Solamente para Aparatos de transmisión y recepción automática (télex),25,25,25,25,8443.32.99
+8443.99.12,Cabezales de impresión,,100,100,100,100,8443.99.12
+8468.80.10,De soldar por fricción,,100,100,100,100,8468.80.10
+8468.90.20,Para máquinas y aparatos de soldar por fricción,,100,100,100,100,8468.90.20
+8471.49.00,Las demás presentadas en forma de sistemas,,10,10,10,10,8471.49.00
+8479.50.00,"Robots industriales, no expresados ni comprendidos en otra parte",,10,10,10,10,8479.50.00
+8479.81.10,"Diferenciadores de las tensiones de tracción de entrada y salida de la chapa, en instalaciones de galvanizado",,100,100,100,100,8479.81.10
+8479.89.92,Aparatos de timonear,,10,10,10,10,8479.89.92
+8501.53.20,"Trifásicos, de potencia superior a 7.500 kW pero inferior o igual a 30.000 kW",,10,10,10,10,8501.53.20
+8504.31.91,"Transformador de salida horizontal («fly-back»), con tensión de salida superior a 18 kV y frecuencia de barrido horizontal superior o igual a 32 kHz",,100,100,100,100,8504.31.91
+8504.31.92,"Transformadores de FI, de detección, de relación, de lineabilidad y de foco",,10,10,10,10,8504.31.92
+8517.12.22,"Fijas, sin fuente propia de energía",,100,100,100,100,8517.12.22
+8517.12.32,"Fijos, sin fuente propia de energía",,100,100,100,100,8517.12.32
+8517.12.41,"Digitales, operando en banda C, Ku, L o S",,100,100,100,100,8517.12.41
+8517.61.11,De tasa de transmisión inferior o igual a 112 kbit/s,,100,100,100,100,8517.61.11
+8517.61.20,De sistema troncalizado («trunking»),,100,100,100,100,8517.61.20
+8517.61.30,De telefonía celular,,100,100,100,100,8517.61.30
+8517.61.41,Principal terrestre fija sin conjunto antena-reflector,,100,100,100,100,8517.61.41
+8517.61.42,"VSAT («Very Small Aperture Terminal»), sin conjunto antena-reflector",,100,100,100,100,8517.61.42
+8517.61.43,"Digitales, operando en banda C, Ku, L o S",,100,100,100,100,8517.61.43
+8517.61.92,Numéricas (digitales) de frecuencia superior a 23 GHz,,100,100,100,100,8517.61.92
+8517.62.14,Concentradores de líneas de abonados (terminal de central o terminal remota),,10,10,10,10,8517.62.14
+8517.62.19,Los demás,"Solamente para De circuitos numéricos/digitales (DCME - ""Digital Circuits Multiplication Equipment"")",100,100,100,100,8517.62.19
+8517.62.29,Las demás,"Solamente para Públicas, electromagnéticas, incluyendo conmutación de tránsito",25,25,25,25,8517.62.29
+8517.62.31,"Centrales automáticas para conmutación de paquetes de información, con velocidad de tronco superior a 72 kbit/s y de conmutación superior a 3.600 paquetes/s sin multiplicación determinística",,100,100,100,100,8517.62.31
+8517.62.33,Centrales automáticas de sistema troncalizado («trunking»),,100,100,100,100,8517.62.33
+8517.62.39,Los demás,Solamente para Conmutación automática por télex,25,25,25,25,8517.62.39
+8517.62.48,"Los demás, con velocidad de interface serie de por lo menos 4 Mbit/s, aptos para interconexión de redes locales con protocolos distintos",,100,100,100,100,8517.62.48
+8517.62.49,Los demás,Solamente para Del tipo “Cross conect” de granularidad igual o superior a 2 Mbits/s,100,100,100,100,8517.62.49
+8517.62.52,"Terminales o repetidores sobre líneas de fibras ópticas, con velocidad de transmisión superior a 2,5 Gbit/s",,100,100,100,100,8517.62.52
+8517.62.53,"Terminales de textos que operen con código de transmisión Baudot, provista de teclado alfanumérico y pantalla («display»), incluso con teléfono incorporado",,100,100,100,100,8517.62.53
+8517.62.59,Los demás,Solamente para Aparatos de transmisión y recepción automática (télex),25,25,25,25,8517.62.59
+8517.62.71,Terminales portátiles de sistema bidireccional de radiomensajes de tasa de transmisión inferior o igual a 112 kbit/s,,100,100,100,100,8517.62.71
+8517.62.77,Los demás de frecuencia inferior a 15 GHz,Para Radio módem,100,100,100,100,8517.62.77
+8517.62.78,"De frecuencia superior o igual a 15 GHz, pero inferior o igual a 23 GHz, y tasa de transmisión inferior o igual a 8 Mbit/s",Para Radio módem,100,100,100,100,8517.62.78
+8517.62.79,Los demás,,100,100,100,100,8517.62.79
+8517.62.99,Los demás,Solamente para Aparatos de transmisión y recepción automática (télex),25,25,25,25,8517.62.99
+8517.70.21,"Antenas para teléfonos celulares portátiles, excepto las telescópicas",,100,100,100,100,8517.70.21
+8518.10.10,Piezoeléctricos aptos para aparatos telefónicos,,100,100,100,100,8518.10.10
+8518.29.10,Piezoeléctricos aptos para aparatos telefónicos,,100,100,100,100,8518.29.10
+8525.50.11,"Con modulación en amplitud por código o ancho de pulso, totalmente a semiconductores y de potencia de salida superior a 10 kW",,100,100,100,100,8525.50.11
+8525.50.12,"Con modulación en frecuencia, etapa de salida valvular y potencia superior a 30 kW",,100,100,100,100,8525.50.12
+8525.50.21,De frecuencia superior a 7 GHz,,100,100,100,100,8525.50.21
+8525.50.22,"En banda UHF, de frecuencia superior o igual a 2,0 GHz pero inferior o igual a 2,7 GHz, y de potencia de salida superior o igual a 10 W, pero inferior o igual a 100 W",,100,100,100,100,8525.50.22
+8525.50.23,"En banda UHF, de potencia de salida superior a 10 kW",,100,100,100,100,8525.50.23
+8525.50.24,"En banda VHF, de potencia de salida superior a 20 kW",,100,100,100,100,8525.50.24
+8525.60.20,"De televisión, de frecuencia superior a 7 GHz",,100,100,100,100,8525.60.20
+8525.80.11,Con tres o más captores de imagen,,100,100,100,100,8525.80.11
+8525.80.12,"Con sensor de imagen basado en semiconductores tipo CCD, de más de 490 x 580 pixeles activos, sensibles a intensidades de iluminación inferiores a 0,20 lux",,100,100,100,100,8525.80.12
+8525.80.13,Las demás para captar imágenes exclusivamente en el espectro infrarrojo con longitud de onda superior o igual a 2 micrómetros pero inferior o igual a 14 micrómetros,,100,100,100,100,8525.80.13
+8525.80.21,Con tres o más captores de imagen,,100,100,100,100,8525.80.21
+8525.80.22,Las demás para captar imágenes exclusivamente en el espectro infrarrojo con longitud de onda superior o igual a 2 micrómetros pero inferior o igual a 14 micrómetros,,100,100,100,100,8525.80.22
+8526.10.00,Aparatos de radar,,100,100,100,100,8526.10.00
+8526.91.00,Aparatos de radionavegación,,100,100,100,100,8526.91.00
+8529.90.30,De los aparatos de la subpartida 8526.10,,100,100,100,100,8529.90.30
+8529.90.40,De los aparatos de la subpartida 8526.91,,100,100,100,100,8529.90.40
+8536.50.30,"Conmutadores-codificadores numéricos (digitales), aptos para montaje en circuitos impresos",,100,100,100,100,8536.50.30
+8536.90.30,Zócalos para microestructuras electrónicas,,10,10,10,10,8536.90.30
+8537.10.11,"Con procesador y bus superior o igual a 32 bits, incorporando recursos gráficos y ejecución de macros, resolución inferior o igual a 1 micrómetro y capacidad de conexión digital para servoaccionamientos con monitor policromático",,100,100,100,100,8537.10.11
+8538.90.20,"De disyuntores, para una tensión superior o igual a 72,5 kV",,100,100,100,100,8538.90.20
+8541.10.11,Zener,,100,100,100,100,8541.10.11
+8541.10.12,"Los demás, de intensidad de corriente inferior o igual a 3 A",,100,100,100,100,8541.10.12
+8541.10.21,Zener,,100,100,100,100,8541.10.21
+8541.10.22,"Los demás, de intensidad de corriente inferior o igual a 3 A",,25,25,25,25,8541.10.22
+8541.10.91,Zener,,100,100,100,100,8541.10.91
+8541.10.92,"Los demás, de intensidad de corriente inferior o igual a 3 A",,25,25,25,25,8541.10.92
+8541.21.10,Sin montar,,100,100,100,100,8541.21.10
+8541.21.91,"De efecto de campo, con juntura heterogénea (HJFET o HEMT)",,100,100,100,100,8541.21.91
+8541.29.10,Sin montar,,100,100,100,100,8541.29.10
+8541.29.20,Montados,,100,100,100,100,8541.29.20
+8541.30.11,De intensidad de corriente inferior o igual a 3 A,,100,100,100,100,8541.30.11
+8541.30.21,De intensidad de corriente inferior o igual a 3 A,,25,25,25,25,8541.30.21
+8541.40.11,"Diodos emisores de luz (LED), excepto diodos láser",,100,100,100,100,8541.40.11
+8541.40.13,Fotodiodos,,100,100,100,100,8541.40.13
+8541.40.14,Fototransistores,,100,100,100,100,8541.40.14
+8541.40.15,Fototiristores,,100,100,100,100,8541.40.15
+8541.40.21,"Diodos emisores de luz (LED), excepto diodos láser, aptos para montaje en superficie (SMD - «Surface Mounted Device»)",,100,100,100,100,8541.40.21
+8541.40.22,"Los demás emisores de luz (LED), excepto diodos láser",,25,25,25,25,8541.40.22
+8541.40.23,Diodos láser con longitud de onda de 1.300 nm ó 1.500 nm,,100,100,100,100,8541.40.23
+8541.40.25,"Fotodiodos, fototransistores y fototiristores",,100,100,100,100,8541.40.25
+8541.40.26,Fotorresistores,,25,25,25,25,8541.40.26
+8541.40.27,Acopladores ópticos aptos para montaje en superficie (SMD - «Surface Mounted Device»),,100,100,100,100,8541.40.27
+8541.50.10,Sin montar,,25,25,25,25,8541.50.10
+8541.90.10,Soportes conectores presentados en tiras («lead frames»),,100,100,100,100,8541.90.10
+8541.90.20,Cubiertas para encapsulamiento (cápsulas),,100,100,100,100,8541.90.20
+8541.90.90,Las demás,,100,100,100,100,8541.90.90
+8602.10.00,Locomotoras diésel-eléctricas,,10,10,10,10,8602.10.00
+8607.11.10,Bojes,,10,10,10,10,8607.11.10
+8607.11.20,«Bissels»,,10,10,10,10,8607.11.20
+8607.19.19,Las demás,,10,10,10,10,8607.19.19
+8607.91.00,De locomotoras o locotractores,,10,10,10,10,8607.91.00
+8903.91.00,"Barcos de vela, incluso con motor auxiliar",,10,10,10,10,8903.91.00
+9018.31.11,De capacidad inferior o igual a 2 cm3,,10,10,10,10,9018.31.11
+9018.31.19,Las demás,,10,10,10,10,9018.31.19
+9018.31.90,Las demás,,10,10,10,10,9018.31.90
+9018.32.11,Gingivales,,10,10,10,10,9018.32.11
+9018.32.19,Las demás,,10,10,10,10,9018.32.19
+9022.90.11,Generadores de tensión,,10,10,10,10,9022.90.11
+9028.30.21,Numéricos (digitales),,10,10,10,10,9028.30.21
+9030.40.20,Analizadores de nivel selectivo,,10,10,10,10,9030.40.20
+9031.80.30,Metros patrones,,10,10,10,10,9031.80.30

@@ -64,6 +64,37 @@ def condicion(s, obs):
     return out
 
 
+def lista_2019(anexo):
+    """Lo que otorga el MERCOSUR, pasado a la NCM 2019 (datos/israel/mercosur_ncm_2019.csv, planilla publicada por Siscomex).
+    La planilla no trae las excepciones de Paraguay: cuando el código no cambió, se toman del Anexo I."""
+    propia = {r.CUSTOMS_HEADING: r for r in anexo.itertuples()}
+    d = leer(RAIZ / "python" / "datos" / "israel" / "mercosur_ncm_2019.csv")
+    cat, nota = [], []
+    for r in d.itertuples():
+        a = propia.get(r.NCM_2019.replace(".", ""))
+        c, n = r.CATEGORIA_LISTA, ""
+        if "not included for MERCOSUR" in r.COMENTARIO_EN:
+            c, n = "Sin preferencia", "no está incluido en la lista del MERCOSUR"
+        elif a and "Paraguay" in a.TARIFF_REDUCTION_CATEGORY:
+            c, n = a.CATEGORIA_PARAGUAY, "categoría propia de Paraguay, tomada del Anexo I"
+        elif c.startswith("Exclu"):
+            quien = "la Argentina" if "Argentine" in r.COMENTARIO_EN else "Brasil"
+            c, n = (a.CATEGORIA_PARAGUAY, "") if a else ("Sin indicar", f"preferencia de 100%; {quien} lo excluye y la planilla no dice la categoría de los demás")
+        elif c == "E":
+            n = "rebaja de 30% del arancel general (a revisar 5 años después de la vigencia)"
+        elif "E" in c:
+            n = "reúne productos de varias categorías; una parte tiene solo una rebaja de 30%"
+        elif "," in c:
+            n = "reúne productos de varias categorías, todas ya libres de arancel"
+        cat.append(c)
+        nota.append(n)
+    d["CATEGORIA_PARAGUAY"], d["NOTA"] = cat, nota
+    d.to_csv(TABLAS / "anexo_I_concesiones_del_mercosur_ncm_2019.csv", index=False, encoding="utf-8-sig")
+    convertir(TABLAS / "anexo_I_concesiones_del_mercosur_ncm_2019.csv")
+    print("NCM 2019:", len(d), d.CATEGORIA_PARAGUAY.value_counts().to_dict())
+    return [[c, x, 1, k, o] for c, x, k, o in zip(d.NCM_2019, d.DESCRIPCION, d.CATEGORIA_PARAGUAY, d.NOTA)]
+
+
 def revisar():
     filas = []
     for sentido, nombre in ((0, "anexo_II_concesiones_de_israel"), (1, "anexo_I_concesiones_del_mercosur")):
@@ -73,14 +104,17 @@ def revisar():
         d["CONDICION_PARAGUAY_ES"] = [condicion(s, r) for s, r in zip(d.SPECIFIED_CONDITIONS, d.REMARKS)]
         d.to_csv(TABLAS / f"{nombre}.csv", index=False, encoding="utf-8-sig")
         convertir(TABLAS / f"{nombre}.csv")
+        print(nombre, d.CATEGORIA_PARAGUAY.value_counts().to_dict(), d.CONDICION_PARAGUAY_ES.ne("").sum())
         if not sentido:
             p = TABLAS / "israel_condiciones_para_paraguay.csv"
             py = leer(p)
             d[d.CUSTOMS_HEADING.isin(py.CUSTOMS_HEADING)].to_csv(p, index=False, encoding="utf-8-sig")
             convertir(p)
+        if sentido:
+            filas += lista_2019(d)
+            continue
         filas += [[f"{c[:4]}.{c[4:6]}.{c[6:]}", x, sentido, k, o]
                   for c, x, k, o in zip(d.CUSTOMS_HEADING, d.DESCRIPTION, d.CATEGORIA_PARAGUAY, d.CONDICION_PARAGUAY_ES)]
-        print(nombre, d.CATEGORIA_PARAGUAY.value_counts().to_dict(), d.CONDICION_PARAGUAY_ES.ne("").sum())
     aplicar("israel")
     guardar_preferencias("israel", filas)
 

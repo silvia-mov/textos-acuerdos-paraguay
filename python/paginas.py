@@ -168,7 +168,7 @@ def documentos_ace58(orden):
 
 ROTULOS = (("eur-lex.europa.eu", "Diario Oficial de la UE"), ("aladi.org", "Original ALADI (PDF)"), ("sice.oas.org", "Página del SICE"), ("tlc.gov.co", "Página del Ministerio de Comercio de Colombia"),
            ("gacetaoficial", "Gaceta Oficial"), ("gov.br", "Página de Siscomex"), ("justia.com", "Texto en Justia Paraguay"),
-           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"))
+           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("mre.gov.py", "Original en el MRE"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"))
 
 
 def documentos_ace59(orden, cat=None):
@@ -272,7 +272,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace36", "ace59", "ace62", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace36", "ace59", "ace62", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -718,12 +718,12 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 2007", "P
             ("Industrias nacientes", "consultas si afectan a Paraguay", "Botsuana, Lesoto, Namibia y Esuatini pueden aplicar derechos para proteger industrias nacientes; si afectan las exportaciones preferenciales de Paraguay o Uruguay, deben notificar y abrir consultas.", "Acuerdo, Artículo 6, inciso e)"),
             ("MIC", "emite los certificados de origen", "En Paraguay, la autoridad para los certificados de origen del Acuerdo es el Ministerio de Industria y Comercio.", "Anexo III, Artículo 1"),
             ("Inglés", "el texto que prevalece", "El Acuerdo se firmó en español, portugués e inglés; en caso de duda, prevalece el inglés.", "Acuerdo, cierre")],
-        productos=BUSCA.format(texto="La preferencia es la parte del arancel que se descuenta: con 100%, no se paga arancel. Los códigos son de 2007, cuando se armaron las listas, y no siempre coinciden con los actuales. "
+        productos=BUSCA.format(texto="La preferencia es la parte del arancel que se descuenta: con 100%, no se paga arancel. Lo que da Paraguay usa la NCM 2019. Lo que da la SACU usa códigos de 2007, que no siempre coinciden con los actuales. "
                                "La lista de la SACU está en inglés: en ella conviene buscar por código. Entre paréntesis va la traducción de los productos con un trato propio para Paraguay.", ej="1201, 0202, 1507, cuero, papel"),
         script="""<script>
 const nota = {"Margin of preference is applicable to Argentina and Brazil only": "Solo para Argentina y Brasil", "Margin of preference is applicable to Brazil only": "Solo para Brasil",
   "Preference to Paraguay only, without quantitative restriction.": "Solo para Paraguay, sin límite de cantidad"};
-const trad = n => nota[n] || (/1 January 2011/.test(n) ? "Solo para Paraguay y Uruguay, desde el 1/1/2011" : /2,4-dichloro/.test(n) ? "100% si el principio activo es 2,4-D (ácido 2,4-diclorofenoxiacético) o sus derivados" : "");
+const trad = n => nota[n] || (/^(Solamente|Excepto|Preferencia|Para) /.test(n) ? n : "") || (/1 January 2011/.test(n) ? "Solo para Paraguay y Uruguay, desde el 1/1/2011" : /2,4-dichloro/.test(n) ? "100% si el principio activo es 2,4-D (ácido 2,4-diclorofenoxiacético) o sus derivados" : "");
 window.PRODUCTOS = {archivo: "preferencias.json",
   columnas: ["Código", "Producto", "Quién da la preferencia", "Preferencia"],
   fila: r => [r[0], esc(r[1]), r[2] ? "Paraguay a la SACU" : "La SACU a Paraguay",
@@ -732,6 +732,7 @@ window.PRODUCTOS = {archivo: "preferencias.json",
         ejemplo="Por ejemplo: salvaguardia, certificado de origen, zonas francas, industrias nacientes",
         grupos=["Acuerdo", "Ley paraguaya", "Listas de preferencias", "Régimen de origen", "Otros anexos"],
         descargas=[("Anexo I: lo que cada país del MERCOSUR otorga a la SACU (1.052 productos)", "tablas/anexo_i_mercosur_otorga_a_sacu"),
+                   ("Anexo I pasado a la NCM 2019, en español (1.100 códigos)", "tablas/anexo_i_mercosur_otorga_a_sacu_ncm_2019"),
                    ("Anexo II: lo que la SACU otorga al MERCOSUR y a Paraguay (1.064 productos)", "tablas/anexo_ii_sacu_otorga_al_mercosur"),
                    ("Requisitos específicos de origen (Apéndice II del Anexo III, 265 filas)", "tablas/requisitos_origen")],
         nota_docs="Cada documento tiene el enlace a su fuente y dice cómo se comprobó. Ante cualquier duda, vale el original.",
@@ -743,7 +744,7 @@ window.PRODUCTOS = {archivo: "preferencias.json",
              "<a href=\"https://www.impo.com.uy/diariooficial/2012/03/12/separata.pdf\">publicación oficial de Uruguay</a> (Ley 18.818). Se compararon palabra por palabra entre sí y con la lectura de la ley; donde había una diferencia, se siguió la ley.</p>"
              "<p>Las <b>listas de preferencias</b> (Anexos I y II) y el cuadro de requisitos de origen salen de la publicación de Uruguay, leída con un programa. Las listas están en inglés en el texto oficial. Los códigos y las preferencias se compararon con las listas que publica "
              "<a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-sacu\">Brasil</a>. La columna de Paraguay del Anexo I se comparó además con la "
-             "<a href=\"https://documentos.mercosur.int/simfiles/docreunionanexos/74354_CCM_2019_ACTA05_ANE13_PT_Acordo_Mercosul-SACU_Lista_em_NCM_SH2017_d.xlsx\">lista de la Comisión de Comercio del MERCOSUR</a> de 2019, de donde sale también la descripción en español. "
+             "<a href=\"https://documentos.mercosur.int/simfiles/docreunionanexos/74354_CCM_2019_ACTA05_ANE13_PT_Acordo_Mercosul-SACU_Lista_em_NCM_SH2017_d.xlsx\">lista de la Comisión de Comercio del MERCOSUR</a> de 2019, de donde sale también la descripción en español. El buscador usa esa lista para lo que da Paraguay. "
              "Las diferencias están en la columna OBSERVACION de cada tabla.</p>"),
     dict(
         carpeta="taiwan", sigla="Ley N° 5.932/2017", nombre="Paraguay–Taiwán", socio="Taiwán",
@@ -840,7 +841,7 @@ window.PRODUCTOS = {archivo: "preferencias.json",
                     "con las listas de concesiones de ambas partes y los cupos y condiciones propios de Paraguay.",
         h1="El tratado del MERCOSUR con <em>Israel</em>, completo y en un solo lugar",
         lead="El texto del Tratado de Libre Comercio y sus anexos, tomado de la Ley N° 3.857 de Paraguay, y las listas de concesiones "
-             "(en inglés, la única versión que encontré), con los cupos y condiciones que Israel da solo a Paraguay.",
+             "con los cupos y condiciones que Israel da solo a Paraguay. Lo que otorga el MERCOSUR está también en español y con códigos de 2019.",
         kpis=[("18/12/2007", "firmado en Montevideo"), ("24/03/2010", "entra en vigor entre Paraguay e Israel"),
               ("20", "líneas en las que Israel da a Paraguay un cupo o una condición propia (carne bovina kosher, aceites, tortas de soja y girasol, miel, entre otras)"),
               kpi_uso("IL", "Israel")],
@@ -858,11 +859,12 @@ window.PRODUCTOS = {archivo: "preferencias.json",
             ("600 t", "cupo de carne bovina para Paraguay", "Israel da a Paraguay un cupo de 600 toneladas libres de arancel en carne bovina fresca o refrigerada, con requisitos kosher.", "Anexo II del Capítulo III, líneas 02011090, 02012090 y 02013090"),
             ("Depósito", "Paraguay guarda el Tratado", "El Gobierno de Paraguay es el depositario: recibe las ratificaciones y comunica la entrada en vigor y los retiros.", "Capítulo XIII, Artículo 6")],
         productos=BUSCA.format(texto="La categoría dice en cuántas etapas se eliminó el arancel. Entre Paraguay e Israel la última, la D, terminó el 1/1/2019: hoy A, B, C y D están libres de arancel. La E tiene una condición propia. "
-                               "Los códigos siguen la nomenclatura de 2002 y no siempre coinciden con los actuales. Las listas están en inglés: conviene buscar por código.", ej="0201, 1507, 2304, honey"),
+                               "Lo que da Paraguay usa la NCM 2019, en español. Lo que da Israel sigue la nomenclatura de 2002 y está en inglés: ahí conviene buscar por código.", ej="0201, 1507, 2304, honey, miel"),
         script=CATEGORIAS % ("Condición propia", "Israel", "Israel"),
         ejemplo="Por ejemplo: certificado de origen, kosher, salvaguardia, asistencia aduanera",
         grupos=["Ley paraguaya", "Tratado", "Anexos del Tratado", "Listas de concesiones"],
         descargas=[("Condiciones y cupos que Israel da a Paraguay (20 líneas)", "tablas/israel_condiciones_para_paraguay"),
+                   ("Anexo I pasado a la NCM 2019, en español (10.270 líneas)", "tablas/anexo_I_concesiones_del_mercosur_ncm_2019"),
                    ("Anexo I: lista de concesiones del MERCOSUR (9.424 líneas, en inglés)", "tablas/anexo_I_concesiones_del_mercosur"),
                    ("Anexo II: lista de concesiones de Israel (8.000 líneas, en inglés)", "tablas/anexo_II_concesiones_de_israel")],
         nota_docs="El texto se tomó de una copia en Word de la Ley N° 3.857, sin OCR, y se comparó con la copia en español que publica Uruguay. Ante cualquier duda, vale el original.",
@@ -875,7 +877,54 @@ window.PRODUCTOS = {archivo: "preferencias.json",
              "<p>Las listas de concesiones (Anexos I y II del Capítulo III) no están en la ley. Se usó la versión en inglés, la única que encontré. "
              "Los 17.424 códigos y sus categorías son iguales en las copias que publican Uruguay y <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-israel\">Brasil</a>. El Tratado dice que, en caso de divergencia, prevalece el inglés. "
              "La categoría y las condiciones de Paraguay en español son una lectura de esta página; vale el texto en inglés de las columnas originales.</p>"
+             "<p>Lo que otorga el MERCOSUR se muestra en el buscador con la <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-israel\">planilla que publica Brasil</a>, pasada a la NCM 2019 y en español. "
+             "De sus 10.270 códigos, 7.806 son iguales a los del Anexo I. Esa planilla no trae las excepciones de Paraguay: se tomaron del Anexo I. "
+             "Hay 365 códigos sin preferencia, porque la planilla dice que no están incluidos en la lista del MERCOSUR.</p>"
              "<p>Las fechas de entrada en vigor de cada país son las del SICE.</p>"),
+    dict(
+        carpeta="palestina", sigla="Firmado en 2011", nombre="MERCOSUR–Palestina", socio="Palestina",
+        titulo_linea="De la firma a la entrada en vigor",
+        titulo="Tratado de Libre Comercio MERCOSUR–Palestina: texto completo en español y listas",
+        descripcion="El Tratado de Libre Comercio entre el MERCOSUR y Palestina, firmado en 2011, en español, con las listas de concesiones de ambas partes "
+                    "y los cupos y condiciones previstos solo para Paraguay.",
+        h1="El tratado del MERCOSUR con <em>Palestina</em>, completo y en un solo lugar",
+        lead="El texto del Tratado de Libre Comercio, en la traducción al español que publica Uruguay, y las listas de concesiones de ambas partes. "
+             "Rige entre Brasil y Palestina. Para Paraguay todavía no: no encontré una ley que lo apruebe (búsqueda del 24/12/2026).",
+        kpis=[("20/12/2011", "firmado en Montevideo"), ("Pendiente", "la entrada en vigor para Paraguay"),
+              ("20", "líneas en las que Palestina prevé para Paraguay un cupo o una condición propia (carne bovina, aceites, tortas de soja y girasol, miel, entre otras)")],
+        linea=[("16/12/2010", "Firma del Acuerdo Marco de Comercio y Cooperación Económica.", False),
+               ("20/12/2011", "Firma del Tratado en Montevideo.", False),
+               ("30/04/2024", "Palestina deposita su ratificación en Paraguay, el depositario.", False),
+               ("03/07/2024", "Brasil deposita su ratificación en Paraguay.", False),
+               ("09/08/2024", "Entra en vigor entre Brasil y Palestina.", False),
+               ("11/04/2025", "Brasil lo incorpora a sus normas (Decreto N° 12.432).", False)],
+        disposiciones=[
+            ("País por país", "cómo entra en vigor", "Rige entre dos países 30 días después de que el depositario informe que recibió sus ratificaciones, si una es la de Palestina. Para los demás, 30 días después de avisar que recibió la suya.", "Capítulo XIII, Artículo 5"),
+            ("Depósito", "Paraguay guarda el Tratado", "El Gobierno de Paraguay es el depositario: recibe las ratificaciones y comunica la entrada en vigor y los retiros.", "Capítulo XIII, Artículo 6"),
+            ("60%", "regla de origen más flexible para Paraguay", "Si el producto no cambia de partida, los materiales no originarios pueden llegar al 60% del precio ex-fábrica en Paraguay (50% para los demás).", "Capítulo IV, Artículo 5, párrafo 1 b)"),
+            ("600 t", "cupo de carne bovina para Paraguay", "Palestina prevé para Paraguay un cupo de 600 toneladas libres de arancel en carne bovina. La lista le pone requisitos kosher.", "Anexo II del Capítulo III, líneas 02011090, 02012090 y 02013090"),
+            ("Inglés", "el texto que prevalece", "El Tratado se firmó en inglés. Si hay dudas con las traducciones al árabe, español o portugués, prevalece el inglés.", "Capítulo XIII, Artículo 9")],
+        productos=BUSCA.format(texto="Lo que prevé el Tratado para cada producto cuando rija para Paraguay. La categoría dice en cuántas etapas se elimina el arancel: la primera, al entrar en vigor, y las demás, cada 1 de enero. La E tiene una condición propia. "
+                               "Las listas siguen la nomenclatura de 2002 y están en inglés: conviene buscar por código.", ej="0201, 1507, 2304, honey, soya"),
+        script=(CATEGORIAS % ("Condición propia", "Palestina", "Palestina")).replace("Se eliminó", "Se elimina"),
+        ejemplo="Por ejemplo: certificado de origen, salvaguardia, ratificación, arbitraje",
+        grupos=["Tratado", "Listas de concesiones"],
+        descargas=[("Condiciones y cupos que Palestina prevé para Paraguay (20 líneas)", "tablas/palestina_condiciones_para_paraguay"),
+                   ("Anexo I: lista de concesiones del MERCOSUR (9.424 líneas, en inglés)", "tablas/anexo_I_concesiones_del_mercosur"),
+                   ("Anexo II: lista de concesiones de Palestina (8.000 líneas, en inglés)", "tablas/anexo_II_concesiones_de_palestina")],
+        nota_docs="Los PDF son escaneados: el texto se leyó dos veces con OCR y las diferencias se resolvieron mirando la imagen. Las erratas del original se dejaron como están. Ante cualquier duda, vale el original.",
+        nota_pdf='El texto en inglés y las planillas de las listas están en <a href="https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-palestina">Siscomex (Brasil)</a>.',
+        fuente_pie="Ministerio de Economía y Finanzas de Uruguay (texto en español); Siscomex, Brasil (listas en inglés); fechas: Cancillería de Brasil y Decreto N° 12.432/2025",
+        como="<p>El texto es la traducción del inglés, hecha en Buenos Aires en febrero de 2012, que publica el "
+             "<a href=\"https://www.gub.uy/ministerio-economia-finanzas/politicas-y-gestion/convenios/tlc-mercosur-palestina\">Ministerio de Economía y Finanzas de Uruguay</a>. "
+             "Una nota de los traductores quedó dentro del texto: el Capítulo III dice «no se encuentra en la versión en portugués».</p>"
+             "<p><b>Control:</b> las 112 páginas escaneadas se leyeron dos veces con OCR. Donde las lecturas no coincidían se miró la imagen, y la numeración, los plazos y los porcentajes se compararon, capítulo por capítulo, con el original en inglés que publica Brasil.</p>"
+             "<p>Las <b>listas de concesiones</b> (Anexos I y II del Capítulo III) solo las encontré en inglés, en las <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-palestina\">planillas de Siscomex</a>. "
+             "La categoría y las condiciones de Paraguay en español son una lectura de esta página; vale el texto en inglés de las columnas originales. "
+             "La lista de Palestina es igual, código por código, a la de Israel en su tratado con el MERCOSUR.</p>"
+             "<p><b>Vigencia:</b> las fechas de los depósitos son de la <a href=\"https://agenciagov.ebc.com.br/noticias/202407/entrada-em-vigor-entre-brasil-e-palestina-do-acordo-de-livre-comercio-mercosul-palestina\">Cancillería de Brasil</a>, "
+             "y la de entrada en vigor, del <a href=\"https://www2.camara.leg.br/legin/fed/decret/2025/decreto-12432-11-abril-2025-797319-acordo-pe.pdf\">Decreto N° 12.432</a>. "
+             "Siscomex lo da como pendiente en los demás socios del MERCOSUR. Busqué una ley paraguaya en la web y en Justia Paraguay y no la encontré; no pude revisar el sistema del Congreso (SILpy) ni la BACN.</p>"),
     dict(
         carpeta="india", sigla="Ley N° 3.317/2007", nombre="MERCOSUR–India", socio="India", titulo_linea="De la firma a la entrada en vigor",
         uso=uso.seccion("IN", "India", 2011, texto_extra=" El Acuerdo rige desde el 1/6/2009; los datos de la DNIT empiezan en 2011."),
@@ -994,16 +1043,19 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
             ("10 años", "para eliminar las tasas consulares", "Las formalidades consulares se eliminan en 3 años; Paraguay tiene 10.", "Artículo 2.6, apartado 3 y nota"),
             ("3 años", "para activar las compras públicas", "La cobertura de Paraguay en contratación pública se aplica solo si Paraguay notifica su consentimiento a la Unión Europea en un plazo de 3 años.", "Anexo 12-D, nota")],
         productos=BUSCA.format(texto="Los cronogramas del Acuerdo, con el arancel del que parte cada producto. El año cero es el de inicio de la aplicación. "
-                               "Los códigos son los de cada lista: NC 2013 en la Unión Europea y NCM 2012 en el MERCOSUR.", ej="0202, stevia, yerba mate, 6109"),
+                               "Los códigos son los de cada lista: NC 2013 en la Unión Europea y NCM 2012 en el MERCOSUR. Si el código cambió, también se encuentra con el de 2026.", ej="0202, stevia, yerba mate, 6109"),
         script="""<script>
 window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Producto", "Quién da la preferencia", "Arancel de partida", "Qué prevé el cronograma"],
-  fila: r => [r[0], esc(r[1]), r[2] ? "Paraguay a la Unión Europea" : "Unión Europea a Paraguay", esc(r[3]), esc(r[4])]};
+  codigos: r => [r[0], ...r[5]],
+  fila: r => [r[0] + (r[5].length ? `<br><span class="chica">2026: ${r[5].slice(0, 5).join(", ")}${r[5].length > 5 ? ` y ${r[5].length - 5} más` : ""}</span>` : ""), esc(r[1]), r[2] ? "Paraguay a la Unión Europea" : "Unión Europea a Paraguay", esc(r[3]), esc(r[4])]};
 </script>""",
         ejemplo="Por ejemplo: cupo, yerba mate, prueba de origen, salvaguardia, indicación geográfica",
         grupos=["Acuerdo", "Comercio de mercancías", "Listas arancelarias", "Reglas de origen", "Servicios y establecimiento",
                 "Contratación pública", "Propiedad intelectual", "Otros anexos"],
         descargas=[("Apéndice 2-A-1: cronograma de la Unión Europea (9.376 líneas, NC 2013)", "tablas/apendice_2_A_1_cronograma_ue"),
-                   ("Apéndice 2-A-2: cronograma del MERCOSUR con el tipo básico de cada país (10.030 líneas, NCM 2012)", "tablas/apendice_2_A_2_cronograma_mercosur")],
+                   ("Apéndice 2-A-2: cronograma del MERCOSUR con el tipo básico de cada país (10.030 líneas, NCM 2012)", "tablas/apendice_2_A_2_cronograma_mercosur"),
+                   ("Cronograma de la Unión Europea con los códigos de 2026 (9.791 líneas)", "tablas/cronograma_ue_codigos_2026"),
+                   ("Cronograma del MERCOSUR con los códigos de 2026 (10.728 líneas)", "tablas/cronograma_mercosur_codigos_2026")],
         nota_docs="Textos del Diario Oficial de la Unión Europea en español, con texto digital (sin OCR). Ante cualquier duda, vale el original.",
         nota_pdf='El original es el <a href="https://eur-lex.europa.eu/eli/agree_internation/2026/184/oj/spa">Diario Oficial de la Unión Europea L 2026/184</a> del 27/02/2026. La fecha de promulgación de la Ley es la de la Biblioteca y Archivo Central del Congreso (BACN). Paraguay publicó el texto completo con la Ley N° 7.634 en la Gaceta Oficial N° 77 del 30/03/2026 (cuatro partes, 3.698 páginas).',
         fuente_pie="Diario Oficial de la Unión Europea, L 2026/184 (27/02/2026), en español; Acuerdo Interino de Comercio, versión firmada en español (EU/MERCOSUR/ITA/es); versión en portugués (Siscomex); Ley N° 7.634/2026 (BACN); Resolución GMC N° 03/26",
@@ -1013,19 +1065,25 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "Hay dos diferencias, señaladas en la última columna de la tabla del MERCOSUR: en 0102.29.11 el español pone 42 como arancel de partida de Argentina y Brasil, y el portugués, 2; "
              "y el código 0102.39.11 está impreso con dos cifras de más en el español.</p>"
              "<p>En el cronograma del MERCOSUR, cada país tiene su propio tipo básico (el arancel desde el que se desgrava) y una categoría común. "
-             "Las fechas de firma y de aplicación provisional son las de la Resolución GMC N° 03/26.</p>"),
+             "Las fechas de firma y de aplicación provisional son las de la Resolución GMC N° 03/26.</p>"
+             "<p>Los <b>códigos de 2026</b> salen de las planillas que publica Brasil para <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/acordo-mercosul-ue/preferencias-tarifarias-na-exportacao-nc\">exportar</a> "
+             "e <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/acordo-mercosul-ue/preferencias-tarifarias-na-importacao-ncm\">importar</a>, que unen cada código actual con el del cronograma. "
+             "Son de ayuda, no parte del Acuerdo: cuando la categoría de la planilla no coincide con la del cronograma, la tabla muestra las dos. La planilla del MERCOSUR es la que usa Brasil; el arancel de partida de Paraguay se tomó del cronograma oficial.</p>"),
     dict(
         carpeta="singapur", sigla="Ley N° 7.522/2025", nombre="MERCOSUR–Singapur", socio="Singapur",
-        titulo="Acuerdo de Libre Comercio MERCOSUR–Singapur: texto completo en español",
+        titulo="Acuerdo de Libre Comercio MERCOSUR–Singapur: texto completo y listas",
         descripcion="El Acuerdo de Libre Comercio entre el MERCOSUR y la República de Singapur, con sus capítulos y anexos en español, "
-                    "aprobado por Paraguay por la Ley N° 7.522/2025.",
+                    "aprobado por Paraguay por la Ley N° 7.522/2025, y el cronograma de cada producto.",
         h1="El acuerdo del MERCOSUR con <em>Singapur</em>, completo y en un solo lugar",
-        lead="Los capítulos y anexos del Acuerdo, tomados de las copias del Ministerio de Relaciones Exteriores y pasados a texto. "
+        lead="Los capítulos y anexos del Acuerdo, tomados de las copias del Ministerio de Relaciones Exteriores y pasados a texto, y el cronograma de cada producto que importa Paraguay. "
              "Es el primer acuerdo de libre comercio del MERCOSUR con un país del sudeste asiático.",
         kpis=[("07/12/2023", "firmado en Río de Janeiro (Brasil)"),
               ("11/09/2025", "promulgada la Ley N° 7.522, que lo aprueba en Paraguay"),
               ("01/02/2026", "entra en vigor para Paraguay, según el MRE"),
-              ("64", "documentos; 56 pasados a texto")],
+              ("100%", "de los productos libres de arancel al entrar a Singapur, desde el primer día"),
+              ("2.627", "productos que Paraguay dejó libres de arancel al entrar en vigor"),
+              ("7.195", "productos que Paraguay libera en etapas, hasta 2030, 2034, 2036 o 2041"),
+              ("433", "productos excluidos: Paraguay no rebaja el arancel")],
         linea=[("07/12/2023", "Firma del Acuerdo en Río de Janeiro.", False),
                ("04/06/2025", "El Senado lo aprueba.", True),
                ("11/08/2025", "La Cámara de Diputados lo aprueba.", True),
@@ -1037,15 +1095,34 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
             ("País por país", "cómo entra en vigor", "Entra en vigor el primer día del segundo mes después de que Singapur y al menos un Estado del MERCOSUR depositen su ratificación; para los demás, el primer día del segundo mes después de su propio depósito.", "Capítulo 19"),
             ("Indicaciones geográficas", "nombres paraguayos protegidos", "La lista de Paraguay incluye, entre otros, Chipa de Coronel Bogado, Chipa Barrero, Palmito Paraguayo y Naranja de Itapúa; esa parte rige cuando estén protegidos en Paraguay.", "Anexo 15A-1"),
             ("Categoría 0", "arancel cero desde el inicio", "Los bienes de la categoría «0» quedan libres de aranceles desde la entrada en vigor; las categorías 4, 8, 10 y 15 se desgravan en etapas anuales hasta el año indicado; la «X» queda excluida.", "Anexo 2-A")],
+        productos=BUSCA.format(texto="Qué pasa con el arancel que cobra Paraguay a los productos de Singapur. En el otro sentido no hace falta buscar: Singapur deja libres de arancel los 10.813 códigos de su lista desde la entrada en vigor. "
+                               "Los códigos son de la NCM 2018. El arancel base es el que cobraba Paraguay el 1/1/2018.", ej="8471, 3004, chocolate, 8517"),
+        script="""<script>
+const M = {4: [20,40,60,80,100], 8: [11.1,22.2,33.3,44.4,55.6,66.7,77.8,88.9,100], 10: [9.1,18.2,27.3,36.4,45.5,54.6,63.6,72.7,81.8,90.9,100],
+  15: [6.3,12.5,18.8,25,31.3,37.5,43.8,50,56.3,62.5,68.8,75,81.3,87.5,93.8,100]};
+const anio = Math.max(2026, new Date().getFullYear());
+const que = c => { if (c === "0") return "<b>Libre de arancel</b> desde el 1/2/2026"; if (!M[c]) return "<b>Excluido</b>: sin rebaja";
+  const m = M[c][Math.min(anio - 2026, M[c].length - 1)];
+  return m === 100 ? "<b>Libre de arancel</b>" : `<b>Rebaja de ${String(m).replace(".", ",")}%</b> en ${anio}; libre desde el 1/1/${2026 + +c}`; };
+window.PRODUCTOS = {archivo: "preferencias.json",
+  columnas: ["Código", "Producto", "Arancel base de Paraguay", "Qué rebaja Paraguay"],
+  fila: r => [r[0], esc(r[1]), `${r[4].replace(".", ",")}%`, `${que(r[3])}<br><span class="chica">categoría ${r[3]}</span>`]};
+</script>""",
         ejemplo="Por ejemplo: indicaciones geográficas, contratación pública, servicios, inversiones",
         grupos=["Acuerdo", "Comercio de bienes", "Listas arancelarias", "Reglas de origen", "Inversiones", "Servicios",
                 "Contratación pública", "Propiedad intelectual", "Solución de controversias", "Otros anexos"],
-        descargas=[],
+        descargas=[("Apéndice 2-A-1: lo que el MERCOSUR otorga a Singapur, con el arancel base de Paraguay (10.255 códigos)", "tablas/apendice_2_A_1_mercosur_otorga_a_singapur"),
+                   ("Apéndice 2-A-2: lo que Singapur otorga al MERCOSUR (10.813 códigos, en inglés)", "tablas/apendice_2_A_2_singapur_otorga_al_mercosur")],
         nota_docs="Los textos se leyeron con OCR de las copias escaneadas del Ministerio de Relaciones Exteriores: pueden tener errores de lectura. Ante cualquier duda, vale el original.",
         nota_pdf='Los PDF originales no se publican aquí: están en la Consulta de Tratados del Ministerio de Relaciones Exteriores (tratado N° 1341) y en la Gaceta Oficial N° 212 del 15/09/2025.',
         fuente_pie="Ley N° 7.522/2025; texto: Ministerio de Relaciones Exteriores (Consulta de Tratados, tratado N° 1341); fecha de vigencia: MRE",
-        como="<p>Se usaron los <b>64 PDF</b> del Ministerio de Relaciones Exteriores (tratado N° 1341), en el orden del Acuerdo. Son escaneos: 56 se pasaron a texto con OCR (<code>tesseract</code>).</p>"
-             "<p>Las <b>listas arancelarias</b> (Apéndices 2-A-1 y 2-A-2, 588 páginas de tablas) no se pasaron a texto; figuran en el catálogo sin texto.</p>"
+        como="<p>El texto en español sale de los PDF del <b>Ministerio de Relaciones Exteriores</b> (tratado N° 1341), en el orden del Acuerdo. Son escaneos y se leyeron con OCR (<code>tesseract</code>).</p>"
+             "<p><b>Control:</b> los números de los capítulos y anexos de texto corrido se compararon con la versión digital en portugués que publica <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-singapura\">Brasil</a>, y se corrigieron 16 lecturas. "
+             "En los anexos que son tablas (servicios, reservas y requisitos de origen) la lectura tiene errores y cada documento lo avisa.</p>"
+             "<p>Las <b>listas arancelarias</b> (Apéndices 2-A-1 y 2-A-2) salen de los PDF digitales que publica Brasil en portugués y en inglés. Las dos versiones coinciden en los 21.068 códigos, sus aranceles base y sus categorías. "
+             "En español esas listas solo las encontré escaneadas, en el MRE. Por eso las descripciones en español del Apéndice 2-A-1 no son las del Acuerdo: salen de la lista oficial en español del acuerdo con la Unión Europea o de la NCM 2019, según el código. "
+             "El Apéndice 2-A-2 se dejó en inglés, el idioma que prevalece.</p>"
+             "<p>Las fechas en que cada producto queda libre salen del Anexo 2-A: el año 0 va del 1/2/2026 al 31/12/2026 para Paraguay, y cada rebaja siguiente rige desde el 1 de enero.</p>"
              "<p>El Acuerdo se firmó en inglés, español y portugués; en caso de divergencia, prevalece el inglés.</p>"
              "<p>Dos documentos de la Consulta de Tratados del MRE no se pudieron abrir; comparando con la Gaceta Oficial N° 212 no falta ninguna sección.</p>"),
 ]
@@ -1060,10 +1137,11 @@ def portada():
                 ("ace62", "ACE 62", "MERCOSUR–Cuba", "Texto, anexos y la preferencia de cada producto entre Paraguay y Cuba.", "Texto y preferencias"),
                 ("ace76", "ACE 76", "MERCOSUR–Panamá", "Acuerdo marco vigente desde 2026 y las preferencias que ya rigen entre Panamá y Paraguay por la ALADI.", "Texto y preferencias"),
                 ("ue", "Unión Europea", "MERCOSUR–Unión Europea", "Acuerdo Interino de Comercio: texto completo y los cronogramas de desgravación en tablas, con el arancel de partida de Paraguay.", "Texto y listas"),
-                ("singapur", "Singapur", "MERCOSUR–Singapur", "Texto en español de la Ley N° 7.522/2025, vigente para Paraguay desde el 01/02/2026 (sin las listas arancelarias).", "Texto"),
+                ("singapur", "Singapur", "MERCOSUR–Singapur", "Texto en español de la Ley N° 7.522/2025, vigente para Paraguay desde el 01/02/2026, y el cronograma de cada producto.", "Texto y listas"),
                 ("efta", "EFTA", "MERCOSUR–EFTA", "Texto completo en español y listas de productos del acuerdo con Islandia, Liechtenstein, Noruega y Suiza (firmado en 2025, sin vigencia para Paraguay).", "Texto y listas"),
                 ("india", "India", "MERCOSUR–India", "Texto, 5 anexos y la preferencia de cada producto entre Paraguay e India.", "Texto y preferencias"),
                 ("israel", "Israel", "MERCOSUR–Israel", "Texto completo en español, las listas de concesiones y los cupos propios de Paraguay.", "Texto y listas"),
+                ("palestina", "Palestina", "MERCOSUR–Palestina", "Texto completo en español y listas de concesiones, con los cupos previstos para Paraguay (firmado en 2011, sin vigencia para Paraguay).", "Texto y listas"),
                 ("egipto", "Egipto", "MERCOSUR–Egipto", "Texto del Tratado en español y las listas de desgravación con la categoría de Paraguay.", "Texto y listas"),
                 ("taiwan", "Taiwán", "Paraguay–Taiwán", "Texto, la lista de 54 productos con arancel cero en Taiwán y las reglas de origen.", "Texto y listas"),
                 ("sacu", "SACU", "MERCOSUR–Unión Aduanera de África del Sur", "Texto, 7 anexos y la preferencia de cada producto entre Paraguay y la SACU.", "Texto y preferencias")]
@@ -1307,7 +1385,7 @@ def main():
             a |= {k: con_cifras(a[k], c) for k in ("disposiciones", "productos", "nota_busca", "como")}
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace76", "sacu", "taiwan", "egipto", "israel", "india", "efta", "ue", "singapur", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")

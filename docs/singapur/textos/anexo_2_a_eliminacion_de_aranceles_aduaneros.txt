@@ -109,20 +109,13 @@ el período de desgravación:
 
 Tabla 1: Cronograma de eliminación arancelaria para MERCOSUR (Margen de Preferencia)
 
-Categ
-oría
+Categoría 0: 100% desde el año 0.
+Categoría 4: año 0, 20%; año 1, 40%; año 2, 60%; año 3, 80%; año 4, 100%.
+Categoría 8: año 0, 11,1%; año 1, 22,2%; año 2, 33,3%; año 3, 44,4%; año 4, 55,6%; año 5, 66,7%; año 6, 77,8%; año 7, 88,9%; año 8, 100%.
+Categoría 10: año 0, 9,1%; año 1, 18,2%; año 2, 27,3%; año 3, 36,4%; año 4, 45,5%; año 5, 54,6%; año 6, 63,6%; año 7, 72,7%; año 8, 81,8%; año 9, 90,9%; año 10, 100%.
+Categoría 15: año 0, 6,3%; año 1, 12,5%; año 2, 18,8%; año 3, 25,0%; año 4, 31,3%; año 5, 37,5%; año 6, 43,8%; año 7, 50,0%; año 8, 56,3%; año 9, 62,5%; año 10, 68,8%; año 11, 75,0%; año 12, 81,3%; año 13, 87,5%; año 14, 93,8%; año 15, 100%.
 
-AONONAANOD
-
-ete
-
-Mo RRE RABO
-
-ECO oe
-
-MORAS
-
-6.3. Nose aplicará ninguna obligación en virtud del Artículo 2.6 (Eliminación de
+6.3. No se aplicará ninguna obligación en virtud del Artículo 2.6 (Eliminación de
 
 aranceles aduaneros aplicados a las importaciones) con respecto a los ítems de la
 

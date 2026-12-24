@@ -149,7 +149,7 @@
 0302.64,"Caballas (Scomber scombrus, Scomber australasicus, Scomber japonicus)","- Mackerel (Scomber scombrus, Scomber australasicus, Scomber japonicus)",A,,,,,,,A,
 0302.65,Escualos,- Dogfish and other sharks,A,,,,,,,A,
 0302.66,Anguilas (Anguilla spp.),- Eels (Anguilla spp.),A,,,,,,,A,
-0302.67,Peces espada (<i>Xiphias gladius),~ Swordfish (Xiphias gladius),C,,,,,,,C,
+0302.67,Peces espada (Xiphias gladius),~ Swordfish (Xiphias gladius),C,,,,,,,C,
 0302.68,"Austromerluza antártica y austromerluza negra (merluza negra, bacalao de profundidad, Nuivienla negra)* (Dissostichus spp)",- Toothfish (Dissostichus spp.),A,,,,,,,A,"revisar en el original, pág. 387"
 0302.69,Los demás,- Other,C,,,,,,,C,
 0302.70,"Hígados, huevas y lechas",- Livers and roes,C,,,,,,,C,
@@ -193,7 +193,7 @@
 0303.80,"Hígados, huevas y lechas",- Livers and roes,A,,,,,,,A,
 03.04,"FILETES Y DEMAS CARNE DE PESCADO (INCLUSO PICADA), FRESCOS, REFRIGERADOS O CONGELADOS","Fish fillets and other fish meat (whether or not minced), fresh, chilled or frozen.",,,,,,,,,
 ,Frescos o refrigerados,- Fresh or chilled:,,,,,,,,,
-0304.11,Peces espada (<i>Xiphias gladius),- Swordfish (Xiphias gladius),A,,,,,,,A,
+0304.11,Peces espada (Xiphias gladius),- Swordfish (Xiphias gladius),A,,,,,,,A,
 0304.12,"Austromerluza antártica y austromerluza negra (merluza negra, bacalao de profundidad, nototenias negra)* (Dissostichus spp.)",-   Toothfish (Dissostichus spp.),A,,,,,,,A,
 0304.19,Los demás,- Other,A,,,,,,,A,
 ,,- Frozen fillets:,,,,,,,,,
@@ -201,7 +201,7 @@
 0304.22,"Austromerluza antártica y austromerluza negra (merluza negra, bacalao de profundidad, nototenias negra)* (Dissostichus spp.)",- Toothfish (Dissostichus spp.),A,,,,,,,A,
 0304.29,Los demás,- Other,A,,,,,,,A,
 ,,- Other:,,,,,,,,,
-0304.91,Peces espada (Xiphias gladius</i>),-   Swordfish (Xiphias gladius),A,,,,,,,A,
+0304.91,Peces espada (Xiphias gladius),-   Swordfish (Xiphias gladius),A,,,,,,,A,
 0304.92,"Austromerluza antárúca y austromerluza negra (merluza negra, bacalao de profundidad, nototenias negra)* (Dissostichus spp.)",-   Toothfish (Dissostichus spp.),A,,,,,,,A,"revisar en el original, pág. 389"
 0304.99,Los demás,- Other,A,,,,,,,A,
 03.05,"PESCADO SECO, SALADO O EN SALMUERA, PESCADO AHUMADO, —INCLUSOCOCIDO ANTES O DURANTE EL AHUMADO, HARINA, POLVO Y «PELLETS» DE PESCADO, APTOS PARA LA ALIMENTACION HUMANA","Fish, dried, salted or in brine; smoked fish, whether or not cooked before or during the smoking process; flours, meals and pellets of fish, fit for human consumption.",,,,,,,,,"revisar en el original, pág. 389"
@@ -474,7 +474,7 @@
 0805.10,Naranjas,- Oranges,E,,,,,,,E,
 0805.20,"Mandarinas (incluidas las tangerinas y satsumas), clementinas, wilkings e híbridos similares de agrios (cítricos)","- Mandarins (including tangerines and satsumas); clementines, wilkings and similar citrus hybrids",C,,,,,,,C,"revisar en el original, pág. 398"
 0805.40,Toronjas o pomelos,- Grapefruit,C,,,,,,,C,
-0805.50,"Limones (Citrus limon, Citrus limonum</i>) y limas (Citrus aurantifolia, Citrus latifolia)","- Lemons (Citrus limon, Citrus limonum) and limes (Citrus aurantifolia, Citrus latifolia)",C,,,,,,,C,
+0805.50,"Limones (Citrus limon, Citrus limonum) y limas (Citrus aurantifolia, Citrus latifolia)","- Lemons (Citrus limon, Citrus limonum) and limes (Citrus aurantifolia, Citrus latifolia)",C,,,,,,,C,
 0805.90,Los demás,- Other,C,,,,,,,C,
 08.06,"UVAS, FRESCAS O SECAS, INCLUIDAS LAS PASAS","Grapes, fresh or dried.",,,,,,,,,
 0806.10,Frescas,- Fresh,E,D,,D,,,,E,
@@ -3777,7 +3777,7 @@
 5604.10,Hilos y cuerdas de caucho revestidos de textiles,"- Rubber thread and cord, textile covered",B,,,,,,,B,
 5604.90,Los demás,- Other,B,,,,,,,B,
 5605.00,"Hilados metálicos e hilados metalizados, incluso entorchados, constituidos por hilados textiles, tiras o formas similares de las partidas 5404 0 5405, combinados con metal en forma de hilos, tiras o polvo, o revestidos de metal","Metallized yarn, whether or not gimped, being textile yarn, or strip or the like of heading 54.04 or 54.05, combined with metal in the form of thread, strip or powder or covered with metal.",B,,,,,,,B,"revisar en el original, pág. 516"
-5606.00,"B>Hilados entorchados, tiras y formas similares de las partidas 54.04 ó 54.05, entorchadas (excepto los de la partida 56.05 y los hilados de crin entorchados); hilados de chenilla; hilados «de cadeneta».</b>","Gimped yarn, and strip and the like of heading 54.04 or 54.05, gimped (other than those of heading 56.05 and gimped horsehair yarn); chenille yarn (including flock chenille yarn); loop wale-yarn.",C,,,,,,,C,
+5606.00,"B>Hilados entorchados, tiras y formas similares de las partidas 54.04 ó 54.05, entorchadas (excepto los de la partida 56.05 y los hilados de crin entorchados); hilados de chenilla; hilados «de cadeneta».","Gimped yarn, and strip and the like of heading 54.04 or 54.05, gimped (other than those of heading 56.05 and gimped horsehair yarn); chenille yarn (including flock chenille yarn); loop wale-yarn.",C,,,,,,,C,
 56.07,"CORDELES, CUERDAS Y CORDAJES, ESTEN 0) NO TRENZADOS, INCLUSO IMPREGNADOS, RECUBIERTOS, REVESTIDOS O ENFUNDADOS CON CAUCHO O PLASTICO","Twine, cordage, ropes and cables, whether or not plaited or braided and whether or not impregnated, coated, covered or sheathed with rubber or plastics.",,,,,,,,,"revisar en el original, pág. 516"
 ,De sisal o demás fibras textiles del género Agave,- Of sisal or other textile fibres of the genus Agave:,,,,,,,,,
 5607.21,Cordeles para atar o engavillar,- Binder or baler twine,C,,,,,,,C,
@@ -3868,7 +3868,7 @@
 58.08,"TRENZAS EN PIEZA: ARTÍCULOS DE PASAMANERIA Y ARTICULOS ORNAMENTALES ANALOGOS, EN PIEZA, SIN BORDAR, EXCEPTO LOS DE PUNTO, BELLOTAS, MADRONÑOS, POMPONES, BORLAS Y ARTICULOS SIMILARES","Braids in the piece; ornamental trimmings in the piece, without embroidery, other than knitted or crocheted; tassels, pompons and similar articles.",,,,,,,,,"revisar en el original, pág. 519"
 5808.10,Trenzas en pieza,- Braids in the piece,C,,,,,,,C,
 5808.90,Los demás,- Other,C,,,,,,,C,
-5809.00,"B>Tejidos de hilos de metal y tejidos de hilados metálicos o de hilados textiles metalizados de la partida 56.05, de los tipos utilizados en prendas de vestir, tapicería o usos similares, no expresados ni comprendidos en otra parte.</b>","Woven fabrics of metal thread and woven fabrics of metallized yarn of heading 56.05, of a kind used in apparel, as furnishing fabrics or for similar purposes,  not elsewhere specified or included.",C,,,,,,,C,
+5809.00,"B>Tejidos de hilos de metal y tejidos de hilados metálicos o de hilados textiles metalizados de la partida 56.05, de los tipos utilizados en prendas de vestir, tapicería o usos similares, no expresados ni comprendidos en otra parte.","Woven fabrics of metal thread and woven fabrics of metallized yarn of heading 56.05, of a kind used in apparel, as furnishing fabrics or for similar purposes,  not elsewhere specified or included.",C,,,,,,,C,
 58.10,"BORDADOS EN PIEZA, EN TIRAS O EN APLICACIONES","Embroidery in the piece, in strips or in motifs.",,,,,,,,,
 ,,- Embroidery without visible ground,,,,,,,,,
 5810.1010,Las entradas y las divisas,— Tickets and badges,C,,,,,,,C,

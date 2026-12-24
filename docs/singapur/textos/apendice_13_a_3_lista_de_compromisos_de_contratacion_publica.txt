@@ -212,7 +212,7 @@ para sellar, papel de arroz y productos similares.
 20.09 Jugos de frutas (incluido el mosto de uva), de legumbres u hortalizas, sin
 : fermentar y sin adición de alcohol, incluso azucarados o edulcorados de
 otro modo.
-2101 20.20 De yerba mate
+2101.20.20 De yerba mate
 2201.10.00 | Aguas minerales y gasificadas
 
 2804.30.00 — [Nitrógeno
@@ -297,7 +297,7 @@ después del laminado.
 lan - -
 72.17 | Alambre de hierro o acero sin alear.
 Los demás tubos (por ejemplo: soldados, remachados o con cierre similar),
-173.05 teniendo secciones circulares, cuyo diámetro exterior sea superior a 406,4
+73.05 teniendo secciones circulares, cuyo diámetro exterior sea superior a 406,4
 
 mun, de hierro o acero.
 
@@ -356,7 +356,7 @@ fundente, para soldadura o depósito de metal o de carburos metálicos;
 alambres y varillas, de polvo de metal común aglomerado, para la
 metalización por proyección
 
-18701.95.90
+8701.95.90
 
 Tractores (excepto los tractores de la partida 87.09. Otros, de una potencia
 de motor. Superior a los 130 kW.
@@ -388,7 +388,7 @@ semidiésel). De peso total con carga máxima superior a 5 toneladas, pero Ñ
 
 inferior o igual a 20 toneladas.
 
-(87043 1.90 “Vehículos de motor para el transporte de mercancías; Otros, con motor a
+8704.31.90 “Vehículos de motor para el transporte de mercancías; Otros, con motor a
 combustión interna, encendido a chispa. De peso total con carga máxima
 inferior o igual a 5 toneladas.
 

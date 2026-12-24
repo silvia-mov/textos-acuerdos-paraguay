@@ -149,7 +149,7 @@ HS_CODE,DESCRIPCION_ES,NOTA_DE_LECTURA
 0302.64,"Caballas (Scomber scombrus, Scomber australasicus, Scomber japonicus)",
 0302.65,Escualos,
 0302.66,Anguilas (Anguilla spp.),
-0302.67,Peces espada (<i>Xiphias gladius),
+0302.67,Peces espada (Xiphias gladius),
 0302.68,"Austromerluza antártica y austromerluza negra (merluza negra, bacalao de profundidad, Nuivienla negra)* (Dissostichus spp)","revisar en el original, pág. 387"
 0302.69,Los demás,
 0302.70,"Hígados, huevas y lechas",
@@ -193,7 +193,7 @@ HS_CODE,DESCRIPCION_ES,NOTA_DE_LECTURA
 0303.80,"Hígados, huevas y lechas",
 03.04,"FILETES Y DEMAS CARNE DE PESCADO (INCLUSO PICADA), FRESCOS, REFRIGERADOS O CONGELADOS",
 ,Frescos o refrigerados,
-0304.11,Peces espada (<i>Xiphias gladius),
+0304.11,Peces espada (Xiphias gladius),
 0304.12,"Austromerluza antártica y austromerluza negra (merluza negra, bacalao de profundidad, nototenias negra)* (Dissostichus spp.)",
 0304.19,Los demás,
 ,,
@@ -201,7 +201,7 @@ HS_CODE,DESCRIPCION_ES,NOTA_DE_LECTURA
 0304.22,"Austromerluza antártica y austromerluza negra (merluza negra, bacalao de profundidad, nototenias negra)* (Dissostichus spp.)",
 0304.29,Los demás,
 ,,
-0304.91,Peces espada (Xiphias gladius</i>),
+0304.91,Peces espada (Xiphias gladius),
 0304.92,"Austromerluza antárúca y austromerluza negra (merluza negra, bacalao de profundidad, nototenias negra)* (Dissostichus spp.)","revisar en el original, pág. 389"
 0304.99,Los demás,
 03.05,"PESCADO SECO, SALADO O EN SALMUERA, PESCADO AHUMADO, —INCLUSOCOCIDO ANTES O DURANTE EL AHUMADO, HARINA, POLVO Y «PELLETS» DE PESCADO, APTOS PARA LA ALIMENTACION HUMANA","revisar en el original, pág. 389"
@@ -474,7 +474,7 @@ HS_CODE,DESCRIPCION_ES,NOTA_DE_LECTURA
 0805.10,Naranjas,
 0805.20,"Mandarinas (incluidas las tangerinas y satsumas), clementinas, wilkings e híbridos similares de agrios (cítricos)","revisar en el original, pág. 398"
 0805.40,Toronjas o pomelos,
-0805.50,"Limones (Citrus limon, Citrus limonum</i>) y limas (Citrus aurantifolia, Citrus latifolia)",
+0805.50,"Limones (Citrus limon, Citrus limonum) y limas (Citrus aurantifolia, Citrus latifolia)",
 0805.90,Los demás,
 08.06,"UVAS, FRESCAS O SECAS, INCLUIDAS LAS PASAS",
 0806.10,Frescas,
@@ -3777,7 +3777,7 @@ HS_CODE,DESCRIPCION_ES,NOTA_DE_LECTURA
 5604.10,Hilos y cuerdas de caucho revestidos de textiles,
 5604.90,Los demás,
 5605.00,"Hilados metálicos e hilados metalizados, incluso entorchados, constituidos por hilados textiles, tiras o formas similares de las partidas 5404 0 5405, combinados con metal en forma de hilos, tiras o polvo, o revestidos de metal","revisar en el original, pág. 516"
-5606.00,"B>Hilados entorchados, tiras y formas similares de las partidas 54.04 ó 54.05, entorchadas (excepto los de la partida 56.05 y los hilados de crin entorchados); hilados de chenilla; hilados «de cadeneta».</b>",
+5606.00,"B>Hilados entorchados, tiras y formas similares de las partidas 54.04 ó 54.05, entorchadas (excepto los de la partida 56.05 y los hilados de crin entorchados); hilados de chenilla; hilados «de cadeneta».",
 56.07,"CORDELES, CUERDAS Y CORDAJES, ESTEN 0) NO TRENZADOS, INCLUSO IMPREGNADOS, RECUBIERTOS, REVESTIDOS O ENFUNDADOS CON CAUCHO O PLASTICO","revisar en el original, pág. 516"
 ,De sisal o demás fibras textiles del género Agave,
 5607.21,Cordeles para atar o engavillar,
@@ -3868,7 +3868,7 @@ HS_CODE,DESCRIPCION_ES,NOTA_DE_LECTURA
 58.08,"TRENZAS EN PIEZA: ARTÍCULOS DE PASAMANERIA Y ARTICULOS ORNAMENTALES ANALOGOS, EN PIEZA, SIN BORDAR, EXCEPTO LOS DE PUNTO, BELLOTAS, MADRONÑOS, POMPONES, BORLAS Y ARTICULOS SIMILARES","revisar en el original, pág. 519"
 5808.10,Trenzas en pieza,
 5808.90,Los demás,
-5809.00,"B>Tejidos de hilos de metal y tejidos de hilados metálicos o de hilados textiles metalizados de la partida 56.05, de los tipos utilizados en prendas de vestir, tapicería o usos similares, no expresados ni comprendidos en otra parte.</b>",
+5809.00,"B>Tejidos de hilos de metal y tejidos de hilados metálicos o de hilados textiles metalizados de la partida 56.05, de los tipos utilizados en prendas de vestir, tapicería o usos similares, no expresados ni comprendidos en otra parte.",
 58.10,"BORDADOS EN PIEZA, EN TIRAS O EN APLICACIONES",
 ,,
 5810.1010,Las entradas y las divisas,

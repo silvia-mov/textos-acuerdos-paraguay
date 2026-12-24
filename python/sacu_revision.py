@@ -15,11 +15,11 @@ TRADUCCION = {"0202.30.00": "carne bovina congelada, deshuesada", "1001.10.00": 
 def revisar():
     aplicar("sacu")
     t = RAIZ / "docs" / "sacu" / "tablas"
-    recibe, da = leer(t / "anexo_ii_sacu_otorga_al_mercosur.csv"), leer(t / "anexo_i_mercosur_otorga_a_sacu.csv")
+    recibe, da = leer(t / "anexo_ii_sacu_otorga_al_mercosur.csv"), leer(t / "anexo_i_mercosur_otorga_a_sacu_ncm_2019.csv")
     assert set(TRADUCCION) <= set(recibe.CODIGO_SACU_2007)
     filas = [[r.CODIGO_SACU_2007, r.DESCRIPCION_EN + (f" ({TRADUCCION[r.CODIGO_SACU_2007]})" if r.CODIGO_SACU_2007 in TRADUCCION else ""), 0,
               r.PREFERENCIA_PARAGUAY, r.CUPO_PARAGUAY, r.NOTA_ANEXO_EN] for r in recibe.itertuples()]
-    filas += [[r.NCM_2007, r.DESCRIPCION_ES_CCM_NCM_2019 or r.DESCRIPCION_EN, 1, r.PREFERENCIA_PARAGUAY, "", ""] for r in da.itertuples()]
+    filas += [[r.NCM_2019, r.DESCRIPCION, 1, "" if r.PREFERENCIA_PARAGUAY == "0" else r.PREFERENCIA_PARAGUAY, "", r.NOTA] for r in da.itertuples()]
     guardar_preferencias("sacu", filas)
 
 

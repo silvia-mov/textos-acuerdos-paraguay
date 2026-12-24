@@ -109,7 +109,8 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
 })();
 
 /* Buscador de productos: window.PRODUCTOS = {archivo, columnas: [títulos], fila: r => [celdas HTML],
-   filtro (opcional): {texto, prueba: r => sí o no}, una casilla que se combina con lo escrito}; código en r[0], descripción en r[1]. */
+   filtro (opcional): {texto, prueba: r => sí o no}, una casilla que se combina con lo escrito,
+   codigos (opcional): r => [todos los códigos con los que se encuentra]}; código en r[0], descripción en r[1]. */
 (function () {
   const cfg = window.PRODUCTOS, q = document.getElementById("q-prod");
   if (!cfg || !q) return;
@@ -126,7 +127,7 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
     listo: d => { P = d; if (cfg.listo) cfg.listo(d); P.forEach(r => { r.busca = junta(r[1]); }); },
     buscar: v => {
       const dig = v.replace(/\D/g, ""), esCod = /^\d[\d.\s]*$/.test(v);
-      return P.filter(r => (!filtro || !filtro.checked || cfg.filtro.prueba(r)) && (esCod ? r[0].replace(/\D/g, "").startsWith(dig) : r.busca.includes(v)));
+      return P.filter(r => (!filtro || !filtro.checked || cfg.filtro.prueba(r)) && (esCod ? (cfg.codigos ? cfg.codigos(r) : [r[0]]).some(c => c.replace(/\D/g, "").startsWith(dig)) : r.busca.includes(v)));
     },
     pintar: (el, res) => {
       el.innerHTML = '<table id="t-prod"><thead><tr>' + cfg.columnas.map(c => `<th>${c}</th>`).join("") + "</tr></thead><tbody>" +

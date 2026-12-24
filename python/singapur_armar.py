@@ -1,7 +1,7 @@
 """Arma docs/singapur: Acuerdo de Libre Comercio MERCOSUR–Singapur en español, tal como lo aprobó Paraguay por la
 Ley N° 7.522/2025. Texto: copias escaneadas del Ministerio de Relaciones Exteriores (Consulta de Tratados, tratado 1341),
 una por capítulo o anexo, leídas con OCR (tesseract -l spa) en datos/singapur_ocr/<archivo>/p-N.pgm.txt.
-Las listas arancelarias (Apéndices 2-A-1 y 2-A-2, 588 páginas de tablas) no se pasaron a texto.
+Las listas arancelarias (Apéndices 2-A-1 y 2-A-2) salen de los PDF digitales de Siscomex: ver singapur_revision.py.
 Uso: python python/singapur_armar.py"""
 import json
 import re
@@ -64,8 +64,8 @@ def main():
     pd.DataFrame(filas).to_csv(sal / "catalogo.csv", index=False, encoding="utf-8-sig")
     (sal / "textos.json").write_text(json.dumps(textos, ensure_ascii=False), encoding="utf-8")
     (sal / "indice.json").write_text(json.dumps([{k: v for k, v in t.items() if k != "texto"} for t in textos], ensure_ascii=False), encoding="utf-8")
-    print("singapur:", len(filas), "documentos;", len(textos), "con texto")
-    print(pd.DataFrame(filas).GRUPO.value_counts().to_dict())
+    import singapur_revision
+    singapur_revision.revisar()
 
 
 if __name__ == "__main__":
