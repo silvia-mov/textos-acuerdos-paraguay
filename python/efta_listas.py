@@ -20,6 +20,23 @@ LISTAS = [
 ]
 
 
+def corregir(d, nombre):
+    """Lo que la planilla de Excel cambió al guardar códigos y porcentajes como números, según la lista del texto auténtico en inglés."""
+    if "noruega" in nombre:
+        c = "CODIGO_NORUEGA_SA2022"
+        d[c] = d[c].str.replace(r"^(\d{7})(?=[xy]?$)", r"0\1", regex=True)          # perdían el cero inicial
+        for cod, viejo, bien in [("02091000", "2.719", "271,9 %"), ("01205901y", "2.68", "268 %"), ("15141119", "1.58", "158 %"), ("01701141y", "0.659", "65,9 %")]:
+            i = d.index[d[c] == cod]
+            assert list(d.loc[i, "ARANCEL_AD_VALOREM"]) == [viejo], cod
+            d.loc[i, "ARANCEL_AD_VALOREM"] = bien
+        d[c] = d[c].str.replace(r"^0(\d{7}[xy])$", r"\1", regex=True)               # 1701141x es así en el original
+        d["ARANCEL_ESPECIFICO"] = d["ARANCEL_ESPECIFICO"].str.replace(r"^(\d+)\.(\d+)$", r"\1,\2", regex=True)
+    if "islandia" in nombre:
+        d["CODIGO_ISLANDIA_SA2022"] = d["CODIGO_ISLANDIA_SA2022"].str.replace("0602.9l041", "0602.9041", regex=False)
+    if "suiza" in nombre:
+        d["ARANCEL_PREFERENCIAL"] = d["ARANCEL_PREFERENCIAL"].replace({"67025": "67,025", "78475": "78,475"})
+
+
 def main():
     sal = RAIZ / "docs" / "efta" / "tablas"
     sal.mkdir(parents=True, exist_ok=True)
@@ -27,7 +44,8 @@ def main():
         d = pd.read_excel(DATOS / arch, header=None, dtype=str).iloc[salto:, :len(cols)]
         d.columns = cols
         d = d.apply(lambda c: c.str.replace(r"\s+", " ", regex=True).str.strip())
-        d = d[d[cols[0]].notna() & d["CATEGORIA"].notna()]       # solo las líneas con categoría (no los títulos)
+        d = d[d[cols[0]].notna() & d["CATEGORIA"].notna()].copy()       # solo las líneas con categoría (no los títulos)
+        corregir(d, nombre)
         d.to_csv(sal / f"{nombre}.csv", index=False, encoding="utf-8-sig")
         print(nombre, len(d), d["CATEGORIA"].value_counts().head(6).to_dict())
 

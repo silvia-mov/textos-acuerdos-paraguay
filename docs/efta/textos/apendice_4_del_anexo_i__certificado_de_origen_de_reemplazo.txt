@@ -2,49 +2,26 @@ APÉNDICE 4 DEL ANEXO I
 
 CERTIFICADO DE ORIGEN DE REEMPLAZO
 
-1. Emisor Identificación del Certificado de Reemplazo
+1. Emisor / (nombre, dirección, país) | Identificación del Certificado de Reemplazo / (número y fecha de emisión)
 
-(nombre, dirección, país) (número y fecha de emisión)
+Fecha de ingreso de los bienes en el depósito aduanero
 
-Fecha de ingreso de los bienes en el depósito
-aduanero
+2. Importador / (nombre, dirección, país) | Acuerdodel Certificado de Origen que lo ampara / Identificación del Certificado de Origen que lo ampara / (número, fecha de emisión, entidad emisora del Certificado de Origen, N.o de factura)
 
-2. Importador Acuerdodel Certificado de Origen que lo ampara
+3. Consignatario / (nombre, dirección, país) | Ciudad: País:
 
-(nombre, dirección, país) Identificación del Certificado de Origen que lo
-ampara
+4. Puerto o lugar de carga | 5. País de destino de los bienes
 
-(número, fecha de emisión, entidad emisora del
-Certificado de Origen, N. 0 de factura)
+6. Detalles de transporte | 7. Factura comercial / Número: Fecha:
 
-3. Consignatario
+8. N. / o / de orden | 9. Número de posición arancelaria | 10. Descripción de los bienes | 11. Peso neto o cantidad neta | 12. Valor FOB en dólares | 13. Depósito aduanero y número de stock
 
-(nombre, dirección, país) Ciudad: País:
-
-4. Puerto o lugar de carga 5. País de destino de los bienes
-
-6. Detalles de transporte 7. Factura comercial
-
-Número: Fecha:
-
-8. N. 0 de 10. Descripción de los 11. Peso 13. Depósito
-9. Número de 12. Valor
-orden bienes neto o aduanero y
-posición FOBen
-cantidad número de
-arancelaria dólares
-neta stock
-
-N. 0 de
-14. Criterio de origen (de conformidad con el Certificado de Origen que lo ampara)
-orden
+N. / o / de orden | 14. Criterio de origen (de conformidad con el Certificado de Origen que lo ampara)
 
 15. Observaciones
 
-CERTIFICACION DE ORIGEN
+CERTIFICACIÓN DE ORIGEN
 
-Dirección Nacional de Aduanas
+Dirección Nacional de Aduanas / - Fecha: / - Sello y firma
 
-- Fecha:
-
-- Sello y firma
+________________

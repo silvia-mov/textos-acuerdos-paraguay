@@ -2,46 +2,24 @@ APÉNDICE 3 DEL ANEXO I
 
 CERTIFICADO DE ORIGEN
 
-1. Productor o Exportador N. 0 de Certificado
+1. Productor o Exportador / (nombre, dirección, país) | N.o de Certificado
 
-(nombre, dirección, país)
+2. Importador / (nombre, dirección, país) | Nombre de la Autoridad Emisora / Dirección
 
-2. Importador Nombre de la Autoridad Emisora
-(nombre, dirección, país)
+3. Consignatario / (nombre, país) | Ciudad: País:
 
-Dirección
+4. Puerto o lugar de embarque | 5. País de destino
 
-3. Consignatario
-(nombre, país)
+6. Detalles de transporte (opcional) | 7. Facturas comerciales / Número: Fecha:
 
-Ciudad: País:
+8. N. / o / de orden | 9. Número de posición arancelaria | 10. Descripción de los bienes | 11. Peso bruto u otra medida | 12. Valor
 
-4. Puerto o lugar de embarque 5. País de destino
-
-6. Detalles de transporte (opcional) 7. Facturas comerciales
-
-Número: Fecha:
-
-8. N. 0 de 9. Número 10. Descripción de los bienes
-orden de posición 11. Peso bruto 12 _Valor
-u otra medida
-arancelaria
-
-N. 0 de
-13. Criterios de origen
-orden
+N. / o / de orden | 13. Criterios de origen
 
 14. Observaciones
 
-CERTIFICACION DE ORIGEN
+CERTIFICACIÓN DE ORIGEN
 
-15. Declaración del Productor o del 16. Certificación de la Autoridad Emisora
-Exportador (si no es el Productor)
+15. Declaración del Productor o del Exportador (si no es el Productor) / - Quien suscribe declara que los bienes cumplen con los requisitos de origen especificados en el Acuerdo. / Fecha / Sello y firma | 16. Certificación de la Autoridad Emisora / Por la presente certificamos la autenticidad de este certificado y que ha sido expedido de conformidad con las disposiciones del Acuerdo. / Fecha / Sello y firma
 
-Quien suscribe declara que los bienes Por la presente certificamos la autenticidad de
-cumplen con los requisitos de origen este certificado y que ha sido expedido de
-especificados en el Acuerdo. conformidad con las disposiciones del Acuerdo.
-
-Fecha Fecha
-
-Sello y firma Sello y firma
+________________

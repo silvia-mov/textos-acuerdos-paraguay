@@ -272,7 +272,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62", "ace76", "sacu", "india", "israel", "egipto") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62", "ace76", "sacu", "india", "israel", "egipto", "efta") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -911,10 +911,10 @@ window.PRODUCTOS = {archivo: "preferencias.json",
         titulo_linea="De la firma a la entrada en vigor",
         titulo="Acuerdo de Libre Comercio MERCOSUR–EFTA: texto completo en español",
         descripcion="El Acuerdo de Libre Comercio entre el MERCOSUR y los Estados de la AELC (Islandia, Liechtenstein, Noruega y Suiza), "
-                    "firmado en 2025, en la traducción oficial al español: 16 capítulos, anexos y listas.",
+                    "firmado en 2025, en español: 16 capítulos, anexos y listas.",
         h1="El acuerdo del MERCOSUR con la <em>EFTA</em>, completo y en un solo lugar",
-        lead="El texto del Acuerdo de Libre Comercio con Islandia, Liechtenstein, Noruega y Suiza, en la traducción oficial al español que publica la Cancillería argentina. "
-             "Para Paraguay todavía no está vigente: no encontré la ley que lo aprueba en la Biblioteca y Archivo Central del Congreso (BACN).",
+        lead="El texto del Acuerdo de Libre Comercio con Islandia, Liechtenstein, Noruega y Suiza, en la traducción al español que el Poder Ejecutivo envió al Congreso de Paraguay. "
+             "Para Paraguay todavía no está vigente: el proyecto de ley que lo aprueba sigue en el Senado (consulta del 24/12/2026).",
         kpis=[("65", "documentos: 16 capítulos, 19 anexos con sus apéndices y 2 actas de entendimiento"),
               ("34", "indicaciones geográficas de Paraguay protegidas en Suiza y Liechtenstein"),
               ("Pendiente", "la entrada en vigor para Paraguay")],
@@ -928,23 +928,32 @@ window.PRODUCTOS = {archivo: "preferencias.json",
             ("Paraguay", "guarda un original y coordina al MERCOSUR", "Noruega es el depositario. El otro ejemplar original se archiva en Paraguay, que coordina las acciones de los Estados del MERCOSUR.", "Capítulo 16, Artículo 16.6"),
             ("País por país", "cómo entra en vigor", "Rige desde el primer día del tercer mes después de que al menos un Estado de la AELC y uno del MERCOSUR depositen su ratificación; para los demás, desde el tercer mes después de su propio depósito. También se puede aplicar de forma provisional.", "Capítulo 16, Artículo 16.5"),
             ("34", "indicaciones geográficas de Paraguay", "Suiza y Liechtenstein protegen 34 nombres paraguayos, entre ellos Ñanduti de Itaugua, Caña Paraguaya, Chipa de Coronel Bogado, Carne del Paraguay y Melaza de Caña Paraguaya.", "Anexo XVII, Apéndice, Adjunto I, sección C"),
+            ("Maní y azúcar", "trato de Suiza solo para Paraguay", "Suiza libera de arancel el maní para siembra (1202.3000) únicamente a Paraguay. En azúcar de caña (1701.1300 y 1701.1400) le da un trato no menos favorable que el de su Sistema Generalizado de Preferencias, mientras Paraguay sea beneficiario.", "Anexo V, lista de compromisos de Suiza"),
             ("El más bajo", "arancel que se cobra", "Al importar, el MERCOSUR aplica el más bajo entre el arancel de nación más favorecida y el de la lista del Acuerdo.", "Anexo II, Artículo 1, párrafo 4")],
+        productos=BUSCA.format(texto="Lo que prevé el Acuerdo para cada producto cuando rija para Paraguay. El año cero es el de la entrada en vigor. Los códigos son los de cada país: MERCOSUR (NCM 2025), Islandia, Noruega y Suiza. "
+                               "Noruega y Suiza anotan casi todos los productos industriales por capítulo entero, no por código.", ej="1201, maní, azúcar, 0202"),
+        script="""<script>
+window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Producto", "Quién da la preferencia", "Qué prevé el Acuerdo"],
+  fila: r => [r[0], esc(r[1]), esc(r[3]), esc(r[4])]};
+</script>""",
         ejemplo="Por ejemplo: certificado de origen, acumulación, indicaciones geográficas, contratación pública",
         grupos=["Acuerdo", "Reglas de origen", "Listas arancelarias", "Otros anexos", "Servicios", "Inversiones", "Actas de entendimiento"],
         descargas=[("Anexo II: lo que el MERCOSUR otorga a la AELC (10.504 líneas NCM 2025, con la base arancelaria de Paraguay)", "tablas/anexo_ii_mercosur_otorga_a_la_aelc"),
                    ("Anexo III: lo que Islandia otorga al MERCOSUR (2.415 líneas)", "tablas/anexo_iii_islandia_otorga_al_mercosur"),
                    ("Anexo IV: lo que Noruega otorga al MERCOSUR (1.722 líneas)", "tablas/anexo_iv_noruega_otorga_al_mercosur"),
                    ("Anexo V: lo que Suiza y Liechtenstein otorgan al MERCOSUR (2.094 líneas)", "tablas/anexo_v_suiza_otorga_al_mercosur")],
-        nota_docs="Textos leídos con OCR de los PDF escaneados de la Cancillería argentina; pueden tener errores de lectura. Ante cualquier duda, vale el original. "
-                  "Las cuatro listas arancelarias no se pasaron a texto: están para descargar como tablas, más abajo.",
-        nota_pdf='Los PDF están en la <a href="https://www.cancilleria.gob.ar/es/politica-exterior/acuerdos-preferenciales-y-de-libre-comercio/tratado-de-libre-comercio-mercosur-efta">Cancillería argentina</a>. '
-                 'El texto auténtico está en inglés, en la <a href="https://www.efta.int/trade-relations/free-trade-network/mercosur">AELC (EFTA)</a>.',
-        fuente_pie="Traducción oficial al español, Cancillería argentina; fechas: AELC (EFTA)",
-        como="<p>El Acuerdo se firmó en dos originales en inglés; cada país prepara su traducción oficial para aprobarlo. "
-             "Se usó la traducción oficial al español que publica la <b>Cancillería argentina</b>: 65 PDF escaneados con capa de texto, "
-             "pasados a texto con <code>pdftotext</code>, sin los restos de los sellos. Puede haber errores de lectura (por ejemplo, «(e)» en lugar de «(c)»).</p>"
-             "<p>Las listas arancelarias (Anexos II a V) se tomaron de las planillas Excel en español que el Poder Ejecutivo adjuntó al proyecto de ley en el "
-             "<b>Senado paraguayo</b> (expediente S-2603906, SILpy). Las tablas guardan solo las líneas con categoría de desgravación (sin los títulos de capítulo y partida). "
+        nota_docs="Textos en español del expediente del Senado, en versión digital (sin OCR). Cada documento dice cómo se comprobó. Ante cualquier duda, vale el original en inglés.",
+        nota_pdf='Los PDF están en el <a href="https://silpy.congreso.gov.py/web/expediente/157989">expediente S-2603906</a> del Congreso (SILpy). '
+                 'El texto auténtico está en inglés, en la <a href="https://www.efta.int/trade-relations/free-trade-network/mercosur">AELC (EFTA)</a>. '
+                 'Argentina publicó su propia traducción, con otra redacción, en la <a href="https://www.cancilleria.gob.ar/es/politica-exterior/acuerdos-preferenciales-y-de-libre-comercio/tratado-de-libre-comercio-mercosur-efta">Cancillería argentina</a>.',
+        fuente_pie="Congreso de Paraguay (SILpy), expediente S-2603906: textos y listas en español; texto auténtico en inglés publicado por Brasil (Siscomex); fechas: AELC (EFTA)",
+        como="<p>El Acuerdo se firmó en dos originales en inglés; cada país prepara su traducción para aprobarlo. "
+             "Aquí está la que el Poder Ejecutivo envió al <b>Senado paraguayo</b> con el proyecto de ley: 49 documentos en Word y en PDF, con certificación de copia fiel. "
+             "Los textos salen del Word, sin OCR, y coinciden palabra por palabra con los PDF. Las cifras se compararon además con el original en inglés.</p>"
+             "<p>Las <b>listas arancelarias</b> (Anexos II a V) salen de las planillas Excel del mismo expediente y se compararon línea por línea con las del original en inglés que publica Brasil en <b>Siscomex</b>. "
+             "La planilla de Noruega había perdido el cero inicial de los códigos y tenía cuatro porcentajes guardados como fracción; la de Islandia, un código mal escrito, y la de Suiza, dos aranceles sin la coma decimal: "
+             "se corrigieron según el original. Las tablas guardan solo las líneas con categoría de desgravación (sin los títulos de capítulo y partida).</p>"
+             "<p>En los cuadros de servicios e inversiones, cada fila va en un renglón, con las columnas separadas por una barra vertical. "
              "Las fechas de la línea de tiempo y el estado de vigencia son los que publica la AELC (EFTA).</p>"),
     dict(
         carpeta="ue", sigla="Ley N° 7.634/2026", nombre="MERCOSUR–Unión Europea", socio="Unión Europea",
@@ -1029,7 +1038,7 @@ def portada():
                 ("ace76", "ACE 76", "MERCOSUR–Panamá", "Acuerdo marco vigente desde 2026 y las preferencias que ya rigen entre Panamá y Paraguay por la ALADI.", "Texto y preferencias"),
                 ("ue", "Unión Europea", "MERCOSUR–Unión Europea", "Acuerdo Interino de Comercio: texto completo y los cronogramas de desgravación en tablas, con el arancel de partida de Paraguay.", "Texto y listas"),
                 ("singapur", "Singapur", "MERCOSUR–Singapur", "Texto en español de la Ley N° 7.522/2025, vigente para Paraguay desde el 01/02/2026 (sin las listas arancelarias).", "Texto"),
-                ("efta", "EFTA", "MERCOSUR–EFTA", "Texto completo en español del acuerdo con Islandia, Liechtenstein, Noruega y Suiza (firmado en 2025, sin vigencia para Paraguay).", "Texto"),
+                ("efta", "EFTA", "MERCOSUR–EFTA", "Texto completo en español y listas de productos del acuerdo con Islandia, Liechtenstein, Noruega y Suiza (firmado en 2025, sin vigencia para Paraguay).", "Texto y listas"),
                 ("india", "India", "MERCOSUR–India", "Texto, 5 anexos y la preferencia de cada producto entre Paraguay e India.", "Texto y preferencias"),
                 ("israel", "Israel", "MERCOSUR–Israel", "Texto completo en español, las listas de concesiones y los cupos propios de Paraguay.", "Texto y listas"),
                 ("egipto", "Egipto", "MERCOSUR–Egipto", "Texto del Tratado en español y las listas de desgravación con la categoría de Paraguay.", "Texto y listas"),

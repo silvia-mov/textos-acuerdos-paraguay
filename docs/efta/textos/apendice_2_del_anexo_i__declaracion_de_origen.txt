@@ -2,32 +2,28 @@ APÉNDICE 2 DEL ANEXO I
 
 DECLARACIÓN DE ORIGEN
 
-1. La declaración de origen a la cual se refiere el Artículo 17 (Declaración de
-origen) deberá redactarse de la siguiente manera (sin las notas al pie):
+1. La declaración de origen a la cual se refiere el Artículo 17 (Declaración de origen) deberá redactarse de la siguiente manera (sin las notas al pie):
 
-"El exportador de los productos incluidos en el presente documento
-(autorización N. 0 ••. 1) declara que, salvo indicación en sentido contrario, estos
-productos gozan de un origen preferencial ... 2".
+“El exportador de los productos incluidos en el presente documento (autorización N.o ... [1]) declara que, salvo indicación en sentido contrario, estos productos gozan de un origen preferencial ... [2]”.
 
-(Lugar y fecha) 3
+………………………………………………………………………………. (Lugar y fecha) [3]
+
+……………………………………………………………………………….
 
 (Firma del exportador; adicionalmente el nombre
+
 de la persona que firma la declaración debe ser
-indicado claramente)4
 
-2. La declaración de ongen deberá llenarse en inglés, en forma legible y
-permanente.
+indicado claramente) [4]
 
-Si la declaración de origen es completada por un exportador autorizado de conformidad con el
-Artículo 23 (Exportador autorizado), en este espacio debe ingresarse el número de autorización del
-exportador autorizado. En los casos en los que la declaración de origen no sea completada por un
-exportador autorizado, deberán omitirse las palabras entre paréntesis o el campo deberá dejarse en
-blanco.
-En este espacio debe indicarse el origen del producto (MERCOSUR; argentino; brasileño;
-paraguayo; uruguayo; islandés; noruego o suizo). Se permite el uso de códigos ISO-Alpha-2 e ISO-
-Alpha-3 (MS/MCS, AR/ARG, BRIBRA, PYIPRY, UYIURU, ISIISL, NO/NOR o CHICHE). Se puede
-hacer referencia a una columna específica de la factura en la que se indique el país de origen de cada
-producto.
-Estas indicaciones pueden omitirse si la información está incluida en el documento mismo.
-4 Un exportador autorizado no está obligado a firmar la declaración de origen. Ver Artículo 23
-(Exportador autorizado).
+2. La declaración de origen deberá llenarse en inglés, en forma legible y permanente.
+
+________________
+
+[1] Si la declaración de origen es completada por un exportador autorizado de conformidad con el Artículo 23 (Exportador autorizado), en este espacio debe ingresarse el número de autorización del exportador autorizado. En los casos en los que la declaración de origen no sea completada por un exportador autorizado, deberán omitirse las palabras entre paréntesis o el campo deberá dejarse en blanco.
+
+[2] En este espacio debe indicarse el origen del producto (MERCOSUR; argentino; brasileño; paraguayo; uruguayo; islandés; noruego o suizo). Se permite el uso de códigos ISO-Alpha-2 e ISO-Alpha-3 (MS/MCS, AR/ARG, BR/BRA, PY/PRY, UY/URU, IS/ISL, NO/NOR o CH/CHE). Se puede hacer referencia a una columna específica de la factura en la que se indique el país de origen de cada producto.
+
+[3] Estas indicaciones pueden omitirse si la información está incluida en el documento mismo.
+
+[4] Un exportador autorizado no está obligado a firmar la declaración de origen. Ver Artículo 23 (Exportador autorizado).
