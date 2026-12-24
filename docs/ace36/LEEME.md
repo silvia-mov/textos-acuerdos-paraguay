@@ -7,7 +7,7 @@ Textos del Acuerdo de Complementación Económica N° 36, armados con `python/ac
 - `catalogo.csv/.xlsx`: 68 documentos: 66 de la ALADI (Acuerdo, notas a los Artículos 5, 6 y 7, Acta de Rectificación,
   Anexos 1 a 11, Protocolo de Integración Física y Protocolos Adicionales 1 a 34, con sus actas y anexos) y 2 guías de
   Brasil. Cada uno lleva firma, depósito, vigencia, enlace al original y cómo se comprobó el texto.
-- `textos/`: texto de cada documento. 28 archivos de la ALADI están escaneados: 11 se comprobaron con el original, 16 se
+- `textos/`: texto de cada documento. 28 archivos de la ALADI están escaneados: 12 se comprobaron con el original, 15 se
   leyeron con OCR sin comprobar y del Protocolo 26 solo falta comprobar el anexo. Los que tienen una advertencia la
   llevan al comienzo, separada del texto.
 - `tablas/vigencia_protocolos`: vigencia de los 34 protocolos entre Paraguay y Bolivia, según la ALADI.
