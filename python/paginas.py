@@ -1202,7 +1202,7 @@ def contingentes_ace72():
              'El de carne alcanzaba de sobra para todo lo vendido, pero casi todo se vendió pagando el arancel completo. '
              'Las conservas de carne, en cambio, usan el acuerdo y pasan el cupo.</p>\n'
              f'<div class="disp dos">{cards}</div>\n'
-             f'<div class="card">{ley}{graf1}{graf2}'
+             f'<div class="card">{ley}<div class="grafs">{graf1}{graf2}</div>'
              '<p class="note">* Enero a noviembre. Toneladas netas de los despachos de exportación definitivos de la DNIT con destino a Colombia, '
              'según el acuerdo que declaró el exportador (en 2025, 28 t de despojos figuran sin el dato). Solo datos de Paraguay: la DNIT no muestra cuánto del cupo asignó Colombia '
              'a cada despacho ni lo que usaron los otros países del MERCOSUR. Carne: NCM 0201.30, 0202.30, 0206.10, 0206.21, 0206.22, 0206.29, 0210.20 '

@@ -89,7 +89,8 @@ footer { margin-top:48px; padding:26px 0 48px; border-top:1px solid var(--line);
 .acuerdos h3 { margin:2px 0 6px; font-size:19px; }
 .acuerdos p { margin:0; font-size:14.5px; color:var(--text2); }
 .acuerdos .est { display:inline-block; margin-top:8px; font-size:12.5px; border-radius:99px; padding:1px 8px; background:var(--hero1); color:var(--text); }
-.graf { margin:14px 0 4px; }
+.grafs { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr)); gap:4px 28px; }
+.graf { margin:14px 0 4px; max-width:440px; }
 .graf figcaption { font-weight:700; font-size:15px; margin-bottom:4px; }
 .graf svg { width:100%; height:auto; display:block; font-family:inherit; }
 .gb { margin:0 0 12px; }
