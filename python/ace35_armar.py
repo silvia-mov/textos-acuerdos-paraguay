@@ -181,6 +181,8 @@ def main(carpeta_pdf, ocr):
     n = anexo10_paraguay(SALIDA / "textos" / "anexo_10.txt", SALIDA / "tablas" / "chile_a_paraguay_margenes_iniciales_1996.csv")
     print("Anexo 10, Chile -> Paraguay:", n, "productos")
     print(len(cat), "documentos;", sum(t["tabla"] for t in textos), "listas;", (cat.LECTURA == "OCR").sum(), "con OCR")
+    import ace35_revision
+    ace35_revision.revisar()
 
 
 def anexo10_paraguay(ruta, salida):

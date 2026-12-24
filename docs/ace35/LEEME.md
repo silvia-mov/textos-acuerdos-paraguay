@@ -1,28 +1,40 @@
 # ACE 35 – MERCOSUR–Chile
 
-Textos y tablas del Acuerdo de Complementación Económica N° 35, armados con `python/ace35_armar.py` a partir de los
-archivos publicados por la ALADI (los PDF no se publican aquí).
+Textos y tablas del Acuerdo de Complementación Económica N° 35, armados con `python/ace35_armar.py` y revisados con
+`python/ace35_revision.py` a partir de los archivos publicados por la ALADI (los PDF no se publican aquí).
 
-- `catalogo.csv/.xlsx`: 140 documentos (Acuerdo, notas, 4 actas de rectificación, Anexos 1–14, Protocolo sobre Integración Física, Protocolos
-  Adicionales 1 a 69 y 64.1, con sus anexos y apéndices). Cada protocolo tiene fecha y síntesis (su primer artículo).
-- `textos/`: texto de cada documento. 43 se leyeron con OCR (eran imágenes escaneadas): pueden tener errores de lectura.
+- `catalogo.csv/.xlsx`: 141 documentos (Acuerdo, notas, 4 actas de rectificación, Anexos 1 a 15, Protocolo sobre Integración
+  Física, Protocolos Adicionales 1 a 69 y 64.1 con sus anexos y apéndices, la ley de Paraguay y guías de Brasil), con fechas de
+  firma, depósito y encabezado, vigencia, enlace al original y a la ficha de la ALADI, cómo se comprobó el texto y avisos.
+- `textos/`: texto de cada documento. Si hay una advertencia, va arriba, separada del texto por una línea que lo indica.
 - `estructura.json`: los 26 títulos del Acuerdo (57 artículos).
-- `tablas/requisitos_especificos_origen`: Apéndice 1 del Régimen de Origen vigente (Protocolo 69, 2025): 805 requisitos.
-- `tablas/origen_diferenciado_paraguay_a_chile`: Apéndice 2 del mismo régimen: requisitos especiales para las
-  exportaciones de Paraguay a Chile (194 productos), vigentes hasta el 31/12/2038 y prorrogables de a 5 años.
-- `tablas/chile_a_paraguay_margenes_iniciales_1996`: Anexo 10, márgenes de preferencia **iniciales** (1996) que Chile
-  otorgó a Paraguay (160 productos). Leída con OCR: verificar códigos y descripciones contra el PDF. Hoy esos productos
-  tienen 100 % de preferencia, como todo el universo del Programa de Liberación (el último cronograma terminó en 2014).
+- `origen.json`: los requisitos de origen que usa el buscador de productos.
 
-El Anexo 9 y el Protocolo sobre Integración Física se sumaron del release `chile` (26/11/2026). El Anexo 15 (acuerdos del MERCOSUR sobre transporte, Artículo 38) no está en la ALADI: se sumó de una copia escaneada en portugués, leída con OCR.
-El Protocolo 66 (15/02/2022) incorpora el Acuerdo Comercial Chile–Paraguay (19 capítulos, firmado el 1/12/2021).
-Los textos base de los Protocolos 21, 31, 39, 52 y 53 no están, pero sí sus versiones rectificadas, que son las vigentes.
+## Cómo se comprobaron los textos
 
-- `tablas/vigencia_protocolos_61_69`: fecha de entrada en vigor entre Paraguay y Chile y norma paraguaya de los Protocolos 61 a 69 (fichas de la ALADI, copiadas el 26/11/2026). El Protocolo 69 rige entre Paraguay y Chile desde el 24/11/2025 (Decreto N° 4.638/2025); el 66 (Acuerdo Comercial Chile–Paraguay), desde el 14/02/2024 (Decreto N° 9.560/2023).
+- PDF con texto: comparados con el PDF de la ALADI.
+- Acuerdo, Protocolos 1 a 13 y páginas escaneadas de cinco actas de rectificación (la 4 del Acuerdo y las de los Protocolos
+  21, 31, 39 y 53): dos lecturas con OCR y control con la imagen de cada página.
+- Protocolo 66 (Acuerdo Comercial Chile–Paraguay): escaneado en la ALADI; se usa la copia digital del World Trade Institute,
+  comparada página por página con dos lecturas del original de la ALADI.
+- 27 documentos escaneados siguen leídos con OCR sin comprobar (listas de 1996, actas 1 a 3, notas complementarias, Anexos 9,
+  13, 14 y el 15 en portugués, Integración Física, Protocolos 14, 61 y 64, y la Decisión 02/2024 Brasil–Chile): llevan un aviso.
+- Del SICE (OEA): Anexo 4, Anexo 12 (cuatro países), notas complementarias de Paraguay, Anexo 15 en español y listas del Anexo 10
+  entre Chile y Paraguay.
+- Los Protocolos 21, 31, 39, 52 y 53 están en la versión rectificada, que es la que publica la ALADI.
 
-- Copias en texto del SICE (OEA), 26/11/2026, en `python/datos/sice/`: Anexo 4, Anexo 12 (los cuatro países), notas complementarias de Paraguay y Anexo 15 en español. Reemplazan al OCR en esos documentos.
-- `tablas/paraguay_lista_adecuacion_anexo12`: Lista de Adecuación de Paraguay (298 productos, arancel para Chile 1996–2006), del SICE.
-- `tablas/chile_a_paraguay_margenes_iniciales_1996` (243) y `paraguay_a_chile_margenes_iniciales_1996` (95): Anexo 10 completo desde el SICE (a_10ch_1 a 7 y a_10ms_1 a 4).
-- Siscomex (Brasil): ficha técnica y manual del régimen de origen (portugués), Decisión 02/2024 de la Comisión Administradora Brasil–Chile (OCR) y planilla NALADISA 2012 con 100 % en los 6.811 códigos (`tablas/naladisa_2012_preferencias_chile`). Fuentes en `python/datos/otros/`.
-- `tablas/normas_paraguay`: ley y decretos con los que Paraguay incorporó el ACE 35 y sus protocolos (buscador de decretos de la Presidencia, Gaceta Oficial, ficha del MIC). Texto de la Ley N° 1.038/1997 en `textos/ley_py_1038_1997.txt`.
-- `tablas/acuerdos_bilaterales_paraguay_chile`: 11 acuerdos bilaterales Paraguay–Chile ligados al comercio, de la consulta de tratados del MRE (títulos).
+## Tablas
+
+- `requisitos_especificos_origen`: Apéndice 1 del Régimen de Origen vigente (Protocolo 69, 2025), 805 requisitos.
+- `origen_diferenciado_paraguay_a_chile`: Apéndice 2 del mismo régimen, 194 productos, hasta el 31/12/2038, prorrogable de a 5 años.
+- `vigencia_protocolos`: los 69 protocolos (y el 64.1), con firma, vigencia entre Paraguay y Chile, otros países y norma de
+  Paraguay, según las fichas de la ALADI (24/12/2026). Los Protocolos 27, 28, 39, 46 y 64.1 no entraron en vigor; el 45 y el 47,
+  no entre Paraguay y Chile.
+- `normas_paraguay`: ley y decretos con los que Paraguay incorporó el Acuerdo y sus protocolos, con la fuente de cada uno.
+  Para los Decretos 3.293/2020 y 1.869/2019 las fichas de la ALADI ponen otro mes; se siguió a la Gaceta Oficial.
+- `chile_a_paraguay_margenes_iniciales_1996` (243 productos) y `paraguay_a_chile_margenes_iniciales_1996` (95): Anexo 10.
+- `paraguay_lista_adecuacion_anexo12`: Lista de Adecuación de Paraguay (298 productos, arancel para Chile 1996–2006).
+- `naladisa_2012_preferencias_chile`: planilla de Siscomex (Brasil) con 100% en sus 6.811 códigos. La columna OBSERVACION marca los
+  dos de mercaderías usadas, que la ALADI registra con 0% (Acuerdo, artículo 2, literal l).
+- `aranceles_chile_omc`: aranceles de Chile según la OMC.
+- `acuerdos_bilaterales_paraguay_chile`: 11 acuerdos bilaterales ligados al comercio (consulta de tratados del MRE, solo títulos).

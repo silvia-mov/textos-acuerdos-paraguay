@@ -266,7 +266,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace59", "ace62") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -297,7 +297,7 @@ def normas_ace35():
     filas = "".join(f'<tr><td>{e(r.NORMA)}</td><td>{e(r.FECHA)}</td><td>{e(r.QUE_INCORPORA)}</td><td class="chica">{e(r.FUENTE)}</td></tr>' for r in d.itertuples())
     return ('<h2>Las normas con las que Paraguay incorporó el Acuerdo</h2>\n'
             '<p class="chica">El Acuerdo se aprobó por ley (Ley N° 1.038/1997, cuyo texto está en «Los documentos»); los protocolos entran por decreto. '
-            'Lista armada con el buscador de decretos de la Presidencia de la República, la Gaceta Oficial y la ficha del MIC. Puede faltar algún protocolo de antes de 2009.</p>\n'
+            'Lista armada con las fichas de la ALADI, el buscador de decretos de la Presidencia de la República, la Gaceta Oficial y la ficha del MIC. Donde la única fuente es la ficha de la ALADI, el decreto no se encontró en el buscador de la Gaceta Oficial.</p>\n'
             '<div class="tw"><table><thead><tr><th>Norma</th><th>Fecha</th><th>Qué incorpora</th><th>Fuente</th></tr></thead><tbody>' + filas +
             '</tbody></table></div><p class="note">Descargar: <a href="tablas/normas_paraguay.csv" download>CSV</a> · <a href="tablas/normas_paraguay.xlsx" download>Excel</a>.</p>')
 
@@ -309,14 +309,21 @@ def kpi_uso(codigo, socio):
 
 
 def vigencia_ace35():
-    d = pd.read_csv(Path(__file__).resolve().parent / "datos" / "ace35_vigencia_61_69.csv", dtype=str).fillna("")
-    filas = "".join(f'<tr><td>{r.PROTOCOLO}</td><td>{e(r.SINTESIS)}</td><td>{e(r.VIGENCIA_PARAGUAY_CHILE)}</td><td class="chica">{e(r.NORMA_PARAGUAY)}</td><td class="chica">{e(r.OTRAS_VIGENCIAS)}</td></tr>'
-                    for r in d.itertuples())
-    return ('<h2>Los protocolos recientes: qué rige para Paraguay y desde cuándo</h2>\n'
-            '<p class="chica">Fichas de la ALADI de los Protocolos 61 a 69: fecha de entrada en vigor entre Paraguay y Chile y norma con la que Paraguay lo incorporó. '
-            '«No corresponde»: el protocolo rige solo entre Chile y otro país.</p>\n'
-            '<div class="tw"><table><thead><tr><th>Protocolo</th><th>Qué dispone</th><th>Vigente entre Paraguay y Chile</th><th>Norma de Paraguay</th><th>Otros países</th></tr></thead><tbody>'
-            + filas + "</tbody></table></div>")
+    """Vigencia entre Paraguay y Chile de cada protocolo: los recientes a la vista y los anteriores plegados."""
+    d = pd.read_csv(Path(__file__).resolve().parent / "datos" / "ace35_vigencia.csv", dtype=str).fillna("")
+    d = d.iloc[::-1]
+    reciente = d.PROTOCOLO.astype(float) >= 61
+
+    def tabla(x):
+        filas = "".join(f'<tr><td>{r.PROTOCOLO}</td><td>{e(r.SINTESIS)}</td><td>{e(r.FECHA_FIRMA)}</td><td>{e(r.VIGENCIA_PARAGUAY_CHILE)}</td><td class="chica">{e(r.NORMA_PARAGUAY)}</td><td class="chica">{e(r.OTRAS_VIGENCIAS)}</td></tr>'
+                        for r in x.itertuples())
+        return ('<div class="tw"><table><thead><tr><th>Protocolo</th><th>Qué dispone</th><th>Firma</th><th>Vigente entre Paraguay y Chile</th><th>Norma de Paraguay</th><th>Otros países y notas</th></tr></thead><tbody>'
+                + filas + "</tbody></table></div>")
+    return ('<h2>Los protocolos: cuáles rigen para Paraguay y desde cuándo</h2>\n'
+            '<p class="chica">Según las fichas de la ALADI (consultadas el 24/12/2026): firma, entrada en vigor entre Paraguay y Chile y norma con la que Paraguay lo incorporó. '
+            '«No corresponde»: el protocolo es entre Chile y otro país. Los Protocolos 27, 28, 39 y 46 no entraron en vigor, y el 45 y el 47 no entraron en vigor entre Paraguay y Chile.</p>\n'
+            + tabla(d[reciente]) + '<details><summary>Protocolos 1 a 60</summary>' + tabla(d[~reciente]) + '</details>'
+            '<p class="note">Fuente: ALADI. Descargar: <a href="tablas/vigencia_protocolos.csv" download>CSV</a> · <a href="tablas/vigencia_protocolos.xlsx" download>Excel</a>.</p>')
 
 
 def bilaterales(clave, socio, carpeta, nota="No forman parte del acuerdo, pero lo complementan."):
@@ -364,20 +371,20 @@ ACUERDOS = [
         carpeta="ace35", uso=uso.seccion("CL", "Chile", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011. La caída de 2012 también aparece en el BCP "
                     "(USD 192 millones): ese año la carne paraguaya tuvo mercados cerrados por la fiebre aftosa."), sigla="ALADI/AAP.CE/35", nombre="MERCOSUR–Chile", socio="Chile",
         titulo="ACE 35 MERCOSUR–Chile: texto completo, protocolos y régimen de origen para Paraguay",
-        descripcion="El ACE 35 (MERCOSUR–Chile) ordenado y buscable: texto del Acuerdo, 14 anexos, 69 protocolos adicionales, "
+        descripcion="El ACE 35 (MERCOSUR–Chile) ordenado y buscable: texto del Acuerdo, 15 anexos, 69 protocolos adicionales, "
                     "el régimen de origen de 2025 y la lista especial de origen para las exportaciones de Paraguay a Chile.",
         h1="ACE 35: el acuerdo del MERCOSUR con <em>Chile</em>, completo y en un solo lugar",
         lead="El texto del Acuerdo de 1996, sus anexos y los 69 protocolos adicionales, tomados de la ALADI y pasados a texto, incluido el "
              "Acuerdo Comercial Chile–Paraguay de 2021. Y un buscador con el régimen de origen vigente, que tiene una lista propia para lo que Paraguay le vende a Chile.",
         kpis=[("25/06/1996", "firmado en Potrero de los Funes (Argentina)"), ("1/10/1996", "empezó la desgravación"),
-              ("2014", "último cronograma: desde entonces todo tiene 100% de preferencia"), kpi_uso("CL", "Chile")],
+              ("2014", "último cronograma: desde entonces, 100% de preferencia, salvo las mercaderías usadas"), kpi_uso("CL", "Chile")],
         linea=[("25/06/1996", "Firma del Acuerdo.", False),
                ("1/10/1996", "Empiezan las preferencias para todo el universo de productos.", False),
-               ("2003", "Protocolo 37: trato Chile–Paraguay de las autopartes del Anexo 4 (100% en 2006; un listado, en 2008).", True),
+               ("13/04/2004", "Entra en vigor el Protocolo 37, firmado el 02/07/2003: trato Chile–Paraguay de las autopartes del Anexo 4 (100% en 2006; un listado, en 2008).", True),
                ("2004", "100% para el cronograma general y el Anexo 1.", False),
                ("2006", "100% para los Anexos 2 y 3.", False),
                ("2011 y 2012", "100% para los productos sensibles (Anexos 6 y 8).", False),
-               ("2014", "100% para el Anexo 9: termina el Programa de Liberación.", False),
+               ("2014", "100% para el Anexo 9: termina el Programa de Liberación. Las mercaderías usadas quedan fuera.", False),
                               ("05/11/2019", "Protocolo 63: entra en vigor un nuevo Régimen de Origen (Paraguay: Decreto N° 1.274/2019).", True),
                ("1/12/2021", "Paraguay y Chile firman en Santiago un Acuerdo Comercial bilateral de 19 capítulos.", True),
                ("15/02/2022", "Protocolo 66: ese Acuerdo Comercial Chile–Paraguay se incorpora al ACE 35 (rige solo entre los dos países).", True),
@@ -389,10 +396,11 @@ ACUERDOS = [
             ("194", "productos con origen diferenciado", "Para lo que Paraguay exporta a Chile hay requisitos de origen propios (Apéndice 2 del Régimen de Origen), en general salto de partida o 50% de contenido regional.", "Protocolos 68 y 69"),
             ("2038", "plazo del origen diferenciado", "Vence el 31/12/2038 y se extiende de a cinco años, salvo que Paraguay o Chile avisen con nueve meses de anticipación.", "Protocolo 69, Anexo, art. 4.7"),
             ("Puertos", "valor de los materiales para Paraguay", "Para calcular el valor de los materiales no originarios, Paraguay puede tomar como destino cualquier puerto marítimo o fluvial de las Partes, incluidos depósitos y zonas francas.", "Protocolo 69, Anexo, definiciones"),
-            ("Autopartes", "trato Chile–Paraguay del Anexo 4", "Cronograma propio: 100% en 2006 y, para un listado de autopartes, en 2008.", "Protocolo 37 (2003)"),
-            ("Carne", "cupos de Chile a Paraguay", "Cupos de carne bovina en el Anexo 7, ajustados por los Protocolos 2 (1997) y 29 (2002, 3.500 toneladas de carne congelada).", "Protocolos 2 y 29"),
+            ("Autopartes", "trato Chile–Paraguay del Anexo 4", "Cronograma propio: 100% en 2006 y, para un listado de autopartes, en 2008.", "Protocolo 37, vigente desde el 13/04/2004"),
+            ("Carne", "cupos de Chile a Paraguay", "El Anexo 7 fijó cupos de carne bovina. El Protocolo 2 (1997) sumó toneladas por una sola vez. El Protocolo 29 (2002) no cambió el cupo de 3.500 toneladas de carne congelada: permitió usarlo para carne fresca o refrigerada mientras durara la restricción sanitaria de Chile.", "Protocolos 2 y 29"),
             ("298", "productos con arancel residual de Paraguay", "Paraguay cobraba a Chile un arancel propio (Lista de Adecuación) para 298 productos, por ejemplo 27% para la carne en 1996; bajó año a año hasta 0% en 2006.", "Anexo 12, Paraguay"),
-            ("50%", "márgenes iniciales de 1996", "En el Anexo 10, Chile dio a Paraguay márgenes iniciales de 50% o 34% para 243 productos (aves, huevos, tomates, avena y otros); Paraguay dio a Chile 30% o 12% para 95. Hoy todos tienen 100%.", "Anexo 10")],
+            ("50%", "márgenes iniciales de 1996", "En el Anexo 10, Chile dio a Paraguay márgenes iniciales de 50% o 34% para 243 productos (aves, huevos, tomates, avena y otros); Paraguay dio a Chile 30% o 12% para 95. Hoy todos tienen 100%.", "Anexo 10"),
+            ("0%", "mercaderías usadas", "No se benefician del Programa de Liberación. La ALADI registra sin preferencia los neumáticos usados (4012.20.00) y la ropa y otros artículos usados (6309.00.00).", "Acuerdo, artículo 2, literal l; consolidado de preferencias de la ALADI")],
         despues_uso=VIG35, aranceles=ARANCELES_CHILE,
         productos=BUSCA.format(texto="Requisitos específicos de origen del régimen vigente (Protocolo 69): los que valen para todas las Partes y los especiales para lo que Paraguay exporta a Chile.", ej="soja, 3923, prendas"),
         script="""<script>
@@ -403,13 +411,20 @@ window.PRODUCTOS = {archivo: "origen.json", columnas: ["Código", "Producto", "L
         grupos=["Acuerdo", "Normas de Paraguay", "Anexos del Programa de Liberación", "Origen y controversias", "Protocolos adicionales", "Guías de otros países"],
         descargas=[("Requisitos específicos de origen (805)", "tablas/requisitos_especificos_origen"),
                    ("Origen diferenciado Paraguay a Chile (194 productos)", "tablas/origen_diferenciado_paraguay_a_chile"),
-                   ("Vigencia de los Protocolos 61 a 69 y normas de Paraguay", "tablas/vigencia_protocolos_61_69"),
+                   ("Vigencia de los 69 protocolos entre Paraguay y Chile", "tablas/vigencia_protocolos"),
+                   ("Normas con las que Paraguay incorporó el Acuerdo y sus protocolos", "tablas/normas_paraguay"),
                    ("Márgenes iniciales de Chile a Paraguay en 1996 (Anexo 10, 243 productos)", "tablas/chile_a_paraguay_margenes_iniciales_1996"),
                    ("Márgenes iniciales de Paraguay a Chile en 1996 (Anexo 10, 95 productos)", "tablas/paraguay_a_chile_margenes_iniciales_1996"),
                    ("Lista de Adecuación de Paraguay: arancel para Chile año por año, 1996–2006 (Anexo 12, 298 productos)", "tablas/paraguay_lista_adecuacion_anexo12"),
-                   ("Nomenclatura NALADISA 2012 del Protocolo 60 con la preferencia de Chile: 6.811 códigos, todos con 100% (planilla de Brasil, descripciones en portugués)", "tablas/naladisa_2012_preferencias_chile")],
-        como="<p>Se tomaron los 131 archivos que publica la <b>ALADI</b> para el ACE 35, sin copias repetidas. 88 tienen texto y se leyeron con <code>pdftotext</code>; 43 eran imágenes escaneadas (casi todo lo de 1996 a 1998: 2.942 páginas) y se leyeron con OCR (<code>tesseract</code>). Las tablas del Régimen de Origen se leyeron celda por celda (<code>pdfplumber</code>): los 805 requisitos del Apéndice 1 están numerados del 1 al 805 sin huecos.</p>"
-             "<p>Se sumaron después el Anexo 9 y el Protocolo sobre Integración Física (escaneados, con OCR), las 72 fichas de la ALADI (que solo llegan hasta el Protocolo 60) y las páginas de la Aduana de Chile y del Ministerio de Relaciones Exteriores de Paraguay. Dos anexos del Protocolo 30 (Anexos II y V) dan error 404 en la ALADI; se usaron copias que ya estaban reunidas.</p><p>Siete documentos se tomaron del <b>SICE de la OEA</b>, que los publica como texto y no como imagen: el Anexo 4 (autopartes de Paraguay), las listas de Adecuación del Anexo 12 de los cuatro países, las notas complementarias de Paraguay y el Anexo 15, que no está en la ALADI (hay además una copia escaneada en portugués). Las listas del Anexo 10 se tomaron completas del SICE: lo que Chile dio a Paraguay (243 productos) y lo que Paraguay dio a Chile (95). La lectura anterior con OCR tenía productos de menos y márgenes equivocados.</p><p>De la página del ACE 35 en Siscomex (Brasil) se sumaron la ficha técnica y el manual del régimen de origen (en portugués), la Decisión N° 02/2024 de la Comisión Administradora del Acuerdo de Libre Comercio Brasil–Chile (escaneada, con OCR) y la planilla de preferencias en NALADISA 2012, que confirma que los 6.811 códigos tienen 100%.</p><p>El Anexo 15 Lista las normas del MERCOSUR sobre transporte vigentes en 1996; la Comisión Administradora debía identificar cuáles aplicar también con Chile (Artículo 38 del Acuerdo). Los textos base de los Protocolos 21, 31, 39, 52 y 53 tampoco, pero sí sus versiones rectificadas, que son las vigentes.</p>"),
+                   ("Nomenclatura NALADISA 2012 del Protocolo 60 con la preferencia de Chile: 6.811 códigos con 100% (planilla de Brasil, descripciones en portugués; una columna aclara los 2 de mercaderías usadas)", "tablas/naladisa_2012_preferencias_chile")],
+        nota_docs="Cada documento lleva sus fechas (firma, depósito y la del encabezado), su vigencia según la ALADI, cómo se obtuvo el texto y el enlace al original. Los que dicen «leído con OCR, sin comprobar» estaban escaneados y pueden tener errores de lectura; ante cualquier duda, vale el original de la ALADI.",
+        como="<p>Los textos salen de los archivos que publica la <b>ALADI</b> para el ACE 35, sin copias repetidas. Los que tienen texto se leyeron con <code>pdftotext</code> y se compararon con el PDF. Los demás son imágenes escaneadas, sobre todo los de 1996 a 1998.</p>"
+             "<p><b>Escaneados con doble control:</b> el Acuerdo, los Protocolos 1 a 13 y las páginas escaneadas de cinco actas de rectificación se leyeron dos veces con OCR y se comprobaron con la imagen de cada página. El Acuerdo Comercial Chile–Paraguay (Protocolo 66) también está escaneado en la ALADI: se usa la copia digital que publica el World Trade Institute, comparada página por página con dos lecturas del original.</p>"
+             "<p><b>Escaneados sin comprobar:</b> las listas de 1996 y sus actas de rectificación, las notas complementarias, los Anexos 9, 13 y 14, el Protocolo sobre Integración Física y los Protocolos 14, 61 y 64. Llevan un aviso en la lista y al comienzo del texto.</p>"
+             "<p>Las tablas del Régimen de Origen se leyeron celda por celda (<code>pdfplumber</code>): los 805 requisitos del Apéndice 1 están numerados del 1 al 805 sin huecos. Las fechas, la vigencia y la síntesis de cada protocolo salen de las fichas de la ALADI.</p>"
+             "<p>Del <b>SICE de la OEA</b> se tomaron el Anexo 4 (autopartes de Paraguay), las listas de Adecuación del Anexo 12 de los cuatro países, las notas complementarias de Paraguay, el Anexo 15 y las listas del Anexo 10 entre Chile y Paraguay (243 y 95 productos). El Anexo 15 enumera las normas del MERCOSUR sobre transporte vigentes en 1996; la Comisión Administradora debía identificar cuáles aplicar también con Chile (Artículo 38 del Acuerdo).</p>"
+             "<p>De la página del ACE 35 en <b>Siscomex</b> (Brasil) son la ficha técnica y el manual del régimen de origen (en portugués), la Decisión N° 02/2024 de la Comisión Administradora del Acuerdo de Libre Comercio Brasil–Chile y la planilla de preferencias en NALADISA 2012, que pone 100% en sus 6.811 códigos. El consolidado de preferencias de la ALADI registra 100% en todos menos dos, los de mercaderías usadas.</p>"
+             "<p>De los Protocolos 21, 31, 39, 52 y 53 está la versión rectificada, que es la que publica la ALADI. Dos anexos del Protocolo 30 (II y V) dan error 404 en la ALADI; se usaron copias que ya estaban reunidas.</p>"),
     dict(
         carpeta="ace58", aranceles=aranceles.seccion("peru", "Perú", "ace58", DOCS, "Perú tiene uno de los aranceles más bajos de la región: 2,3% de promedio, dos de cada tres productos entran libres para todos y ninguno paga más de 11%. Por eso la preferencia del ACE 58 le da a Paraguay poca ventaja frente a otros proveedores, salvo en prendas, calzado y textiles, donde Perú cobra 11%.", tarjetas_peru), despues_uso=bilaterales("ace58_peru", "Perú", "ace58") + "\n<h2>Cuánto tardó el libre comercio con Perú</h2>\n" + dw("qr1AB", "Desgravación del acuerdo con Perú", 520), uso=uso.seccion("PE", "Perú", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011."), sigla="ALADI/AAP.CE/58", nombre="MERCOSUR–Perú", socio="Perú",
         titulo="ACE 58 MERCOSUR–Perú: texto completo y preferencias producto por producto para Paraguay",
