@@ -181,6 +181,8 @@ def documentos_ace59(orden, cat=None):
         for r in ds.itertuples():
             nombre = f'<span class="oculto"> {e(r.TITULO)}</span>'
             rotulo = next((n for d, n in ROTULOS if d in r.ENLACE_ORIGINAL), "")
+            if "aladi.org" in r.ENLACE_ORIGINAL and r.ENLACE_ORIGINAL.lower().endswith((".xls", ".xlsx")):
+                rotulo = rotulo.replace("(PDF)", "(Excel)")
             original = f'<a href="{e(r.ENLACE_ORIGINAL)}">{rotulo}{nombre}</a>' if r.ENLACE_ORIGINAL else ""
             ficha = f'<a href="{e(r.ENLACE_FICHA)}">Ficha de la ALADI{nombre}</a>' if r.ENLACE_FICHA else ""
             pag = f"{r.PAGINAS} pág." if r.PAGINAS else ""
@@ -894,7 +896,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NCM 2017", "Produc
             ("Sin listas", "el ACE 76 no baja aranceles por sí solo", "Reúne los acuerdos que Panamá tenga o firme con cada Estado Parte y con el MERCOSUR, y prevé negociaciones periódicas para ampliarlos. En la ALADI no encontré un acuerdo bilateral de este tipo entre Panamá y Paraguay.", "ACE 76, Artículo 2; consulta de acuerdos de la ALADI (24/12/2026)"),
             ("155", "productos libres en Panamá", "Panamá eliminó por completo los gravámenes de una nómina de productos originarios de Paraguay: semillas de girasol, fécula de mandioca, aceites, dulces, calzado y muebles, entre otros.", "AR.AM N° 3, adhesión de Panamá, Artículo 2 y Anexo"),
             ("34%", "lo que Panamá rebaja a Paraguay", "Es el porcentaje que un país de desarrollo intermedio, como Panamá, da a un país mediterráneo de menor desarrollo económico relativo, como Paraguay. Quedan fuera 960 productos.", "AR.PAR N° 4, Segundo Protocolo Adicional, Artículo 5; adhesión de Panamá, Anexo"),
-            ("12%", "lo que Paraguay rebaja a Panamá", "Es el porcentaje que un país de menor desarrollo económico relativo da a uno de desarrollo intermedio, salvo su propia lista de excepciones, que no está en esta página.", "AR.PAR N° 4, Segundo Protocolo Adicional, Artículo 5")],
+            ("12%", "lo que Paraguay rebaja a Panamá", "Es el porcentaje que un país de menor desarrollo económico relativo da a uno de desarrollo intermedio. Quedan fuera los 1.912 productos de su lista de excepciones; el máximo permitido es 1.920.", "AR.PAR N° 4, Segundo Protocolo Adicional, Artículos 5 y 8; listas de excepciones")],
         productos=BUSCA.format(texto="Los 155 productos de Paraguay que Panamá libera por completo (AR.AM N° 3). Los códigos son NALADISA 2007.", ej="girasol, mandioca, muebles"),
         script="""<script>
 window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 2007", "Producto", "Panamá da a Paraguay"],
@@ -906,10 +908,12 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 2007", "P
         nota_docs="Cada documento lleva su enlace al original, la fecha de vigencia según la ficha de la ALADI y cómo se comprobó el texto.",
         nota_pdf="Los PDF originales no se publican aquí: están en la ALADI (ALADI/AAP.CE/76, ALADI/AR.AM/3 y ALADI/AR.PAR/4).",
         descargas=[("Nómina de 155 productos que Panamá libera a Paraguay (NALADISA 2007)", "tablas/panama_libera_a_paraguay_ar_am_3"),
-                   ("Lista de 960 productos que Panamá dejó fuera de la Preferencia Arancelaria Regional (NALADI/NCCA)", "tablas/panama_excepciones_ar_par_4")],
+                   ("Lista de 960 productos que Panamá dejó fuera de la Preferencia Arancelaria Regional (NALADI/NCCA)", "tablas/panama_excepciones_ar_par_4"),
+                   ("Lista de 1.912 productos que Paraguay dejó fuera de la Preferencia Arancelaria Regional (NALADI/NCCA)", "tablas/paraguay_excepciones_ar_par_4")],
         fuente_pie="ALADI (textos oficiales y fichas de vigencia, consultadas el 24/12/2026); IMPO, Uruguay (texto digital del ACE 76)",
         como="<p>El PDF del ACE 76 en la <b>ALADI</b> está escaneado. Se usó el texto digital que publicó Uruguay (<b>IMPO</b>, Decreto N° 59/025) y se lo comparó palabra por palabra con dos lecturas del PDF de la ALADI: no hay diferencias, fuera de los errores de lectura.</p>"
-             "<p>Los protocolos de adhesión de Panamá y sus listas salen de los PDF digitales de la ALADI. La lista de excepciones tiene 960 filas, las mismas que cuenta el Protocolo.</p>"
+             "<p>Los protocolos de adhesión de Panamá y sus listas salen de los PDF digitales de la ALADI. La lista de excepciones de Panamá tiene 960 filas, las mismas que cuenta el Protocolo.</p>"
+             "<p>La lista de excepciones de Paraguay sale de la <a href=\"http://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/Regionales/ES/04/web/Lista.xlsx\">planilla de la ALADI</a> con las listas de todos los países, que la Secretaría General armó con las notas que enviaron los países. En esa planilla, los 960 códigos de Panamá son los mismos que los del Protocolo.</p>"
              "<p>Los porcentajes de la Preferencia Arancelaria Regional son los del <a href=\"http://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/Regionales/es/04/AR_PAR_004_002.pdf\">Segundo Protocolo Adicional del AR.PAR N° 4</a>, leídos en la imagen de la página 2. La rebaja se calcula sobre el arancel general.</p>"),
     dict(
         carpeta="sacu", sigla="Ley N° 4.560/2012", nombre="MERCOSUR–SACU", socio="la SACU", titulo_linea="De la firma a la vigencia",
