@@ -13,7 +13,6 @@ a { color:var(--link); }
 .aviso-top { background:var(--panel); border-bottom:1px solid var(--line); color:var(--text2); font-size:13.5px; text-align:center; padding:7px 16px; }
 header { background:linear-gradient(120deg,var(--hero1),var(--hero2)); padding:30px 0 26px; }
 .marca { display:flex; gap:12px; align-items:center; margin-bottom:14px; font-size:14px; }
-.marca img { width:44px; height:44px; }
 h1 { font-size:clamp(26px,4.6vw,38px); line-height:1.12; margin:0 0 10px; }
 h1 em { font-style:normal; color:var(--pink); }
 h2 { font-size:clamp(21px,3.4vw,26px); line-height:1.2; margin:42px 0 10px; }
