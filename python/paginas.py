@@ -257,7 +257,7 @@ def pagina(a):
 <h2>{a.get("titulo_linea", "De la firma al libre comercio")}</h2>
 {tl}
 
-<h2>Disposiciones especiales para Paraguay</h2>
+<h2>{a.get("titulo_disp", "Disposiciones especiales para Paraguay")}</h2>
 <div class="disp">{disp}</div>
 {a.get("uso", "")}
 {f'<p class="note">{uso.NOTA}</p>' if a.get("uso") else ""}
@@ -272,7 +272,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace36", "ace59", "ace62", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace36", "ace54", "ace59", "ace62", "ace64", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -652,6 +652,69 @@ window.PRODUCTOS = {archivo: "preferencias.json",
              "<ul><li><b>4818.30.00</b> (manteles y servilletas), lo que da Paraguay: el Anexo I dice solo «2», sin la letra del cronograma. Todos los cronogramas 2 terminan en 90%, pero la ALADI registra 2%. Aquí queda sin definir.</li>"
              "<li><b>2921.19.00</b> (monoetilamina y trietilamina), lo que da Cuba: el Anexo II usa ese código y la ALADI lo registra como 2921.19.10. La preferencia es la misma, 100%.</li></ul>"
              "<p>El Acuerdo dejó sin efecto las preferencias de los acuerdos anteriores de cada país del MERCOSUR con Cuba: ACE 43, 44, 45 y 52 (artículo 29). Dura por tiempo indefinido (artículo 32).</p>"),
+    dict(
+        carpeta="ace54", sigla="ALADI/AAP.CE/54", nombre="MERCOSUR–México", socio="México", titulo_linea="De la firma a la entrada en vigor",
+        titulo="ACE 54 MERCOSUR–México: texto del acuerdo marco",
+        descripcion="El ACE 54 (MERCOSUR–México), acuerdo marco firmado en 2002 y vigente desde el 05/01/2006: texto completo, acta de rectificación y fechas.",
+        h1="El acuerdo marco del MERCOSUR con <em>México</em>, completo y en un solo lugar",
+        lead="El ACE 54 tiene ocho artículos: fija el objetivo de crear un Área de Libre Comercio y las reglas para negociarla. No tiene listas de productos ni baja aranceles por sí solo. "
+             "Las preferencias entre México y Paraguay están en otro acuerdo, el AAP.R N° 38 de la ALADI.",
+        kpis=[("05/07/2002", "firmado en Buenos Aires"), ("05/01/2006", "entra en vigor"),
+              ("8", "artículos, sin listas de productos"), ("AAP.R N° 38", "el acuerdo que tiene las preferencias entre México y Paraguay (no está en esta página)")],
+        linea=[("05/07/2002", "Se firma el ACE 54 en Buenos Aires.", False),
+               ("20/03/2003", "Acta de Rectificación de la ALADI: quita de los artículos 2 y 7 la mención de los Anexos I a V.", False),
+               ("05/12/2005", "Paraguay comunica a la ALADI que lo incorporó (Nota N° 215, Decreto N° 6.643).", True),
+               ("05/01/2006", "Entra en vigor el ACE 54.", True)],
+        titulo_disp="Qué dispone el acuerdo",
+        disposiciones=[
+            ("Área de Libre Comercio", "el objetivo", "Prevé crearla con la eliminación de gravámenes, restricciones y demás obstáculos al comercio recíproco.", "Artículo 1, letra a)"),
+            ("Marco", "reúne otros acuerdos", "Forman parte los acuerdos de México con cada Estado Parte del MERCOSUR, el del sector automotor y los que se celebren entre el MERCOSUR y México. Cada uno sigue sus propias reglas y dura hasta que se implemente el Acuerdo de Libre Comercio.", "Artículo 2, párrafos 1 y 3"),
+            ("Periódicas", "negociaciones para ampliar", "Desde la firma, las Partes negocian para ampliar y profundizar cualquiera de esos acuerdos.", "Artículo 2, párrafo 2"),
+            ("Comisión", "quién lo administra", "La Comisión Administradora reúne al Grupo Mercado Común y a la Secretaría de Economía de México. Se reúne dos veces al año y decide por consenso.", "Artículo 4")],
+        ejemplo="Por ejemplo: Área de Libre Comercio, sector automotor, adhesión",
+        grupos=["Acuerdo"],
+        nota_busca="Busca en el ACE 54 y en su Acta de Rectificación.",
+        nota_docs="Cada documento lleva su enlace al original y las fechas de la ficha de la ALADI.",
+        descargas=[],
+        fuente_pie="ALADI (textos oficiales y fichas de vigencia, consultadas el 24/12/2026)",
+        como="<p>Los dos textos salen de los PDF digitales de la <b>ALADI</b>, depositaria del acuerdo, y se compararon palabra por palabra con ellos.</p>"
+             "<p>El texto del ACE 54 que publica la ALADI ya incluye la rectificación de 2003. El Acta se deja aparte para que se vea qué cambió.</p>"
+             "<p>La fecha de vigencia y la norma de Paraguay son las de la <a href=\"http://www2.aladi.org/nsfaladi/textacdos.nsf/0f226c9002f6aebf03257491004226fe/6c4982455f815da30325789300485baf?OpenDocument\">ficha de la ALADI</a>. El texto del Decreto N° 6.643 no lo encontré en la búsqueda web del 24/12/2026.</p>"),
+    dict(
+        carpeta="ace64", sigla="ALADI/AAP.CE/64", nombre="Paraguay–Venezuela", socio="Venezuela", titulo_linea="Fechas del acuerdo",
+        titulo="ACE 64 Paraguay–Venezuela: texto y lista de productos",
+        descripcion="El ACE 64 (Paraguay–Venezuela), firmado en 2008: texto completo y lista de 47 productos de Paraguay. La ALADI no informa su entrada en vigor.",
+        h1="El acuerdo de Paraguay con <em>Venezuela</em>, completo y en un solo lugar",
+        lead="Venezuela se compromete a eliminar los aranceles de una lista de productos de Paraguay. <b>No consta que el acuerdo esté vigente:</b> "
+             "la ALADI no informa una fecha de entrada en vigor y su informe de 2024 lo cuenta entre los acuerdos que no entraron en vigor.",
+        kpis=[("16/08/2008", "firmado en San Pedro, Paraguay"), ("Sin fecha", "la ALADI no informa su entrada en vigor"),
+              ("33", "productos de Paraguay con desgravación total prevista"), ("14", "productos más con acceso previsto sin licencias de importación")],
+        linea=[("16/08/2008", "Se firma el acuerdo en San Pedro, Paraguay.", True),
+               ("09/02/2009", "Texto publicado por la ALADI (ALADI/AAP.CE/64).", False),
+               ("05/06/2009", "Nota venezolana a la ALADI sobre su incorporación (N° II.2.U3.E1/Rep 1434).", False)],
+        titulo_disp="Qué dispone el acuerdo",
+        disposiciones=[
+            ("Solo Venezuela", "quién da la preferencia", "Venezuela otorga a Paraguay desgravación total y acceso efectivo para los productos de la lista anexa. El acuerdo no prevé preferencias de Paraguay a Venezuela.", "Artículo 2 y lista anexa"),
+            ("33 y 14", "dos grupos de productos", "La lista tiene 33 productos con código de Venezuela y otros 14 para los que se prevé acceso efectivo, sin licencias de importación.", "Lista anexa"),
+            ("Origen", "solo productos de Paraguay", "Se aplica a los productos originarios de Paraguay según el régimen general de origen de la ALADI (Resolución 252).", "Artículo 5"),
+            ("Dos avisos", "cuándo entraría en vigor", "Rige desde que las dos Partes se comuniquen por escrito que cumplieron sus formalidades internas. En la ficha de la ALADI figura la nota de Venezuela; para Paraguay dice que no se cuenta con información.", "Artículo 6; ficha de la ALADI (24/12/2026)")],
+        despues_uso='<p>Las preferencias entre Paraguay y Venezuela del acuerdo del MERCOSUR están en la página del <a href="../ace59/">ACE 59</a>.</p>',
+        productos=BUSCA.format(texto="Los 47 productos de la lista anexa. Es lo que prevé el acuerdo: no consta que esté vigente. Los códigos son NALADISA 96.", ej="carne, girasol, 4412"),
+        script="""<script>
+window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 96", "Código de Venezuela", "Producto", "Qué prevé la lista"],
+  fila: r => [r[0], r[4] || "no figura", esc(r[1]), r[3]]};
+</script>""",
+        ejemplo="Por ejemplo: desgravación, oferta exportable, origen",
+        grupos=["Acuerdo"],
+        nota_busca="Busca en los seis artículos del acuerdo (no en la lista de productos).",
+        nota_docs="Cada documento lleva su enlace al original y las fechas de la ficha de la ALADI.",
+        descargas=[("Lista de 47 productos de Paraguay (NALADISA 96 y código de Venezuela)", "tablas/venezuela_a_paraguay_ace_64")],
+        fuente_pie="ALADI (texto oficial, ficha del acuerdo consultada el 24/12/2026 e informe ALADI/SEC/di 3242)",
+        como="<p>El texto y la lista salen del PDF digital de la <b>ALADI</b>, depositaria del acuerdo. El texto se comparó palabra por palabra y la lista se revisó contra la imagen de las páginas.</p>"
+             "<p>Algunas descripciones están cortadas en el original y se dejaron así (por ejemplo, 2306.10.00). El original trae al pie la nota «* Sujeto al déficit por estacionalidad», sin señalar a qué producto corresponde.</p>"
+             "<p><b>Vigencia:</b> la <a href=\"http://www2.aladi.org/nsfaladi/textacdos.nsf/0f226c9002f6aebf03257491004226fe/2df8425dd5723492032576aa0040dc09?OpenDocument\">ficha de la ALADI</a> dice «No se cuenta con información» para Paraguay y para la entrada en vigor. "
+             "El <a href=\"http://www2.aladi.org/biblioteca/Publicaciones/ALADI/Secretaria_General/SEC_di/3200/3242.pdf\">informe ALADI/SEC/di 3242</a> (12/02/2025) lo cuenta entre los que no entraron en vigor. "
+             "Tampoco encontré un proyecto de ley que lo apruebe en el <a href=\"https://silpy.congreso.gov.py/web/\">sistema de información del Congreso</a> (SILpy, búsqueda del 24/12/2026).</p>"),
     dict(
         carpeta="ace76", sigla="ALADI/AAP.CE/76", nombre="MERCOSUR–Panamá", socio="Panamá", titulo_linea="Del acuerdo regional al acuerdo con el MERCOSUR",
         titulo="ACE 76 MERCOSUR–Panamá: texto y preferencias que ya rigen con Paraguay",
@@ -1135,6 +1198,8 @@ def portada():
                 ("ace36", "ACE 36", "MERCOSUR–Bolivia", "Texto, anexos y 34 protocolos, con la vigencia de cada uno para Paraguay.", "Texto"),
                 ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto"),
                 ("ace62", "ACE 62", "MERCOSUR–Cuba", "Texto, anexos y la preferencia de cada producto entre Paraguay y Cuba.", "Texto y preferencias"),
+                ("ace54", "ACE 54", "MERCOSUR–México", "Acuerdo marco vigente desde 2006: objetivos y reglas para negociar, sin listas de productos.", "Texto"),
+                ("ace64", "ACE 64", "Paraguay–Venezuela", "Texto y lista de 47 productos de Paraguay (firmado en 2008; la ALADI no informa su entrada en vigor).", "Texto y lista"),
                 ("ace76", "ACE 76", "MERCOSUR–Panamá", "Acuerdo marco vigente desde 2026 y las preferencias que ya rigen entre Panamá y Paraguay por la ALADI.", "Texto y preferencias"),
                 ("ue", "Unión Europea", "MERCOSUR–Unión Europea", "Acuerdo Interino de Comercio: texto completo y los cronogramas de desgravación en tablas, con el arancel de partida de Paraguay.", "Texto y listas"),
                 ("singapur", "Singapur", "MERCOSUR–Singapur", "Texto en español de la Ley N° 7.522/2025, vigente para Paraguay desde el 01/02/2026, y el cronograma de cada producto.", "Texto y listas"),
@@ -1153,7 +1218,7 @@ def portada():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Textos de los acuerdos comerciales de Paraguay</title>
-<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36, 59, 62 y 76), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
+<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36, 59, 62, 54, 64 y 76), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="{URL}">
 <meta property="og:type" content="website">
@@ -1385,7 +1450,7 @@ def main():
             a |= {k: con_cifras(a[k], c) for k in ("disposiciones", "productos", "nota_busca", "como")}
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace64", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")
