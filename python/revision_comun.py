@@ -42,6 +42,8 @@ def aplicar(carpeta):
 
     docs, textos = [], []
     for r in cat.itertuples():
+        if r.LECTURA.startswith("no transcripta"):   # solo el enlace al original
+            continue
         if r.LECTURA.startswith("en tabla: "):
             assert (salida / "tablas" / (r.LECTURA.removeprefix("en tabla: ") + ".xlsx")).exists()
             continue

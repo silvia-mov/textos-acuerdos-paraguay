@@ -272,7 +272,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace36", "ace54", "ace59", "ace62", "ace64", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace36", "ace54", "ace59", "ace62", "ace64", "ace13", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -715,6 +715,50 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 96", "Có
              "<p><b>Vigencia:</b> la <a href=\"http://www2.aladi.org/nsfaladi/textacdos.nsf/0f226c9002f6aebf03257491004226fe/2df8425dd5723492032576aa0040dc09?OpenDocument\">ficha de la ALADI</a> dice «No se cuenta con información» para Paraguay y para la entrada en vigor. "
              "El <a href=\"http://www2.aladi.org/biblioteca/Publicaciones/ALADI/Secretaria_General/SEC_di/3200/3242.pdf\">informe ALADI/SEC/di 3242</a> (12/02/2025) lo cuenta entre los que no entraron en vigor. "
              "Tampoco encontré un proyecto de ley que lo apruebe en el <a href=\"https://silpy.congreso.gov.py/web/\">sistema de información del Congreso</a> (SILpy, búsqueda del 24/12/2026).</p>"),
+    dict(
+        carpeta="ace13", sigla="ALADI/AAP.CE/13", nombre="Argentina–Paraguay (sector automotor)", socio="Argentina", titulo_linea="Del acuerdo de 1989 al acuerdo automotor",
+        titulo="ACE 13 Argentina–Paraguay: acuerdo automotor, cupos y lista de 653 productos",
+        descripcion="El ACE 13 (Argentina–Paraguay) y su acuerdo automotor, vigente desde el 01/04/2020: texto completo, 653 productos con su requisito de origen y el cupo de autopartes hasta 2025.",
+        h1="El acuerdo automotor de Paraguay con <em>Argentina</em>, completo y en un solo lugar",
+        lead="Vehículos, máquinas agrícolas y viales, y autopartes: 653 productos que se comercian sin arancel entre los dos países si cumplen el requisito de origen. "
+             "El acuerdo automotor es el Segundo Protocolo Adicional del ACE 13, que se firmó en 1989 y tuvo sus propias listas de productos.",
+        kpis=[("01/04/2020", "entra en vigor el acuerdo automotor"), ("653", "productos: 561 autopartes y 92 vehículos y máquinas"),
+              ("100%", "de preferencia en los dos sentidos si se cumple el origen"),
+              ("2026", "termina el cupo para autopartes de Paraguay con contenido regional reducido: el cuadro dice «Libre comercio»")],
+        linea=[("28/11/1989", "Se firma en Asunción el ACE 13.", False),
+               ("02/07/1990", "Listas iniciales de productos, con las preferencias de cada país (Primer Protocolo de 1990).", False),
+               ("06/11/1992", "Listas adaptadas a la nomenclatura NALADISA (Protocolo de Adecuación).", False),
+               ("27/12/1994", "Controles nuevos y sanciones para los certificados de origen (Primer Protocolo de 1994).", False),
+               ("25/10/2019", "Se firma en Asunción el acuerdo automotor.", False),
+               ("01/04/2020", "Entra en vigor el acuerdo automotor (Paraguay: Decreto N° 3.369).", True),
+               ("01/01/2026", "Libre comercio para las autopartes de Paraguay: termina el cupo con contenido regional reducido.", True)],
+        titulo_disp="Lo principal del acuerdo automotor",
+        disposiciones=[
+            ("100%", "de preferencia, sin arancel", "Vale en los dos sentidos para los productos automotores nuevos que cumplan el origen. La única excepción fue el código 8703.33.90: 50% en 2020, 75% en 2021 y 100% desde 2022.", "Segundo Protocolo, Artículo 3 del acuerdo automotor"),
+            ("50%", "de contenido regional mínimo del MERCOSUR", "Es la regla general. Para las autopartes, a más tardar desde el 01/01/2023 se usa el requisito de cada código del Apéndice II.", "Artículo 4"),
+            ("USD 45 millones", "por año, de 2021 a 2025", "Dentro de este cupo, las autopartes hechas en Paraguay entraban a Argentina con menos contenido regional: de 41% en 2021 a 47% en 2025. Desde 2026 el cuadro dice «Libre comercio» y se aplica el requisito del Apéndice II.", "Artículo 5"),
+            ("Vehículos usados", "qué dice sobre Paraguay", "Paraguay revisará su política de importación de vehículos usados, según lo que se acuerde en el régimen automotor del MERCOSUR y con normas ambientales, de salud pública y de seguridad.", "Artículo 7"),
+            ("Origen", "el mismo certificado del MERCOSUR", "En observaciones se escribe «ACE No. 13 - Automotor». En lo demás se aplican las reglas de origen del MERCOSUR.", "Artículo 9"),
+            ("Comité Automotor", "sigue el acuerdo", "Puede cambiar la lista de productos, actualizar el contenido regional y proponer cupos mayores. También es donde se consultan las diferencias entre las partes.", "Artículos 1, 5, 12 y 13")],
+        productos=BUSCA.format(texto="Los 653 productos del acuerdo automotor. Con el requisito de origen cumplido, la preferencia es 100% en los dos sentidos. Muchos se llaman «Los demás»: en ese caso conviene buscar por los primeros números del código (NCM 2017).", ej="cinturones, 8708, cables"),
+        script="""<script>
+window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NCM 2017", "Producto", "Grupo", "Requisito de origen"],
+  fila: r => [r[0], esc(r[1]), r[3], esc(r[4])]};
+</script>""",
+        ejemplo="Por ejemplo: vehículos usados, certificado de origen, Comité Automotor",
+        grupos=["Segundo Protocolo Adicional (sector automotor)", "Acuerdo de 1989", "Protocolos y actas de 1990 a 1994", "Listas de productos de 1990 y 1992"],
+        nota_busca="Busca en el acuerdo, sus protocolos y sus actas (no en las listas de productos).",
+        nota_docs="Cada documento lleva su enlace al original, las fechas de la ficha de la ALADI y cómo se obtuvo el texto. Las listas de 1990 y 1992 están escaneadas con letra poco clara: se enlazan al original y no se pasaron a tabla para no publicar errores.",
+        descargas=[("Lista de 653 productos: grupo, observación y requisito de origen (NCM 2017)", "tablas/productos_ace_13"),
+                   ("Cupo de autopartes y contenido regional por año, y preferencia del código 8703.33.90", "tablas/cupos_y_origen_ace_13")],
+        fuente_pie="ALADI (textos oficiales, fichas de vigencia y ficha descriptiva, consultadas el 24/12/2026) y Ministerio de Industria y Comercio (Circular VMCS/DGCE/DOCE N° 06/2024)",
+        como="<p>Los PDF de la <b>ALADI</b>, depositaria del acuerdo, están escaneados. Los textos se transcribieron mirando la imagen de cada página y se compararon con una lectura con OCR.</p>"
+             "<p><b>Control de la lista:</b> cada celda se leyó tres veces y las dudas se resolvieron con la imagen. Los 561 códigos de autopartes son los mismos en el Apéndice I y en el Apéndice II. Las descripciones son las del PDF. "
+             "El requisito «ICR de 50%» de los 92 vehículos y máquinas no está en la lista: es la regla general del Artículo 4. ICR es el índice de contenido regional.</p>"
+             "<p><b>Cupo de autopartes:</b> el cuadro del Artículo 5 se comparó con la <a href=\"https://www.mic.gov.py/wp-content/uploads/2024/09/CIRCULAR-ACE-13-ARGENTINA_AUTOPARTES_texto.pdf\">Circular VMCS/DGCE/DOCE N° 06/2024</a> del Ministerio de Industria y Comercio, que explica cómo llenar el certificado de origen: coincide.</p>"
+             "<p><b>Vigencia:</b> la fecha es la de la <a href=\"https://www2.aladi.org/nsfaladi/textacdos.nsf/0f226c9002f6aebf03257491004226fe/7e1f2e3cddafb696032567ec007c6823?OpenDocument\">ficha de la ALADI</a>. También la da la <a href=\"https://www.boletinoficial.gob.ar/detalleAviso/primera/227312/20200330\">Circular 1/2020 de la AFIP</a> (Argentina).</p>"
+             "<p><b>Por qué 653 y no 442:</b> la <a href=\"https://www2.aladi.org/SitioALADI/documentos/FichasDescriptivasAcuerdos/FD_AAP.CE_13_automotor_Argentina_Paraguay.pdf\">ficha descriptiva de la ALADI</a> cuenta 442 ítems de otra nomenclatura (NALADISA 2017). Acá se cuentan los códigos NCM que figuran en el protocolo.</p>"
+             "<p>El acuerdo automotor rige por tiempo indefinido. Cuando entre en vigor la política automotriz del MERCOSUR, sus reglas pasarán al ACE 18 (Artículo 14).</p>"),
     dict(
         carpeta="ace74", sigla="ALADI/AAP.CE/74", nombre="Brasil–Paraguay (sector automotor)", socio="Brasil", titulo_linea="De la firma al cupo de maquila de 2027",
         titulo="ACE 74 Brasil–Paraguay: acuerdo automotor, cupos y lista de 734 productos",
@@ -1240,6 +1284,7 @@ def portada():
                 ("ace62", "ACE 62", "MERCOSUR–Cuba", "Texto, anexos y la preferencia de cada producto entre Paraguay y Cuba.", "Texto y preferencias"),
                 ("ace54", "ACE 54", "MERCOSUR–México", "Acuerdo marco vigente desde 2006: objetivos y reglas para negociar, sin listas de productos.", "Texto"),
                 ("ace64", "ACE 64", "Paraguay–Venezuela", "Texto y lista de 47 productos de Paraguay (firmado en 2008; la ALADI no informa su entrada en vigor).", "Texto y lista"),
+                ("ace13", "ACE 13", "Argentina–Paraguay, sector automotor", "Texto, 653 productos con su requisito de origen y el cupo de autopartes hasta 2025.", "Texto y lista"),
                 ("ace74", "ACE 74", "Brasil–Paraguay, sector automotor", "Texto, 734 productos con su requisito de origen y los cupos de autopartes, autos y maquila.", "Texto y lista"),
                 ("ace76", "ACE 76", "MERCOSUR–Panamá", "Acuerdo marco vigente desde 2026 y las preferencias que ya rigen entre Panamá y Paraguay por la ALADI.", "Texto y preferencias"),
                 ("ue", "Unión Europea", "MERCOSUR–Unión Europea", "Acuerdo Interino de Comercio: texto completo y los cronogramas de desgravación en tablas, con el arancel de partida de Paraguay.", "Texto y listas"),
@@ -1259,7 +1304,7 @@ def portada():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Textos de los acuerdos comerciales de Paraguay</title>
-<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36, 59, 62, 54, 64, 74 y 76), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
+<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36, 59, 62, 54, 64, 13, 74 y 76), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="{URL}">
 <meta property="og:type" content="website">
@@ -1491,7 +1536,7 @@ def main():
             a |= {k: con_cifras(a[k], c) for k in ("disposiciones", "productos", "nota_busca", "como")}
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace64", "ace74", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace64", "ace13", "ace74", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")
