@@ -167,7 +167,8 @@ def documentos_ace58(orden):
 
 
 ROTULOS = (("aladi.org", "Original ALADI (PDF)"), ("sice.oas.org", "Página del SICE"), ("tlc.gov.co", "Página del Ministerio de Comercio de Colombia"),
-           ("gacetaoficial", "Gaceta Oficial"), ("gov.br", "Página de Siscomex"), ("justia.com", "Texto en Justia Paraguay"))
+           ("gacetaoficial", "Gaceta Oficial"), ("gov.br", "Página de Siscomex"), ("justia.com", "Texto en Justia Paraguay"),
+           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"))
 
 
 def documentos_ace59(orden, cat=None):
@@ -185,6 +186,11 @@ def documentos_ace59(orden, cat=None):
             pag = f"{r.PAGINAS} pág." if r.PAGINAS else ""
             if r.LECTURA.startswith("no transcripta"):
                 li.append(f'<li><span>{e(r.TITULO)}<div class="det">no transcripta · {original}</div></span></li>')
+                continue
+            if r.LECTURA.startswith("en tabla: "):
+                f = "tablas/" + r.LECTURA.removeprefix("en tabla: ")
+                li.append(f'<li><span><a href="{f}.xlsx" download>{e(r.TITULO)}</a><div class="det">{e(r.SINTESIS)}<br>lista · {r.PAGINAS} pág. · Tabla: {e(r.REVISION)}<br>'
+                          f'<a href="{f}.csv" download>Descargar CSV{nombre}</a> · <a href="{f}.xlsx" download>Descargar Excel{nombre}</a> · {original}</div></span></li>')
                 continue
             fechas = " · ".join(f"{n}: {v}" for n, v in (("Firma", r.FECHA_FIRMA), ("Depósito en la ALADI", r.FECHA_DEPOSITO),
                                                          ("Fecha del encabezado", r.FECHA_ENCABEZADO)) if v)
@@ -266,7 +272,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62", "sacu") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -624,15 +630,17 @@ window.PRODUCTOS = {archivo: "preferencias.json",
              "<li><b>2921.19.00</b> (monoetilamina y trietilamina), lo que da Cuba: el Anexo II usa ese código y la ALADI lo registra como 2921.19.10. La preferencia es la misma, 100%.</li></ul>"
              "<p>El Acuerdo dejó sin efecto las preferencias de los acuerdos anteriores de cada país del MERCOSUR con Cuba: ACE 43, 44, 45 y 52 (artículo 29). Dura por tiempo indefinido (artículo 32).</p>"),
     dict(
-        carpeta="sacu", sigla="Ley N° 4.560/2012", nombre="MERCOSUR–SACU", socio="la SACU",
+        carpeta="sacu", sigla="Ley N° 4.560/2012", nombre="MERCOSUR–SACU", socio="la SACU", titulo_linea="De la firma a la vigencia",
         uso=uso.seccion("ZA", "Sudáfrica", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011. Botsuana, Lesoto, Namibia y Esuatini no figuran en estos datos."),
         titulo="Acuerdo MERCOSUR–SACU: texto completo y anexos en español",
         descripcion="El Acuerdo Preferencial de Comercio entre el MERCOSUR y la Unión Aduanera de África del Sur (Sudáfrica, "
                     "Botsuana, Lesoto, Namibia y Esuatini), con sus 7 anexos, tal como lo aprobó Paraguay por la Ley N° 4.560/2012.",
         h1="El acuerdo del MERCOSUR con la <em>Unión Aduanera de África del Sur</em>, completo y en un solo lugar",
-        lead="El texto del Acuerdo y sus 7 anexos, tomados de la Ley N° 4.560/2012 de Paraguay (Biblioteca y Archivo Central del Congreso) y pasados a texto. "
+        lead="El texto del Acuerdo y sus 7 anexos, que Paraguay aprobó por la Ley N° 4.560/2012, y la preferencia de cada producto entre Paraguay y la SACU. "
              "La SACU reúne a Sudáfrica, Botsuana, Lesoto, Namibia y Esuatini (antes Suazilandia).",
-        kpis=[("15/12/2008", "firmado por el MERCOSUR en Salvador (Brasil); la SACU firmó en Maseru (Lesoto) el 3/4/2009"),
+        kpis=[("1.059", "productos en los que la SACU da una preferencia a Paraguay (467 con 100%)"),
+              ("1.038", "productos en los que Paraguay da una preferencia a la SACU (764 con 100%)"),
+              ("15/12/2008", "firmado por el MERCOSUR en Salvador (Brasil); la SACU firmó en Maseru (Lesoto) el 3/4/2009"),
               ("23/01/2012", "promulgada la Ley N° 4.560, que lo aprueba en Paraguay"),
               ("01/04/2016", "entra en vigor, según el MRE de Paraguay y la Cancillería argentina"), kpi_uso("ZA", "Sudáfrica")],
         linea=[("16/12/2004", "Entendimiento de Belo Horizonte entre la SACU y el MERCOSUR sobre la conclusión del Acuerdo.", False),
@@ -643,20 +651,40 @@ window.PRODUCTOS = {archivo: "preferencias.json",
                ("01/04/2016", "Entra en vigor: 30 días después de la última notificación de ratificación (Artículo 36).", False),
                ("2026", "Primeras ventas de Paraguay a Sudáfrica con la preferencia según la DNIT.", True)],
         disposiciones=[
-            ("Depositario", "Paraguay guarda el Acuerdo por el MERCOSUR", "El Gobierno de Paraguay es el depositario por el MERCOSUR y, con la Secretaría de la SACU, notifica la fecha de entrada en vigor.", "Acuerdo, Artículos 40 y 41"),
+            ("Depósito", "Paraguay guarda el Acuerdo por el MERCOSUR", "El Gobierno de Paraguay es el depositario por el MERCOSUR y, con la Secretaría de la SACU, notifica la fecha de entrada en vigor.", "Acuerdo, Artículos 40 y 41"),
+            ("Soja, carne y aceites", "cupos propios de Paraguay", "La SACU rebaja 25% del arancel dentro de cupos para Paraguay: soja (10.000 t), aceite de soja (5.000 t), aceite de girasol (4.000 t) y carne bovina deshuesada congelada (250 t por año).", "Anexo II"),
+            ("Trigo duro", "preferencia solo para Paraguay", "La SACU rebaja 50% del arancel del trigo duro de Paraguay, sin límite de cantidad.", "Anexo II"),
+            ("Ropa de algodón", "solo Paraguay y Uruguay", "Conjuntos y pantalones para hombres, vestidos y camisas de punto, de algodón: 10% de rebaja desde el 1/1/2011, según el Anexo.", "Anexo II"),
             ("Industrias nacientes", "consultas si afectan a Paraguay", "Botsuana, Lesoto, Namibia y Esuatini pueden aplicar derechos para proteger industrias nacientes; si afectan las exportaciones preferenciales de Paraguay o Uruguay, deben notificar y abrir consultas.", "Acuerdo, Artículo 6, inciso e)"),
             ("MIC", "emite los certificados de origen", "En Paraguay, la autoridad para los certificados de origen del Acuerdo es el Ministerio de Industria y Comercio.", "Anexo III, Artículo 1"),
             ("Inglés", "el texto que prevalece", "El Acuerdo se firmó en español, portugués e inglés; en caso de duda, prevalece el inglés.", "Acuerdo, cierre")],
+        productos=BUSCA.format(texto="La preferencia es la parte del arancel que se descuenta: con 100%, no se paga arancel. Los códigos son de 2007, cuando se armaron las listas, y no siempre coinciden con los actuales. "
+                               "La lista de la SACU está en inglés: en ella conviene buscar por código. Entre paréntesis va la traducción de los productos con un trato propio para Paraguay.", ej="1201, 0202, 1507, cuero, papel"),
+        script="""<script>
+const nota = {"Margin of preference is applicable to Argentina and Brazil only": "Solo para Argentina y Brasil", "Margin of preference is applicable to Brazil only": "Solo para Brasil",
+  "Preference to Paraguay only, without quantitative restriction.": "Solo para Paraguay, sin límite de cantidad"};
+const trad = n => nota[n] || (/1 January 2011/.test(n) ? "Solo para Paraguay y Uruguay, desde el 1/1/2011" : /2,4-dichloro/.test(n) ? "100% si el principio activo es 2,4-D (ácido 2,4-diclorofenoxiacético) o sus derivados" : "");
+window.PRODUCTOS = {archivo: "preferencias.json",
+  columnas: ["Código", "Producto", "Quién da la preferencia", "Preferencia"],
+  fila: r => [r[0], esc(r[1]), r[2] ? "Paraguay a la SACU" : "La SACU a Paraguay",
+    (r[3] ? `<b>${r[3]}%</b>` : "<b>Sin preferencia</b>") + `<br><span class="chica">${r[4] ? "Cupo de Paraguay: " + esc(r[4]) : esc(trad(r[5]))}</span>`]};
+</script>""",
         ejemplo="Por ejemplo: salvaguardia, certificado de origen, zonas francas, industrias nacientes",
         grupos=["Acuerdo", "Ley paraguaya", "Listas de preferencias", "Régimen de origen", "Otros anexos"],
-        descargas=[],
-        nota_docs="El Acuerdo y la ley se tomaron del texto que publica la BACN; los anexos, del PDF escaneado, con OCR: su texto puede tener errores de lectura. Ante cualquier duda, vale el original.",
-        nota_pdf='El PDF original no se publica aquí: está en la <a href="https://www.bacn.gov.py/leyes-paraguayas/3858/">Biblioteca y Archivo Central del Congreso (BACN)</a>.',
-        fuente_pie="Ley N° 4.560/2012, Biblioteca y Archivo Central del Congreso de la Nación (BACN); fecha de vigencia: Ministerio de Relaciones Exteriores (tratado N° 1118) y Cancillería argentina",
+        descargas=[("Anexo I: lo que cada país del MERCOSUR otorga a la SACU (1.052 productos)", "tablas/anexo_i_mercosur_otorga_a_sacu"),
+                   ("Anexo II: lo que la SACU otorga al MERCOSUR y a Paraguay (1.064 productos)", "tablas/anexo_ii_sacu_otorga_al_mercosur"),
+                   ("Requisitos específicos de origen (Apéndice II del Anexo III, 265 filas)", "tablas/requisitos_origen")],
+        nota_docs="Cada documento tiene el enlace a su fuente y dice cómo se comprobó. Ante cualquier duda, vale el original.",
+        nota_pdf='El PDF de la ley no se publica aquí: está en la <a href="https://www.bacn.gov.py/leyes-paraguayas/3858/">Biblioteca y Archivo Central del Congreso (BACN)</a>.',
+        fuente_pie="Ley N° 4.560/2012, Biblioteca y Archivo Central del Congreso de la Nación (BACN); proyecto de ley en el Congreso de Paraguay (SILpy); Ley 18.818 de Uruguay (IMPO); listas de Brasil y de la Comisión de Comercio del MERCOSUR; fecha de vigencia: Ministerio de Relaciones Exteriores (tratado N° 1118) y Cancillería argentina",
         como="<p>La fecha de entrada en vigor (01/04/2016) es la del Sistema de Tratados del <b>Ministerio de Relaciones Exteriores</b> (tratado N° 1118, «vigente»); coincide con la Cancillería argentina y con el Decreto 8.703/2016 de Brasil.</p>"
-             "<p>Se usó la <b>Ley N° 4.560/2012</b>, con la que Paraguay aprobó el Acuerdo: 121 páginas en español con el texto y los 7 anexos. "
-             "El Acuerdo y la ley se tomaron del texto de la página de la BACN; los anexos, del PDF escaneado, leído con OCR (<code>tesseract</code>).</p>"
-             "<p>Las listas de preferencias (Anexos I y II) están en inglés y el OCR no las lee bien: por ahora no se transcriben.</p>"),
+             "<p>El Acuerdo y la <b>Ley N° 4.560/2012</b> se tomaron del texto de la página de la BACN. Los anexos de la ley están escaneados. Por eso se tomaron de dos textos digitales del mismo documento: "
+             "el <a href=\"https://silpy.congreso.gov.py/web/descarga/expediente-2316\">proyecto de ley</a> que recibió el Congreso de Paraguay y la "
+             "<a href=\"https://www.impo.com.uy/diariooficial/2012/03/12/separata.pdf\">publicación oficial de Uruguay</a> (Ley 18.818). Se compararon palabra por palabra entre sí y con la lectura de la ley; donde había una diferencia, se siguió la ley.</p>"
+             "<p>Las <b>listas de preferencias</b> (Anexos I y II) y el cuadro de requisitos de origen salen de la publicación de Uruguay, leída con un programa. Las listas están en inglés en el texto oficial. Los códigos y las preferencias se compararon con las listas que publica "
+             "<a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-sacu\">Brasil</a>. La columna de Paraguay del Anexo I se comparó además con la "
+             "<a href=\"https://documentos.mercosur.int/simfiles/docreunionanexos/74354_CCM_2019_ACTA05_ANE13_PT_Acordo_Mercosul-SACU_Lista_em_NCM_SH2017_d.xlsx\">lista de la Comisión de Comercio del MERCOSUR</a> de 2019, de donde sale también la descripción en español. "
+             "Las diferencias están en la columna OBSERVACION de cada tabla.</p>"),
     dict(
         carpeta="taiwan", sigla="Ley N° 5.932/2017", nombre="Paraguay–Taiwán", socio="Taiwán",
         titulo="Acuerdo de Cooperación Económica Paraguay–Taiwán: texto completo y listas",
@@ -794,7 +822,7 @@ window.PRODUCTOS = {archivo: "preferencias.json",
         disposiciones=[
             ("Primer paso", "hacia un área de libre comercio", "Las preferencias son fijas y solo para los productos de los Anexos I y II; el Acuerdo rige hasta que entre en vigor un área de libre comercio.", "Artículos 2, 3 y 31"),
             ("Todos los derechos", "sobre los que se aplica la preferencia", "La preferencia se descuenta de todos los derechos aduaneros vigentes al momento de importar.", "Artículo 5"),
-            ("Depositario", "Paraguay guarda el Acuerdo por el MERCOSUR", "El Gobierno de Paraguay es el depositario por el MERCOSUR y notifica a los demás la fecha de entrada en vigor.", "Artículos 33 y 34"),
+            ("Depósito", "Paraguay guarda el Acuerdo por el MERCOSUR", "El Gobierno de Paraguay es el depositario por el MERCOSUR y notifica a los demás la fecha de entrada en vigor.", "Artículos 33 y 34"),
             ("30.000 t", "cupo de aceite de soja en bruto solo para Paraguay", "India da a Paraguay un cupo anual de 30.000 toneladas de aceite de soja en bruto con un margen de preferencia del 10%. Paraguay, a su vez, ofrece cupos de 250 t de coco seco y 100 t de semillas de comino.", "Anexo II, línea 14, y Anexo I, líneas 3 y 5"),
             ("Inglés", "el texto que prevalece", "El Acuerdo se firmó en español, portugués e inglés; en caso de duda, prevalece el inglés.", "Cierre del Acuerdo")],
         ejemplo="Por ejemplo: salvaguardia, reglas de origen, Comité Conjunto, antidumping",
@@ -937,7 +965,7 @@ def portada():
                 ("israel", "Israel", "MERCOSUR–Israel", "Texto completo en español, las listas de concesiones y los cupos propios de Paraguay.", "Texto y listas"),
                 ("egipto", "Egipto", "MERCOSUR–Egipto", "Texto del Tratado en español y las listas de desgravación con la categoría de Paraguay.", "Texto y listas"),
                 ("taiwan", "Taiwán", "Paraguay–Taiwán", "Texto, la lista de 54 productos con arancel cero en Taiwán y las reglas de origen.", "Texto y listas"),
-                ("sacu", "SACU", "MERCOSUR–Unión Aduanera de África del Sur", "Texto y 7 anexos en español, de la Ley N° 4.560/2012.", "Texto")]
+                ("sacu", "SACU", "MERCOSUR–Unión Aduanera de África del Sur", "Texto, 7 anexos y la preferencia de cada producto entre Paraguay y la SACU.", "Texto y preferencias")]
     cards = "".join(f'<a class="card" href="{c}/"><div class="n">{n}</div><h3>{t}</h3><p>{d}</p><span class="est">{s}</span></a>'
                     for c, n, t, d, s in tarjetas)
     return f"""<!doctype html>

@@ -1,6 +1,6 @@
 """Arma docs/sacu: Acuerdo Preferencial de Comercio MERCOSUR–SACU, texto en español de la Ley N° 4.560/2012
 (Paraguay). La ley y el texto del Acuerdo salen de la página de la ley en la BACN (datos/sacu_bacn_ley4560.txt);
-los anexos, del PDF escaneado de la BACN leído con OCR (tesseract -l spa), una página por archivo.
+los anexos se reemplazan después por textos digitales comprobados con la ley (ver sacu_revision.py).
 Uso: python python/sacu_armar.py [carpeta_ocr]   (por defecto python/datos/sacu_ley4560_ocr, un .txt por página)"""
 import json
 import re
@@ -30,8 +30,7 @@ DOCS = [
     ("anexo_6", "Anexo VI – Medidas sanitarias y fitosanitarias (con su Apéndice I)", "Otros anexos", (108, 114), False),
     ("anexo_7", "Anexo VII – Asistencia administrativa mutua en materia aduanera", "Otros anexos", (115, 121), False),
 ]
-SIN_TRANSCRIBIR = {"anexo_1": "no transcripta: lista en inglés, el OCR no la lee bien",
-                   "anexo_2": "no transcripta: lista en inglés, el OCR no la lee bien"}
+SIN_TRANSCRIBIR = {"anexo_1": "", "anexo_2": ""}      # van como tablas: ver sacu_revision.py
 BASURA = re.compile(r"bicenten|independencia nacional|poder legislativo|^\W*ley n\W*\s*4560|p[áa]g\.?\s*n", re.I)
 
 
@@ -85,7 +84,8 @@ def main(ocr):
     (sal / "textos.json").write_text(json.dumps(textos, ensure_ascii=False), encoding="utf-8")
     (sal / "indice.json").write_text(json.dumps([{k: v for k, v in t.items() if k != "texto"} for t in textos],
                                                 ensure_ascii=False), encoding="utf-8")
-    print("sacu:", len(cat), "documentos")
+    import sacu_revision
+    sacu_revision.revisar()
 
 
 if __name__ == "__main__":
