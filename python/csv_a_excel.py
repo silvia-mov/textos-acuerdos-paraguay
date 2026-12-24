@@ -16,7 +16,7 @@ from openpyxl import load_workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
-TEXTO = re.compile(r"(?i)ncm|naladisa|codigo|código|posicion|posición|producto|capitulo|capítulo|hs|sa_|nandina|sa6|cod_|_cod|partida|^id")
+TEXTO = re.compile(r"(?i)ncm|naladisa|codigo|código|posicion|posición|producto|capitulo|capítulo|hs|sa_|nandina|sa6|cod_|_cod|partida|heading|^id")
 FUENTE = Font(name="Calibri", size=10)
 NEGRITA = Font(name="Calibri", size=10, bold=True)
 FONDO = PatternFill("solid", fgColor="DCE6E7")
