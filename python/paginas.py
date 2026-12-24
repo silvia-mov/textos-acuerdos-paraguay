@@ -272,7 +272,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace59", "ace62", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace35", "ace36", "ace59", "ace62", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -306,12 +306,11 @@ BUSCA = """<h2>Buscá un producto</h2>
 <input type="search" id="q-prod" placeholder="Escribí un código o un nombre, por ejemplo: {ej}" aria-label="Buscar un producto">
 <div class="tw"><table id="t-prod"></table></div>"""
 
-def normas_ace35():
-    d = pd.read_csv(Path(__file__).resolve().parent / "datos" / "ace35_normas_paraguay.csv", dtype=str).fillna("")
+def normas_paraguay(carpeta, nota):
+    d = pd.read_csv(Path(__file__).resolve().parent / "datos" / f"{carpeta}_normas_paraguay.csv", dtype=str).fillna("")
     filas = "".join(f'<tr><td>{e(r.NORMA)}</td><td>{e(r.FECHA)}</td><td>{e(r.QUE_INCORPORA)}</td><td class="chica">{e(r.FUENTE)}</td></tr>' for r in d.itertuples())
     return ('<h2>Las normas con las que Paraguay incorporó el Acuerdo</h2>\n'
-            '<p class="chica">El Acuerdo se aprobó por ley (Ley N° 1.038/1997, cuyo texto está en «Los documentos»); los protocolos entran por decreto. '
-            'Lista armada con las fichas de la ALADI, el buscador de decretos de la Presidencia de la República, la Gaceta Oficial y la ficha del MIC. Donde la única fuente es la ficha de la ALADI, el decreto no se encontró en el buscador de la Gaceta Oficial.</p>\n'
+            f'<p class="chica">{nota}</p>\n'
             '<div class="tw"><table><thead><tr><th>Norma</th><th>Fecha</th><th>Qué incorpora</th><th>Fuente</th></tr></thead><tbody>' + filas +
             '</tbody></table></div><p class="note">Descargar: <a href="tablas/normas_paraguay.csv" download>CSV</a> · <a href="tablas/normas_paraguay.xlsx" download>Excel</a>.</p>')
 
@@ -322,21 +321,20 @@ def kpi_uso(codigo, socio):
     return f"{uso.num(pct, 0)}%", f"de lo que Paraguay exportó a {socio} en {a} usó una preferencia (USD {uso.num(exp)} millones exportados)"
 
 
-def vigencia_ace35():
-    """Vigencia entre Paraguay y Chile de cada protocolo: los recientes a la vista y los anteriores plegados."""
-    d = pd.read_csv(Path(__file__).resolve().parent / "datos" / "ace35_vigencia.csv", dtype=str).fillna("")
+def vigencia_protocolos(carpeta, socio, desde, nota):
+    """Vigencia entre Paraguay y el socio de cada protocolo: los recientes (desde el número dado) a la vista y los anteriores plegados."""
+    d = pd.read_csv(Path(__file__).resolve().parent / "datos" / f"{carpeta}_vigencia.csv", dtype=str).fillna("")
     d = d.iloc[::-1]
-    reciente = d.PROTOCOLO.astype(float) >= 61
+    reciente = d.PROTOCOLO.astype(float) >= desde
 
     def tabla(x):
-        filas = "".join(f'<tr><td>{r.PROTOCOLO}</td><td>{e(r.SINTESIS)}</td><td>{e(r.FECHA_FIRMA)}</td><td>{e(r.VIGENCIA_PARAGUAY_CHILE)}</td><td class="chica">{e(r.NORMA_PARAGUAY)}</td><td class="chica">{e(r.OTRAS_VIGENCIAS)}</td></tr>'
+        filas = "".join(f'<tr><td>{r.PROTOCOLO}</td><td>{e(r.SINTESIS)}</td><td>{e(r.FECHA_FIRMA)}</td><td>{e(getattr(r, "VIGENCIA_PARAGUAY_" + socio.upper()))}</td><td class="chica">{e(r.NORMA_PARAGUAY)}</td><td class="chica">{e(r.OTRAS_VIGENCIAS)}</td></tr>'
                         for r in x.itertuples())
-        return ('<div class="tw"><table><thead><tr><th>Protocolo</th><th>Qué dispone</th><th>Firma</th><th>Vigente entre Paraguay y Chile</th><th>Norma de Paraguay</th><th>Otros países y notas</th></tr></thead><tbody>'
+        return ('<div class="tw"><table><thead><tr><th>Protocolo</th><th>Qué dispone</th><th>Firma</th><th>Vigente entre Paraguay y ' + socio + '</th><th>Norma de Paraguay</th><th>Otros países y notas</th></tr></thead><tbody>'
                 + filas + "</tbody></table></div>")
     return ('<h2>Los protocolos: cuáles rigen para Paraguay y desde cuándo</h2>\n'
-            '<p class="chica">Según las fichas de la ALADI (consultadas el 24/12/2026): firma, entrada en vigor entre Paraguay y Chile y norma con la que Paraguay lo incorporó. '
-            '«No corresponde»: el protocolo es entre Chile y otro país. Los Protocolos 27, 28, 39 y 46 no entraron en vigor, y el 45 y el 47 no entraron en vigor entre Paraguay y Chile.</p>\n'
-            + tabla(d[reciente]) + '<details><summary>Protocolos 1 a 60</summary>' + tabla(d[~reciente]) + '</details>'
+            f'<p class="chica">Según las fichas de la ALADI (consultadas el 24/12/2026): firma, entrada en vigor entre Paraguay y {socio} y norma con la que Paraguay lo incorporó. {nota}</p>\n'
+            + tabla(d[reciente]) + f'<details><summary>Protocolos 1 a {desde - 1}</summary>' + tabla(d[~reciente]) + '</details>'
             '<p class="note">Fuente: ALADI. Descargar: <a href="tablas/vigencia_protocolos.csv" download>CSV</a> · <a href="tablas/vigencia_protocolos.xlsx" download>Excel</a>.</p>')
 
 
@@ -357,7 +355,12 @@ def bilaterales(clave, socio, carpeta, nota="No forman parte del acuerdo, pero l
             f'</tbody></table></div><p class="note">Descargar: <a href="tablas/{nombre}.csv" download>CSV</a> · <a href="tablas/{nombre}.xlsx" download>Excel</a>.</p>')
 
 
-VIG35 = vigencia_ace35() + normas_ace35() + bilaterales("ace35_chile", "Chile", "ace35", "No forman parte del ACE 35, pero lo complementan: depósitos francos en puertos, inversiones, doble imposición y promoción de exportaciones.")
+VIG35 = vigencia_protocolos("ace35", "Chile", 61, "«No corresponde»: el protocolo es entre Chile y otro país. Los Protocolos 27, 28, 39 y 46 no entraron en vigor, y el 45 y el 47 no entraron en vigor entre Paraguay y Chile.") + normas_paraguay(
+    "ace35", "El Acuerdo se aprobó por ley (Ley N° 1.038/1997, cuyo texto está en «Los documentos»); los protocolos entran por decreto. "
+    "Lista armada con las fichas de la ALADI, el buscador de decretos de la Presidencia de la República, la Gaceta Oficial y la ficha del MIC. Donde la única fuente es la ficha de la ALADI, el decreto no se encontró en el buscador de la Gaceta Oficial.") + bilaterales("ace35_chile", "Chile", "ace35", "No forman parte del ACE 35, pero lo complementan: depósitos francos en puertos, inversiones, doble imposición y promoción de exportaciones.")
+VIG36 = vigencia_protocolos("ace36", "Bolivia", 28, "«No corresponde»: es un acuerdo entre Bolivia y otro país. «Sin fecha en la ALADI»: la ficha no dice cuándo entró en vigor. El Protocolo 18 no entró en vigor, y el 19 y el 21 no entraron en vigor entre Paraguay y Bolivia.") + normas_paraguay(
+    "ace36", "Lista armada con las fichas de la ALADI. Los protocolos que no están aquí no tienen norma de Paraguay en su ficha.") + bilaterales(
+    "ace36_bolivia", "Bolivia", "ace36", "No forman parte del ACE 36, pero lo complementan: depósitos francos en Villeta, energía, inversiones, aduanas y fronteras.")
 ARANCELES_CHILE_BASE = """<h2>Qué tan protegido está el mercado de Chile</h2>
 <p>Chile tiene uno de los aranceles más bajos y parejos de la región: casi todo paga lo mismo, así que no hay sectores con picos. Con el ACE 35, Paraguay entra con 0% donde otros países pagan 6%.</p>
 <div class="disp">
@@ -521,31 +524,43 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
              "<p>La NCM se calculó en tres pasos: NALADISA 1996 a SA 2002 con la tabla de Naciones Unidas, SA 2002 a la NCM de 2002 y de ahí a la de noviembre de 2026 con las <a href=\"https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur\">correlaciones de la NCM</a>. Si a un código le llegan productos con tratamientos distintos, dice «Tratamiento mixto».</p>"
              "<p>Paraguay incorporó el Acuerdo con el Decreto 7.110 del 06/02/2006, según la ALADI. El texto de ese decreto no se encontró en la ALADI, el SICE ni el Ministerio de Industria y Comercio.</p>"),
     dict(
-        carpeta="ace36", aranceles=aranceles.seccion("bolivia", "Bolivia", "ace36", DOCS, "Bolivia protege mucho más que Chile: el 61% de sus productos paga 10% o más, y la confección, el calzado y los muebles llegan a 40%. Con el ACE 36 todo lo de Paraguay entra con 0%, así que la ventaja frente a terceros es grande justo en esos sectores. Desde 2024 Bolivia es Estado Parte del MERCOSUR y tiene hasta 2028 para adoptar el Arancel Externo Común."), despues_uso=bilaterales("ace36_bolivia", "Bolivia", "ace36", "No forman parte del ACE 36, pero lo complementan: depósitos francos en Villeta, energía, inversiones, aduanas y fronteras."), uso=uso.seccion("BO", "Bolivia", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011."), sigla="ALADI/AAP.CE/36", nombre="MERCOSUR–Bolivia", socio="Bolivia",
+        carpeta="ace36", aranceles=aranceles.seccion("bolivia", "Bolivia", "ace36", DOCS, "Bolivia protege mucho más que Chile: el 61% de sus productos paga 10% o más, y la confección, el calzado y los muebles llegan a 40%. Con el ACE 36 casi todo lo de Paraguay entra con 0%, así que la ventaja frente a terceros es grande justo en esos sectores. Desde 2024 Bolivia es Estado Parte del MERCOSUR y tiene hasta 2028 para adoptar el Arancel Externo Común."), despues_uso=VIG36, uso=uso.seccion("BO", "Bolivia", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011."), sigla="ALADI/AAP.CE/36", nombre="MERCOSUR–Bolivia", socio="Bolivia",
         titulo="ACE 36 MERCOSUR–Bolivia: texto completo, anexos y protocolos",
         descripcion="El ACE 36 (MERCOSUR–Bolivia) ordenado y buscable: texto del Acuerdo, 11 anexos, el Protocolo de "
                     "Integración Física y 34 protocolos adicionales, con fecha y síntesis de cada uno.",
         h1="ACE 36: el acuerdo del MERCOSUR con <em>Bolivia</em>, completo y en un solo lugar",
-        lead="El texto del Acuerdo de 1996, sus 11 anexos, el Protocolo de Integración Física y los 34 protocolos adicionales, tomados de la ALADI y pasados a texto.",
+        lead="El texto del Acuerdo de 1996, sus 11 anexos, el Protocolo de Integración Física y los 34 protocolos adicionales, tomados de la ALADI y pasados a texto, con la fecha desde la que cada uno rige entre Paraguay y Bolivia.",
         kpis=[("17/12/1996", "firmado en Fortaleza (Brasil)"), ("28/02/1997", "empezó la desgravación"),
-              ("2014", "último cronograma: desde entonces todo tiene 100% de preferencia"), kpi_uso("BO", "Bolivia")],
+              ("100%", "de preferencia desde 2014 para 6.520 de los 6.524 productos, en los dos sentidos (ALADI)"), kpi_uso("BO", "Bolivia")],
         linea=[("17/12/1996", "Firma del Acuerdo.", False),
                ("28/02/1997", "Empiezan las preferencias; el Anexo 7 tiene 100% desde el inicio.", False),
-               ("2004", "Protocolo 19: Argentina, Brasil y Paraguay suman productos con 100% para Bolivia (Anexo 7).", True),
+               ("21/03/1997", "Decreto N° 16.626: Paraguay incorpora el Acuerdo.", True),
+               ("16/04/2002", "Protocolo 14: se profundizan las preferencias (Paraguay: Decreto N° 15.667/2001).", True),
+               ("28/06/2004", "Protocolo 11: empieza el Régimen de Solución de Controversias definitivo (Paraguay: Decreto N° 14.924/2001).", True),
                ("2006", "100% para el cronograma general y los Anexos 1, 3 y 4.", False),
                ("2011", "100% para los productos sensibles del Anexo 5.", False),
                ("2014", "100% para el Anexo 6: termina el Programa de Liberación.", False),
-               ("2024", "Protocolo 34: los productos con insumos en admisión temporal o drawback pierden la preferencia desde el 8/8/2028.", False)],
+               ("19/06/2024", "Protocolo 30: rige entre Paraguay y Bolivia el certificado de origen digital (Paraguay: Decreto N° 1.398/2024).", True),
+               ("07/08/2024", "Bolivia ingresa al MERCOSUR como Estado Parte. El ACE 36 sigue vigente.", False),
+               ("24/04/2025", "Protocolo 34: rige entre Paraguay y Bolivia el nuevo plazo del drawback, 8/8/2028 (Paraguay: Decreto N° 3.594/2025).", True),
+               ("24/07/2025", "Protocolo 33: nuevas reglas de acumulación de origen, también con Colombia, Ecuador y Perú (Paraguay: Decreto N° 3.814/2025).", True)],
         disposiciones=[
-            ("Anexo 8", "Régimen de Adecuación de Paraguay", "Lista de aranceles residuales que Paraguay aplicaba a Bolivia mientras avanzaba la desgravación.", "Anexo 8, Paraguay"),
-            ("100%", "productos de Paraguay para Bolivia", "Paraguay, junto con Argentina y Brasil, sumó productos al Anexo 7 (100% de preferencia).", "Protocolo 19 (2004)"),
-            ("8/8/2028", "fin de la preferencia con drawback", "Desde esa fecha, los productos con insumos importados temporalmente o con drawback no tienen preferencia.", "Protocolo 34 (2024)"),
-            ("Hidrovía", "objetivo del Acuerdo", "Entre sus objetivos está facilitar la navegación por la Hidrovía Paraná–Paraguay (Puerto Cáceres–Puerto Nueva Palmira); el Protocolo de Integración Física lo desarrolla.", "Acuerdo, Artículo 1")],
+            ("8/8/2028", "fin de la preferencia con drawback", "Desde esa fecha, los productos con insumos importados temporalmente o con drawback no tienen preferencia. El plazo original se cambió seis veces.", "Acuerdo, artículo 19, según el Protocolo 34"),
+            ("3 países", "acumulación con Colombia, Ecuador y Perú", "Un insumo originario de esos países puede contar como propio si, entre otras condiciones, ya tiene 100% de preferencia y un requisito de origen definitivo en los acuerdos de todos los países signatarios con ellos.", "Anexo 9, artículo 7, según el Protocolo 33"),
+            ("Zonas francas", "sin preferencia", "Las mercancías elaboradas en zonas francas o áreas aduaneras especiales de la otra Parte, o que vienen de ellas, pagan el arancel que se cobra a terceros países.", "Acuerdo, artículo 11"),
+            ("Digital", "certificado de origen", "Entre Paraguay y Bolivia, el certificado digital vale lo mismo que el de papel desde el 19/06/2024.", "Protocolo 30"),
+            ("Anexo 8", "Régimen de Adecuación de Paraguay", "Lista de aranceles residuales que Paraguay aplicaba a Bolivia mientras avanzaba la desgravación. Ya terminó.", "Anexo 8, Paraguay"),
+            ("Hidrovía", "objetivo del Acuerdo", "Entre sus objetivos está facilitar la navegación por la Hidrovía Paraná–Paraguay (Puerto Cáceres–Puerto Nueva Palmira); el Protocolo de Integración Física lo desarrolla.", "Acuerdo, artículo 1")],
         ejemplo="Por ejemplo: drawback, hidrovía, certificado de origen, salvaguardia",
         grupos=["Acuerdo", "Anexos del Programa de Liberación", "Otros anexos", "Protocolos adicionales", "Guías de otros países"],
-        descargas=[],
-        como="<p>Se tomaron los 66 archivos que publica la <b>ALADI</b> para el ACE 36. 38 tienen texto y se leyeron con <code>pdftotext</code>; 28 eran imágenes escaneadas (1.594 páginas) y se leyeron con OCR (<code>tesseract</code>).</p>"
-             "<p>Las listas de productos de 1996 (Anexos 1 a 8) quedan como texto: no se pasaron a tablas porque sus cronogramas terminaron (el último, en 2014).</p>"),
+        descargas=[("Vigencia de los 34 protocolos entre Paraguay y Bolivia", "tablas/vigencia_protocolos"),
+                   ("Normas con las que Paraguay incorporó el Acuerdo y sus protocolos", "tablas/normas_paraguay")],
+        nota_docs="Cada documento lleva sus fechas (firma, depósito y la del encabezado), su vigencia según la ALADI, cómo se obtuvo el texto y el enlace al original. Los que dicen «leído con OCR, sin comprobar» estaban escaneados y pueden tener errores de lectura; ante cualquier duda, vale el original de la ALADI.",
+        como="<p>Los textos salen de los 66 archivos que publica la <b>ALADI</b> para el ACE 36. 38 tienen texto y se leyeron con <code>pdftotext</code>; 28 son imágenes escaneadas (1.594 páginas).</p>"
+             "<p><b>Escaneados comprobados:</b> los Anexos 10 y 11, el Protocolo de Integración Física, el Protocolo 3 y las Actas de Rectificación del Acuerdo y del Protocolo 1 se leyeron dos veces con OCR y se comprobaron con la imagen de cada página. Para otros cinco se usó una copia digital, comparada con dos lecturas del original: el Acuerdo (World Trade Institute), el Anexo 9 (<a href=\"https://senavex.gob.bo/wp-content/uploads/2020/04/04.-ANEXO-9.pdf\">SENAVEX de Bolivia</a>), el Protocolo 2 (<a href=\"https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2020-09/pdf%20segundo%20protocolo%20adicional.pdf\">Ministerio de Economía de Uruguay</a>) y los Protocolos 33 y 34 (Presidencia de Uruguay).</p>"
+             "<p><b>Escaneados sin comprobar:</b> las listas de productos de 1996 (Anexos 1 a 8), las notas complementarias, los requisitos específicos de origen (Apéndice 1 del Anexo 9) y el anexo del Protocolo 26. Llevan un aviso en la lista y al comienzo del texto.</p>"
+             "<p>Las listas de 1996 quedan como texto: no se pasaron a tablas porque sus cronogramas terminaron (el último, en 2014). La ficha de la ALADI (13/02/2026) cuenta 6.520 productos con preferencia sobre 6.524 (nomenclatura NALADISA 1996), con 100% de promedio, en los dos sentidos.</p>"
+             "<p>Las fechas, la vigencia y las normas de cada protocolo salen de las fichas de la ALADI, consultadas el 24/12/2026.</p>"),
     dict(
         carpeta="ace59", nota_docs="Cada documento tiene el enlace a su original. La fecha de firma, la de depósito en la ALADI, la del encabezado y la de entrada en vigor son distintas: cada una lleva su nombre. Las fechas de vigencia salen de las fichas de la ALADI (consultadas el 23/12/2026); el catálogo trae las de todos los pares de países.",
         nota_busca="Busca en 24 textos: el Acuerdo, los anexos de texto corrido, los protocolos y la guía de Brasil. Las otras 13 son listas de productos y no entran en la búsqueda; si escribís un código (por ejemplo, 15079000), aparecen los enlaces a las listas donde está.",
@@ -1040,7 +1055,7 @@ def portada():
     tarjetas = [("ace72", "ACE 72", "MERCOSUR–Colombia", "Texto, preferencias producto por producto, contingentes y uso del acuerdo.", "Completo"),
                 ("ace35", "ACE 35", "MERCOSUR–Chile", "Texto, 69 protocolos y el régimen de origen con la lista especial de Paraguay.", "Texto y origen"),
                 ("ace58", "ACE 58", "MERCOSUR–Perú", "Texto y cronograma de cada producto entre Paraguay y Perú.", "Texto y preferencias"),
-                ("ace36", "ACE 36", "MERCOSUR–Bolivia", "Texto, anexos y 34 protocolos.", "Texto"),
+                ("ace36", "ACE 36", "MERCOSUR–Bolivia", "Texto, anexos y 34 protocolos, con la vigencia de cada uno para Paraguay.", "Texto"),
                 ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto"),
                 ("ace62", "ACE 62", "MERCOSUR–Cuba", "Texto, anexos y la preferencia de cada producto entre Paraguay y Cuba.", "Texto y preferencias"),
                 ("ace76", "ACE 76", "MERCOSUR–Panamá", "Acuerdo marco vigente desde 2026 y las preferencias que ya rigen entre Panamá y Paraguay por la ALADI.", "Texto y preferencias"),

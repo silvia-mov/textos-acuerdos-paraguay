@@ -63,3 +63,5 @@ def identificar(b):
 
 if __name__ == "__main__":
     armar("ace36", "ACE_036_", identificar, sys.argv[1], sys.argv[2], extras=["ACE_036_Guia_BR_Ficha_Tecnica", "ACE_036_Guia_BR_Siscomex"])
+    import ace36_revision
+    ace36_revision.revisar()
