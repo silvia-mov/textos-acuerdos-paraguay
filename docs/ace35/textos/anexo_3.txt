@@ -2035,7 +2035,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIA OTORGADA A URUGUAY EN
-                                                                         ANEXO) 5
+                                                                         ANEXO 5
                                                                          *****************************************
 
 6204.39     De las demás materias textiles
@@ -2164,7 +2164,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                  Porc.
 
 6204.69.90  (Cont.)
-                                                                         VER PREFERENCIA" OTORGADA A URUGUAY EN
+                                                                         VER PREFERENCIA OTORGADA A URUGUAY EN
                                                                          ANEXO 5
                                                                          *****************************************
 

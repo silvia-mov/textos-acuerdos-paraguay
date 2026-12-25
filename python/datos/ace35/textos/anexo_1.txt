@@ -8605,6 +8605,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             AMALGAMAS, EXCEPTO LAS DE METALES PRECIOSOS.
 2851.00.00  LOS DEMAS COMPUESTOS INORGANICOS (INCLUIDA EL
             AGUA DESTILADA, DE CONDUCTIBILIDAD O DEL MISMO
+            GRADO DE PUREZA); AIRE LIQUIDO, AUNQUE SE LE HAYAN
             ELIMINADO LOS GASES NOBLES; AIRE COMPRIMIDO;
             AMALGAMAS, EXCEPTO LAS DE METALES PRECIOSOS.
                                                                     80
@@ -11310,6 +11311,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             LABORATORIO, EXCEPTO LOS DE LAS PARTIDAS 3002 ó
             3006.
 3822.00.00  REACTIVOS COMPUESTOS DE DIAGNOSTICO O DE
+            LABORATORIO, EXCEPTO LOS DE LAS PARTIDAS 3002 ó
             3006.
                                                                     80
                                                                           80 - Vigente desde 1/10/96 al 31/12/96
@@ -12584,7 +12586,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                     80
                                                                          CARTONES AISLANTES PARA CONSTRUCCION
-                                                                         UNICAMENTE (TIPO EUCATEX O SIMILARES
+                                                                         UNICAMENTE (TIPO EUCATEX O SIMILARES)
                                                                           80 - Vigente desde 1/10/96 al 31/12/96
                                                                           83 - Vigente desde 1/01/97 al 31/12/97
                                                                           85 - Vigente desde 1/01/98 al 31/12/98
@@ -14768,7 +14770,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 7307.9      Los demás:
 7307.92.00  Codos, curvas y manguitos, roscados
                                                                     50
-                                                                         CONEXIONES DE HIERRO MALEABLE (FITTINGS
+                                                                         CONEXIONES DE HIERRO MALEABLE (FITTINGS)
                                                                          CON DIAMETRO NOMINAL DE: 1/2 A 2 PULGS.
                                                                          (12,7 MM. A 50,8 MM.), 2 1/2 A 4 PULGS.
                                                                          (63,5 MM. A 101,6 MM.), 5 A 8 PULGS.
@@ -14808,7 +14810,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 7307.99.00  (Cont.)
                                                                     50
-                                                                         CONEXIONES DE HIERRO MALEABLE (FITTINGS
+                                                                         CONEXIONES DE HIERRO MALEABLE (FITTINGS)
                                                                          CON DIAMETRO NOMINAL DE: 1/2 A 2 PULGS.
                                                                          (12,7 MM. A 50,8 MM.), 2 1/2 A 4 PULGS.
                                                                          (63,5 MM. A 101,6 MM.), 5 A 8 PULGS.
@@ -24650,7 +24652,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 1403        MATERIAS VEGETALES DE LAS ESPECIES UTILIZADAS
             PRINCIPALMENTE EN LA FABRICACION DE ESCOBAS,
             CEPILLOS O BROCHAS (POR EJEMPLO: SORGO, PIASAVA,
-            GRAMA, IXTLE (TAMPICO), INCLUSO EN TORCIDAS O EN
+            GRAMA, IXTLE (TAMPICO)), INCLUSO EN TORCIDAS O EN
             HACES.
 1403.90     Las demás
 1403.90.10  Piasava
