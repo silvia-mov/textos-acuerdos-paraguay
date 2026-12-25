@@ -28,6 +28,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          1/1/2010 EN ANEXO 6
                                                                          *****************************************
 
+                                                                    91
                                                                          PREFERENCIA OTORGADA POR BRASIL
 
                                                                          PREFERENCIA VIGENTE HASTA EL 31/12/2010
@@ -756,6 +757,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                  Porc.
 
 2104.10.00  (Cont.)
+                                                                    34
                                                                          PREFERENCIA OTORGADA POR BRASIL
 
                                                                          EXCEPTO PREPARADOS DIETETICOS PARA NIÑOS
@@ -2392,12 +2394,15 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          PREFERENCIA OTORGADA A PARAGUAY
 
 1513.19.00  Los demás
+                                                                    50
                                                                          PREFERENCIA VIGENTE HASTA EL 31/12/2007
 
                                                                          *****************************************
                                                                          VER REGIMEN APLICABLE A PARTIR DEL
                                                                          1/1/2008 EN ANEXO 6
                                                                          *****************************************
+
+                                                                   100
 
 
                                            43
@@ -2615,6 +2620,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 8701        TRACTORES (EXCEPTO LAS CARRETILLAS-TRACTOR DE LA
             PARTIDA 8709).
 8701.20.00  Tractores de carretera para semirremolque
+                                                                   100
                                                                          PREFERENCIA OTORGADA A BRASIL
 
                                                                          CUPO ANUAL: 1.500 UNIDADES EN CONJUNTO

@@ -322,7 +322,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          *****************************************
 
                                                                          GRIÑONES DESTINADO S AL CONSUMO DE MESA,
-                                                                         "NATURAL"
+                                                                         "IN NATURA"
                                                                          PREFERENCIA VIGENTE DURANTE EL PERIODO
                                                                          DE ENERO A MARZO
 
@@ -342,11 +342,11 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          DE 15 DE DICIEMBRE AL 31 DE MARZO, PARA
                                                                          UN CUPO DE 300.000 CAJAS DE 10 KG. BRU-
                                                                          TOS CADA UNA, EMBALADAS EN BANDEJAS DE
-                                                                         TIPO "TRAYPACK" DESTINADAS AL CONSUMO
-                                                                         DE MESA "EN NATURA"
+                                                                         TIPO "TRAY-PACK" Y DESTINADAS AL CONSUMO
+                                                                         DE MESA "IN NATURA"
 
                                                                          PARA CANTIDADES IMPORTADAS POR ENCIMA
-                                                                         DEL CUPO, O DURANTE EL PERIODO DE
+                                                                         DEL CUPO, O DURANTE EL PERIODO 1º DE
 
 
                                             7
@@ -1169,7 +1169,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          *****************************************
                                                                          VER REGIMEN APLICABLE A PARTIR DEL
-                                                                         1/1/2004 EN ANEXO 3
+                                                                         1/1/2004 EN EL ANEXO 3
                                                                          *****************************************
 
                                                                     30
@@ -1194,7 +1194,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          *****************************************
                                                                          VER REGIMEN APLICABLE A PARTIR DEL
-                                                                         1/1/2006 EN ANEXO 3
+                                                                         1/1/2006 EN EL ANEXO 3
                                                                          *****************************************
 
                                                                    100
@@ -1675,7 +1675,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          *****************************************
                                                                          VER REGIMEN APLICABLE A PARTIR DEL
-                                                                         1/1/2006 EN ANEXO 2
+                                                                         1/1/2006 EN EL ANEXO 2
                                                                          *****************************************
 
 6305        SACOS (BOLSAS) Y TALEGAS, PARA ENVASAR.
@@ -1685,7 +1685,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                     48
                                                                          PREFERENCIA OTORGADA POR BRASIL
 
-                                                                         POLIPROPILENO
+                                                                         DE POLIPROPILENO
 
                                                                          PREFERENCIA VIGENTE HASTA EL 31/12/2000
 
@@ -2193,7 +2193,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          *****************************************
 
                                                                     65
-                                                                         PREFERENCIA OTORGADA A ARGENTINA BRASIL
+                                                                         PREFERENCIA OTORGADA A ARGENTINA, BRASIL
                                                                          Y URUGUAY
 
                                                                          HERBICIDAS:BUTIL, IS OCTYL Y DIAM IN 6 Y 4

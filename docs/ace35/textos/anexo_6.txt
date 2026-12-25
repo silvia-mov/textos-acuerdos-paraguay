@@ -82,7 +82,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 0407.00.90  (Cont.)
                                                                          VER PREFERENCIAS OTORGADAS POR ARGENTINA
-                                                                         BRASIL EN ANEXO 7
+                                                                         Y BRASIL EN ANEXO 7
                                                                          *****************************************
 
 0703        CEBOLLAS, CHALOTES, AJOS, PUERROS Y DEMAS
@@ -96,7 +96,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIAS OTORGADAS POR ARGENTINA
-                                                                         BRASIL EN ANEXO 7
+                                                                         Y BRASIL EN ANEXO 7
                                                                          *****************************************
 
 0806.20     Secas, incluidas las pasas
@@ -123,6 +123,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 0808.20     Peras y membrillos
 0808.20.10  Peras
+                                                                     0
                                                                          *****************************************
                                                                          VER PREFERENCIAS OTORGADAS POR BRASIL Y
                                                                          PARAGUAY EN ANEXO 7
