@@ -1067,7 +1067,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             APTOS PARA LA ALIMENTACION HUMANA.
 0305.20     Hígados, huevas y lechas, secos, ahumados,
             salados o en salmuera
-0305.20.30  salados o en salmuera
+0305.20.30  Salados o en salmuera
                                                                     60
 
 
@@ -6955,7 +6955,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             EN DISOLUCION ACUOSA O CON ADICION DE AGENTES
             ANTIAGLOMERANTES O QUE ASEGUREN UNA BUENA FLUIDEZ;
             AGUA DE MAR.
-2501.00.10  Sal (incluida la sal preparada de mesa y la
+2501.00.10  Sal (incluidas la sal preparada de mesa y la
 
 
                                           126
@@ -7735,7 +7735,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 2801        FLUOR, CLORO, BROMO Y YODO.
 2801.20     Yodo
-2801.20.10  bruto
+2801.20.10  En bruto
                                                                    100
 
 2801.20.20  Sublimado
@@ -10204,7 +10204,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             VEGETAL O ANIMAL.
 3203.00.1   Materias colorantes de origen vegetal y
             preparaciones a que se refiere la Nota 3 de este
-            Capítulo, a base de dichas materias colorantes;
+            Capítulo, a base de dichas materias colorantes:
 3203.00.19  Las demás
                                                                    100
                                                                          XANTOFILA

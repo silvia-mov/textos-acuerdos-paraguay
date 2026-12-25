@@ -7049,7 +7049,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 8426        GRUAS Y CABLES AEREOS ("BLONDINES"); PUENTES
             RODANTES, PORTICOS DE DESCARGA O DE MANIPULACION,
             PUENTES GRUA, CARRETILLAS PUENTE Y CARRETILLAS
-            (GRUA.
+            GRUA.
 
 
                                           136
