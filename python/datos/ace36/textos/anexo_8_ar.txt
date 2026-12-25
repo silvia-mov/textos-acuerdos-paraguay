@@ -222,7 +222,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          ANDIROBA, ANINGRE, AVODIRE, AZOBE,BALAU,
                                                                          BALSA, BOSSE CLAIR, BOSSE FONCE, CATIVO,
                                                                          CEDRO, DABEMA, DARK RED MERANTI,DIBETOU,
-                                                                         DOUSSIE, FRAMIRE, FREIJO, FROMAGER ,FUMA,
+                                                                         DOUSSIE, FRAMIRE, FREIJO, FROMAGER,FUMA,
                                                                          GERONGGANG, ILOMBA, IMBUIA, IPE, IROKO,
                                                                          JABOTY, JELUTONG, JEQUITIBA, JONGKONG,
 
@@ -331,7 +331,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          ROSE, PAU MARFIM, PULAI, PUNAH, RAMIN,
                                                                          SAPELLI, SAQUI-SAQUI, SEPETIR, SIPO,
                                                                          SUCUPIRA, SUREN, TEAK, TIAMA, TOLA,
-                                                                         VIROLA, WHITE LAUAN, WHITE MERANTI, WHITE
+                                                                         VIROLA, WHITE LAUAN, WHITE MERANTI,WHITE
                                                                          SERAYA, YELLOW MERANTI.
                                                                           10 - VIGENTE DURANTE 1997
                                                                            5 - VIGENTE DURANTE 1998
@@ -364,7 +364,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
 4412.99.19  Las demás
                                                                     10
                                                                          QUE TENGAN, POR LO MENOS, UNA HOJA DE
-                                                                         LAS SIGUIENTES MADERAS TROPICALES: ABURA,
+                                                                         LAS SIGUIENTES MADERAS TROPICALES:ABURA,
                                                                          ACAJOU D'AFRIQUE, AFRORMOSIA, AKO, ALAN,
                                                                          ANDIROBA, ANINGRE, AVODIRE, AZOBE,BALAU,
                                                                          BALSA, BOSSE CLAIR, BOSSE FONCE, CATIVO,
@@ -415,7 +415,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          ANDIROBA, ANINGRE, AVODIRE, AZOBE,BALAU,
                                                                          BALSA, BOSSE CLAIR, BOSSE FONCE, CATIVO,
                                                                          CEDRO, DABEMA, DARK RED MERANTI,DIBETOU,
-                                                                         DOUSSIE, FRAMIRE, FREIJO, FROMAGER ,FUMA,
+                                                                         DOUSSIE, FRAMIRE, FREIJO, FROMAGER,FUMA,
                                                                          GERONGGANG, ILOMBA, IMBUIA, IPE, IROKO,
                                                                          JABOTY, JELUTONG, JEQUITIBA, JONGKONG,
                                                                          KAPUR, KEMPAS, KERUING, KOSIPO, KOTIBE,
@@ -2633,7 +2633,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                           10 - VIGENTE DURANTE 1997
                                                                            5 - VIGENTE DURANTE 1998
                                                                            0 - VIGENTE A PARTIR DE 1999
-                                                                         DE SECCIÓN TRANSVERSAL RECTANGULAR
+                                                                         DE SECCION TRANSVERSAL RECTANGULAR
 
                                                                     10
                                                                           10 - VIGENTE DURANTE 1997
@@ -3234,7 +3234,6 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
 
 7305.39.00  Los demás
                                                                     12
-                                                                         12
                                                                           12 - VIGENTE DURANTE 1997
 
 
@@ -3374,7 +3373,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                            6 - VIGENTE DURANTE 1998
                                                                            0 - VIGENTE A PARTIR DE 1999
 
-8418        REFRIGERADORES, CONGELADORES -CONSERVADORES Y
+8418        REFRIGERADORES, CONGELADORES-CONSERVADORES Y
             DEMAS MATERIAL, MAQUINAS Y APARATOS PARA LA
             PRODUCCION DE FRIO, SEAN O NO ELECTRICOS; BOMBAS
             DE CALOR, EXCEPTO LAS MAQUINAS Y APARATOS PARA EL

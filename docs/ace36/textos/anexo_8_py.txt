@@ -1661,7 +1661,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          ROSE, PAU MARFIM, PULAI, PUNAH, RAMIN,
                                                                          SAPELLI, SAQUI-SAQUI, SEPETIR, SIPO, SU-
                                                                          CUPIRA, SUREN, TEAK, TIAMA, TOLA,VIROLA,
-                                                                         WHITE LAUAN, WHITE MERANTI, WHITE SERAYA,
+                                                                         WHITE LAUAN,WHITE MERANTI, WHITE SERAYA,
                                                                          YELLOW MERANTI
                                                                           21 - VIGENTE DURANTE 1997
                                                                           14 - VIGENTE DURANTE 1998
@@ -1709,7 +1709,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
 
 4409        MADERA (INCLUIDAS LAS TABLILLAS Y FRISOS PARA
             PARQUES, SIN ENSAMBLAR) PERFILADA
-            LONGITUDINALMENTE (CON LENGUETAS, RANURAS,
+            LONGITUDINALMENTE (CON LENGÜETAS, RANURAS,
             REBAJES, ACANALADOS, BISELADOS, CON JUNTAS EN V,
             MOLDURADOS, REDONDEADOS O SIMILARES) EN UNA O
             VARIAS CARAS O CANTOS, INCLUSO CEPILLADA, LIJADA O
@@ -4459,7 +4459,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                            0 - VIGENTE A PARTIR DEL 2000
 
 6204.5      Faldas y faldas pantalón:
-6204.52.00  De algodón.
+6204.52.00  De algodón
                                                                     21
                                                                           21 - VIGENTE DURANTE 1997
                                                                           14 - VIGENTE DURANTE 1998
@@ -4480,8 +4480,6 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                           14 - VIGENTE DURANTE 1998
                                                                            7 - VIGENTE DURANTE 1999
                                                                            0 - VIGENTE A PARTIR DEL 2000
-
-                                                                     1
 
 
                                            83

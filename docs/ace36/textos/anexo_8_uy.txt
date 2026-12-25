@@ -669,7 +669,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                            5 - VIGENTE DURANTE 1999
                                                                            0 - VIGENTE A PARTIR DEL 2000
 
-1517.90.90  Las demás:
+1517.90.90  Las demás
                                                                     14
                                                                           14 - VIGENTE DURANTE 1997
                                                                            9 - VIGENTE DURANTE 1998
@@ -3621,7 +3621,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                            0 - VIGENTE A PARTIR DEL 2000
 
                                                                     11
-                                                                         ALIZAPRIDA; AMISULPRIDA; 6-MERCAPTOPURI -
+                                                                         ALIZAPRIDA; AMISULPRIDA; 6-MERCAPTOPURI-
                                                                          NA; METILSULFATO DE AMIZINIO
                                                                           11 - VIGENTE DURANTE 1997
                                                                            7 - VIGENTE DURANTE 1998
@@ -5354,7 +5354,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
             o similares, incluida la de tacos
                                                                     12
                                                                          PARA MAQUINAS DE LAS PARTIDAS 8429 U
-                                                                         8430 0 DE LA SUBPARTIDA 8479.10
+                                                                         8430 O DE LA SUBPARTIDA 8479.10
                                                                           12 - VIGENTE DURANTE 1997
                                                                            8 - VIGENTE DURANTE 1998
                                                                            4 - VIGENTE DURANTE 1999
@@ -5642,7 +5642,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          JABOTY, JELUTONG, JEQUITIBA, JONGKONG,
                                                                          KAPUR, KEMPAS, KERUING, KOSIPO, KOTIBE,
                                                                          KOTO, LIGHT RED MERANTI, LIMBA, LOURO,
-                                                                         MACARANDUBA, MAHOGANY, MAKORE, MANSONIA,
+                                                                         MACARANDUBA, MAHOGANY, MAKORE,MANSONIA,
                                                                          MENGKULANG, MERANTI BAKAU, MERAWAN,
                                                                          MERBAU, MERPAUH, MERSAWA, MOABI,NIANGON,
                                                                          NYATOH, OBECHE, OKOUME, ONZABILI, OREY,
@@ -5652,7 +5652,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          ROSE, PAU MARFIM, PULAI, PUNAH, RAMIN,
                                                                          SAPELLI, SAQUI-SAQUI, SEPETIR, SIPO,
                                                                          SUCUPIRA, SUREN, TEAK, TIAMA, TOLA,
-                                                                         VIROLA, WHITE LAVAN, WHITE MERANTI WHITE
+                                                                         VIROLA, WHITE LAUAN, WHITE MERANTI,WHITE
                                                                          SERAYA, YELLOW MERANTI.
                                                                            8 - VIGENTE DURANTE 1997
                                                                            5 - VIGENTE DURANTE 1998
@@ -5705,7 +5705,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          ROSE, PAU MARFIM, PULAI, PUNAH, RAMIN,
                                                                          SAPELLI, SAQUI-SAQUI, SEPETIR, SIPO,
                                                                          SUCUPIRA, SUREN, TEAK, TIAMA, TOLA,
-                                                                         VIROLA, WHITE LAVAN, WHITE MERANTI WHITE
+                                                                         VIROLA, WHITE LAUAN, WHITE MERANTI,WHITE
                                                                          SERAYA, YELLOW MERANTI.
 
                                                                      8
@@ -5729,8 +5729,8 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
 4412.29.99  Las demás
                                                                      8
                                                                          SIN TABLEROS DE PARTICULAS, QUE TEN-
-                                                                         SAN POR LO MENOS, UNA HOJA EXTERNA
-                                                                         DE LAS SIGUIENTES MADERAS: -ABURA,
+                                                                         GAN POR LO MENOS, UNA HOJA EXTERNA
+                                                                         DE LAS SIGUIENTES MADERAS: ABURA,
                                                                          ACAJOU D'AFRIQUE, AFRORMOSIA, AKO, ALAN,
                                                                          ANDIROBA, ANINGRE, AVODIRE, AZOBE,BALAU,
                                                                          BALSA, BOSSE CLAIR, BOSSE FONCE, CATIVO,
@@ -5750,7 +5750,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          ROSE, PAU MARFIM, PULAI, PUNAH, RAMIN,
                                                                          SAPELLI, SAQUI-SAQUI, SEPETIR, SIPO,
                                                                          SUCUPIRA, SUREN, TEAK, TIAMA, TOLA,
-                                                                         VIROLA, WHITE LAVAN, WHITE MERANTI,WHITE
+                                                                         VIROLA, WHITE LAUAN, WHITE MERANTI,WHITE
                                                                          SERAYA, YELLOW MERANTI.
                                                                            8 - VIGENTE DURANTE 1997
                                                                            5 - VIGENTE DURANTE 1998
@@ -5793,13 +5793,13 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                            0 - VIGENTE A PARTIR DEL 2000
                                                                          SIN TABLEROS DE PARTICULAS, QUE TEN-
                                                                          GAN POR LO MENOS, UNA HOJA EXTERNA
-                                                                         DE LAS SIGUIENTES MADERAS: -ABURA,
+                                                                         DE LAS SIGUIENTES MADERAS: ABURA,
                                                                          ACAJOU D'AFRIQUE, AFRORMOSIA, AKO, ALAN,
                                                                          ANDIROBA, ANINGRE, AVODIRE, AZOBE,BALAU,
                                                                          BALSA, BOSSE CLAIR, BOSSE FONCE, CATIVO,
                                                                          CEDRO, DABEMA, DARK RED MERANTI,DIBETOU,
                                                                          DOUSSIE, FRAMIRE, FREIJO, FROMAGER,FUMA,
-                                                                         GERONGGANG, ILOMBA, IMBUIA, IPE, IROKO,.
+                                                                         GERONGGANG, ILOMBA, IMBUIA, IPE, IROKO,
                                                                          JABOTY, JELUTONG, JEQUITIBA, JONGKONG,
                                                                          KAPUR, KEMPAS, KERUING, KOSIPO, KOTIBE,
                                                                          KOTO, LIGHT RED MERANTI, LIMBA, LOURO,
@@ -5813,7 +5813,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          ROSE, PAU MARFIM, PULAI, PUNAH, RAMIN,
                                                                          SAPELLI, SAQUI-SAQUI, SEPETIR, SIPO,
                                                                          SUCUPIRA, SUREN, TEAK, TIAMA, TOLA,
-                                                                         VIROLA, WHITE LAVAN, WHITE MERANTI,WHITE
+                                                                         VIROLA, WHITE LAUAN, WHITE MERANTI,WHITE
                                                                          SERAYA, YELLOW MERANTI.
 
                                                                      8
@@ -5842,8 +5842,8 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                            3 - VIGENTE DURANTE 1999
                                                                            0 - VIGENTE A PARTIR DEL 2000
                                                                          SIN TABLEROS DE PARTICULAS, QUE TEN-
-                                                                         GAN POR 10 MENOS, UNA HOJA EXTERNA
-                                                                         DE LAS SIGUIENTES MADERAS: -ABURA,
+                                                                         GAN POR LO MENOS, UNA HOJA EXTERNA
+                                                                         DE LAS SIGUIENTES MADERAS: ABURA,
                                                                          ACAJOU D'AFRIQUE, AFRORMOSIA, AKO, ALAN,
                                                                          ANDIROBA, ANINGRE, AVODIRE, AZOBE,BALAU,
                                                                          BALSA, BOSSE CLAIR, BOSSE FONCE, CATIVO,
@@ -5892,12 +5892,12 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                            0 - VIGENTE A PARTIR DEL 2000
                                                                          SIN TABLEROS DE PARTICULAS, QUE TEN-
                                                                          GAN POR LO MENOS, UNA HOJA EXTERNA
-                                                                         DE LAS SIGUIENTES MADERAS: -ABURA,
+                                                                         DE LAS SIGUIENTES MADERAS: ABURA,
                                                                          ACAJOU D'AFRIQUE, AFRORMOSIA, AKO, ALAN,
                                                                          ANDIROBA, ANINGRE, AVODIRE, AZOBE,BALAU,
                                                                          BALSA, BOSSE CLAIR, BOSSE FONCE, CATIVO,
                                                                          CEDRO, DABEMA, DARK RED MERANTI,DIBETOU,
-                                                                         DOUSSIE, FRAMIRE, FREIJO, FROMAGER, FUMA,
+                                                                         DOUSSIE, FRAMIRE, FREIJO, FROMAGER,FUMA,
                                                                          GERONGGANG, ILOMBA, IMBUIA, IPE, IROKO,
                                                                          JABOTY, JELUTONG, JEQUITIBA, JONGKONG,
                                                                          KAPUR, KEMPAS, KERUING, KOSIPO, KOTIBE,
@@ -5912,7 +5912,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          ROSE, PAU MARFIM, PULAI, PUNAH, RAMIN,
                                                                          SAPELLI, SAQUI-SAQUI, SEPETIR, SIPO,
                                                                          SUCUPIRA, SUREN, TEAK, TIAMA, TOLA,
-                                                                         VIROLA, WHITE LAUAN, WHITE MERANTI, WHITE
+                                                                         VIROLA, WHITE LAUAN, WHITE MERANTI,WHITE
                                                                          SERAYA, YELLOW MERANTI.
 
                                                                      8
@@ -7538,7 +7538,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
 
 5513        TEJIDOS DE FIBRAS SINTETICAS DISCONTINUAS CON UN
             CONTENIDO DE ESTAS FIBRAS, EN PESO,INFERIOR AL 85
-            MEZCLADAS EXCLUSIVA O PRINCIPALMENTE CON
+            %, MEZCLADAS EXCLUSIVA O PRINCIPALMENTE CON
             ALGODON, DE GRAMAJE INFERIOR O IGUAL A 170 g/m2.
 5513.1      Crudos o blanqueados:
 5513.11.00  De fibras discontinuas de poliéster, de ligamento
@@ -10844,7 +10844,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                     14
                                                                          BOTELLAS INCOLORAS, SEMIBLANCAS O TRANS-
                                                                          PARENTES, DE CAPACIDAD SUPERIOR A 0,33
-                                                                         LITROS PERO INFERIOR Q IGUAL A 1 LITRO
+                                                                         LITROS PERO INFERIOR O IGUAL A 1 LITRO
                                                                           14 - VIGENTE DURANTE 1997
                                                                            9 - VIGENTE DURANTE 1998
                                                                            5 - VIGENTE DURANTE 1999
@@ -11107,7 +11107,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
 
 7210.49.00  Los demás
                                                                     14
-                                                                         DE ESPESOR INFERIOR A 4,75 MM,
+                                                                         DE ESPESOR INFERIOR A 4,75 MM.
                                                                           14 - VIGENTE DURANTE 1997
                                                                            9 - VIGENTE DURANTE 1998
                                                                            5 - VIGENTE DURANTE 1999
@@ -11457,7 +11457,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
 
 7216.90.00  Los demás
                                                                      9
-                                                                         DE SECCIÓN TRANSVERSAL MACIZA Y CONSTAN-
+                                                                         DE SECCION TRANSVERSAL MACIZA Y CONSTAN-
                                                                          TE EN FORMA DE CIRCULO APLANADO O REC-
                                                                          TANGULO MODIFICADO EN LOS QUE DOS LADOS
                                                                          OPUESTOS TENGAN FORMA DE ARCO CONVEXO Y
@@ -11869,8 +11869,6 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                     14
                                                                           14 - VIGENTE DURANTE 1997
                                                                            9 - VIGENTE DURANTE 1998
-
-                                                                     7
 
 
                                           225
@@ -12903,7 +12901,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                  Resi.
 
 8421.2      Aparatos para filtrar o depurar líquidos:
-8421.23.00  Para filtrar aceites minerales (lubricantes o con-
+8421.23.00  Para filtrar aceites minerales (lubricantes o com-
             bustibles) en los motores de encendido por chispa
             o por compresión
                                                                     12
@@ -13593,7 +13591,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
             a 6,5 mm
                                                                     12
                                                                          CINTAS MAGNETICAS PARA REPRODUCIR FENO-
-                                                                         MENOS DISTINTOS DEL SONIDO O IMAGEN -
+                                                                         MENOS DISTINTOS DEL SONIDO O IMAGEN
                                                                           12 - VIGENTE DURANTE 1997
                                                                            8 - VIGENTE DURANTE 1998
                                                                            4 - VIGENTE DURANTE 1999
@@ -13928,6 +13926,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          - TOMAS DE CONTACTO DESLIZANTE EN CON-
                                                                          DUCTORES AEREOS
                                                                          - ZOCALOS PARA MICROESTRUCTURAS ELEC-
+                                                                         TRONICAS
 
 
                                           264
@@ -14289,7 +14288,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
 8708.93.00  Embragues y sus partes
                                                                     14
                                                                          EL ARANCEL INDICADO SE MANTENDRA FIJO
-                                                                         HASTA TANTO SE DESGRAVE INTRA- MERCOSUR
+                                                                         HASTA TANTO SE DESGRAVE INTRA-MERCOSUR
                                                                           14 - VIGENTE DURANTE 1997
                                                                            9 - VIGENTE DURANTE 1998
                                                                            5 - VIGENTE DURANTE 1999
@@ -14732,7 +14731,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                  Resi.
 
 9403.30.00  (Cont.)
-                                                                           4 - VIGENTE DURANTE 1999
+                                                                           5 - VIGENTE DURANTE 1999
                                                                            0 - VIGENTE A PARTIR DEL 2000
 
 9403.40.00  Muebles de madera del tipo de los utilizados en

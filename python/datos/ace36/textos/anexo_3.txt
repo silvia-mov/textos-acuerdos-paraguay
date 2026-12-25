@@ -267,7 +267,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 4409        MADERA (INCLUIDAS LAS TABLILLAS Y FRISOS PARA
             PARQUES, SIN ENSAMBLAR) PERFILADA
-            LONGITUDINALMENTE (CON LENGUETAS, RANURAS,
+            LONGITUDINALMENTE (CON LENGÜETAS, RANURAS,
             REBAJES, ACANALADOS, BISELADOS, CON JUNTAS EN V,
             MOLDURADOS, REDONDEADOS O SIMILARES) EN UNA O
             VARIAS CARAS O CANTOS, INCLUSO CEPILLADA, LIJADA O
@@ -835,8 +835,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             PARTIDAS.
 0713.20     Garbanzos
 0713.20.90  Los demás
-                                                                    15
-
                                                                     15
 
 0801        COCOS, NUECES DEL BRASIL Y NUECES DE CAJU (CAJUIL,

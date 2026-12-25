@@ -208,7 +208,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          EXCEPTO ABRIGOS, CHOMPAS Y PONCHOS (RUA-
                                                                          NAS), DE LANA O DE PELO FINO DE ALPACA O
                                                                          DE LLAMA, DE PUNTO NO ELASTICO Y SIN
-                                                                         CAUCHUTAR.
+                                                                         CAUCHUTAR
 
 6102        ABRIGOS, CHAQUETONES, CAPAS, ANORAKS, CAMPERAS,
             CAZADORAS Y ARTICULOS SIMILARES, DE PUNTO, PARA
@@ -1819,7 +1819,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 1603.00.12  En polvo
                                                                      0
 
-1603.00.20  Jugos de carne:
+1603.00.20  Jugos de carne
                                                                      0
                                                                          PREFERENCIA OTORGADA A ARGENTINA, BRASIL
                                                                          Y URUGUAY
@@ -2430,7 +2430,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 3902        POLIMEROS DE PROPILENO O DE OTRAS OLEFINAS, EN
             FORMAS PRIMARIAS.
-3902.30.00  Copolimeros de propileno
+3902.30.00  Copolímeros de propileno
                                                                      0
 
 3904        POLIMEROS DE CLORURO DE VINILO O DE OTRAS
@@ -2739,7 +2739,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 4409        MADERA (INCLUIDAS LAS TABLILLAS Y FRISOS PARA
             PARQUES, SIN ENSAMBLAR) PERFILADA
-            LONGITUDINALMENTE (CON LENGUETAS, RANURAS,
+            LONGITUDINALMENTE (CON LENGÜETAS, RANURAS,
             REBAJES, ACANALADOS, BISELADOS, CON JUNTAS EN V,
             MOLDURADOS, REDONDEADOS O SIMILARES) EN UNA O
             VARIAS CARAS O CANTOS, INCLUSO CEPILLADA, LIJADA O
@@ -3268,7 +3268,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             (regenerado)
                                                                      0
 
-6403.40.90  Los demás:
+6403.40.90  Los demás
                                                                      0
 
 6403.5      Los demás calzados, con suela de cuero natural:
@@ -3694,7 +3694,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 8417.90.00  Partes
                                                                      0
 
-8418        REFRIGERADORES, CONGELADORES -CONSERVADORES Y
+8418        REFRIGERADORES, CONGELADORES-CONSERVADORES Y
             DEMAS MATERIAL, MAQUINAS Y APARATOS PARA LA
 
 

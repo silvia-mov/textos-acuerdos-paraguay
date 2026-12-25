@@ -1938,7 +1938,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                    100
 
 4002.60     Caucho isopreno (IR)
-4002.60.10  Látex:
+4002.60.10  Látex
                                                                    100
 
 4002.60.9   Los demás:
@@ -2407,7 +2407,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 4409        MADERA (INCLUIDAS LAS TABLILLAS Y FRISOS PARA
             PARQUES, SIN ENSAMBLAR) PERFILADA
-            LONGITUDINALMENTE (CON LENGUETAS, RANURAS,
+            LONGITUDINALMENTE (CON LENGÜETAS, RANURAS,
             REBAJES, ACANALADOS, BISELADOS, CON JUNTAS EN V,
             MOLDURADOS, REDONDEADOS O SIMILARES) EN UNA O
             VARIAS CARAS O CANTOS, INCLUSO CEPILLADA, LIJADA O
@@ -3232,7 +3232,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             SILICEAS ANALOGAS.
 6902.10.00  Con un contenido superior al 50 %, en peso, de los
             elementos Mg, Ca o Cr, considerados aisladamente o
-            en conjunto, expresados en MgO, CaO o Cr203
+            en conjunto, expresados en MgO, CaO o Cr2O3
                                                                    100
 
 6902.90.00  Los demás
@@ -4577,7 +4577,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          PREFERENCIA OTORGADA A PARAGUAY
 
 0305.5      Pescado seco, incluso salado, sin ahumar:
-0305.59.00  Los demás:
+0305.59.00  Los demás
                                                                    100
                                                                          PREFERENCIA OTORGADA A PARAGUAY
 
@@ -4639,7 +4639,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                    100
                                                                          PREFERENCIA OTORGADA A URUGUAY
 
-                                                                         DE PASTA SEMI -DURA
+                                                                         DE PASTA SEMI-DURA
 
                                                                    100
 
@@ -5683,7 +5683,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 2804        HIDROGENO, GASES INERTES (NOBLES) Y DEMAS
             ELEMENTOS NO METALICOS.
-2804.40.00  Oxígeno:
+2804.40.00  Oxígeno
                                                                    100
 
 2804.90.00  Selenio
@@ -6377,7 +6377,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                    100
 
 3208.90.30  Disoluciones definidas en la Nota 4 de este
-            Capitulo
+            Capítulo
                                                                    100
 
 3209        PINTURAS Y BARNICES A BASE DE POLIMEROS
@@ -7470,7 +7470,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 4806        PAPEL Y CARTON SULFURIZADOS, PAPEL RESISTENTE A
             LAS GRASAS, PAPEL VEGETAL, PAPEL CRISTAL Y DEMAS
             PAPELES CALANDRADOS TRASPARENTES O TRASLUCIDOS, EN
-            BOBINAS (ROLLOS) O EN HOJAS,
+            BOBINAS (ROLLOS) O EN HOJAS.
 4806.10.00  Papel y cartón sulfurizados (pergamino vegetal)
                                                                    100
                                                                          PERGAMINO VEGETAL GENUINO, HASTA 350 GR.
@@ -8991,7 +8991,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 8414.90.00  (Cont.)
                                                                          PARA BOMBAS O COMPRESORES
 
-8418        REFRIGERADORES, CONGELADORES -CONSERVADORES Y
+8418        REFRIGERADORES, CONGELADORES-CONSERVADORES Y
             DEMAS MATERIAL, MAQUINAS Y APARATOS PARA LA
             PRODUCCION DE FRIO, SEAN O NO ELECTRICOS; BOMBAS
             DE CALOR, EXCEPTO LAS MAQUINAS Y APARATOS PARA EL

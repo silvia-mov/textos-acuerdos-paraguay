@@ -330,14 +330,14 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
 5112.11.00  De gramaje inferior o igual a 200 g/m2
                                                                      7
                                                                            7 - VIGENTE DURANTE 1997
-                                                                           6 - VIGENTE DURANTE 1998
+                                                                           4 - VIGENTE DURANTE 1998
                                                                            0 - VIGENTE A PARTIR DE 1999
 
 5112.19.00  Los demás
                                                                      7
                                                                          DE LANA PEINADA
                                                                            7 - VIGENTE DURANTE 1997
-                                                                           6 - VIGENTE DURANTE 1998
+                                                                           4 - VIGENTE DURANTE 1998
                                                                            0 - VIGENTE A PARTIR DE 1999
 
                                                                      7
@@ -376,7 +376,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
 
 5112.20.20  (Cont.)
                                                                            7 - VIGENTE DURANTE 1997
-                                                                           6 - VIGENTE DURANTE 1998
+                                                                           4 - VIGENTE DURANTE 1998
                                                                            0 - VIGENTE A PARTIR DE 1999
 
                                                                      7
