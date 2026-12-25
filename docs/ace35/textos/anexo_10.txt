@@ -275,7 +275,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 2007        CONFITURAS, JALEAS Y MERMELADAS, PURES Y PASTAS
             DE FRUTOS, OBTENIDOS POR COCCION, INCLUSO CON
             ADICION DE AZUCAR U OTRO EDULCORANTE.
-2079        Los demás:
+2007.9      Los demás:
 2007.99     Los demás
 2007.99.10  Confituras, jaleas y mermeladas
                                                                     30
@@ -1814,7 +1814,7 @@ PREFERENCIAS OTORGADAS POR MERCOSUR -ANEXO 10-
 NALADI/SA   DESCRIPCION                                          Pref.   OBSERVACION
                                                                  Porc.
 
-6203.42.00  Cont.)
+6203.42.00  (Cont.)
                                                                          Preferencia otorgada por ARGENTINA,
                                                                          BRASIL y URUGUAY
 
@@ -4253,7 +4253,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 2806        CLORURO DE HIDROGENO (ACIDO CLORHIDRICO); ACIDO
             CLOROSULFURICO.
-8061.0      Cloruro de hidrógeno (ácido clorhídrico)
+2806.10     Cloruro de hidrógeno (ácido clorhídrico)
 2806.10.20  En solución acuosa
                                                                     50
 
@@ -5708,7 +5708,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             SIMILARES, INCLUSO PARA VARICES, DE PUNTO.
 6115.1      "Panty"-medias (medias-braga, medias-bombacha),
             leotardos y calzas:
-6115.11     De fibras sintéticas de título inferior a 67
+6115.11.00  De fibras sintéticas de título inferior a 67
 
 
                                           110
@@ -5913,7 +5913,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                     30
                                                                          Preferencia otorgada a ARGENTINA
 
-6203.33.0   De fibras sintéticas
+6203.33.00  De fibras sintéticas
 
 
                                           114

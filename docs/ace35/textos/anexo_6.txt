@@ -708,6 +708,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 8517.30     Aparatos de conmutación para telefonía o
             telegrafía
+8517.30.10  Para telefonía
 
 
                                            13
