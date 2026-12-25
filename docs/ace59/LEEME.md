@@ -35,6 +35,8 @@ Las arma `python/ace59_preferencias.py`. La preferencia es la rebaja sobre el ar
 - `tablas/ecuador_a_paraguay_condiciones_especiales`: 17 códigos del Apéndice 1. 15 llevan la nota (1): el Programa no
   se aplica hasta que las Partes lo acuerden (10 del capítulo 17, sin porcentaje en el consolidado de la ALADI, y 5 con
   40% fijo según el Apéndice 3.7). Los otros 2, 05030000 y 05100049, remiten al Apéndice 3.7 pero no aparecen en él.
+  La ALADI y la [consulta de arancel de la aduana de Ecuador](https://mesadeservicios.aduana.gob.ec/arancel/) muestran
+  100% para Paraguay (consultado el 25/12/2026).
 - Quedan fuera de las tablas de preferencias los productos sin nota y los que tienen un cronograma propio escrito en la nota (por
   ejemplo, 15071000, 15179010, 15179020 y 15179090, que llegaron al 100% el 01/01/2018).
 
@@ -43,7 +45,6 @@ Las arma `python/ace59_preferencias.py`. La preferencia es la rebaja sobre el ar
 - Protocolo 10 (Argentina y Ecuador, sector automotor): los 533 códigos y aranceles de los cuadros se comprobaron con la
   imagen (páginas 8 a 47); falta cotejar los artículos y las descripciones.
 - Acta de Rectificación N° 1 en portugués: faltan las páginas 4 a 30, que están escaneadas.
-- 05030000 y 05100049 (Ecuador a Paraguay): consulta a la ALADI, sin enviar.
 - Notas de los Apéndices 3.3, 3.11, 4.7, 4.8 y 4.9: no se cotejaron una por una.
 
 Para Paraguay, la relación con Colombia se rige hoy por el ACE 72 (vigente para Paraguay desde 2019). El Protocolo 4

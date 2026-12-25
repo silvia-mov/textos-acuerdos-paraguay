@@ -121,6 +121,13 @@ def comprobar(r):
     return "no coincide"
 
 
+# consulta del arancel de la aduana de Ecuador (https://mesadeservicios.aduana.gob.ec/arancel/), 25/12/2026
+ADUANA_EC = {
+    "05030000": "la aduana de Ecuador aplica 100% a Paraguay en el ítem 0511.99.90.00, donde la ALADI ubica este código (consultado el 25/12/2026)",
+    "05100049": "la aduana de Ecuador aplica 100% a Paraguay para este código, en el ítem 0510.00.10.00 (consultado el 25/12/2026)",
+}
+
+
 def condiciones(d):
     filas = [l.split("\t") for l in (DATOS / "textos" / "anexo_ii_ap_1_ec.txt").read_text(encoding="utf-8").splitlines()]
     a = pd.read_csv(DATOS / "aladi_consolidado_ecuador_a_paraguay.csv", dtype=str).fillna("").set_index("NALADISA96").PREFERENCIA_PCT
@@ -134,7 +141,7 @@ def condiciones(d):
             com = "tiene una preferencia inicial fija de 40% según el Apéndice 3.7: ver la tabla de preferencias fijas" if f[0] in set(d[d.PREFERENCIA_FIJA_PCT == "40"].NALADISA96) else "sin porcentaje en el consolidado de la ALADI; vacío no significa 0%, y el cronograma no indica una preferencia vigente"
         elif "3.7" in cron and f[0] not in set(d.NALADISA96):
             cond = "remite al Apéndice 3.7, pero el código no aparece en ese Apéndice"
-            com = "el consolidado de la ALADI muestra 100%, sin observación; consulta pendiente a la ALADI"
+            com = "la ALADI muestra 100% (consolidado de 2023 y Consulta Integrada); " + ADUANA_EC[f[0]]
         else:
             continue
         out.append([f[0], f[0][:6], f[1].strip(), cron, nota, cond, a.get(f[0], ""), com])
