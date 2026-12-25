@@ -45,8 +45,9 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
 ## Qué hay y cómo se arma
 
 - Acuerdos (una carpeta por acuerdo en `docs/`): ACE 35 (Chile), ACE 36 (Bolivia), ACE 58 (Perú), ACE 59 (Colombia,
-  Ecuador, Venezuela), ACE 62 (Cuba), ACE 72 (Colombia), SACU (Ley 4.560/2012), Singapur (Ley 7.522/2025, vigente para PY desde
-  01/02/2026; listas sin pasar a tabla), Taiwán (Ley 5.932/2017 + Decisiones 1 a 8 del Comité Conjunto), Egipto
+  Ecuador, Venezuela), ACE 62 (Cuba), ACE 72 (Colombia), ACE 13 (Argentina, automotor), ACE 18 (MERCOSUR),
+  ACE 54 y ACE 55 (México), ACE 64 (Venezuela), ACE 74 (Brasil, automotor), ACE 76 (Panamá), Palestina (sin vigencia para PY),
+  SACU (Ley 4.560/2012), Singapur (Ley 7.522/2025, vigente para PY desde 01/02/2026), Taiwán (Ley 5.932/2017 + Decisiones 1 a 8 del Comité Conjunto), Egipto
   (Ley 5.563/2016 + listas Dec. CMC 26/10), Israel (Ley 3.857/2010; listas en inglés), India (Ley 3.317/2007),
   EFTA (traducción oficial argentina; sin vigencia para PY), Unión Europea (Acuerdo Interino, Ley 7.634/2026).
   Aparte: `docs/sgp/` (preferencias unilaterales que recibe Paraguay; no es un acuerdo).
@@ -54,7 +55,8 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   `catalogo.csv/.xlsx` (todos los archivos, estado y md5), `tablas/` (CSV y Excel), `LEEME.md` donde lo hay.
 - Armado: `python python/<acuerdo>_armar.py <carpeta>` (la carpeta tiene `inventario.tsv` y `txt/<md5>.txt`, de
   `pdftotext -layout` u OCR `tesseract -l spa`). Partes comunes en `python/armar_comun.py`; páginas con
-  `python/paginas.py` (también lleva el pie con el DOI).
+  `python/paginas.py` (también lleva el pie con el DOI). Las correcciones ya revisadas están en `python/datos/<acuerdo>/`
+  y las aplica `python/<acuerdo>_revision.py`: corregir ahí y no en `docs/`.
 - DOI en Zenodo: concepto 10.5281/zenodo.24783044 (insignia y «Cómo citar» en README y pie de página).
 - Contadores: GoatCounter y Flag Counter; comentarios con un formulario de Google (solo los lee ella). La nube no
   llega a goatcounter ni a forms.gle.
@@ -74,24 +76,22 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   bajó por cellar de la Oficina de Publicaciones), Concordia (Itamaraty). Lo bloqueado lo baja Cowork en la PC de
   Silvia o ella a mano; nunca intentar saltear la protección.
 
-## Pendientes conocidos (al 23/12/2026)
+## Pendientes conocidos (al 25/12/2026)
 
-- **Consulta a la ALADI (sgaladi@aladi.org)**: la usuaria la manda cuando se terminen de comparar todos los acuerdos con la
-  ALADI, para juntar todo en un solo correo. Hasta ahora, del ACE 58 (Perú): 180 textiles con requisito de origen en el
-  Apéndice 2 del Anexo V que la ALADI registra sin preferencia; y de dónde sale el 100% de los textiles suspendidos (no viene del AAP.R N° 20; 14 y 15 en la
-  ALADI; 346 en la SUNAT). Maíz y 1513.21.10 salieron del correo: la SUNAT registra 100% desde 2017. Falta comparar los demás ACE (35, 36, 72).
-- **ACE 59**: comparado con el consolidado de la ALADI y publicado el 23/12/2026. Los
-  textos revisados están en `python/datos/ace59/` y los aplica `python/ace59_revision.py`. Los anexos y la
-  lista de Ecuador (Apéndice 1) ya tienen doble control. Falta: cotejar el Protocolo 10 y pasar a texto las páginas 4 a 30 del Acta de Rectificación.
-
-- Israel: las 2 listas de concesiones de la SICE (Sch_MER_s.pdf y Sch_ISR_s.pdf) las tiene que bajar ella a mano.
-- Singapur: documentos 3702 y 3703 del MRE (tratados/1341) sin abrir (no urgente: comparado con la Gaceta N.º 212
-  no falta ninguna sección). Listas arancelarias escaneadas (588 págs.): no pasarlas a tabla con OCR (muchos errores).
+- **Consulta a la ALADI (sgaladi@aladi.org)**: ya se compararon los ACE 35, 36, 58, 59, 62 y 72. El correo está listo, con 7
+  puntos (ACE 35, 36, 58, 62 y 72), y lo envía la usuaria. Cuando respondan, actualizar las páginas. No sumar puntos sin que ella lo pida.
+  Lo que aplican las aduanas de Colombia (ACE 72) y Ecuador (ACE 59) ya está en las páginas; el estimador de la DNIT no muestra preferencias.
+- **ACE 58**: Acta de Rectificación N° 1 en portugués, páginas 3 a 347: leídas con OCR, sin revisar.
+- **ACE 59**: falta cotejar los artículos y las descripciones del Protocolo 10, las notas de los Apéndices 3.3, 3.11, 4.7, 4.8 y 4.9,
+  y pasar a texto las páginas 4 a 30 del Acta de Rectificación N° 1 en portugués.
+- **ACE 36**: no se encontró el texto de los Decretos 17.339, 17.492 y 17.493 de 2002 en una fuente de Paraguay.
+- Singapur: las listas ya están en tabla y la de Singapur, en español. Los documentos 3702 y 3703 del MRE (tratados/1341) siguen sin
+  abrir (no urgente: comparado con la Gaceta N.º 212 no falta ninguna sección).
 - EFTA: seguir el trámite en el Senado hasta que salga la ley (al 18/12/2026 con dictámenes favorables, sin votar).
 - Taiwán: sin fecha de vigencia publicada de la Decisión 5 (el MIC solo cita el Decreto 9.367/2018; la página lo dice).
 - India: listas solo en inglés en las fuentes revisadas (MRE, BACN, MEF de Uruguay, IMPO); la SICE no se pudo revisar.
-- Índice de acuerdos: 4 filas sin idioma porque no tienen archivo (Paraguay–Chile 2024, MERCOSUR–Ecuador,
-  MERCOSUR–CAN y acuerdo automotor Argentina–Paraguay).
+- Índice de acuerdos: 3 filas sin idioma porque no tienen archivo (Paraguay–Chile 2024, MERCOSUR–Ecuador y MERCOSUR–CAN).
+  El acuerdo automotor Argentina–Paraguay ya tiene archivo: es el ACE 13.
 - Cowork hizo un barrido de novedades (ALADI, SICE, MRE, relex, BACN/Gaceta): si llega `novedades_acuerdos_2026-12.zip`,
   compararlo con lo publicado antes de cargar nada.
 
