@@ -4,16 +4,16 @@ acuerdo,escaneado; texto comprobado,"escaneado: se usa la copia digital del Worl
 notas_art_5,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 notas_art_6,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 notas_art_7,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
-anexo_1,OCR,"escaneado: leído con OCR, sin comprobar"
+anexo_1,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un control aparte de códigos y números; lo dudoso se comprobó con la imagen"
 anexo_2_bo,OCR,"escaneado: leído con OCR, sin comprobar"
 anexo_2_mcs,OCR,"escaneado: leído con OCR, sin comprobar"
-anexo_3,OCR,"escaneado: leído con OCR, sin comprobar"
-anexo_4,OCR,"escaneado: leído con OCR, sin comprobar"
-anexo_5,OCR,"escaneado: leído con OCR, sin comprobar"
-anexo_6,OCR,"escaneado: leído con OCR, sin comprobar"
-anexo_7,OCR,"escaneado: leído con OCR, sin comprobar"
-anexo_8_ar,OCR,"escaneado: leído con OCR, sin comprobar"
-anexo_8_br,OCR,"escaneado: leído con OCR, sin comprobar"
+anexo_3,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un control aparte de códigos y números; lo dudoso se comprobó con la imagen"
+anexo_4,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un control aparte de códigos y números; lo dudoso se comprobó con la imagen"
+anexo_5,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un control aparte de códigos y números; lo dudoso se comprobó con la imagen"
+anexo_6,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un control aparte de códigos y números; lo dudoso se comprobó con la imagen"
+anexo_7,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un control aparte de códigos y números; lo dudoso se comprobó con la imagen"
+anexo_8_ar,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un control aparte de códigos y números; lo dudoso se comprobó con la imagen"
+anexo_8_br,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un control aparte de códigos y números; lo dudoso se comprobó con la imagen"
 anexo_8_py,OCR,"escaneado: leído con OCR, sin comprobar"
 anexo_8_uy,OCR,"escaneado: leído con OCR, sin comprobar"
 guia_brasil_ficha_tecnica,texto del documento,copiado del documento
@@ -21,7 +21,7 @@ guia_brasil_siscomex,texto del documento,copiado del documento
 anexo_10,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 anexo_11,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 anexo_9,escaneado; texto comprobado,"escaneado: se usa la copia digital del SENAVEX (Bolivia), sin los párrafos que agregaron los Protocolos 5 y 13, comparada con dos lecturas del original de la ALADI"
-anexo_9_apendice_01,escaneado; texto comprobado,"escaneado: leído con OCR (tres lecturas) y comprobado con la imagen de cada página; los 746 códigos y los 203 regímenes del Apéndice 2 coinciden con la copia digital en portugués que publica Brasil (Siscomex)"
+anexo_9_apendice_01,escaneado; texto comprobado,escaneado: leído con OCR (tres lecturas) y comprobado con la imagen de cada página; los 746 códigos y los 203 regímenes del Apéndice 2 coinciden con la copia digital en portugués que publica Brasil (Siscomex)
 anexo_pif,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 protocolo_01,texto del PDF,texto leído del PDF
 protocolo_01_acta_rectificacion_1,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
@@ -58,7 +58,7 @@ protocolo_22,texto del PDF,texto leído del PDF
 protocolo_23,texto del PDF,texto leído del PDF
 protocolo_24,texto del PDF,texto leído del PDF
 protocolo_25,texto del PDF,texto leído del PDF
-protocolo_26,texto del PDF; anexo comprobado,"los artículos salen del texto del PDF; el anexo está escaneado: se comprobó con la imagen de cada página y con dos lecturas con OCR. No se copiaron los sellos ni las firmas; de los dos mapas se copiaron los textos"
+protocolo_26,texto del PDF; anexo comprobado,los artículos salen del texto del PDF; el anexo está escaneado: se comprobó con la imagen de cada página y con dos lecturas con OCR. No se copiaron los sellos ni las firmas; de los dos mapas se copiaron los textos
 protocolo_27,texto del PDF,texto leído del PDF
 protocolo_28,texto del PDF,texto leído del PDF
 protocolo_29,texto del PDF,texto leído del PDF
