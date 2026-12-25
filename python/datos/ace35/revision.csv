@@ -1,7 +1,7 @@
 ID,LECTURA,REVISION
 acta_rectificacion_1,OCR,"escaneado: leído con OCR, sin comprobar"
-acta_rectificacion_2,OCR,"escaneado: leído con OCR, sin comprobar"
-acta_rectificacion_3,OCR,"escaneado: leído con OCR, sin comprobar"
+acta_rectificacion_2,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
+acta_rectificacion_3,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 acta_rectificacion_4,texto del PDF; páginas escaneadas,las páginas escaneadas se transcribieron y se comprobaron con la imagen y con dos lecturas con OCR
 acuerdo,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 notas_art_5,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
@@ -30,7 +30,7 @@ ley_py_1038_1997,texto del documento,
 anexo_13,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 anexo_14,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 anexo_15,texto del SICE,tomado del SICE de la OEA
-anexo_15_pt,OCR,"escaneado: leído con OCR, sin comprobar"
+anexo_15_pt,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 anexo_p,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 protocolo_01,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 protocolo_02,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
@@ -134,7 +134,7 @@ protocolo_63_apendice_7,texto del PDF,comprobado con el PDF de la ALADI
 protocolo_63_apendice_8,texto del PDF,comprobado con el PDF de la ALADI
 protocolo_64,escaneado; texto comprobado,"el Protocolo tiene texto; el Acuerdo de Libre Comercio está escaneado: leído tres veces con OCR y comprobado con la imagen en las palabras, números y títulos dudosos"
 protocolo_64_1,texto del PDF,comprobado con el PDF de la ALADI
-protocolo_64_1_decision_02_2024,OCR,"escaneado: leído con OCR, sin comprobar"
+protocolo_64_1_decision_02_2024,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 protocolo_65,texto del PDF,comprobado con el PDF de la ALADI
 protocolo_66,escaneado; texto comprobado,"el Acuerdo Comercial está escaneado en la ALADI: se usa la copia digital que publica el World Trade Institute (edit.wti.org), comparada página por página con dos lecturas del original de la ALADI"
 protocolo_67,texto del PDF,comprobado con el PDF de la ALADI
