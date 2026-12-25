@@ -57,8 +57,12 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
 
 ## Pendiente o sin conciliar
 
-- Páginas 3 a 347 del Acta de Rectificación N° 1 (versión en portugués): leídas con OCR, sin revisar. Los códigos de las líneas
-  1418 y 10526 no se leen completos: se dejan como salieron.
+- Acta de Rectificación N° 1, páginas 3 a 347 (versión en portugués): revisadas. El texto sale de los archivos digitales de
+  Siscomex (Brasil), con las correcciones de los sellos de cada hoja. Se comparó fila por fila con la lectura con OCR del
+  facsímil de la ALADI y lo que no coincidía se miró en la imagen. El índice (páginas 3 a 5) se transcribió de la imagen.
+  La página 143 no tiene sello: su pie quedó sin corregir en el original.
+  Los códigos y cronogramas de los Apéndices I-B, II-B, IV y VIII son los de las listas en español, menos el 02062910 del IV (abajo)
+  y el 01029000 del VIII, que la hoja en portugués imprime como 01029001 y 01029002 en sus dos tratamientos.
 - Apéndices VII y VIII: el texto viene del facsímil de la ALADI y sus 217 tratamientos se cotejaron uno por uno con él. No se
   cotejaron con el Excel del SICE.
 - El texto del Acuerdo y la base de la ALADI no coinciden en 180 textiles con requisito de origen en el Apéndice 2 del

@@ -81,7 +81,6 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
 - **Consulta a la ALADI (sgaladi@aladi.org)**: ya se compararon los ACE 35, 36, 58, 59, 62 y 72. El correo está listo, con 7
   puntos (ACE 35, 36, 58, 62 y 72), y lo envía la usuaria. Cuando respondan, actualizar las páginas. No sumar puntos sin que ella lo pida.
   Lo que aplican las aduanas de Colombia (ACE 72) y Ecuador (ACE 59) ya está en las páginas; el estimador de la DNIT no muestra preferencias.
-- **ACE 58**: Acta de Rectificación N° 1 en portugués, páginas 3 a 347: leídas con OCR, sin revisar.
 - **ACE 36**: no se encontró el texto de los Decretos 17.339, 17.492 y 17.493 de 2002 en una fuente de Paraguay.
 - Singapur: las listas ya están en tabla y la de Singapur, en español. Los documentos 3702 y 3703 del MRE (tratados/1341) siguen sin
   abrir (no urgente: comparado con la Gaceta N.º 212 no falta ninguna sección).
