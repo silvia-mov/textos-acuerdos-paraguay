@@ -82,7 +82,7 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   puntos (ACE 35, 36, 58, 62 y 72), y lo envía la usuaria. Cuando respondan, actualizar las páginas. No sumar puntos sin que ella lo pida.
   Lo que aplican las aduanas de Colombia (ACE 72) y Ecuador (ACE 59) ya está en las páginas; el estimador de la DNIT no muestra preferencias.
 - **ACE 58**: Acta de Rectificación N° 1 en portugués, páginas 3 a 347: leídas con OCR, sin revisar.
-- **ACE 59**: falta cotejar los artículos y las descripciones del Protocolo 10, las notas de los Apéndices 3.3, 3.11, 4.7, 4.8 y 4.9,
+- **ACE 59**: falta cotejar las notas de los Apéndices 3.3, 3.11, 4.7, 4.8 y 4.9,
   y pasar a texto las páginas 4 a 30 del Acta de Rectificación N° 1 en portugués.
 - **ACE 36**: no se encontró el texto de los Decretos 17.339, 17.492 y 17.493 de 2002 en una fuente de Paraguay.
 - Singapur: las listas ya están en tabla y la de Singapur, en español. Los documentos 3702 y 3703 del MRE (tratados/1341) siguen sin

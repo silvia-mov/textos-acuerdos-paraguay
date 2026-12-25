@@ -42,8 +42,6 @@ Las arma `python/ace59_preferencias.py`. La preferencia es la rebaja sobre el ar
 
 ## Pendiente
 
-- Protocolo 10 (Argentina y Ecuador, sector automotor): los 533 códigos y aranceles de los cuadros se comprobaron con la
-  imagen (páginas 8 a 47); falta cotejar los artículos y las descripciones.
 - Acta de Rectificación N° 1 en portugués: faltan las páginas 4 a 30, que están escaneadas.
 - Notas de los Apéndices 3.3, 3.11, 4.7, 4.8 y 4.9: no se cotejaron una por una.
 
