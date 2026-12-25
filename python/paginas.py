@@ -1322,7 +1322,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
         descripcion="El Acuerdo de Libre Comercio entre el MERCOSUR y la República de Singapur, con sus capítulos y anexos en español, "
                     "aprobado por Paraguay por la Ley N° 7.522/2025, y el cronograma de cada producto.",
         h1="El acuerdo del MERCOSUR con <em>Singapur</em>, completo y en un solo lugar",
-        lead="Los capítulos y anexos del Acuerdo, tomados de las copias del Ministerio de Relaciones Exteriores y pasados a texto, y el cronograma de cada producto que importa Paraguay. "
+        lead="Los capítulos y anexos del Acuerdo en español, comprobados con la copia del Ministerio de Relaciones Exteriores, y el cronograma de cada producto que importa Paraguay. "
              "Es el primer acuerdo de libre comercio del MERCOSUR con un país del sudeste asiático.",
         kpis=[("07/12/2023", "firmado en Río de Janeiro (Brasil)"),
               ("11/09/2025", "promulgada la Ley N° 7.522, que lo aprueba en Paraguay"),
@@ -1360,14 +1360,15 @@ window.PRODUCTOS = {archivo: "preferencias.json",
                 "Contratación pública", "Propiedad intelectual", "Solución de controversias", "Otros anexos"],
         descargas=[("Apéndice 2-A-1: lo que el MERCOSUR otorga a Singapur, con el arancel base de Paraguay (10.255 códigos)", "tablas/apendice_2_A_1_mercosur_otorga_a_singapur"),
                    ("Apéndice 2-A-2: lo que Singapur otorga al MERCOSUR (10.813 códigos, en inglés)", "tablas/apendice_2_A_2_singapur_otorga_al_mercosur")],
-        nota_docs="Los textos se leyeron con OCR de las copias escaneadas del Ministerio de Relaciones Exteriores: pueden tener errores de lectura. Ante cualquier duda, vale el original.",
+        nota_docs="Los textos salen de la versión digital en español y se compararon palabra por palabra con la copia escaneada. En los anexos que son tablas, las columnas se separan con una barra. Ante cualquier duda, vale el original.",
         nota_pdf='Los PDF originales no se publican aquí: están en la Consulta de Tratados del Ministerio de Relaciones Exteriores (tratado N° 1341) y en la Gaceta Oficial N° 212 del 15/09/2025.',
-        fuente_pie="Ley N° 7.522/2025; texto: Ministerio de Relaciones Exteriores (Consulta de Tratados, tratado N° 1341); fecha de vigencia: MRE",
-        como="<p>El texto en español sale de los PDF del <b>Ministerio de Relaciones Exteriores</b> (tratado N° 1341), en el orden del Acuerdo. Son escaneos y se leyeron con OCR (<code>tesseract</code>).</p>"
-             "<p><b>Control:</b> los números de los capítulos y anexos de texto corrido se compararon con la versión digital en portugués que publica <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-singapura\">Brasil</a>, y se corrigieron 16 lecturas. "
-             "En los anexos que son tablas (servicios, reservas y requisitos de origen) la lectura tiene errores y cada documento lo avisa.</p>"
+        fuente_pie="Ley N° 7.522/2025; texto: Cancillería de Uruguay, comprobado con la copia del Ministerio de Relaciones Exteriores (Consulta de Tratados, tratado N° 1341); fecha de vigencia: MRE",
+        como="<p>El texto en español sale de los PDF digitales que publica la <a href=\"https://www.gub.uy/ministerio-relaciones-exteriores/politicas-y-gestion/acuerdo-libre-comercio-entre-mercosur-republica-singapur\">Cancillería de Uruguay</a>, en el orden del Acuerdo. "
+             "El enlace de cada documento lleva a la copia escaneada del <b>Ministerio de Relaciones Exteriores</b> de Paraguay (tratado N° 1341).</p>"
+             "<p><b>Control:</b> los 56 capítulos y anexos se compararon palabra por palabra con dos lecturas con OCR de la copia escaneada, que está en el Ministerio de Relaciones Exteriores y en la <a href=\"https://www.cancilleria.gob.ar/es/politica-exterior/acuerdos-preferenciales-y-de-libre-comercio/acuerdo-libre-comercio-mercosur-singapur\">Cancillería argentina</a>. "
+             "Donde las lecturas no coincidían, se miró la imagen de la página. No se encontraron diferencias de contenido.</p>"
              "<p>Las <b>listas arancelarias</b> (Apéndices 2-A-1 y 2-A-2) salen de los PDF digitales que publica Brasil en portugués y en inglés. Las dos versiones coinciden en los 21.068 códigos, sus aranceles base y sus categorías. "
-             "En español esas listas solo las encontré escaneadas, en el MRE. Por eso las descripciones en español del Apéndice 2-A-1 no son las del Acuerdo: salen de la lista oficial en español del acuerdo con la Unión Europea o de la NCM 2019, según el código. "
+             "Las descripciones en español del Apéndice 2-A-1 no son las del Acuerdo: salen de la lista oficial en español del acuerdo con la Unión Europea o de la NCM 2019, según el código. "
              "El Apéndice 2-A-2 se dejó en inglés, el idioma que prevalece.</p>"
              "<p>Las fechas en que cada producto queda libre salen del Anexo 2-A: el año 0 va del 1/2/2026 al 31/12/2026 para Paraguay, y cada rebaja siguiente rige desde el 1 de enero.</p>"
              "<p>El Acuerdo se firmó en inglés, español y portugués; en caso de divergencia, prevalece el inglés.</p>"

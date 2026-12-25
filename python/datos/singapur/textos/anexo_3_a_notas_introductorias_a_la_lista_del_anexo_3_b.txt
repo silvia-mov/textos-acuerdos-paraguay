@@ -1,0 +1,143 @@
+ANEXO 3-A
+
+NOTAS INTRODUCTORIAS A LA LISTA DEL ANEXO 3-B
+
+Nota 1 - Introducción general
+
+La lista establece las condiciones requeridas para que todos los productos se consideren suficientemente elaborados o procesados de acuerdo con la definición del Artículo 3.4 (Elaboración o transformación suficiente).
+
+Nota 2 - La estructura de la lista
+
+2.1. Las dos primeras columnas de la lista describen el producto obtenido. La primera columna indica el número de subpartida, de partida o de capítulo utilizado en el Sistema Armonizado y la segunda columna, la descripción de los bienes utilizados en dicho sistema para esa subpartida, partida o capítulo. Para cada entrada en las dos primeras columnas, se especifica una regla en la columna 3. En los casos en los que la entrada de la primera columna vaya precedida de un "ex", esto significa que las reglas de la columna 3 solo se aplican a la parte de esa subpartida, partida o capítulo descrito en la columna 2.
+
+2.2. Cuando se agrupen varias subpartidas o partidas en la columna 1, o se indique un número de capítulo, y se describan en consecuencia en términos generales los productos que figuren en la columna 2, las reglas correspondientes enunciadas en la columna 3 se aplicarán a todos los productos que, en el marco del Sistema Armonizado, estén clasificados en subpartidas o partidas del capítulo correspondiente o en cualquiera de las partidas o subpartidas agrupadas en la columna 1.
+
+2.3. Cuando en la lista existan diferentes reglas aplicables a distintos productos dentro de un código arancelario, cada guion contendrá la descripción de esa parte del código arancelario cubierto por las reglas adyacentes de la columna 3.
+
+2.4. Cuando en la columna 3 figuren dos normas alternativas, separadas por una "o", queda a elección del exportador cuál utilizar.
+
+Nota 3 - Ejemplos de cómo aplicar las reglas
+
+3.1. El Artículo 3.4 (Elaboración o transformación suficiente), con relación a aquellos productos que han adquirido el carácter de producto originario y que se utilizan en la fabricación de otros productos, se aplicará independientemente de que este carácter se haya adquirido en la fábrica en la que son utilizados o en otra fábrica de una de las Partes.
+
+3.2. De conformidad con el Artículo 3.5 (Elaboración o transformación insuficiente), la elaboración o transformación efectuada debe ir más allá de la lista de operaciones mencionadas en dicho Artículo. En caso contrario, los bienes no podrán calificar para la concesión del beneficio del tratamiento arancelario preferencial, aunque cumplan las condiciones establecidas en la lista que figura a continuación.
+
+Sujeto a lo dispuesto en el primer subpárrafo, las reglas que figuran en la lista establecen el nivel mínimo de elaboración o transformación requerido y la realización de más elaboraciones o transformaciones confiere también el carácter originario; por el contrario, la realización de menos elaboraciones o transformaciones no puede conferir el carácter originario.
+
+Por lo tanto, si una regla establece que puede utilizarse un material no originario correspondiente a un determinado nivel de fabricación, se permitirá la utilización de dicho material a una fase anterior de fabricación y no se permitirá la utilización de dicho material en una fase posterior.
+
+Si una regla establece que no puede utilizarse material no originario a un determinado nivel de fabricación, se permite el uso de materiales a una fase anterior de fabricación y no se permite el uso de materiales en una fase posterior.
+
+Ejemplo: cuando la regla del Capítulo 19 exige que "el peso de los materiales de las partidas 1101 al 1108 utilizados no exceda del 20 % del peso del producto final", la utilización de cereales no originarios del Capítulo 10 (materiales de una fase anterior del proceso de fabricación de los bienes correspondientes a las partidas 1101 a 1108) no está limitada por la exigencia relativa al 20 % del peso.
+
+3.3. Sin perjuicio de lo dispuesto en la Nota 3.2, cuando una regla utilice la expresión "Manufactura a partir de materiales de cualquier partida", podrán utilizarse materiales de cualquier partida (incluso materiales de la misma descripción y partida que el producto), sujeto, sin embargo, a las restricciones especiales que puedan también estar contenidas en la regla.
+
+La expresión "Manufactura a partir de materiales de cualquier partida, incluidos otros materiales de la partida..." significa que pueden utilizarse materiales de cualquier partida, excepto aquellos que tengan la misma descripción que el producto, tal como figura en la columna 2 de la lista.
+
+3.4. Cuando una regla de la lista especifique que un producto puede ser fabricado a partir de más de un material, ello significa que uno o más materiales podrán ser utilizados. No se exige que todos sean utilizados.
+
+3.5. Cuando una regla de la lista establezca que un producto debe fabricarse a partir de un material específico, dicha regla no impedirá la utilización de otros materiales que, por su naturaleza intrínseca, no pueden cumplir esa condición.
+
+3.6. Cuando en una regla de la lista se indiquen dos porcentajes para el valor máximo de los materiales no originarios que pueden utilizarse, estos porcentajes no podrán sumarse. En otras palabras, el valor máximo de todos los materiales no originarios utilizados nunca podrá superar al mayor de los dos porcentajes indicados. Además, no deben superarse los porcentajes individuales, en relación con los materiales específicos a los que estos se aplican.
+
+Nota 4 - Disposiciones generales relativas a determinados bienes agrícolas
+
+4.1. Los bienes agrícolas clasificados en los Capítulos 6, 7, 8, 9, 10, 12 y en la partida 2401 que se cultiven o cosechen en el territorio de un país beneficiario se considerarán originarios de dicho territorio, incluso si se cultivan a partir de semillas, bulbos, portainjertos, esquejes, injertos, brotes, yemas u otras partes vivas de plantas importadas de otro país.
+
+Nota 5 - Terminología utilizada en relación con determinados productos textiles
+
+5.1. El término "fibras naturales" se utiliza en la lista para referirse a las fibras distintas de las artificiales o sintéticas. Se limita a las fases previas a la hilatura, incluidos los desperdicios, y, a menos que se especifique lo contrario, incluye las fibras que han sido cardadas, peinadas o transformadas de otro modo, pero no hiladas.
+
+5.2. El término "fibras naturales" incluye crin de caballo de la partida 0503, la seda de las partidas 5002 y 5003, así como las fibras de lana y el pelo fino o grueso de las partidas 5101 a 5105, las fibras de algodón de las partidas 5201 a 5203 y las demás fibras vegetales de las partidas 5301 a 5305.
+
+5.3. Los términos "pulpa textil" y "materiales químicos" se utilizan en la lista para describir los materiales, no clasificados en los capítulos del 50 al 63, que pueden utilizarse para fabricar fibras o hilos artificiales o sintéticos.
+
+5.4. El término "fibras sintéticas o artificiales discontinuas" se utiliza en la lista para referirse a las estopas, fibras discontinuas o desperdicios de filamentos sintéticos o artificiales, de las partidas 5501 a 5507.
+
+Nota 6 - Tolerancias aplicables a los productos fabricados con una mezcla de materiales textiles
+
+6.1. Para los productos clasificados en los Capítulos 50 a 63, las condiciones expuestas en la columna 3 no se aplicarán a ninguno de los materiales textiles básicos (con la excepción de los hilos elastómero) utilizados en su fabricación y que, considerados globalmente, representen el 10 % o menos del peso total de todos los materiales textiles básicos utilizados.
+
+6.2. La tolerancia mencionada en la nota 6.1 solo podrá aplicarse a los productos mezclados que hayan sido fabricados a partir de dos o más materiales textiles básicos.
+
+A continuación, se enumeran los materiales textiles básicos:
+
+- seda;
+
+- lana;
+
+- pelo grueso de animal;
+
+- pelo fino de animal;
+
+- crin de caballo;
+
+- algodón;
+
+- materiales para la fabricación de papel y papel;
+
+- lino;
+
+- cáñamo verdadero;
+
+- yute y otras fibras textiles del líber;
+
+- sisal y otras fibras textiles del género Agave;
+
+- coco, abacá, ramio y otras fibras textiles vegetales;
+
+- filamentos sintéticos;
+
+- filamentos artificiales;
+
+- filamentos conductores de corriente;
+
+- fibras sintéticas discontinuas de polipropileno;
+
+- fibras sintéticas discontinuas de poliéster;
+
+- fibras sintéticas discontinuas de poliamida;
+
+- fibras sintéticas discontinuas de poliacrilonitrilo;
+
+- fibras sintéticas discontinuas de poliamida;
+
+- fibras sintéticas discontinuas de politetrafluoroetileno;
+
+- fibras sintéticas discontinuas de politetrafluoroetileno;
+
+- fibras sintéticas discontinuas de poli (cloruro de vinilo);
+
+- otras fibras sintéticas discontinuas;
+
+- fibras artificiales discontinuas de viscosa;
+
+- otras fibras artificiales discontinuas;
+
+- hilo de poliuretano segmentado con segmentos flexibles de poliéter, entorchados o no;
+
+- hilo de poliuretano segmentado con segmentos flexibles de poliéster, entorchados o no;
+
+- los productos de la partida 5605 (hilados metalizados) que incorporen una banda que consiste en un núcleo de papel de aluminio o de película de materia plástica, cubierta o no de polvo de aluminio, de un ancho no superior a 5 mm, insertada por encolado transparente o coloreado entre dos películas de materia plástica;
+
+- otros productos de la partida 5605;
+
+Nota 7 - Otras tolerancias aplicables a determinados productos textiles
+
+7.1. Los materiales no clasificados en los Capítulos 50 a 63 pueden ser utilizados libremente en la fabricación de productos textiles, contengan o no materiales textiles.
+
+Ejemplo:
+
+Si una regla de la lista establece la condición de que, para un artículo textil concreto (como los pantalones), deben utilizarse hilados, esto no impide el uso de artículos metálicos como botones, ya que los botones no están clasificados en los Capítulos 50 a
+
+63. Por la misma razón, no impide el uso de cierres deslizantes, aunque estos contengan normalmente textiles.
+
+Nota 8 - Definición del proceso al que se refieren los Capítulos 27, 38 y 39 del Anexo II
+
+a) "reacción química" significa un proceso (incluida la transformación bioquímica) que resulta en una molécula con una nueva estructura mediante la ruptura de enlaces intramoleculares y la formación de nuevos enlaces intramoleculares, o mediante la alteración de la disposición espacial de los átomos de una molécula, con la excepción de las siguientes, las cuales no se consideran reacciones químicas a efectos de esta definición:
+
+(i) disolución en agua u otros solventes;
+
+(ii) la eliminación de solventes, incluida el agua como solvente; o
+
+(iii) la adición o eliminación de agua de cristalización.
