@@ -40,9 +40,7 @@ Las arma `python/ace59_preferencias.py`. La preferencia es la rebaja sobre el ar
 - Quedan fuera de las tablas de preferencias los productos sin nota y los que tienen un cronograma propio escrito en la nota (por
   ejemplo, 15071000, 15179010, 15179020 y 15179090, que llegaron al 100% el 01/01/2018).
 
-## Pendiente
-
-- Acta de Rectificación N° 1 en portugués: faltan las páginas 4 a 30, que están escaneadas.
+## Vigencia
 
 Para Paraguay, la relación con Colombia se rige hoy por el ACE 72 (vigente para Paraguay desde 2019). El Protocolo 4
 (textiles entre Ecuador y Paraguay) no entró en vigor, según la ALADI (consultado el 23/12/2026).
