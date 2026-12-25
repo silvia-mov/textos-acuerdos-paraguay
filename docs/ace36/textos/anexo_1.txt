@@ -746,7 +746,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             EXPLOSION).
 8407.3      Motores de émbolo (pistón) alternativo del tipo de
             los utilizados para la propulsión de vehículos del
-            Capítulo 87;
+            Capítulo 87:
 8407.31.00  De cilindrada inferior o igual a 50 cm3
                                                                     50
                                                                          PREFERENCIA OTORGADA POR ARGENTINA,

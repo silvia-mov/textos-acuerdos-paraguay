@@ -4625,7 +4625,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          TIPO COLONIA
 
                                                                    100
-                                                                         DE PASTA SEMI - DURA
+                                                                         DE PASTA SEMI-DURA
 
                                                                    100
                                                                          DE PASTA DURA
@@ -4800,7 +4800,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 1202        MANIES (CACAHUATES, CACAHUETES) SIN TOSTAR NI CO-
             CER DE OTRO MODO, INCLUSO SIN CASCARA O QUEBRAN-
-            TADOS. "
+            TADOS.
 1202.10     Con cáscara
 1202.10.10  Para siembra
                                                                    100
@@ -8716,7 +8716,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             IMPRESAS O FIJADAS SOBRE PAPEL, CARTON, PLASTICO O
             SOPORTES SIMILARES), DE ESPESOR INFERIOR O IGUAL A
             0,2 mm (SIN INCLUIR EL SOPORTE).
-7607.1      Sin soporte: "
+7607.1      Sin soporte:
 7607.11.00  Simplemente laminadas
                                                                    100
 
@@ -10130,4 +10130,11 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 9606.22.00  De metales comunes, sin forrar con materias
             textiles
+                                                                   100
+
+9606.29.00  Los demás
+                                                                   100
+
+9606.30.00  Formas para botones y demás partes de botones;
+            esbozos de botones
                                                                    100

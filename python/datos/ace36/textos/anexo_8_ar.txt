@@ -165,7 +165,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          ROSE, PAU MARFIM, PULAI, PUNAH, RAMIN,
                                                                          SAPELLI, SAQUI-SAQUI, SEPETIR, SIPO,
                                                                          SUCUPIRA, SUREN, TEAK, TIAMA, TOLA,
-                                                                         VIROLA, WHITE LAUAN, WHITE MERANTI, WHITE
+                                                                         VIROLA, WHITE LAUAN, WHITE MERANTI,WHITE
                                                                          SERAYA, YELLOW MERANTI.
 
 4412.29.9   Las demás:
@@ -374,7 +374,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          JABOTY, JELUTONG, JEQUITIBA, JONGKONG,
                                                                          KAPUR, KEMPAS, KERUING, KOSIPO, KOTIBE,
                                                                          KOTO, LIGHT RED MERANTI, LIMBA, LOURO,
-                                                                         MACARANDUBA, MAHOGANY, MAKORE, MANSONIA,
+                                                                         MACARANDUBA, MAHOGANY, MAKORE,MANSONIA,
                                                                          MENGKULANG, MERANTI BAKAU, MERAWAN,
                                                                          MERBAU, MERPAUH, MERSAWA, MOABI,NIANGON,
                                                                          NYATOH, OBECHE, OKOUME, ONZABILI, OREY,
@@ -627,10 +627,10 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                            0 - VIGENTE A PARTIR DE 1999
                                                                          EXCEPTO:
                                                                          - DE RIGIDEZ DIELECTRICA SUPERIOR O
-                                                                         IGUAL A 600 V C NORMA ASTM D 202 O
+                                                                         IGUAL A 600 V ( NORMA ASTM D 202 O
                                                                          EQUIVALENTE )
                                                                          - EXTENSIBLES, APTOS PARA LA FABRICACION
-                                                                         DE SACOS (€ BOLSAS )
+                                                                         DE SACOS ( BOLSAS )
 
 4805        LOS DEMAS PAPELES Y CARTONES, SIN ESTUCAR NI
             RECUBRIR, EN BOBINAS (ROLLOS) O EN HOJAS.
@@ -2944,7 +2944,7 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          1,9% DE MANGANESO;
                                                                          C) 0,6% O MAS PERO SIN EXCEDER DE 2,3%
                                                                          DE SILICIO, CON EXCLUSION DE CUAL
-                                                                         QUIER OTRO ELEMENTO EN UNA PROPOR
+                                                                         QUIER OTRO ELEMENTO EN UNA PROPOR-
                                                                          CION TAL QUE LE CONFIERA EL CARAC-
                                                                          TER DE OTRO ACERO ALEADO
                                                                           10 - VIGENTE DURANTE 1997
@@ -2966,7 +2966,6 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                          - BARRAS SEGUN NORMAS AISI HXX, AISI
                                                                          6F3, AISI 6G, AISI DX, AISI S1, AISI
                                                                          01, AISI P20, SAE HNV3 Y NORMAS
-                                                                         EQUIVALENTES DE ACEROS PARA HERRAMIEN-
                                                                          EQUIVALENTES DE ACEROS PARA HERRAMIEN-
                                                                          TAS;
                                                                          - DE ACERO ALEADO QUE CONTENGA EN PESO:

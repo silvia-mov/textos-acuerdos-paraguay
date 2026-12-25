@@ -415,3 +415,9 @@ NALADI/SA   DESCRIPCION                                          Grav.   OBSERVA
                                                                            7 - VIGENTE DURANTE 1997
                                                                            4 - VIGENTE DURANTE 1998
                                                                            0 - VIGENTE A PARTIR DE 1999
+
+5112.90.00  Los demás
+                                                                     7
+                                                                           7 - VIGENTE DURANTE 1997
+                                                                           4 - VIGENTE DURANTE 1998
+                                                                           0 - VIGENTE A PARTIR DE 1999

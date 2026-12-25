@@ -390,7 +390,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 0711.90.19  Las demás
                                                                     10
 
-0711.90.20  "Mezclas de legumbres u hortalizas
+0711.90.20  Mezclas de legumbres u hortalizas
                                                                     10
 
 0712        LEGUMBRES Y HORTALIZAS, SECAS, INCLUSO CORTADAS
@@ -1607,7 +1607,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 2917.1      Acidos policarboxílicos acíclicos, sus anhídridos,
             halogenuros, peróxidos, peroxiácidos y sus
             derivados:
-2917.14.00  Anhádrido maleico
+2917.14.00  Anhídrido maleico
                                                                     10
 
 2917.19     Los demás

@@ -205,7 +205,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             LA PARTIDA 6103.
 6101.10.00  De lana o de pelo fino
                                                                      0
-                                                                         EXCEPTO ABRIGOS, CHOMPAS Y PONCHOS CRUA-
+                                                                         EXCEPTO ABRIGOS, CHOMPAS Y PONCHOS (RUA-
                                                                          NAS), DE LANA O DE PELO FINO DE ALPACA O
                                                                          DE LLAMA, DE PUNTO NO ELASTICO Y SIN
                                                                          CAUCHUTAR.
@@ -216,7 +216,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             LA PARTIDA 6104.
 6102.10.00  De lana o de pelo fino
                                                                      0
-                                                                         EXCEPTO ABRIGOS, CHOMPAS Y PONCHOS CRUA-
+                                                                         EXCEPTO ABRIGOS, CHOMPAS Y PONCHOS (RUA-
                                                                          NAS), DE LANA O DE PELO FINO DE ALPACA
                                                                          O DE LLAMA, DE PUNTO NO ELASTICO Y SIN
                                                                          CAUCHUTAR
@@ -541,8 +541,6 @@ PREFERENCIAS OTORGADAS POR MERCOSUR - ANEXO 5
                                                                  REGIMEN DEL ACUERDO
 NALADI/SA   DESCRIPCION                                          Pref.   OBSERVACION
                                                                  Porc.
-
-                                                                         Y) BOSE RVASCcIOOO Y --- QO BSERVACIO ON ---
 
 8509.40.00  (Cont.)
                                                                      0
