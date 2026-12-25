@@ -65,7 +65,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 5112.30     Los demás, mezclados exclusiva o principalmente
             con fibras sintéticas o artificiales discontinuas:
-            Con fibras sintéticas
+5112.30.10  Con fibras sintéticas
                                                                     25
 
 
@@ -303,7 +303,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 5210.42.00  De ligamento sarga o cruzado, de curso inferior o
             igual a 4
                                                                     25
-            Los demás tejidos
+
+5210.49.00  Los demás tejidos
 
 
                                             6
@@ -361,7 +362,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 5211.32.00  De ligamento sarga o cruzado, de curso inferior o
             igual a 4
                                                                     25
-            Los demás tejidos
+
+5211.39.00  Los demás tejidos
                                                                     25
 
 
@@ -576,7 +578,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 5407.83.00  Con hilados de distintos colores
                                                                     25
-            Estampados
+
+5407.84.00  Estampados
                                                                     25
 
 5407.9      Los demás tejidos:
@@ -585,7 +588,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 5407.92.00  Teñidos
                                                                     25
-            Con hilados de distintos colores
+
+5407.93.00  Con hilados de distintos colores
                                                                     25
 
 5407.94.00  Estampados
@@ -597,7 +601,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 5408.10.00  Tejidos fabricados con hilados de alta tenacidad
             de rayón viscosa
                                                                     25
-            Los demás tejidos, con un contenido de filamentos
+
+5408.2      Los demás tejidos, con un contenido de filamentos
             o de tiras o formas similares, artificiales, en
             peso, superior o igual al 85 %:
 
@@ -718,7 +723,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 5513.33.00  Los demás tejidos de fibras discontinuas de
             poliéster
                                                                     25
-            Los demás tejidos
+
+5513.39.00  Los demás tejidos
 
 
                                            13
@@ -919,7 +925,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 5516.24.00  Estampados
                                                                     25
-            Con un contenido de fibras artificiales
+
+5516.3      Con un contenido de fibras artificiales
             discontinuas, en peso, inferior al 85 %, mezcladas
             exclusiva o principalmente con lana o pelo fino:
 5516.31.00  Crudos o blanqueados
@@ -933,7 +940,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 5516.34.00  Estampados
                                                                     25
-            Con un contenido de fibras artificiales
+
+5516.4      Con un contenido de fibras artificiales
             discontinuas, en peso, inferior al 85 %, mezcladas
             exclusiva o principalmente con algodón:
 5516.41.00  Crudos o blanqueados
@@ -947,13 +955,15 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 5516.44.00  Estampados
                                                                     25
-            Los demás:
+
+5516.9      Los demás:
 5516.91.00  Crudos o blanqueados
                                                                     25
 
 5516.92.00  Teñidos
                                                                     25
-            Con hilados de distintos colores
+
+5516.93.00  Con hilados de distintos colores
 
 
                                            17
@@ -1085,7 +1095,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                  Resi.
 
 5703.30.00  (Cont.)
-            (Cont.)
             materias textiles artificiales
                                                                     25
 
@@ -1132,7 +1141,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 5801.23.00  Los demás terciopelos y felpas por trama
                                                                     25
-            Terciopelo y felpa por urdimbre, sin cortar
+
+5801.24.00  Terciopelo y felpa por urdimbre, sin cortar
 
 
                                            20
@@ -1165,9 +1175,11 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 5801.34.00  Terciopelo y felpa por urdimbre, sin cortar
             (rizados)
                                                                     25
-            Terciopelo y felpa por urdimbre, cortados
+
+5801.35.00  Terciopelo y felpa por urdimbre, cortados
                                                                     25
-            Tejidos de chenilla
+
+5801.36.00  Tejidos de chenilla
                                                                     25
 
 5801.90.00  De las demás materias textiles
@@ -1180,13 +1192,15 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 5802.1      Tejidos con bucles para toallas, de algodón:
 5802.11.00  Crudos
                                                                     25
-            Los demás
+
+5802.19.00  Los demás
                                                                     25
 
 5802.20.00  Tejidos con bucles para toallas, de las demás
             materias textiles
                                                                     25
-            Superficies textiles con pelo insertado
+
+5802.30.00  Superficies textiles con pelo insertado
                                                                     25
 
 
@@ -1245,7 +1259,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 5805.00.10  De lana o de pelo fino
                                                                     25
 
-5850.02.0   De algodón
+5805.00.20  De algodón
                                                                     25
 
 
@@ -1303,7 +1317,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                     25
 
 5806.39     De las demás materias textiles
-            De seda o de borra de seda ("schappe")
+5806.39.10  De seda o de borra de seda ("schappe")
                                                                     25
 
 5806.39.20  De lana
@@ -1485,7 +1499,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 6002.30     De anchura superior a 30 cm, con un contenido de
             hilados de elastómeros o de hilos de caucho, en
             peso, superior o igual al 5 %
-            De lana o de pelo fino
+6002.30.10  De lana o de pelo fino
                                                                     25
 
 
@@ -1505,7 +1519,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 6002.30.90  Los demás
                                                                     25
-            Los demás de punto por urdimbre (incluidos los
+
+6002.4      Los demás de punto por urdimbre (incluidos los
             obtenidos en telares de pasamanería):
 6002.41.00  De lana o de pelo fino:
                                                                     25
@@ -1531,13 +1546,12 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 6002.99.00  Los demás
                                                                     25
-            ABRIGOS, CHAQUETONES, CAPAS, ANORAKS, CAMPERAS,
+
+6101        ABRIGOS, CHAQUETONES, CAPAS, ANORAKS, CAMPERAS,
             CAZADORAS Y ARTICULOS SIMILARES, DE PUNTO, PARA
             HOMBRES O NIÑOS, CON EXCLUSION DE LOS ARTICULOS DE
             LA PARTIDA 6103.
 6101.10.00  De lana o de pelo fino
-                                                                    25
-
                                                                     25
 
 6101.20.00  De algodón
@@ -1590,7 +1604,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 6103.19     De las demás materias textiles
 6103.19.10  De algodón
                                                                     25
-            De fibras artificiales
+
+6103.19.20  De fibras artificiales
                                                                     25
 
 6103.19.90  Los demás
@@ -1602,7 +1617,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 6103.22.00  De algodón
                                                                     25
-            De fibras sintéticas
+
+6103.23.00  De fibras sintéticas
                                                                     25
 
 
@@ -1780,7 +1796,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 6104.69.90  Los demás
                                                                     25
-            CAMISAS DE PUNTO PARA HOMBRES O NIÑOS.
+
+6105        CAMISAS DE PUNTO PARA HOMBRES O NIÑOS.
 6105.10.00  De algodón
                                                                     25
 
@@ -1840,7 +1857,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                     25
 
 6107.9      Los demás:
-            De algodón
+6107.91.00  De algodón
                                                                     25
 
 
@@ -2139,8 +2156,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 6117        LOS DEMAS COMPLEMENTOS (ACCESORIOS) DE VESTIR
             CONFECCIONADOS, DE PUNTO; PARTES DE PRENDAS O DE
             COMPLEMENTOS (ACCESORIOS) DE VESTIR, DE PUNTO.
-            Chales, pañuelos para el cuello, pasamontañas,
-6117.10     bufandas, mantillas, velos y artículos similares
+6117.10     Chales, pañuelos para el cuello, pasamontañas,
+            bufandas, mantillas, velos y artículos similares
 
 
                                            37
@@ -2259,7 +2276,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 6202.9      Los demás:
 6202.91.00  De lana o de pelo fino
                                                                     25
-            De algodón
+
+6202.92.00  De algodón
 
 
                                            39
@@ -2318,7 +2336,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                     25
 
 6203.3      Chaquetas (sacos):
-            De lana o de pelo fino
+6203.31.00  De lana o de pelo fino
                                                                     25
 
 
@@ -2435,7 +2453,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 6204.43.00  De fibras sintéticas
                                                                     25
-            De fibras artificiales
+
+6204.44.00  De fibras artificiales
                                                                     25
 
 
@@ -2494,7 +2513,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 6205.30.00  De fibras sintéticas o artificiales
                                                                     25
-            De las demás materias textiles
+
 6205.90.00  De las demás materias textiles
                                                                     25
 
@@ -2553,7 +2572,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 6207.9      Los demás:
 6207.91.00  De algodón
                                                                     25
-            De fibras sintéticas o artificiales
+
+6207.92.00  De fibras sintéticas o artificiales
                                                                     25
 
 
@@ -2734,7 +2754,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                     25
 
 6211.33     De fibras sintéticas o artificiales
-            De fibras sintéticas
+6211.33.10  De fibras sintéticas
 
 
                                            47
@@ -2747,15 +2767,18 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 6211.33.10  (Cont.)
                                                                     25
-            De fibras artificiales
+
+6211.33.20  De fibras artificiales
                                                                     25
-            De las demás materias textiles
+
+6211.39.00  De las demás materias textiles
                                                                     25
 
 6211.4      Las demás prendas de vestir para mujeres o niñas:
-            De lana o de pelo fino
+6211.41.00  De lana o de pelo fino
                                                                     25
-            De algodón
+
+6211.42.00  De algodón
                                                                     25
 
 6211.43     De fibras sintéticas o artificiales
@@ -2779,7 +2802,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 6212.30.00  Fajas sostén (fajas corpiño)
                                                                     25
-            Los demás
+
+6212.90.00  Los demás
                                                                     25
 
 6213        PAÑUELOS DE BOLSILLO.
@@ -3130,7 +3154,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 6310.90.00  Los demás
                                                                     25
-            CALZADO IMPERMEABLE CON SUELA Y PARTE SUPERIOR
+
+6401        CALZADO IMPERMEABLE CON SUELA Y PARTE SUPERIOR
             (CORTE) DE CAUCHO O DE PLASTICO, CUYA PARTE
             SUPERIOR NO SE HAYA UNIDO A LA SUELA POR COSTURA O
             POR MEDIO DE REMACHES, CLAVOS, TORNILLOS, ESPIGAS
@@ -3205,7 +3230,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 6403.30.00  Calzado con palmilla o plataforma de madera, sin
             plantillas ni puntera de protección de metal
                                                                     25
-            Los demás calzados con puntera de protección de
+
+6403.40     Los demás calzados con puntera de protección de
             metal
 
 

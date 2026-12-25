@@ -311,15 +311,15 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                     62
                                                                          PREFERENCIA OTORGADA POR ARGENTINA
 
-                                                                         *****************************************
+                                                                         PREFERENCIA VIGENTE HASTA EL 31/12/2002
 
                                                                          *****************************************
-                                                                         *****************************************
-                                                                         *****************************************
+                                                                         VER REGIMEN APLICABLE A PARTIR DEL
+                                                                         1/1/2003 EN ANEXO 2
                                                                          *****************************************
 
                                                                    100
-                                                                         *****************************************
+                                                                         PREFERENCIA OTORGADA POR BRASIL
 
                                                                          GRIÑONES DESTINADO S AL CONSUMO DE MESA,
                                                                          "IN NATURA"
@@ -327,7 +327,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          DE ENERO A MARZO
 
                                                                          VER CUPO ASIGNADO AL ITEM 0809.30.10
-                                                                         *****************************************
+                                                                         EN EL ANEXO 7
 
                                                                          PARA CANTIDADES IMPORTADAS POR ENCIMA
                                                                          DEL CUPO, O DURANTE EL PERIODO DE ABRIL
@@ -1141,7 +1141,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 4407        MADERA ASERRADA O DESBASTADA LONGITUDINALMENTE,
             CORTADA O DESENROLLADA, INCLUSO CEPILLADA, LIJADA
-            UNIDA POR ENTALLADURAS MULTIPLES, DE ESPESOR
+            O UNIDA POR ENTALLADURAS MULTIPLES, DE ESPESOR
 
 
                                            21
@@ -1312,7 +1312,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          VER REGIMEN APLICABLE A PARTIR DEL
                                                                          1/1/2006 EN EL ANEXO 3
                                                                          *****************************************
-            HOJAS PARA CHAPADO O CONTRACHAPADO (INCLUSO
+
+4408        HOJAS PARA CHAPADO O CONTRACHAPADO (INCLUSO
             UNIDAS) Y DEMAS MADERAS ASERRADAS
             LONGITUDINALMENTE, CORTADAS O DESENROLLADAS,
 
@@ -2224,7 +2225,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 4104        CUEROS Y PIELES DEPILADOS DE BOVINO O DE EQUINO,
             PREPARADOS, EXCEPTO LOS DE LAS PARTIDAS 4108 O
             4109.
-4104.2      Los demás cueros y pieles, de bovino o de equina,
+4104.2      Los demás cueros y pieles, de bovino o de equino,
             curtidos o recurtidos, pero sin otra preparación
             posterior, incluso divididos:
 4104.21.00  Cueros y pieles de bovino, con precurtido vegetal
@@ -2370,7 +2371,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             MADERA O DE OTRAS MATERIAS LEÑOSAS, INCLUSO
             AGLOMERADAS CON RESINAS U OTROS AGLUTINANTES
             ORGANICOS.
-4410.10.0   De madera
+4410.10.00  De madera
 
 
                                            43
@@ -2705,7 +2706,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          POLLERAS
                                                                          VER CUPO ASIGNADO AL ITEM 6204.51.00
-            Pantalones, pantalones con peto y pantalones
+
+6204.6      Pantalones, pantalones con peto y pantalones
             cortos:
 
 

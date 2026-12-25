@@ -232,7 +232,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 2007.99.10  Confituras, jaleas y mermeladas
                                                                      0
                                                                          *****************************************
-                                                                         *****************************************
+                                                                         VER PREFERENCIAS OTORGADAS POR BRASIL
                                                                          EN ANEXO 7
                                                                          *****************************************
 
@@ -465,7 +465,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 4009        TUBOS DE CAUCHO VULCANIZADO SIN ENDURECER,
             INCLUSO CON SUS ACCESORIOS (POR EJEMPLO: JUNTAS,
             CODOS, EMPALMES (RACORES)).
-            Sin reforzar ni combinar de otro modo con otras
+4009.10.00  Sin reforzar ni combinar de otro modo con otras
 
 
                                             9
@@ -494,7 +494,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 4009.50.00  Con accesorios
                                                                      0
-            CAJAS, SACOS (BOLSAS), BOLSITAS, CUCURUCHOS Y
+
+4819        CAJAS, SACOS (BOLSAS), BOLSITAS, CUCURUCHOS Y
             DEMAS ENVASES DE PAPEL, CARTON, GUATA DE CELULOSA
             O NAPAS DE FIBRAS DE CELULOSA; CARTONAJES DE
             OFICINA, DE TIENDA O SIMILARES.
@@ -513,7 +514,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 4819.50.00  Los demás envases, incluidas las fundas para
             discos
                                                                      0
-            LIBROS REGISTRO, LIBROS DE CONTABILIDAD,
+
+4820        LIBROS REGISTRO, LIBROS DE CONTABILIDAD,
             TALONARIOS (DE NOTAS, DE PEDIDOS, DE RECIBOS),
             AGENDAS, BLOQUES MEMORANDOS, BLOQUES DE PAPEL DE
             CARTAS Y ARTICULOS SIMILARES, CUADERNOS, CARPETAS
@@ -582,7 +584,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             IMPRESAS O FIJADAS SOBRE PAPEL, CARTON, PLASTICO O
             SOPORTES SIMILARES), DE ESPESOR INFERIOR O IGUAL A
             0,2 mm (SIN INCLUIR EL SOPORTE).
-            Con soporte
+7607.20.00  Con soporte
                                                                      0
 
 
@@ -732,7 +734,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 8517.90.00  Partes
                                                                      0
-            GIRADISCOS, TOCADISCOS, REPRODUCTORES DE CASETES
+
+8519        GIRADISCOS, TOCADISCOS, REPRODUCTORES DE CASETES
             Y DEMAS REPRODUCTORES DE SONIDO, SIN DISPOSITIVO
             DE GRABACION DE SONIDO INCORPORADO.
 8519.9      Los demás aparatos de reproducción de sonido:
@@ -760,7 +763,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 8521.90.00  Los demás
                                                                      0
-            APARATOS EMISORES DE RADIOTELEFONIA, DE
+
+8525        APARATOS EMISORES DE RADIOTELEFONIA, DE
 
 
                                            14
@@ -817,7 +821,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             tipo de los utilizados en los vehículos
             automóviles, incluso los que puedan recibir
             señales de radiotelefonía o radiotelegrafía:
-            Combinados con un aparato de grabación o de
+8527.21.00  Combinados con un aparato de grabación o de
             reproducción de sonido
                                                                      0
 
@@ -841,7 +845,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                      0
 
 8527.32.00  Sin combinar con un aparato de grabación o de
-            reproducción de sonido. pero combinados con un
+            reproducción de sonido, pero combinados con un
             reloj
                                                                      0
 
@@ -892,8 +896,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 8702        VEHICULOS AUTOMOVILES PARA EL TRANSPORTE DE DIEZ O
             MAS PERSONAS, INCLUIDO EL CONDUCTOR.
-8702.10.00  Con motor de émbolo (pistón) de encendido por 3
-            compresión (Diesel o semi-Diesel) 3
+8702.10.00  Con motor de émbolo (pistón) de encendido por
+            compresión (Diesel o semi-Diesel)
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIAS OTORGADAS POR ARGENTINA
@@ -937,7 +941,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 8703.3      Los demás vehículos con motor de émbolo (pistón),
             de encendido por compresión (Diesel o
             semi-Diesel):
-            De cilindrada inferior o igual a 1.500 cm3
+8703.31.00  De cilindrada inferior o igual a 1.500 cm3
 
 
                                            17
@@ -988,7 +992,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          VER PREFERENCIAS OTORGADAS POR BRASIL
                                                                          EN ANEXO 7
                                                                          *****************************************
-            De peso total con carga máxima superior a 20 t
+
+8704.23.00  De peso total con carga máxima superior a 20 t
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIAS OTORGADAS POR BRASIL
@@ -1396,7 +1401,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIAS OTORGADAS A PARAGUAY
-                                                                         *****************************************
+                                                                         EN EL ANEXO 7
                                                                          *****************************************
 
 1512        ACEITES DE GIRASOL, DE CARTAMO O DE ALGODON, Y
@@ -1475,11 +1480,10 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIAS OTORGADAS A PARAGUAY
-                                                                         *****************************************
+                                                                         EN EL ANEXO 7
                                                                          *****************************************
 
 1513.29.20  De babasú
-            De babasú
                                                                      0
 
 1514        ACEITES DE NABO (DE NABINA), DE COLZA O DE
@@ -1658,7 +1662,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 2009.60.20  Concentrado
                                                                      0
-            EXTRACTOS, ESENCIAS Y CONCENTRADOS DE CAFE, TE O
+
+2101        EXTRACTOS, ESENCIAS Y CONCENTRADOS DE CAFE, TE O
             YERBA MATE Y PREPARACIONES A BASE DE ESTOS PRODUC-
             TOS O A BASE DE CAFE, TE O YERBA MATE; ACHICORIA
             TOSTADA Y DEMAS SUCEDANEOS DEL CAFE TOSTADOS Y SUS
@@ -1715,8 +1720,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 2204.2      Los demás vinos; mosto de uva en el que la
             fermentación se ha impedido o cortado añadiendo
-2204.21     alcohol:
-            En recipientes con capacidad inferior o igual a 2
+            alcohol:
+2204.21     En recipientes con capacidad inferior o igual a 2
             l
 2204.21.10  Vinos "finos" de mesa
                                                                      0
@@ -1743,12 +1748,12 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             DEL ACEITE DE SOJA (SOYA), INCLUSO MOLIDOS O EN
             "PELLETS".
 2304.00.00  TORTAS Y DEMAS RESIDUOS SOLIDOS DE LA EXTRACCION
-            DEL ACEITE DE SOJA (SOYA). INCLUSO MOLIDOS O EN
+            DEL ACEITE DE SOJA (SOYA), INCLUSO MOLIDOS O EN
             "PELLETS".
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIA OTORGADA A PARAGUAY
-                                                                         *****************************************
+                                                                         EN EL ANEXO 7
                                                                          *****************************************
 
 2305        TORTAS Y DEMAS RESIDUOS SOLIDOS DE LA EXTRACCION
@@ -1861,7 +1866,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 4009.50.00  Con accesorios
                                                                      0
-            CAJAS, SACOS (BOLSAS), BOLSITAS, CUCURUCHOS Y
+
+4819        CAJAS, SACOS (BOLSAS), BOLSITAS, CUCURUCHOS Y
             DEMAS ENVASES DE PAPEL, CARTON, GUATA DE CELULOSA
             O NAPAS DE FIBRAS DE CELULOSA; CARTONAJES DE
             OFICINA, DE TIENDA O SIMILARES.
@@ -1880,7 +1886,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 4819.50.00  Los demás envases, incluidas las fundas para
             discos
                                                                      0
-            LIBROS REGISTRO, LIBROS DE CONTABILIDAD,
+
+4820        LIBROS REGISTRO, LIBROS DE CONTABILIDAD,
             TALONARIOS (DE NOTAS, DE PEDIDOS, DE RECIBOS),
             AGENDAS, BLOQUES MEMORANDOS, BLOQUES DE PAPEL DE
             CARTAS Y ARTICULOS SIMILARES, CUADERNOS, CARPETAS
@@ -2038,7 +2045,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIA OTORGADA A BRASIL
-                                                                         *****************************************
+                                                                         EN EL ANEXO 7
                                                                          *****************************************
 
 8702        VEHICULOS AUTOMOVILES PARA EL TRANSPORTE DE DIEZ O
@@ -2145,14 +2152,14 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIA OTORGADA A BRASIL
-                                                                         *****************************************
+                                                                         EN EL ANEXO 7
                                                                          *****************************************
 
 8704.23.00  De peso total con carga máxima superior a 20 t
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIA OTORGADA A BRASIL
-                                                                         *****************************************
+                                                                         EN EL ANEXO 7
                                                                          *****************************************
 
 8704.3      Los demás, con motor de émbolo (pistón), de
@@ -2162,21 +2169,21 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIA OTORGADA A BRASIL
-                                                                         *****************************************
+                                                                         EN EL ANEXO 7
                                                                          *****************************************
 
 8704.32.00  De peso total con carga máxima superior a 5 t
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIA OTORGADA A BRASIL
-                                                                         *****************************************
+                                                                         EN EL ANEXO 7
                                                                          *****************************************
 
 8704.90.00  Los demás
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIA OTORGADA A BRASIL
-                                                                         *****************************************
+                                                                         EN EL ANEXO 7
                                                                          *****************************************
 
 8705        VEHICULOS AUTOMOVILES PARA USOS ESPECIALES,
@@ -2218,7 +2225,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             8701 A 8705, EQUIPADO CON SU MOTOR.
                                                                      0
                                                                          *****************************************
-                                                                         *****************************************
+                                                                         VER PREFERENCIA OTORGADA A BRASIL
                                                                          EN EL ANEXO 7
                                                                          *****************************************
 

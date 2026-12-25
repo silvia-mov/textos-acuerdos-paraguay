@@ -129,7 +129,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                  Porc.
 
 0806.20.10  (Cont.)
-            (Cont.)
                                                                          1.565 TONELADAS DESDE EL 1/10/2008 HASTA
                                                                          EL 30/09/2009
                                                                          1.721 TONELADAS DESDE EL 1/10/2009 HASTA
@@ -146,7 +145,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          1/1/2011 EN ANEXO 6
                                                                          *****************************************
 
-0808        MANZANAS, PERAS Y MEMBRILLOS, FRESCOS,
+0808        MANZANAS, PERAS Y MEMBRILLOS, FRESCOS.
 0808.10.00  Manzanas
                                                                     62
                                                                          PREFERENCIA OTORGADA POR ARGENTINA
@@ -452,7 +451,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          LOS DEMAS
 
-                                                                         *****************************************
+                                                                         PREFERENCIA VIGENTE HASTA EL 31/12/2009
 
                                                                          *****************************************
                                                                          VER REGIMEN APLICABLE A PARTIR DEL
@@ -820,7 +819,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          GRADOS PARA LOS VINOS BLANCOS, ROSADOS Y
                                                                          TIPO "RHIN" Y MAXIMO DE 13 GRADOS PARA
                                                                          TODOS
-                                                                         TODOS
                                                                          4) RELACION ALCOHOL EN PESO/EXTRACTO SE-
                                                                          CO REDUCIDO DE 5,2 PARA LOS VINOS "TIN-
                                                                          TOS, DE 6,7 PARA LOS VINOS BLANCOS Y DE
@@ -1053,7 +1051,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                  Porc.
 
 8702.10.00  (Cont.)
-            (Cont.)
                                                                    100
                                                                          PREFERENCIA OTORGADA POR ARGENTINA
 
@@ -1267,7 +1264,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          ANEXO 6
 
                                                                          *****************************************
-                                                                         *****************************************
+                                                                         VER REGIMEN APLICABLE A PARTIR DEL
                                                                          1/10/2000 EN ANEXO 6
                                                                          *****************************************
 
@@ -1510,7 +1507,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          VER CUPO ASIGNADO AL ITEM 0201.10.00
 
-                                                                         *****************************************
+                                                                         PREFERENCIA VIGENTE DESDE EL 1/10/1997
                                                                          HASTA EL 31/12/2009
 
                                                                          *****************************************
@@ -1652,7 +1649,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          VER CUPO ASIGNADO AL ITEM 0202.10.00
 
-                                                                         *****************************************
+                                                                         PREFERENCIA VIGENTE HASTA EL 31/12/2006
 
                                                                          *****************************************
                                                                          VER REGIMEN APLICABLE A PARTIR DEL
@@ -1917,7 +1914,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          *****************************************
 
                                                                     50
-                                                                         *****************************************
+                                                                         PREFERENCIA OTORGADA A URUGUAY
 
                                                                          INCLUYE ARROZ PARBOILED
 
@@ -1941,10 +1938,10 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          VER CUPO ASIGNADO AL ITEM 1006.10.10
 
-                                                                         *****************************************
+                                                                         PREFERENCIA VIGENTE HASTA EL 31/12/2007
 
                                                                          *****************************************
-                                                                         *****************************************
+                                                                         VER REGIMEN APLICABLE A PARTIR DEL
                                                                          1/1/2008 EN ANEXO 6
                                                                          *****************************************
 
@@ -1981,7 +1978,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          VER CUPO ASIGNADO AL ITEM 1006.10.10
 
-                                                                         *****************************************
+                                                                         PREFERENCIA VIGENTE HASTA EL 31/12/2007
 
                                                                          *****************************************
                                                                          VER REGIMEN APLICABLE A PARTIR DEL
@@ -2132,7 +2129,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                  Porc.
 
 1006.30.92  (Cont.)
-                                                                         *****************************************
+                                                                         VER REGIMEN APLICABLE A PARTIR DEL
                                                                          1/1/2008 EN ANEXO 6
                                                                          *****************************************
 
@@ -2176,7 +2173,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          *****************************************
                                                                          VER REGIMEN APLICABLE A PARTIR DEL
-                                                                         *****************************************
+                                                                         1/1/2008 EN ANEXO 6
                                                                          *****************************************
 
 
@@ -2286,7 +2283,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          *****************************************
                                                                          VER REGIMEN APLICABLE A PARTIR DEL
-                                                                         *****************************************
+                                                                         1/1/2008 EN ANEXO 6
                                                                          *****************************************
 
 1511        ACEITE DE PALMA Y SUS FRACCIONES, INCLUSO

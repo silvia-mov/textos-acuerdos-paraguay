@@ -379,7 +379,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 1806.20.10  Chocolate
                                                                     30
                                                                          *****************************************
-                                                                         *****************************************
+                                                                         VER PREFERENCIA OTORGADA POR BRASIL EN
                                                                          ANEXO 5
                                                                          *****************************************
 
@@ -477,7 +477,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             panadería, sin adición de azúcar, miel, huevos,
             materias grasas, queso o frutos
                                                                     30
-            Los demás:
+
+1905.90.9   Los demás:
 
 
                                             9
@@ -589,7 +590,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 2103.20     "Ketchup" y demás salsas de tomate
 2103.20.10  "Ketchup"
                                                                     30
-            Los demás
+
+2103.20.90  Los demás
                                                                     30
 
 
@@ -663,7 +665,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 2304        TORTAS Y DEMAS RESIDUOS SOLIDOS DE LA EXTRACCION
             DEL ACEITE DE SOJA (SOYA), INCLUSO MOLIDOS O EN
-            "PELLETS",
+            "PELLETS".
 2304.00.00  TORTAS Y DEMAS RESIDUOS SOLIDOS DE LA EXTRACCION
             DEL ACEITE DE SOJA (SOYA), INCLUSO MOLIDOS O EN
             "PELLETS".
@@ -1546,7 +1548,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                  Porc.
 
 7208.43.00  (Cont.)
-            (Cont.)
             pero inferior o igual a 10 mm
                                                                     30
 
@@ -2126,7 +2127,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 8519.40.00  Aparatos para reproducir dictados
                                                                     30
 
-8520        "MAGNETOFONOS Y DEMAS APARATOS DE GRABACION DE
+8520        MAGNETOFONOS Y DEMAS APARATOS DE GRABACION DE
             SONIDO, INCLUSO CON DISPOSITIVO DE REPRODUCCION
             DE SONIDO INCORPORADO.
 8520.3      Los demás aparatos de grabación y de reproducción
@@ -2179,7 +2180,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             PROVISTOS DE CONDUCTORES ELECTRICOS O CON PIEZAS
             DE CONEXION INCORPORADAS.
 8544.5      Los demás conductores eléctricos, para una tensión
-            superior a 80 V pero inferior o igual a 1.000 Y:
+            superior a 80 V pero inferior o igual a 1.000 V:
 8544.51.00  Con piezas de conexión incorporadas
                                                                     30
 
@@ -2757,7 +2758,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             galletería, incluso con adición de cacao
                                                                     30
 
-1905.90.99  los demás
+1905.90.99  Los demás
                                                                     30
 
 2004        LAS DEMAS LEGUMBRES Y HORTALIZAS, PREPARADAS O
@@ -3086,7 +3087,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 3505.20.10  A base de almidón o de fécula
                                                                     30
 
-5052.09.0   Las demás
+3505.20.90  Las demás
                                                                     30
 
 
@@ -3144,8 +3145,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                     30
 
 3909        RESINAS AMINICAS, RESINAS FENOLICAS Y
-3909.40.00  POLIURETANOS, EN FORMAS PRIMARIAS.
-            Resinas fenólicas
+            POLIURETANOS, EN FORMAS PRIMARIAS.
+3909.40.00  Resinas fenólicas
                                                                     30
 
 
@@ -3492,7 +3493,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 6902.90.00  Los demás
                                                                     30
-            BALDOSAS Y LOSAS, DE CERAMICA, PARA PAVIMENTACION
+
+6908        BALDOSAS Y LOSAS, DE CERAMICA, PARA PAVIMENTACION
             O REVESTIMIENTO, BARNIZADAS O ESMALTADAS; CUBOS,
             DADOS Y ARTICULOS SIMILARES DE CERAMICA PARA
             MOSAICOS, BARNIZADOS O ESMALTADOS, INCLUSO CON
@@ -3611,9 +3613,11 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 7007.29     Los demás
 7007.29.10  Curvos
                                                                     30
-            Los demás
+
+7007.29.90  Los demás
                                                                     30
-            VIDRIERAS AISLANTES DE PAREDES MULTIPLES.
+
+7008        VIDRIERAS AISLANTES DE PAREDES MULTIPLES.
 7008.00.00  VIDRIERAS AISLANTES DE PAREDES MULTIPLES.
                                                                     30
 
@@ -3672,7 +3676,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 7013.9      Los demás objetos:
 7013.91.00  De cristal al plomo
                                                                     30
-            Los demás
+
+7013.99.00  Los demás
                                                                     30
 
 
@@ -3874,7 +3879,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             COLUMNAS, ARMAZONES PARA TECHADOS, TECHADOS,
             PUERTAS Y VENTANAS Y SUS MARCOS, BASTIDORES Y
             UMBRALES, CORTINAS DE CIERRE, BALAUSTRADAS), DE
-            FUNDICION, DE HIERRO O DE ACERO, CON EXCEPCIÓN DE
+            FUNDICION, DE HIERRO O DE ACERO, CON EXCEPCION DE
             LAS CONSTRUCCIONES PREFABRICADAS DE LA PARTIDA
             9406; CHAPAS, BARRAS, PERFILES, TUBOS Y SIMILARES,
             DE FUNDICION, DE HIERRO O DE ACERO, PREPARADOS
@@ -3925,7 +3930,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                  Porc.
 
 7313        (Cont.)
-            (Cont.)
             INCLUSO CON PUAS, DE HIERRO O DE ACERO, DEL TIPO
             DE LOS UTILIZADOS PARA CERCAR.
 7313.00.10  Alambre de púas
@@ -4266,7 +4270,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             O DE OTROS CARBONOS, INCLUSO CON METAL, PARA USOS
             ELECTRICOS.
 8545.1      Electrodos:
-            Del tipo de los utilizados para hornos
+8545.11.00  Del tipo de los utilizados para hornos
                                                                     30
                                                                          *****************************************
                                                                          VER PREFERENCIA OTORGADA EN ANEXO 5
@@ -4320,7 +4324,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          VER PREFERENCIA OTORGADA A PARAGUAY EN
                                                                          ANEXO 5
                                                                          *****************************************
-            SOMIERES; ARTICULOS DE CAMA Y ARTICULOS SIMILARES
+
+9404        SOMIERES; ARTICULOS DE CAMA Y ARTICULOS SIMILARES
             (POR EJEMPLO: COLCHONES, CUBREPIES, EDREDONES,
             COJINES, PUFES, ALMOHADAS), CON MUELLES (RESORTES)
             O BIEN RELLENOS O GUARNECIDOS INTERIORMENTE CON

@@ -87,7 +87,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 4408        HOJAS PARA CHAPADO O CONTRACHAPADO (INCLUSO
             UNIDAS) Y DEMAS MADERAS ASERRADAS
             LONGITUDINALMENTE, CORTADAS O DESENROLLADAS,
-            INCLUSO CEPILLADAS. LIJADAS O UNIDAS POR
+            INCLUSO CEPILLADAS, LIJADAS O UNIDAS POR
             ENTALLADURAS MULTIPLES, DE ESPESOR INFERIOR O
             IGUAL A 6 mm.
 4408.10     De coníferas
@@ -177,7 +177,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          VER PREFERENCIAS OTORGADAS POR ARGENTINA
                                                                          EN ANEXO 5
                                                                          *****************************************
-            TEJIDOS DE LANA CARDADA O DE PELO FINO CARDADO.
+
+5111        TEJIDOS DE LANA CARDADA O DE PELO FINO CARDADO.
 
 
                                             4
@@ -236,7 +237,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             con fibras sintéticas o artificiales discontinuas:
 5112.30.10  Con fibras sintéticas
                                                                      0
-            Con fibras artificiales
+
+5112.30.20  Con fibras artificiales
 
 
                                             5
@@ -322,7 +324,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             EN PESO, SUPERIOR O IGUAL AL 85 %, DE GRAMAJE
             SUPERIOR A 200 g/m2.
 5209.1      Crudos:
-5209.12.00  De ligamento sarga o cruzado, de curso inferior O
+5209.12.00  De ligamento sarga o cruzado, de curso inferior o
             igual a 4
                                                                      0
 
@@ -413,7 +415,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 5212.23.00  Teñidos
                                                                      0
-            HILO DE COSER DE FILAMENTOS SINTETICOS O
+
+5401        HILO DE COSER DE FILAMENTOS SINTETICOS O
             ARTIFICIALES, INCLUSO ACONDICIONADO PARA LA VENTA
 
 
@@ -474,7 +477,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             PESO, SUPERIOR O IGUAL AL 85 %.
 5512.1      Con un contenido de fibras discontinuas de
             poliéster, en peso, superior o igual al 85 %:
-            Los demás
+5512.19.00  Los demás
 
 
                                             9
@@ -692,7 +695,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 6114        LAS DEMAS PRENDAS DE VESTIR, DE PUNTO.
 6114.20.00  De algodón
                                                                      0
-            "PANTY"-MEDIAS (MEDIDAS-BRAGA, MEDIAS-BOMBACHA),
+
 6115        "PANTY"-MEDIAS (MEDIDAS-BRAGA, MEDIAS-BOMBACHA),
             LEOTARDOS, CALZAS, MEDIAS, CALCETINES Y ARTICULOS
             SIMILARES, INCLUSO PARA VARICES, DE PUNTO.
@@ -771,7 +774,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 6203.1      Trajes (ambos o ternos):
 6203.11.00  De lana o de pelo fino
                                                                      0
-            De fibras sintéticas
+
+6203.12.00  De fibras sintéticas
                                                                      0
 
 6203.19     De las demás materias textiles
@@ -975,7 +979,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 6207        CAMISETAS INTERIORES, CALZONCILLOS (INCLUSO LOS
             QUE NO LLEGAN HASTA LA CINTURA O NO SOBREPASAN
             LA INGLE), CAMISONES, PIJAMAS, ALBORNOCES, BATAS
-            Y ARTICULOS SIMILARES. PARA HOMBRES O NIÑOS.
+            Y ARTICULOS SIMILARES, PARA HOMBRES O NIÑOS.
 6207.1      Calzoncillos (incluso los que no llegan hasta la
             cintura o no sobrepasan la ingle):
 6207.11.00  De algodón
@@ -1563,7 +1567,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             VENTA AL POR MENOR.
 5406.20.00  Hilados de filamentos artificiales
                                                                      0
-            FIBRAS SINTETICAS DISCONTINUAS, SIN CARDAR,
+
+5503        FIBRAS SINTETICAS DISCONTINUAS, SIN CARDAR,
             PEINAR NI TRANSFORMAR DE OTRO MODO PARA LA
             HILATURA
 
@@ -1587,7 +1592,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 5512.19.00  Los demás
                                                                      0
 
-5802        TEJIDOS CON BUCLES PARA TOALLAS. EXCEPTO LOS
+5802        TEJIDOS CON BUCLES PARA TOALLAS, EXCEPTO LOS
             ARTICULOS DE LA PARTIDA 5806; SUPERFICIES TEXTILES
             CON PELO INSERTADO, EXCEPTO LOS PRODUCTOS DE LA
             PARTIDA 5703.
@@ -1624,7 +1629,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             (SACOS), PANTALONES, PANTALONES CON PETO Y
             PANTALONES CORTOS (EXCEPTO LOS TRAJES DE BAÑO
             (BAÑADORES)), DE PUNTO, PARA HOMBRES O NIÑOS.
-6103.2      Conjuntas:
+6103.2      Conjuntos:
 6103.22.00  De algodón
 
 
@@ -1684,7 +1689,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             CINTURA O NO SOBREPASAN LA INGLE), CAMISONES,
             PIJAMAS, ALBORNOCES, BATAS Y ARTICULOS SIMILARES,
             DE PUNTO, PARA HOMBRES O NIÑOS.
-            Calzoncillos (incluso los que no llegan hasta la
+6107.1      Calzoncillos (incluso los que no llegan hasta la
             cintura o no sobrepasan la ingle):
 
 
@@ -1742,7 +1747,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          VER PREFERENCIA OTORGADA A URUGUAY EN
                                                                          ANEXO 5
                                                                          *****************************************
-            De algodón
+
+6110.20.00  De algodón
                                                                      0
 
 
@@ -1800,7 +1806,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             SIMILARES, INCLUSO PARA VARICES, DE PUNTO.
 6115.1      "Panty"-medias (medias-braga, medias-bombacha),
             leotardos y calzas:
-            De fibras sintéticas de título inferior a 67
+6115.11.00  De fibras sintéticas de título inferior a 67
             decitex, por hilo sencillo
                                                                      0
 
@@ -1859,7 +1865,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 6202.11.00  De lana o de pelo fino
                                                                      0
                                                                          *****************************************
-                                                                         *****************************************
+                                                                         VER PREFERENCIA OTORGADA A URUGUAY EN
                                                                          ANEXO 5
                                                                          *****************************************
 
@@ -2001,7 +2007,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 6204.21.00  De lana o de pelo fino
                                                                      0
 
-6204.22.10  De algodón
+6204.22.00  De algodón
                                                                      0
 
 6204.23.00  De fibras sintéticas
@@ -2171,7 +2177,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 6206        CAMISAS, BLUSAS Y BLUSAS CAMISERAS, PARA MUJERES
             O NIÑAS.
-            O NIÑAS.
 6206.40.00  De fibras sintéticas o artificiales
                                                                      0
 
@@ -2201,7 +2206,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             SALTOS DE CAMA, ALBORNOCES, BATAS Y ARTICULOS
             SIMILARES, PARA MUJERES O NIÑAS.
 6208.2      Camisiones y pijamas:
-            De algodón
+6208.21.00  De algodón
 
 
                                            39
@@ -2460,7 +2465,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 8311.10.10  Electrodos de hierro o de acero
                                                                      0
 
-8418        REFRIGERADORES. CONGELADORES -CONSERVADORES Y
+8418        REFRIGERADORES, CONGELADORES-CONSERVADORES Y
             DEMAS MATERIAL, MAQUINAS Y APARATOS PARA LA
             PRODUCCION DE FRIO, SEAN O NO ELECTRICOS; BOMBAS
             DE CALOR, EXCEPTO LAS MAQUINAS Y APARATOS PARA EL
