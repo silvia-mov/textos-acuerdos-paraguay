@@ -373,7 +373,10 @@ VIG35 = vigencia_protocolos("ace35", "Chile", 61, "«No corresponde»: el protoc
     "ace35", "El Acuerdo se aprobó por ley (Ley N° 1.038/1997, cuyo texto está en «Los documentos»); los protocolos entran por decreto. "
     "Lista armada con las fichas de la ALADI, el buscador de decretos de la Presidencia de la República, la Gaceta Oficial y la ficha del MIC. Donde la única fuente es la ficha de la ALADI, el decreto no se encontró en el buscador de la Gaceta Oficial.") + bilaterales("ace35_chile", "Chile", "ace35", "No forman parte del ACE 35, pero lo complementan: depósitos francos en puertos, inversiones, doble imposición y promoción de exportaciones.")
 VIG36 = vigencia_protocolos("ace36", "Bolivia", 28, "«No corresponde»: es un acuerdo entre Bolivia y otro país. «Sin fecha en la ALADI»: la ficha no dice cuándo entró en vigor. El Protocolo 18 no entró en vigor, y el 19 y el 21 no entraron en vigor entre Paraguay y Bolivia.") + normas_paraguay(
-    "ace36", "Lista armada con las fichas de la ALADI. Los protocolos que no están aquí no tienen norma de Paraguay en su ficha.") + normas_bolivia() + bilaterales(
+    "ace36", 'Lista armada con las fichas de la ALADI. Los protocolos que no están aquí no tienen norma de Paraguay en su ficha. '
+             'Las fichas llaman «Ley» a las normas 17.339, 17.492 y 17.493; que son decretos lo dice el '
+             '<a href="http://www.ccpci.economia.gob.mx/swb/work/models/montevideo/Template/1/1/boletines_integracion/2002/integracion_julio.pdf">Informe de Integración de julio de 2002</a> '
+             'de la oficina de la Secretaría de Economía de México en Montevideo.') + normas_bolivia() + bilaterales(
     "ace36_bolivia", "Bolivia", "ace36", "No forman parte del ACE 36, pero lo complementan: depósitos francos en Villeta, energía, inversiones, aduanas y fronteras.")
 ARANCELES_CHILE_BASE = """<h2>Qué tan protegido está el mercado de Chile</h2>
 <p>Chile tiene uno de los aranceles más bajos y parejos de la región: casi todo paga lo mismo, así que no hay sectores con picos. Con el ACE 35, Paraguay entra con 0% donde otros países pagan 6%.</p>
