@@ -11,6 +11,8 @@ Textos del Acuerdo de Complementación Económica N° 36, armados con `python/ac
   (del Protocolo 26, el anexo). Los que tienen una advertencia la llevan al comienzo, separada del texto.
 - `tablas/vigencia_protocolos`: vigencia de los 34 protocolos entre Paraguay y Bolivia, según la ALADI.
 - `tablas/normas_paraguay`: normas con las que Paraguay incorporó el Acuerdo y sus protocolos.
+- `tablas/normas_bolivia`: decretos supremos con los que Bolivia puso en vigor el Acuerdo y los Protocolos 1 a 17, 19, 20 y 22 a 24,
+  según las circulares de la Aduana Nacional de Bolivia (escaneadas; dos lecturas con OCR y control con la imagen).
 
 Programa de Liberación (Artículo 2): desde el 28/2/1997; general y Anexos 1, 3 y 4 con 100 % en 2006; Anexo 5 en 2011;
 Anexo 6 en 2014; Anexo 7 con 100 % desde el inicio. Anexo 2 = patrimonio histórico del ACE 34. Anexo 8 = Régimen de

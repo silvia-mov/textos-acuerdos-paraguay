@@ -318,6 +318,17 @@ def normas_paraguay(carpeta, nota):
             '</tbody></table></div><p class="note">Descargar: <a href="tablas/normas_paraguay.csv" download>CSV</a> · <a href="tablas/normas_paraguay.xlsx" download>Excel</a>.</p>')
 
 
+def normas_bolivia():
+    d = pd.read_csv(Path(__file__).resolve().parent / "datos" / "ace36_normas_bolivia.csv", dtype=str).fillna("")
+    filas = "".join(f'<tr><td>{e(r.NORMA)}</td><td>{e(r.FECHA)}</td><td>{e(r.QUE_INCORPORA)}</td><td class="chica"><a href="{e(r.ENLACE)}">{e(r.FUENTE)}</a></td></tr>' for r in d.itertuples())
+    return ('<h2>Los decretos con los que Bolivia puso en vigor el Acuerdo</h2>\n'
+            '<p class="chica">Lista armada con las circulares de la Aduana Nacional de Bolivia que traen la Gaceta Oficial de ese país. Es la norma interna de Bolivia: '
+            'la fecha en que cada protocolo rige con Paraguay está en la tabla de vigencia. En esas circulares no se encontró el decreto de los Protocolos 18, 21 y 25 a 34.</p>\n'
+            '<div class="tw"><table><thead><tr><th>Norma</th><th>Fecha</th><th>Qué pone en vigor</th><th>Fuente</th></tr></thead><tbody>' + filas +
+            '</tbody></table></div><p class="note">Las circulares están escaneadas: los números, las fechas y los protocolos se leyeron dos veces y se comprobaron con la imagen. '
+            'Descargar: <a href="tablas/normas_bolivia.csv" download>CSV</a> · <a href="tablas/normas_bolivia.xlsx" download>Excel</a>.</p>')
+
+
 def kpi_uso(codigo, socio):
     """Dato del encabezado: qué parte de lo exportado al socio usó una preferencia (último año completo, DNIT)."""
     a, exp, pct = uso.resumen(codigo, 2011)
@@ -362,7 +373,7 @@ VIG35 = vigencia_protocolos("ace35", "Chile", 61, "«No corresponde»: el protoc
     "ace35", "El Acuerdo se aprobó por ley (Ley N° 1.038/1997, cuyo texto está en «Los documentos»); los protocolos entran por decreto. "
     "Lista armada con las fichas de la ALADI, el buscador de decretos de la Presidencia de la República, la Gaceta Oficial y la ficha del MIC. Donde la única fuente es la ficha de la ALADI, el decreto no se encontró en el buscador de la Gaceta Oficial.") + bilaterales("ace35_chile", "Chile", "ace35", "No forman parte del ACE 35, pero lo complementan: depósitos francos en puertos, inversiones, doble imposición y promoción de exportaciones.")
 VIG36 = vigencia_protocolos("ace36", "Bolivia", 28, "«No corresponde»: es un acuerdo entre Bolivia y otro país. «Sin fecha en la ALADI»: la ficha no dice cuándo entró en vigor. El Protocolo 18 no entró en vigor, y el 19 y el 21 no entraron en vigor entre Paraguay y Bolivia.") + normas_paraguay(
-    "ace36", "Lista armada con las fichas de la ALADI. Los protocolos que no están aquí no tienen norma de Paraguay en su ficha.") + bilaterales(
+    "ace36", "Lista armada con las fichas de la ALADI. Los protocolos que no están aquí no tienen norma de Paraguay en su ficha.") + normas_bolivia() + bilaterales(
     "ace36_bolivia", "Bolivia", "ace36", "No forman parte del ACE 36, pero lo complementan: depósitos francos en Villeta, energía, inversiones, aduanas y fronteras.")
 ARANCELES_CHILE_BASE = """<h2>Qué tan protegido está el mercado de Chile</h2>
 <p>Chile tiene uno de los aranceles más bajos y parejos de la región: casi todo paga lo mismo, así que no hay sectores con picos. Con el ACE 35, Paraguay entra con 0% donde otros países pagan 6%.</p>
@@ -447,11 +458,13 @@ ACUERDOS = [
                ("15/02/2022", "Protocolo 66: ese Acuerdo Comercial Chile–Paraguay se incorpora al ACE 35 (rige solo entre los dos países).", True),
                ("24/01/2024", "Entran en vigor entre Paraguay y Chile los Protocolos 67 (drawback) y 68 (origen diferenciado hasta 2038).", True),
                ("14/02/2024", "Entra en vigor el Acuerdo Comercial Chile–Paraguay (Protocolo 66; Paraguay: Decreto N° 9.560/2023).", True),
-               ("24/11/2025", "Entra en vigor entre Paraguay y Chile el Protocolo 69, con el Régimen de Origen actual (Paraguay: Decreto N° 4.638/2025).", True)],
+               ("24/11/2025", "Entra en vigor entre Paraguay y Chile el Protocolo 69, con el Régimen de Origen actual (Paraguay: Decreto N° 4.638/2025).", True),
+               ("19/03/2026", "Chile publica el Decreto N° 172 y su aduana empieza a aplicar el Protocolo 69 a Paraguay. Para lo importado desde el 24/11/2025, los derechos pagados se devuelven a pedido, dentro de los 6 meses de la importación.", True)],
         disposiciones=[
             ("19", "capítulos del Acuerdo Comercial Chile–Paraguay", "Facilitación del comercio, buenas prácticas regulatorias, medidas sanitarias, obstáculos técnicos, servicios, comercio electrónico, competencia, mipymes, cadenas de valor, asuntos laborales, medio ambiente, género, cooperación, transparencia y anticorrupción, administración y solución de controversias.", "Protocolo 66, vigente desde el 14/02/2024"),
             ("194", "productos con origen diferenciado", "Para lo que Paraguay exporta a Chile hay requisitos de origen propios (Apéndice 2 del Régimen de Origen), en general salto de partida o 50% de contenido regional.", "Protocolos 68 y 69"),
             ("2038", "plazo del origen diferenciado", "Vence el 31/12/2038 y se extiende de a cinco años, salvo que Paraguay o Chile avisen con nueve meses de anticipación.", "Protocolo 69, Anexo, art. 4.7"),
+            ("6 meses", "devolución en Chile por el Protocolo 69", "El Protocolo rige entre los dos países desde el 24/11/2025, pero Chile publicó su decreto el 19/03/2026 y desde ese día lo aplica su aduana. Para las importaciones del período anterior, la preferencia se puede reconocer con la devolución de los derechos pagados: el plazo para pedirla es de 6 meses desde la importación y hay que presentar el certificado de origen original.", 'Aduanas de Chile, <a href="https://www.aduana.cl/aduana/site/docs/20070711/20070711131941/n__51_circular___19_03_2026.pdf">Oficio Circular N° 51</a> (19/03/2026) y <a href="https://www.aduana.cl/aduana/site/docs/20070711/20070711131941/n__1287_resolucion___23_03_2026.pdf">Resolución N° 1287</a> (23/03/2026)'),
             ("Puertos", "valor de los materiales para Paraguay", "Para calcular el valor de los materiales no originarios, Paraguay puede tomar como destino cualquier puerto marítimo o fluvial de las Partes, incluidos depósitos y zonas francas.", "Protocolo 69, Anexo, definiciones"),
             ("Autopartes", "trato Chile–Paraguay del Anexo 4", "Cronograma propio: 100% en 2006 y, para un listado de autopartes, en 2008.", "Protocolo 37, vigente desde el 13/04/2004"),
             ("Carne", "cupos de Chile a Paraguay", "El Anexo 7 fijó cupos de carne bovina. El Protocolo 2 (1997) sumó toneladas por una sola vez. El Protocolo 29 (2002) no cambió el cupo de 3.500 toneladas de carne congelada: permitió usarlo para carne fresca o refrigerada mientras durara la restricción sanitaria de Chile.", "Protocolos 2 y 29"),
@@ -594,7 +607,8 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
         ejemplo="Por ejemplo: drawback, hidrovía, certificado de origen, salvaguardia",
         grupos=["Acuerdo", "Anexos del Programa de Liberación", "Otros anexos", "Protocolos adicionales", "Guías de otros países"],
         descargas=[("Vigencia de los 34 protocolos entre Paraguay y Bolivia", "tablas/vigencia_protocolos"),
-                   ("Normas con las que Paraguay incorporó el Acuerdo y sus protocolos", "tablas/normas_paraguay")],
+                   ("Normas con las que Paraguay incorporó el Acuerdo y sus protocolos", "tablas/normas_paraguay"),
+                   ("Decretos con los que Bolivia puso en vigor el Acuerdo y sus protocolos", "tablas/normas_bolivia")],
         nota_docs="Cada documento lleva sus fechas (firma, depósito y la del encabezado), su vigencia según la ALADI, cómo se obtuvo el texto y el enlace al original. Los que dicen «escaneado; texto comprobado» se leyeron con OCR y se comprobaron con el original; ante cualquier duda, vale el original de la ALADI.",
         como="<p>Los textos salen de los 66 archivos que publica la <b>ALADI</b> para el ACE 36. 38 tienen texto y se leyeron con <code>pdftotext</code>; 28 son imágenes escaneadas (1.594 páginas).</p>"
              "<p><b>Escaneados comprobados:</b> los Anexos 10 y 11, el Protocolo de Integración Física, el Protocolo 3, el anexo del Protocolo 26, las notas complementarias a los artículos 5, 6 y 7 y las Actas de Rectificación del Acuerdo y del Protocolo 1 se leyeron dos veces con OCR y se comprobaron con la imagen de cada página. Para otros cinco se usó una copia digital, comparada con dos lecturas del original: el Acuerdo (World Trade Institute), el Anexo 9 (<a href=\"https://senavex.gob.bo/wp-content/uploads/2020/04/04.-ANEXO-9.pdf\">SENAVEX de Bolivia</a>), el Protocolo 2 (<a href=\"https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2020-09/pdf%20segundo%20protocolo%20adicional.pdf\">Ministerio de Economía de Uruguay</a>) y los Protocolos 33 y 34 (Presidencia de Uruguay). Los requisitos específicos de origen de 1996 (Apéndices 1 y 2 del Anexo 9) se leyeron tres veces con OCR, se comprobaron con la imagen de cada página y sus 746 códigos coinciden con la <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/ace-36-mercosul-bolivia\">copia digital en portugués de Brasil</a>.</p>"

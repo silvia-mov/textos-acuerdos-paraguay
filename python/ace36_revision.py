@@ -5,7 +5,7 @@
   fechas.csv        síntesis, firma, depósito, encabezado, vigencia y enlaces, según las fichas de la ALADI (24/12/2026)
   avisos.csv        advertencias de esta página: salen en la lista, la búsqueda y arriba del .txt, separadas del texto
 
-También copia a docs/ace36/tablas las normas de Paraguay y la vigencia de los protocolos.
+También copia a docs/ace36/tablas las normas de Paraguay, las de Bolivia y la vigencia de los protocolos.
 Lo llama ace36_armar.py al final; también se puede correr solo, sobre lo ya publicado:
     python python/ace36_revision.py
 """
@@ -39,7 +39,7 @@ def iso(f):
 
 
 def tablas():
-    for origen, destino in (("ace36_normas_paraguay.csv", "normas_paraguay.csv"), ("ace36_vigencia.csv", "vigencia_protocolos.csv")):
+    for origen, destino in (("ace36_normas_paraguay.csv", "normas_paraguay.csv"), ("ace36_normas_bolivia.csv", "normas_bolivia.csv"), ("ace36_vigencia.csv", "vigencia_protocolos.csv")):
         d = pd.read_csv(DATOS.parent / origen, dtype=str).fillna("")
         d.to_csv(SALIDA / "tablas" / destino, index=False, encoding="utf-8-sig")
         convertir(SALIDA / "tablas" / destino)
