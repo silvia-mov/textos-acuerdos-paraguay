@@ -1161,11 +1161,11 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 4409        MADERA (INCLUIDAS LAS TABLILLAS Y FRISOS PARA
             PARQUES, SIN ENSAMBLAR) PERFILADA
-            LONGITUDINALMENTE (CON LENGUETAS, RANURAS,
+            LONGITUDINALMENTE (CON LENGÜETAS, RANURAS,
             REBAJES, ACANALADOS, BISELADOS, CON JUNTAS EN V,
             MOLDURADOS, REDONDEADOS O SIMILARES) EN UNA O
             VARIAS CARAS O CANTOS, INCLUSO CEPILLADA, LIJADA O
-            UNIDA POR ENTALLADURAS MULTIPLES,
+            UNIDA POR ENTALLADURAS MULTIPLES.
 4409.10     De coníferas
 4409.10.10  Tablillas y frisos para parqués, sin ensamblar
                                                                     30
@@ -2092,7 +2092,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             (ALTOPARLANTES), INCLUSO MONTADOS EN SUS CAJAS;
             AURICULARES, INCLUSO COMBINADOS CON UN MICROFONO;
             AMPLIFICADORES ELECTRICOS DE AUDIOFRECUENCIA;
-            EQUIPOS ELECTRICOS DE AMPLIFICACIÓN DEL SONIDO.
+            EQUIPOS ELECTRICOS DE AMPLIFICACION DEL SONIDO.
 8518.2      Altavoces (altoparlantes), incluso montados en sus
             cajas:
 8518.21.00  Altavoz (altoparlante) único montado en su caja
@@ -3316,7 +3316,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             CUERO ARTIFICIAL (REGENERADO).
                                                                     30
 
-4410        TABLEROS DE PARTICULAS Y TABLEROS SIMILARES, D E
+4410        TABLEROS DE PARTICULAS Y TABLEROS SIMILARES, DE
             MADERA O DE OTRAS MATERIAS LEÑOSAS, INCLUSO
             AGLOMERADAS CON RESINAS U OTROS AGLUTINANTES
             ORGANICOS.
@@ -3880,7 +3880,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             LAS CONSTRUCCIONES PREFABRICADAS DE LA PARTIDA
             9406; CHAPAS, BARRAS, PERFILES, TUBOS Y SIMILARES,
             DE FUNDICION, DE HIERRO O DE ACERO, PREPARADOS
-            PARA LA CONSTRUCCION,
+            PARA LA CONSTRUCCION.
 7308.40.00  Material de andamiaje, de encofrado, de sostén o
             de apuntalamiento
                                                                     30

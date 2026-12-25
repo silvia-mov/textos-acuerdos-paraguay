@@ -89,7 +89,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          BRASIL
 
 0806        UVAS FRESCAS O SECAS, INCLUIDAS LAS PASAS.:
-0806.10.00  Frescas:
+0806.10.00  Frescas
                                                                     30
                                                                          Preferencia otorgada por ARGENTINA Y
                                                                          BRASIL
@@ -2243,7 +2243,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                  Porc.
 
 6403.30.00  Calzado con palmilla o plataforma de madera, sin
-            plantillas ni puntera de protección de metal:
+            plantillas ni puntera de protección de metal
                                                                     30
                                                                          Preferencia otorgada por ARGENTINA,
                                                                          BRASIL y URUGUAY
@@ -2434,7 +2434,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                     20
                                                                          PREFERENCIA OTORGADA POR URUGUAY
 
-8418        REFRIGERADORES, CONGELADORES -CONSERVADORES Y
+8418        REFRIGERADORES, CONGELADORES-CONSERVADORES Y
             DEMAS MATERIAL, MAQUINAS Y APARATOS PARA LA
             PRODUCCION DE FRIO, SEAN O NO ELECTRICOS; BOMBAS
             DE CALOR, EXCEPTO LAS MAQUINAS Y APARATOS PARA EL

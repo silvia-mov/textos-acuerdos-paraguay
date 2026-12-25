@@ -1240,7 +1240,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 8311.10.10  Electrodos de hierro o de acero
                                                                      0
 
-8418        REFRIGERADORES, CONGELADORES -CONSERVADORES Y
+8418        REFRIGERADORES, CONGELADORES-CONSERVADORES Y
             DEMAS MATERIAL, MAQUINAS Y APARATOS PARA LA
             PRODUCCION DE FRIO, SEAN O NO ELECTRICOS; BOMBAS
             DE CALOR, EXCEPTO LAS MAQUINAS Y APARATOS PARA EL

@@ -103,7 +103,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          VER PREFERENCIAS OTORGADAS POR BRASIL Y
                                                                          URUGUAY EN ANEXO 7
                                                                          *****************************************
-                                                                         *****************************************
 
 0807        MELONES, SANDIAS Y PAPAYAS, FRESCOS.
 0807.10     Melones y sandías
@@ -2126,7 +2125,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIA OTORGADA A BRASIL
-                                                                         *****************************************
+                                                                         EN EL ANEXO 7
                                                                          *****************************************
 
 8704.2      Los demás, con motor de émbolo (pistón), de
@@ -2136,7 +2135,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                      0
                                                                          *****************************************
                                                                          VER PREFERENCIA OTORGADA A BRASIL
-                                                                         *****************************************
+                                                                         EN EL ANEXO 7
                                                                          *****************************************
 
 

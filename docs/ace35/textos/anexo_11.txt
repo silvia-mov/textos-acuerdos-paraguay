@@ -756,7 +756,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 5514        TEJIDOS DE FIBRAS SINTETICAS DISCONTINUAS, CON UN
             CONTENIDO DE ESTAS FIBRAS, EN PESO, INFERIOR AL 85
-            MEZCLADAS EXCLUSIVA O PRINCIPALMENTE CON
+            %, MEZCLADAS EXCLUSIVA O PRINCIPALMENTE CON
             ALGODON, DE GRAMAJE SUPERIOR A 170 g/m2.
 5514.1      Crudos o blanqueados:
 5514.11.00  De fibras discontinuas de poliéster, de ligamento
@@ -784,6 +784,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                     25
 
 5514.23.00  Los demás tejidos de fibras discontinuas de
+            poliéster
 
 
                                            14
@@ -1143,6 +1144,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                     25
 
 5801.24.00  Terciopelo y felpa por urdimbre, sin cortar
+            (rizados)
 
 
                                            20
@@ -1522,7 +1524,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 6002.4      Los demás de punto por urdimbre (incluidos los
             obtenidos en telares de pasamanería):
-6002.41.00  De lana o de pelo fino:
+6002.41.00  De lana o de pelo fino
                                                                     25
 
 6002.42.00  De algodón
@@ -1784,7 +1786,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 6104.61.00  De lana o de pelo fino
                                                                     25
 
-6104.62.00  De algodón:
+6104.62.00  De algodón
                                                                     25
 
 6104.63.00  De fibras sintéticas
@@ -2216,7 +2218,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 6201        ABRIGOS, CHAQUETONES, CAPAS, ANORAKS, CAMPERAS,
             CAZADORAS Y ARTICULOS SIMILARES, PARA HOMBRES O
             NIÑOS, CON EXCLUSION DE LOS ARTICULOS DE LA
-            PARTIDA 6203
+            PARTIDA 6203.
 6201.1      Abrigos, impermeables, chaquetones, capas y
 
 
@@ -2470,7 +2472,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                     25
 
 6204.5      Faldas y faldas pantalón:
-6204.51.00  De lana o de pelo fino:
+6204.51.00  De lana o de pelo fino
                                                                     25
 
 6204.52.00  De algodón

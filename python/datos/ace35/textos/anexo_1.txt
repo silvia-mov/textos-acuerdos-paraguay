@@ -3770,7 +3770,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                    100
 
 1209.2      Semillas forrajeras, excepto las de remolacha:
-1209.21.00  De alfalfa:
+1209.21.00  De alfalfa
                                                                    100
 
 1209.22.00  De trébol («Trifolium spp.»)
@@ -8782,8 +8782,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          *****************************************
                                                                          VER PREFERENCIAS OTORGADAS POR ARGENTINA
                                                                          Y BRASIL EN ANEXO 2
-                                                                         *****************************************
-
                                                                          *****************************************
 
 2905.16     Octanol (alcohol octílico) y sus isómeros
@@ -14728,7 +14726,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             (RACORES), CODOS, MANGUITOS), DE FUNDICION, DE
             HIERRO O DE ACERO.
 7307.1      Moldeados:
-7307.19.00  Los demás:
+7307.19.00  Los demás
                                                                     50
                                                                          CONEXIONES DE HIERRO MALEABLE (FITTINGS)
                                                                          CON DIAMETRO NOMINAL DE: 1/2 A 2 PULGS.
@@ -15045,7 +15043,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                           85 - Vigente desde 1/01/02 al 31/12/02
                                                                           93 - Vigente desde 1/01/03 al 31/12/03
                                                                          100 - Vigente a partir del 1/01/04
-                                                                         *****************************************
 
                                                                     75
                                                                          PREFERENCIA OTORGADA POR BRASIL
@@ -15691,7 +15688,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                           93 - Vigente desde 1/01/03 al 31/12/03
                                                                          100 - Vigente a partir del 1/01/04
 
-8203        LIMAS, ESCOFINAS, ALICATES (INCLUSO CORTANTES) ,
+8203        LIMAS, ESCOFINAS, ALICATES (INCLUSO CORTANTES),
             TENAZAS, PINZAS, CIZALLAS PARA METALES,
             CORTATUBOS, CORTAPERNOS, SACABOCADOS Y
             HERRAMIENTAS SIMILARES, DE MANO.
@@ -16661,7 +16658,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                           93 - Vigente desde 1/01/03 al 31/12/03
                                                                          100 - Vigente a partir del 1/01/04
 
-8418        REFRIGERADORES, CONGELADORES -CONSERVADORES Y
+8418        REFRIGERADORES, CONGELADORES-CONSERVADORES Y
             DEMAS MATERIAL, MAQUINAS Y APARATOS PARA LA
             PRODUCCION DE FRIO, SEAN O NO ELECTRICOS; BOMBAS
             DE CALOR, EXCEPTO LAS MAQUINAS Y APARATOS PARA EL
@@ -16771,7 +16768,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                           93 - Vigente desde 1/01/03 al 31/12/03
                                                                          100 - Vigente a partir del 1/01/04
 
-8418.50.00  Los demás armarios, arcas o cofres, vitrinas ,
+8418.50.00  Los demás armarios, arcas o cofres, vitrinas,
             mostradores y muebles similares para la
             producción de frío
                                                                    100
@@ -22047,10 +22044,10 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          LAMPARAS INCANDESCENTES PROYECTORAS
                                                                          (BULBOS TIPO PAR DE VIDRIO PRENSADO),
-                                                                         *****************************************
+                                                                         ESPEJADAS INTERNAMENTE
 
                                                                     80
-                                                                         PREFERENCI A OTORGADA POR ARGENTINA,
+                                                                         PREFERENCIA OTORGADA POR ARGENTINA,
                                                                          BRASIL Y URUGUAY
 
                                                                          LAMPARAS INCANDESCENTES PARA ILUMINACION
@@ -25126,7 +25123,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 1521.10.20  De carnauba
                                                                    100
 
-1602        LAS DEMAS PREPARACIONES Y CONSERVAS DE CARNE, DES -
+1602        LAS DEMAS PREPARACIONES Y CONSERVAS DE CARNE, DES-
             POJOS O SANGRE.
 1602.50     De la especie bovina
 1602.50.10  Carne curada y cocida ("corned beef")
@@ -26462,7 +26459,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 2901        HIDROCARBUROS ACICLICOS.
 2901.10     Saturados:
-2901.10.20  Hexanos:
+2901.10.20  Hexanos
                                                                     70
                                                                          SOLVENTE HEXANO CON CONTENIDO MAXIMO DE
                                                                          0,02% EN PESO DE AROMATICOS TOTALES Y
@@ -26603,7 +26600,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             ésteres etílicos
 2904.10.10  Acidos bencenosulfónicos
                                                                    100
-                                                                         ACIDO DODECILBENCENOSULFONICO
+                                                                         ACIDO DODECILBENCENO SULFONICO
 
                                                                     40
                                                                          LOS DEMAS
@@ -30951,7 +30948,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 4409        MADERA (INCLUIDAS LAS TABLILLAS Y FRISOS PARA
             PARQUES, SIN ENSAMBLAR) PERFILADA
-            LONGITUDINALMENTE (CON LENGUETAS, RANURAS,
+            LONGITUDINALMENTE (CON LENGÜETAS, RANURAS,
             REBAJES, ACANALADOS, BISELADOS, CON JUNTAS EN V,
             MOLDURADOS, REDONDEADOS O SIMILARES) EN UNA O
             VARIAS CARAS O CANTOS, INCLUSO CEPILLADA, LIJADA O
@@ -31833,7 +31830,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                           88 - Vigente desde 1/01/02 al 31/12/02
                                                                           94 - Vigente desde 1/01/03 al 31/12/03
                                                                          100 - Vigente a partir del 1/01/04
-                                                                         *****************************************
 
                                                                     50
                                                                          TUBOS DE TEJIDOS DE ALGODON UTILIZADOS
@@ -33818,7 +33814,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             DE LAS PARTIDAS 8444, 8445, 8446 U 8447 (POR
             EJEMPLO: HUSOS, ALETAS, GUARNICIONES DE CARDAS,
             PEINES, BARRETAS, HILERAS, LANZADERAS, LIZOS Y
-            BASTIDORES DE LIZOS, AGUJAS, PLATINAS, GANCHOS) .
+            BASTIDORES DE LIZOS, AGUJAS, PLATINAS, GANCHOS).
 8448.3      Partes y accesorios de las máquinas de la partida
             8445 o de sus máquinas o aparatos auxiliares:
 8448.31.00  Guarniciones de cardas
