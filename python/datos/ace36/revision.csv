@@ -14,7 +14,7 @@ anexo_6,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un
 anexo_7,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un control aparte de códigos y números; lo dudoso se comprobó con la imagen"
 anexo_8_ar,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un control aparte de códigos y números; lo dudoso se comprobó con la imagen"
 anexo_8_br,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un control aparte de códigos y números; lo dudoso se comprobó con la imagen"
-anexo_8_py,OCR,"escaneado: leído con OCR, sin comprobar"
+anexo_8_py,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un control aparte de códigos y números; lo dudoso se comprobó con la imagen"
 anexo_8_uy,OCR,"escaneado: leído con OCR, sin comprobar"
 guia_brasil_ficha_tecnica,texto del documento,copiado del documento
 guia_brasil_siscomex,texto del documento,copiado del documento
