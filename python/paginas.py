@@ -1359,7 +1359,7 @@ window.PRODUCTOS = {archivo: "preferencias.json",
         grupos=["Acuerdo", "Comercio de bienes", "Listas arancelarias", "Reglas de origen", "Inversiones", "Servicios",
                 "Contratación pública", "Propiedad intelectual", "Solución de controversias", "Otros anexos"],
         descargas=[("Apéndice 2-A-1: lo que el MERCOSUR otorga a Singapur, con el arancel base de Paraguay (10.255 códigos)", "tablas/apendice_2_A_1_mercosur_otorga_a_singapur"),
-                   ("Apéndice 2-A-2: lo que Singapur otorga al MERCOSUR (10.813 códigos, en inglés)", "tablas/apendice_2_A_2_singapur_otorga_al_mercosur")],
+                   ("Apéndice 2-A-2: lo que Singapur otorga al MERCOSUR (10.813 códigos, en español e inglés)", "tablas/apendice_2_A_2_singapur_otorga_al_mercosur")],
         nota_docs="Los textos salen de la versión digital en español y se compararon palabra por palabra con la copia escaneada. En los anexos que son tablas, las columnas se separan con una barra. Ante cualquier duda, vale el original.",
         nota_pdf='Los PDF originales no se publican aquí: están en la Consulta de Tratados del Ministerio de Relaciones Exteriores (tratado N° 1341) y en la Gaceta Oficial N° 212 del 15/09/2025.',
         fuente_pie="Ley N° 7.522/2025; texto: Cancillería de Uruguay, comprobado con la copia del Ministerio de Relaciones Exteriores (Consulta de Tratados, tratado N° 1341); fecha de vigencia: MRE",
@@ -1369,7 +1369,8 @@ window.PRODUCTOS = {archivo: "preferencias.json",
              "Donde las lecturas no coincidían, se miró la imagen de la página. No se encontraron diferencias de contenido.</p>"
              "<p>Las <b>listas arancelarias</b> (Apéndices 2-A-1 y 2-A-2) salen de los PDF digitales que publica Brasil en portugués y en inglés. Las dos versiones coinciden en los 21.068 códigos, sus aranceles base y sus categorías. "
              "Las descripciones en español del Apéndice 2-A-1 no son las del Acuerdo: salen de la lista oficial en español del acuerdo con la Unión Europea o de la NCM 2019, según el código. "
-             "El Apéndice 2-A-2 se dejó en inglés, el idioma que prevalece.</p>"
+             "La Cancillería de Uruguay publica las dos listas en español, con los mismos códigos, aranceles y categorías; en la del Apéndice 2-A-1 muchas descripciones están cortadas, por eso no se usaron. "
+             "El Apéndice 2-A-2 lleva esa traducción, que no es oficial según el propio documento, junto al texto en inglés, el idioma que prevalece. En 27 códigos, un número o una medida de la traducción no coincide con el inglés: la tabla lo indica.</p>"
              "<p>Las fechas en que cada producto queda libre salen del Anexo 2-A: el año 0 va del 1/2/2026 al 31/12/2026 para Paraguay, y cada rebaja siguiente rige desde el 1 de enero.</p>"
              "<p>El Acuerdo se firmó en inglés, español y portugués; en caso de divergencia, prevalece el inglés.</p>"
              "<p>Dos documentos de la Consulta de Tratados del MRE no se pudieron abrir; comparando con la Gaceta Oficial N° 212 no falta ninguna sección.</p>"),

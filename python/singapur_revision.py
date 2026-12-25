@@ -3,7 +3,8 @@ Los datos están en python/datos/singapur (ver revision_comun.py):
 - textos/: texto en español de los PDF digitales de la Cancillería de Uruguay (pdfplumber: párrafos unidos, notas al pie en
   superíndice, tablas con « | »), comparado palabra por palabra con dos lecturas con OCR de la copia escaneada del MRE;
 - tablas/: Apéndices 2-A-1 y 2-A-2, sacados de los PDF digitales en portugués e inglés, que coinciden código por código.
-  La descripción en español del 2-A-1 sale de la lista del acuerdo con la Unión Europea o de la NCM 2019 (la columna lo dice)."""
+  La descripción en español del 2-A-1 sale de la lista del acuerdo con la Unión Europea o de la NCM 2019 (la columna lo dice).
+  La del 2-A-2 es la traducción que publica la Cancillería de Uruguay (no oficial), al lado del inglés."""
 from revision_comun import RAIZ, aplicar, guardar_preferencias, leer
 
 
