@@ -1,5 +1,5 @@
 ID,AVISO
-acta_rectificacion_1,"Está escaneado y se leyó con OCR, sin comprobar código por código: puede tener errores en códigos, descripciones y números. Corrige listas de 1996. Antes de usar un dato, conviene mirarlo en el original de la ALADI."
+acta_rectificacion_1,"Entre corchetes va lo que el original tiene tachado; donde no se alcanza a leer, el texto lo dice. Lo agregado entre líneas va en su lugar, y la nota al pie de cada hoja lo aclara."
 acta_rectificacion_2,Entre corchetes va la sigla que el original tiene tachada.
 acta_rectificacion_3,Entre corchetes va la palabra que el original tiene tachada. Incluye las dos hojas del Anexo 5 que acompañan al acta.
 acuerdo,"Es el texto original de 1996. Varios protocolos posteriores modificaron sus artículos (por ejemplo, los Protocolos 1, 25, 49 y 67)."
