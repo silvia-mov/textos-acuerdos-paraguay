@@ -5,6 +5,7 @@
   fechas.csv           firma, depósito, encabezado, vigencia y enlaces, según las fichas de la ALADI (24/12/2026)
   avisos.csv           advertencias de esta página: salen en la lista, la búsqueda y arriba del .txt, separadas del texto
   archivos_nuevos.csv  archivos que se sumaron al catálogo después del primer lote
+  comentarios_preferencias.csv  comentario de algunos productos en la tabla de preferencias Paraguay–Colombia y en el buscador
 
 Lo llama ace72_armar.py al final; también se puede correr solo, sobre lo ya publicado:
     python python/ace72_revision.py
@@ -42,7 +43,19 @@ def iso(f):
     return "-".join(reversed(f.split("/")))
 
 
+def comentar():
+    """Agrega la columna COMENTARIO a la tabla de preferencias y al buscador, sin tocar las demás."""
+    p, com = SALIDA / "tablas" / "preferencias_paraguay_colombia.csv", leer("comentarios_preferencias.csv").set_index("NALADISA_96").COMENTARIO
+    d = pd.read_csv(p, dtype=str, encoding="utf-8-sig").fillna("")
+    assert com.index.isin(d.NALADISA_96).all()
+    d["COMENTARIO"] = d.NALADISA_96.map(com).fillna("")
+    d.to_csv(p, index=False, encoding="utf-8-sig")
+    convertir(p)
+    (SALIDA / "preferencias.json").write_text(json.dumps(d.values.tolist(), ensure_ascii=False), encoding="utf-8")
+
+
 def revisar():
+    comentar()
     rev, fechas, avisos = (leer(n).set_index("ID") for n in ("revision.csv", "fechas.csv", "avisos.csv"))
     cat = pd.read_csv(SALIDA / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")[BASE]
     nuevos = leer("archivos_nuevos.csv")

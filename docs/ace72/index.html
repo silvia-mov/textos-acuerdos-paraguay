@@ -136,7 +136,7 @@
   <li>Productos con más de un cronograma (contingentes y preferencias fijas), Colombia a Paraguay: <a href="tablas/colombia_a_paraguay_varios_cronogramas.csv" download>CSV</a> · <a href="tablas/colombia_a_paraguay_varios_cronogramas.xlsx" download>Excel</a>; Paraguay a Colombia: <a href="tablas/paraguay_a_colombia_varios_cronogramas.csv" download>CSV</a> · <a href="tablas/paraguay_a_colombia_varios_cronogramas.xlsx" download>Excel</a></li>
   <li>Requisitos específicos de origen Paraguay–Colombia: <a href="tablas/requisitos_origen_paraguay_colombia.csv" download>CSV</a> · <a href="tablas/requisitos_origen_paraguay_colombia.xlsx" download>Excel</a></li>
 </ul>
-<p class="note">Las tablas se leyeron de los PDF de la ALADI celda por celda. Controles: las 6.524 filas de cada lista tienen su categoría; cada producto que remite a los Apéndices 3.3 o 4.3 tiene ahí su detalle (215 y 224 productos); y la lista de Brasil coincide con el Excel oficial que publica Brasil para el ACE 72. Ante cualquier duda, vale el texto original.</p>
+<p class="note">Las tablas se leyeron de los PDF de la ALADI celda por celda. Controles: las 6.524 filas de cada lista tienen su categoría; cada producto que remite a los Apéndices 3.3 o 4.3 tiene ahí su detalle (215 y 224 productos); y la lista de Brasil coincide con el Excel oficial que publica Brasil para el ACE 72. En tres productos (8484.10, 8708.40 y 4012.10), lo que registra la ALADI no coincide con el texto del Acuerdo: la columna de comentario muestra los dos datos y lo que aplica la aduana de Colombia, según su <a href="https://muisca.dian.gov.co/WebArancel/DefMenuConsultas.faces">consulta de arancel</a> (25/12/2026). Ante cualquier duda, vale el texto original.</p>
 
 </main>
 <footer>
@@ -151,7 +151,7 @@ const NOTAS = {1:"no se aplica la rebaja hasta que las partes lo acuerden", 2:"s
   8:"no se aplica; Colombia y Paraguay negociarán cuándo empieza"};
 const nota = n => (n || "").match(/\d+/g) ? (n.match(/\d+/g).map(k => `<div class="det">(${k}) ${NOTAS[k] || ""}</div>`).join("")) : "";
 const NOMG = {A:"A: 100% desde el inicio", B:"B a E: 100% desde 2018", V:"Contingente o preferencia fija (Apéndices 3.3 y 4.3)", X:"Excluidos (notas 1 y 8, bienes usados)", N:"Ver nota explicativa"};
-// columnas: 0 código, 1 descripción, 2 Colombia→PY, 3 nota, 4 PY→Colombia, 5 nota, 6 detalle CO, 7 detalle PY, 8 requisito de origen
+// columnas: 0 código, 1 descripción, 2 Colombia→PY, 3 nota, 4 PY→Colombia, 5 nota, 6 detalle CO, 7 detalle PY, 8 requisito de origen, 9 comentario
 const graficos = d => {
   const host = document.getElementById("barras");
   [["Colombia a Paraguay", 2], ["Paraguay a Colombia", 4]].forEach(([nom, k]) => {
@@ -175,7 +175,7 @@ function cat(c, n) { if (!c) return '<span class="chica">sin dato</span>'; const
 function detalle(t) { if (!t) return ""; return `<details style="padding:4px 8px;margin:4px 0 0"><summary class="chica">Ver detalle</summary><div class="det">${t.split(" | ").map(esc).join("<br>")}</div></details>`; }
 window.PRODUCTOS = {archivo: "preferencias.json", listo: graficos,
   columnas: ["Código", "Producto", "Colombia da a Paraguay", "Paraguay da a Colombia", "Requisito de origen"],
-  fila: r => [r[0], esc(r[1]), cat(r[2], r[3]) + nota(r[3]) + detalle(r[6]), cat(r[4], r[5]) + nota(r[5]) + detalle(r[7]), `<span class="chica">${esc(r[8] || "General (Anexo IV)")}</span>`]};
+  fila: r => [r[0], esc(r[1]), cat(r[2], r[3]) + nota(r[3]) + detalle(r[6]) + (r[9] ? `<div class="det">${esc(r[9])}</div>` : ""), cat(r[4], r[5]) + nota(r[5]) + detalle(r[7]), `<span class="chica">${esc(r[8] || "General (Anexo IV)")}</span>`]};
 </script>
 <script src="../acuerdo.js"></script>
 <script>
