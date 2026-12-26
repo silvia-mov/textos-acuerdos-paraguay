@@ -107,7 +107,7 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
         frag.map(([i, l]) => `<div class="det">…${lim(d.texto.slice(Math.max(0, i - 110), i))}<mark>${lim(d.texto.slice(i, i + l))}</mark>${lim(d.texto.slice(i + l, i + l + 110))}…</div>`).join("") + "</div>").join("");
     },
     total: n => n === 1 ? "1 documento." : `${fmt(n)} documentos.`,
-    nada: () => `No aparece en los ${fmt(T.length)} documentos en los que se busca.`,
+    nada: () => T.length === 1 ? "No aparece en el documento en el que se busca." : `No aparece en los ${fmt(T.length)} documentos en los que se busca.`,
     errorCarga: "No se pudieron cargar los textos. Puede ser un problema de conexión."
   });
 })();
