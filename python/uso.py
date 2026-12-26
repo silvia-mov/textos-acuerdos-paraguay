@@ -1,12 +1,12 @@
 """Tabla de uso del acuerdo para cada página: exportaciones de Paraguay al socio y cuánto usó una preferencia, con la
-variación respecto del año anterior. Datos: utilizacion_por_socio.csv del repositorio comercio-exterior-paraguay-acuerdos
+variación respecto del año anterior. Datos: exportaciones_por_pais.csv del repositorio comercio-exterior-paraguay-acuerdos
 (despachos definitivos de la DNIT, FOB, 2011 en adelante; el último año es parcial)."""
 from pathlib import Path
 
 import pandas as pd
 
 DATOS = Path(__file__).resolve().parent / "datos" / "utilizacion_por_socio.csv"
-PARCIAL = 2026          # año con datos parciales (enero a septiembre)
+PARCIAL = 2026          # año con datos parciales (enero a noviembre)
 
 
 def num(x, d=1):
@@ -56,7 +56,7 @@ def resumen(codigo, desde):
     return ult, r.DNIT_EXPORTADO_USD / 1e6, 100 * r.DNIT_CON_ACUERDO_USD / r.DNIT_EXPORTADO_USD
 
 
-NOTA = ("Solo mercadería de origen paraguayo: no cuenta lo que se reexporta. Cambio: frente al año anterior. * Enero a septiembre: no se compara con el año anterior, que está completo. FOB, despachos definitivos de la DNIT; "
+NOTA = ("Solo mercadería de origen paraguayo: no cuenta lo que se reexporta. Cambio: frente al año anterior. * Enero a noviembre: no se compara con el año anterior, que está completo. FOB, despachos definitivos de la DNIT; "
         "▲ sube, ▼ baja; el cambio del porcentaje se mide en puntos. «Con preferencia»: exportaciones que usaron algún acuerdo "
         "comercial con ese socio. Datos y método: <a href=\"https://silvia-mov.github.io/comercio-exterior-paraguay-acuerdos/\">"
         "Comercio exterior de Paraguay y acuerdos comerciales</a>. Una parte de lo que no usa el acuerdo puede no tener rebaja o no "
