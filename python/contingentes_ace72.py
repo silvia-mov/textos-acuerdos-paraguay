@@ -34,7 +34,7 @@ def main(carpeta):
         for r in it:
             r = dict(zip(h, r))
             g = grupo(r["POSICION"])
-            # Desde 2024 algunas filas traen el código del país: «CO - COLOMBIA»
+            # En casi todos los años hay filas con el código del país («CO - COLOMBIA»); en 2020 y 2021, todas
             if g and str(r["PAIS PROCEDENCIA/DESTINO"]).split(" - ")[-1] == "COLOMBIA" and r["SE_CUENTA"] == "SI":
                 filas.append({"AÑO": anio, "CONTINGENTE": g, "ACUERDO": r["ACUERDO"], "KG": float(r["KILO NETO"] or 0),
                               "FOB_USD": float(r["FOB DOLAR"] or 0)})
