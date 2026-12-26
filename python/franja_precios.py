@@ -5,8 +5,10 @@ Arma dos tablas en docs/ace59/tablas/ (CSV y Excel):
      buscador oficial de la aduana de Ecuador (SENAE, mesadeservicios.aduana.gob.ec/arancel).
   2. can_franja_precios_quincenal: precio de referencia, derecho variable (o rebaja) y arancel total de cada producto
      marcador, según las circulares quincenales de la Secretaría General de la Comunidad Andina
-     (www.comunidadandina.org/franja-de-precios). Las circulares 417 a 442, 444, 446, 448 y 450 a 600 no entran: la tabla
-     de derechos no se pudo leer del texto del PDF (en las revisadas está como imagen).
+     (www.comunidadandina.org/franja-de-precios). En las circulares 417 a 442, 444, 446, 448 y 450 a 600 la tabla de
+     derechos es una imagen: sus valores están en python/datos/ace59/franja_circulares_escaneadas.csv, leídos dos veces y
+     mirados en la imagen donde las lecturas no coincidían. Controles: arancel total = derecho + arancel del marcador, y
+     precio igual al que la resolución del mismo PDF trae como texto.
 La tabla de preferencias congeladas de Ecuador a Paraguay se arma aparte: python/ace59_preferencias.py.
 
 Uso: python python/franja_precios.py [carpeta_cache]
@@ -24,6 +26,7 @@ import requests
 
 RAIZ = Path(__file__).resolve().parent.parent
 TABLAS = RAIZ / "docs" / "ace59" / "tablas"
+ESCANEADAS = RAIZ / "python" / "datos" / "ace59" / "franja_circulares_escaneadas.csv"
 SENAE = "https://mesadeservicios.aduana.gob.ec/arancel/rest/data/list"
 CAN = "https://www.comunidadandina.org"
 PRODUCTOS = ["Carne de cerdo", "Trozos de pollo", "Leche entera", "Trigo", "Cebada", "Maíz amarillo", "Maíz blanco",
@@ -118,19 +121,20 @@ def circulares_can(cache):
         if p >= d["meta"]["pagination"]["pageCount"]:
             break
         p += 1
+    escaneadas = {k: g.drop(columns="CIRCULAR").to_dict("records") for k, g in pd.read_csv(ESCANEADAS).groupby("CIRCULAR")}
     filas = []
     for c in todo:
         com, cod = c.get("comunicado"), str(c.get("circular_code") or "")
         if not com or not cod.isdigit():
             continue
         pdf = cache / f"C{int(cod):04d}.pdf"
-        if not pdf.exists():
+        if int(cod) not in escaneadas and not pdf.exists():
             r = requests.get(f"{CAN}/can-files{com['url']}", timeout=90)
             if not r.ok:
                 continue
             pdf.write_bytes(r.content)
             time.sleep(0.5)
-        leidas = leer_circular(pdf)
+        leidas = escaneadas.get(int(cod)) or leer_circular(pdf)
         if not leidas and int(cod) in LECTURA_MANUAL:
             desde, vals = LECTURA_MANUAL[int(cod)]
             leidas = [{"VIGENCIA_DESDE": desde, "PRODUCTO": k, "PRECIO_REFERENCIA_USD_T": v[2], "DERECHO_VARIABLE_PCT": v[0],

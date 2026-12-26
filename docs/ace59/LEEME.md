@@ -47,11 +47,19 @@ Las arma `python/franja_precios.py` con dos fuentes oficiales, consultadas el 26
 - `tablas/ecuador_franja_precios`: 296 filas y 207 subpartidas del arancel de Ecuador con franja de precios, como producto
   marcador o vinculado. Fuente: [consulta de arancel de la aduana de Ecuador](https://mesadeservicios.aduana.gob.ec/arancel/).
 - `tablas/can_franja_precios_quincenal`: precio de referencia, derecho variable (negativo si es rebaja) y arancel total de
-  los 13 productos marcadores en 166 circulares. Fuente: [Comunidad Andina](https://www.comunidadandina.org/franja-de-precios/);
-  `ENLACE_CIRCULAR` lleva al PDF de cada una. El arancel total es el general: no descuenta las preferencias del Acuerdo.
-  Faltan las circulares 417 a 442, 444, 446, 448 y 450 a 600 (la tabla de derechos no se pudo leer del texto del PDF) y la
-  608 (no se encontró en el sitio). En la circular 667, el precio del aceite crudo de soya y del de palma es 1.217 y 1.101
-  en el comunicado y 1.262 y 1.075 en la resolución del mismo PDF; la tabla usa el comunicado. El PDF de la circular 635
+  los 13 productos marcadores en 346 circulares (4.498 filas), de agosto de 2012 a la primera quincena de enero de 2027.
+  Fuente: [Comunidad Andina](https://www.comunidadandina.org/franja-de-precios/); `ENLACE_CIRCULAR` lleva al PDF de cada
+  una. El arancel total es el general: no descuenta las preferencias del Acuerdo. Falta la circular 608 (segunda quincena
+  de julio de 2020), que no se encontró en el sitio.
+  En 182 circulares (417 a 442, 444, 446, 448, 450 a 600, 692 y 749) la tabla es una imagen escaneada; `LECTURA` lo indica.
+  Las 180 primeras se leyeron dos veces y se miró la imagen en las 170 filas donde las lecturas no coincidían o faltaba un
+  control. Los valores están en `python/datos/ace59/franja_circulares_escaneadas.csv`. Controles: arancel total igual a
+  derecho más arancel del marcador, y precio igual al de la resolución del mismo PDF.
+  Precios distintos entre el comunicado y la resolución del mismo PDF (la tabla usa el comunicado): los 13 productos de la
+  circular 579 (carne de cerdo 2.021 y 1.861; trigo 243 y 222, y así los demás), el trigo de la 581 (225 y 255) y los
+  aceites crudos de soya y de palma de la 667 (1.217 y 1.101 en el comunicado; 1.262 y 1.075 en la resolución).
+  Los derechos del azúcar crudo y blanco en las circulares 457 y 458 (abril de 2014) se apartan de las quincenas vecinas:
+  así están en el original. El PDF de la circular 635
   trae el comunicado de la primera quincena de septiembre de 2021 y la resolución de la segunda; la tabla usa el comunicado.
 
 ## Vigencia
