@@ -3,8 +3,7 @@ Fuente: https://www.gov.br/siscomex (página impresa el 26/11/2026)
 
 Mercosul – CAN (ACE 59) Brasil – Equador
 Publicado em 23/03/2022 17h32 Atualizado em 29/11/2023 10h07
-    
- Sobre o Acordo
+Sobre o Acordo
 O Acordo de Complementação Econômica nº 59 (ACE 59) foi firmado entre os Estados Partes do Mercosul e Colômbia, Equador e Venezuela em 18 de outubro de 2004, tendo sido incorporado ao
 ordenamento jurídico brasileiro por meio do Decreto nº 5.361, de 31 de janeiro de 2005.
 Posteriormente, com a conclusão do ACE 72 (Mercosul-Colômbia) e do ACE 69 (Brasil-Venezuela), o ACE 59 passou a ter sua abrangência reduzida. No caso do Brasil, atualmente o ACE 59 regula
@@ -18,19 +17,19 @@ O ACE 59 abrange 213 códigos NALADI/SH 1996 relativos a produtos automotivos, d
 Como regra geral, o Brasil concede aos produtos do Equador margens de preferências de 100% para máquinas agrícolas e rodoviárias, de 55% a 100% para autopeças e 55% para demais produtos
 automotivos; o Equador, por sua vez, concede aos produtos do Brasil margens de preferências de 67% a 100% para máquinas agrícolas e rodoviárias, de 20% a 100% para autopeças e de 30% para
 demais produtos automotivos. Destaca-se, no entanto, que o Anexo II do Acordo deve ser consultado para a identificação das preferências tarifárias de cada produto específico.
- Preferências tarifárias
+Preferências tarifárias
 Normativo: Apêndices 2, 3.6 e 4.5 do Anexo II do ACE 59 (Decreto nº 5.361, de 31 de janeiro de 2005)
 Nomenclatura base para negociação original: Naladi/SH 1996
 Cobertura: 6.524 códigos (100% do universo tarifário), com 95,6% das linhas tarifárias em regime de livre comércio.
 ▪ Preferências recebidas pelo Brasil
 ▪ Preferências outorgadas pelo Brasil
- Regras de Origem
+Regras de Origem
 O Regime de Origem desse Acordo encontra-se no Anexo IV do ACE 59.
 O Apêndice nº 2 dispõe sobre os requisitos específicos de origem para o setor automotivo. O Apêndice nº 3.4 dispõe sobre os requisitos específicos de origem bilaterais acordados entre BrasilColômbia. O Apêndice nº 3.5 dispõe sobre os requisitos específicos de origem bilaterais acordados entre Brasil-Equador. Por sua vez, o Apêndice nº 3.6 dispõe sobre os requisitos específicos de
 origem bilaterais acordados entre Brasil-Venezuela.
 O modelo do Certificado de Origem do Acordo pode ser encontrado no Apêndice 1, Anexo IV. As instruções para o preenchimento do Certificado de Origem podem ser encontradas aqui.
 Para mais informações sobre o Regime de Origem, consulte a Ficha Técnica do ACE 59.
- Temas não tarifários
+Temas não tarifários
 Defesa Comercial e Salvaguardas Bilaterais
 O Acordo de Complementação Econômica nº 59, Mercosul-Colômbia-Equador-Venezuela, prevê disposições sobre mecanismos multilaterais de defesa comercial (Título V – “Medidas Antidumping e
 Compensatórias” e no Art. 2º do Anexo V – “Regime de Salvaguardas”), bem como sobre salvaguardas bilaterais (Título VIII – “Salvaguardas” e Anexo V – “Regime de Salvaguardas”).
@@ -48,8 +47,8 @@ produto sujeito à medida ou ii) na temporária redução (parcial ou total) da 
 de 2 (dois) anos, prorrogável uma única vez por mais 1 (um) ano, mediante procedimento de revisão. Para que uma medida possa ser reaplicada sobre um mesmo produto, deverá ser respeitado o
 intervalo de 1 (um) ano, contado do fim da vigência de medida de salvaguarda bilateral anterior.
 Mais informações sobre os mecanismos de defesa comercial (guias, cadernos, estatísticas) e sobre as investigações em curso e as medidas em vigor Brasil, bem como sobre as investigações em
-curso e as medidas em vigor em outros países que afetam exportações brasileiras podem ser acessadas em: https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/defesa-comercial-einteresse-publico.
- Textos e outros documentos do Acordo
+curso e as medidas em vigor em outros países que afetam exportações brasileiras podem ser acessadas em: https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/defesa-comercial-e-interesse-publico.
+Textos e outros documentos do Acordo
 Documentos
 Descrição
 Vigência / Internalização
