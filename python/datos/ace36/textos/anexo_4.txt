@@ -978,7 +978,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          EXCEPTO:
                                                                          - ACEITE DE SEMILLAS DE ALGODON, EN BRU-
                                                                          TO, MEZCLADO CON OTROS ACEITES
-                                                                         *****************************************
                                                                          - ACEITE DE GIRASOL (MIRASOL, MARAVILLA)
                                                                          EN BRUTO, MEZCLADO CON OTROS ACEITES
                                                                          - ACEITE DE PALMA, EN BRUTO, MEZCLADO
@@ -1686,7 +1685,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          EXCEPTO:
                                                                          - DE CASCARA DE NARANJA
-                                                                         *****************************************
+                                                                         - DE PETIT GRAIN
 
 3301.14.00  De lima o limeta
                                                                     10

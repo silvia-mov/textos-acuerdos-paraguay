@@ -1882,7 +1882,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 4002.3      Caucho isobuteno-isopreno (butilo) (IIR); caucho
             isobuteno-isopreno halogenado (CIIR o BIIR):
-4002.31     Caucho isobuteno-isopreno (butilo) (TIR)
+4002.31     Caucho isobuteno-isopreno (butilo) (IIR)
 4002.31.10  Látex
                                                                    100
 
@@ -2441,7 +2441,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                    100
                                                                          PREFERENCIA OTORGADA POR ARGENTINA
 
-                                                                         *****************************************
+                                                                         MADERA MACHIHEMBRADA
 
                                                                    100
                                                                          PREFERENCIA OTORGADA POR ARGENTINA
@@ -4167,14 +4167,14 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             salmones del Atlántico («Salmo salar») y salmones
             del Danubio («Hucho hucho»)
                                                                    100
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
 0302.19.00  Los demás
                                                                    100
                                                                          PREFERENCIA OTORGADA A ARGENTINA, BRASIL
                                                                          Y URUGUAY
 
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
 
                                             3
@@ -4242,7 +4242,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          PREFERENCIA OTORGADA A ARGENTINA, BRASIL
                                                                          Y URUGUAY
 
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
                                                                    100
                                                                          PREFERENCIA OTORGADA A PARAGUAY
@@ -4291,14 +4291,14 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 0302.65.00  Escualos
                                                                    100
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
 0302.66.00  Anguilas («Anguilla spp.»)
                                                                    100
                                                                          PREFERENCIA OTORGADA A ARGENTINA, BRASIL
                                                                          Y URUGUAY
 
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
                                                                    100
                                                                          PREFERENCIA OTORGADA A PARAGUAY
@@ -4308,7 +4308,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          PREFERENCIA OTORGADA A ARGENTINA, BRASIL
                                                                          Y URUGUAY
 
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
                                                                    100
                                                                          PREFERENCIA OTORGADA A PARAGUAY
@@ -4346,7 +4346,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          PREFERENCIA OTORGADA A ARGENTINA, BRASIL
                                                                          Y URUGUAY
 
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
                                                                    100
                                                                          PREFERENCIA OTORGADA A PARAGUAY
@@ -4367,14 +4367,14 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 0303.33.00  Lenguados («Solea spp.»)
                                                                    100
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
 0303.39.00  Los demás
                                                                    100
                                                                          PREFERENCIA OTORGADA A ARGENTINA, BRASIL
                                                                          Y URUGUAY
 
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
                                                                    100
                                                                          PREFERENCIA OTORGADA A PARAGUAY
@@ -4405,14 +4405,14 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 0303.43.00  Listados o bonitos de vientre rayado
                                                                    100
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
 0303.49.00  Los demás
                                                                    100
                                                                          PREFERENCIA OTORGADA A ARGENTINA, BRASIL
                                                                          Y URUGUAY
 
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
                                                                    100
                                                                          PREFERENCIA OTORGADA A PARAGUAY
@@ -4461,14 +4461,14 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 0303.75.00  Escualos
                                                                    100
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
 0303.76.00  Anguilas («Anguilla spp.»)
                                                                    100
                                                                          PREFERENCIA OTORGADA A ARGENTINA, BRASIL
                                                                          Y URUGUAY
 
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
                                                                    100
                                                                          PREFERENCIA OTORGADA A PARAGUAY
@@ -4481,7 +4481,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 0303.78.00  Merluzas («Merluccius spp.») y brótolas
             («Urophycis spp.»)
                                                                    100
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
 0303.79.00  Los demás
                                                                    100
@@ -4498,7 +4498,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                  Porc.
 
 0303.79.00  (Cont.)
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
                                                                    100
                                                                          PREFERENCIA OTORGADA A PARAGUAY
@@ -4519,7 +4519,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          PREFERENCIA OTORGADA A ARGENTINA, BRASIL
                                                                          Y URUGUAY
 
-                                                                         *****************************************
+                                                                         UNICAMENTE DE MAR
 
                                                                    100
                                                                          PREFERENCIA OTORGADA A PARAGUAY
@@ -4538,7 +4538,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          PREFERENCIA OTORGADA A PARAGUAY
 
 0305.20     Hígados, huevas y lechas, secos, ahumados,
-            salados
+            salados o en salmuera
 
 
                                            10
@@ -6222,7 +6222,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          PREFERENCIA OTORGADA A PARAGUAY
 
 3105.90     Los demás
-3105.90.1   Abonos minerales o químicos con los dos
+3105.90.1   Abonos minerales o químicos con los dos elementos
 
 
                                            40

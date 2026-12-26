@@ -1,4 +1,4 @@
-[Nota de esta página: no forma parte del documento. El original es una tabla. Acá cada producto va en su línea y, debajo, su preferencia y su observación. Es la lista de 1996: hoy la preferencia es de 100%. Fuente: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace36/web/ACE_036_Anexo_2_MCS.pdf]
+[Nota de esta página: no forma parte del documento. El original es una tabla. Acá cada producto va en su línea y, debajo, su preferencia y su observación. Es la lista de 1996: hoy la preferencia es de 100%. El Protocolo 14, que rige entre Paraguay y Bolivia desde el 16/04/2002, profundizó algunas preferencias de esta lista y eliminó otras. Fuente: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace36/web/ACE_036_Anexo_2_MCS.pdf]
 [Fin de la nota. Desde aquí, el texto del documento.]
 
 ANEXO 2
@@ -5170,7 +5170,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 3004.20.00  (Cont.)
                                                                          PREFERENCIA OTORGADA POR PARAGUAY
 
-                                                                         *****************************************
+                                                                         A BASE DE AREOMICINA
                                                                           30 - VIGENTE DESDE 28/02/97 AL 31/12/97
                                                                           35 - VIGENTE DESDE 1/01/98 AL 31/12/98
                                                                           40 - VIGENTE DESDE 1/01/99 AL 31/12/99
@@ -6112,7 +6112,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          100 - VIGENTE A PARTIR DEL 1/01/06
 
 3917        TUBOS Y ACCESORIOS DE TUBERIA (POR EJEMPLO:
-            JUNTAS, CODOS, EMPALMES DE PLASTICO.
             JUNTAS, CODOS, EMPALMES (RACORES)), DE PLASTICO.
 
 
@@ -7645,7 +7644,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          PREFERENCIA OTORGADA POR ARGENTINA
 
                                                                          EXCEPTO:
-                                                                         *****************************************
+                                                                         -MADERA MACHIHEMBRADA
                                                                          -LISTONES Y MOLDURAS PARA MUEBLES,MARCOS
                                                                          DECORADOS INTERIORES,CONDUCCIONES ELEC-
                                                                          TRICAS Y ANALOGOS
@@ -13756,8 +13755,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                           90 - VIGENTE DESDE 1/01/05 AL 31/12/05
                                                                          100 - VIGENTE A PARTIR DEL 1/01/06
 
-8402        CALDERAS DE VAPOR (GENERADORES DE VAPOR),
-            CALDERAS DE VAPOR (GENERADORES DE VAPOR), EXCEPTO
+8402        CALDERAS DE VAPOR (GENERADORES DE VAPOR), EXCEPTO
 
 
                                           247

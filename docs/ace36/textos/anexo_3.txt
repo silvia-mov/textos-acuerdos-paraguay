@@ -1,4 +1,4 @@
-[Nota de esta página: no forma parte del documento. El original es una tabla. Acá cada producto va en su línea y, debajo, su preferencia y su observación. Es la lista de 1996: hoy la preferencia es de 100%. Fuente: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace36/web/ACE_036_Anexo_3.pdf]
+[Nota de esta página: no forma parte del documento. El original es una tabla. Acá cada producto va en su línea y, debajo, su preferencia y su observación. Es la lista de 1996: hoy la preferencia es de 100%. El Protocolo 14, que rige entre Paraguay y Bolivia desde el 16/04/2002, profundizó algunas preferencias de esta lista y eliminó otras. Fuente: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace36/web/ACE_036_Anexo_3.pdf]
 [Fin de la nota. Desde aquí, el texto del documento.]
 
 ANEXO 3
@@ -1524,7 +1524,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             HOJAS O BANDAS; MEZCLAS DE PRODUCTOS DE LA PARTIDA
             4001 CON LOS DE ESTA PARTIDA, EN FORMAS PRIMARIAS
             O EN PLANCHAS, HOJAS O BANDAS.
-4002.1      Caucho estireno-butadieno (SBR); caucho
+4002.1      Caucho estireno-butadieno (SBR); caucho estireno-
 
 
                                            15
