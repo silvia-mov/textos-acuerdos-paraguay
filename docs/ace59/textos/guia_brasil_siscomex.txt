@@ -25,7 +25,7 @@ Cobertura: 6.524 códigos (100% do universo tarifário), com 95,6% das linhas ta
 ▪ Preferências outorgadas pelo Brasil
 Regras de Origem
 O Regime de Origem desse Acordo encontra-se no Anexo IV do ACE 59.
-O Apêndice nº 2 dispõe sobre os requisitos específicos de origem para o setor automotivo. O Apêndice nº 3.4 dispõe sobre os requisitos específicos de origem bilaterais acordados entre BrasilColômbia. O Apêndice nº 3.5 dispõe sobre os requisitos específicos de origem bilaterais acordados entre Brasil-Equador. Por sua vez, o Apêndice nº 3.6 dispõe sobre os requisitos específicos de
+O Apêndice nº 2 dispõe sobre os requisitos específicos de origem para o setor automotivo. O Apêndice nº 3.4 dispõe sobre os requisitos específicos de origem bilaterais acordados entre Brasil-Colômbia. O Apêndice nº 3.5 dispõe sobre os requisitos específicos de origem bilaterais acordados entre Brasil-Equador. Por sua vez, o Apêndice nº 3.6 dispõe sobre os requisitos específicos de
 origem bilaterais acordados entre Brasil-Venezuela.
 O modelo do Certificado de Origem do Acordo pode ser encontrado no Apêndice 1, Anexo IV. As instruções para o preenchimento do Certificado de Origem podem ser encontradas aqui.
 Para mais informações sobre o Regime de Origem, consulte a Ficha Técnica do ACE 59.
@@ -63,9 +63,9 @@ entre Brasil e Colômbia: 01/02/2005
 -Anexo II-
 Concessões do Equador ao Mercosul.
 Apêndice 1 (Equador)
--Anexo IIApêndice 1 (Colômbia)
--Anexo IIApêndice 1 (Venezuela)
--Anexo IIApêndice 2 (Argentina)
+-Anexo II Apêndice 1 (Colômbia)
+-Anexo II Apêndice 1 (Venezuela)
+-Anexo II Apêndice 2 (Argentina)
 -Anexo II-Apêndice 2 (Brasil)
 Notas explicativas do Equador ao Anexo II-Apêndice 1
 Concessões da Colômbia ao Mercosul.
@@ -81,10 +81,10 @@ Concessões do Argentina à CAN.
 Notas explicativas do Argentina ao apêndice 2.
 Concessões do Brasil à CAN.
 Notas explicativas do Brasil ao apêndice 2.
--Anexo IIApêndice 2 (Paraguai)
+-Anexo II Apêndice 2 (Paraguai)
 Concessões do Paraguai à CAN.
 Notas explicativas do Paraguai ao apêndice 2.
--Anexo IIApêndice 2 (Uruguai)
+-Anexo II Apêndice 2 (Uruguai)
 Concessões do Uruguai à CAN.
 Notas explicativas do Uruguai ao apêndice 2.
 -Anexo II-Apêndice 3.1
