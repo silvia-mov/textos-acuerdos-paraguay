@@ -5514,16 +5514,16 @@ unidades a las que se asigna el porcentaje de origen correspondiente.
 
 Indice de Contenido Regional
 
-                      importaciones CIF de piezas de 3os países
+                     Σ importaciones CIF de piezas de 3os países
 ICR ={ 1   _ ________________________________________________________________
-                                                                                } x 100  X %
+                                                                                } x 100 ≥ X %
                                    Precio FOB del vehículo
 
 Indice de Contenido de Piezas
 
-                   Valor (MERCOSUR + Chile) de las piezas de
+                  Σ Valor (MERCOSUR + Chile) de las piezas de
                                   un vehículo antes de impuestos
-ICP ={ ___________________________________________________________________ } x 100  Y %
+ICP ={ ___________________________________________________________________ } x 100 ≥ Y %
                                   Precio FOB del vehículo
 
                                                      131

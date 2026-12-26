@@ -1,4 +1,6 @@
-"""ACE 35, Anexo 12 de Paraguay (Lista de Adecuación: arancel que Paraguay cobraba a Chile, 1996–2006), desde la copia
+"""Reemplazado: las tablas publicadas salen ahora del original de la ALADI (ver ace35_revision.py). Queda como control.
+
+ACE 35, Anexo 12 de Paraguay (Lista de Adecuación: arancel que Paraguay cobraba a Chile, 1996–2006), desde la copia
 en texto del SICE (OEA). Uso: python3 ace35_anexo12_py_sice.py <PDF del SICE A_12PA.asp> <salida.csv>"""
 import csv
 import re

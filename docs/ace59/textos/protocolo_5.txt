@@ -896,6 +896,7 @@ Preferencias otorgadas por la República de Colombia a la República Federativa 
 Se incluyen en este Apéndice los siguientes ítem.
 NALADISA
 Descripción NALADISA 96 Observaciones Cronograma Nota
+96
 
 25131100 En bruto o en trozos irregulares, incluida la A6 40% de preferencia fija hasta el 31/12/2005. A partir de
 quebrantada (grava de piedra pómez o "bimskies") 01/01/2006 continúa el Programa de Liberación Comercial.
@@ -934,6 +935,7 @@ cuya anchura sea inferior al doble del espesor 01/01/2006 continúa el Programa 
 
 NALADISA
 Descripción NALADISA 96 Observaciones Cronograma Nota
+96
 
 74020020 Anodos para refinado electrolítico A6 40% de preferencia fija hasta el 31/12/2005. A partir de
 01/01/2006 continúa el Programa de Liberación Comercial.
@@ -2007,6 +2009,7 @@ Preferencias otorgadas por la República del Paraguay a la República del Ecuado
 
 NALADISA
 Descripción NALADISA 96 Observaciones Cronograma Notas Modificaciones introducidas
+96
 16041390 Los demás De pescado tipo sardina B11.j Se elimina este ítem de este
 Apéndice
 16041390 Los demás Excepto de pescado tipo sardina B11.d Se elimina este ítem de este

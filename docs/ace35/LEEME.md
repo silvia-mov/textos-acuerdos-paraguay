@@ -18,9 +18,8 @@ Textos y tablas del Acuerdo de Complementación Económica N° 35, armados con `
 - Protocolos 61 y 66 (Acuerdos Comerciales Chile–Argentina y Chile–Paraguay): escaneados en la ALADI; se usan las copias digitales del
   World Trade Institute, comparadas página por página con dos lecturas del original de la ALADI.
 - Protocolo 64 (Acuerdo de Libre Comercio Chile–Brasil): tres lecturas con OCR y control con la imagen de las palabras, números y títulos dudosos.
-- Listas de 1996, Anexos 1, 2, 3, 5 a 8, 10 y 11: dos lecturas con OCR y una tercera de códigos y números por la forma de cada cifra; lo que no coincidía se miró en la imagen. Al final se comparó la descripción de cada producto entre un anexo y otro.
-- Del SICE (OEA): Anexo 4, Anexo 12 (cuatro países), notas complementarias de Paraguay, Anexo 15 en español y listas del Anexo 10
-  entre Chile y Paraguay.
+- Listas de 1996, Anexos 1 a 8, 10 y 11: dos lecturas con OCR y una tercera de códigos y números por la forma de cada cifra; lo que no coincidía se miró en la imagen. Al final se comparó la descripción de cada producto entre un anexo y otro.
+- Del SICE (OEA): textos del Anexo 12 (cuatro países), notas complementarias de Paraguay y Anexo 15 en español.
 - Los Protocolos 21, 31, 39, 52 y 53 están en la versión rectificada, que es la que publica la ALADI.
 
 ## Tablas
@@ -32,8 +31,10 @@ Textos y tablas del Acuerdo de Complementación Económica N° 35, armados con `
   no entre Paraguay y Chile.
 - `normas_paraguay`: ley y decretos con los que Paraguay incorporó el Acuerdo y sus protocolos, con la fuente de cada uno.
   Para los Decretos 3.293/2020 y 1.869/2019 las fichas de la ALADI ponen otro mes; se siguió a la Gaceta Oficial.
-- `chile_a_paraguay_margenes_iniciales_1996` (243 productos) y `paraguay_a_chile_margenes_iniciales_1996` (95): Anexo 10.
-- `paraguay_lista_adecuacion_anexo12`: Lista de Adecuación de Paraguay (298 productos, arancel para Chile 1996–2006).
+- `chile_a_paraguay_margenes_iniciales_1996` (243 productos) y `paraguay_a_chile_margenes_iniciales_1996`: Anexo 10, del texto de la ALADI.
+  La segunda trae 96 productos donde la observación nombra a Paraguay y 82 de la lista del MERCOSUR sin nombrar país (columna ALCANCE).
+- `paraguay_lista_adecuacion_anexo12`: Lista de Adecuación de Paraguay (305 productos, arancel para Chile 1996–2006), controlada con
+  las 107 hojas escaneadas de la ALADI. El texto del Anexo 12 es la copia del SICE, que difiere en algunos códigos.
 - `naladisa_2012_preferencias_chile`: planilla de Siscomex (Brasil) con 100% en sus 6.811 códigos. La columna OBSERVACION marca los
   dos de mercaderías usadas, que la ALADI registra con 0% (Acuerdo, artículo 2, literal l).
 - `aranceles_chile_omc`: aranceles de Chile según la OMC.

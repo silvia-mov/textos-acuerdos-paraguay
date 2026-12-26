@@ -2,6 +2,8 @@
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
 const sinT = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const fmt = n => n.toLocaleString("es-PY");
+/* «ncm 1005.90.10» o «partida 0201» se buscan igual que el código solo. */
+const sinPrefijo = v => v.replace(/^(?:ncm|naladisa|naladi|sa|codigo|item|posicion|partida|subpartida)\.?\s*:?\s*(?=\d[\d.\s-]*$)/, "").replace(/^(\d[\d.\s-]*\d)$/, x => x.replace(/-/g, ""));
 const junta = s => sinT(s).replace(/\s+/g, " ").trim();
 
 /* Lo común a los dos buscadores: carga con aviso y reintento, total anunciado (role=status) y botón «Ver más».
@@ -63,8 +65,8 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
   if (!q) return;
   let T = [], L;
   /* window.LISTAS_TXT (opcional): archivo que dice en qué listas de productos está cada código. */
-  const listas = !window.LISTAS_TXT ? null : (v, el) => {
-    const cod = v.replace(/\D/g, "");
+  const listas = !window.LISTAS_TXT ? null : (escrito, el) => {
+    const v = sinPrefijo(escrito), cod = v.replace(/\D/g, "");
     if (!/^\d[\d.\s]*$/.test(v) || cod.length < 4 || cod.length > 8) return;
     const dibujar = () => {
       const todos = L[0].todos, esta = c => (" " + (c === "todos" ? todos : c)).includes(" " + cod) ||
@@ -76,8 +78,8 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
     };
     if (L) return dibujar();
     fetch(window.LISTAS_TXT).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(d => { L = d; if (junta(q.value) === v) dibujar(); })
-      .catch(() => { if (junta(q.value) === v) el.textContent = "No se pudo comprobar en qué listas está el código. Están más abajo, en «Los documentos»."; });
+      .then(d => { L = d; if (junta(q.value) === escrito) dibujar(); })
+      .catch(() => { if (junta(q.value) === escrito) el.textContent = "No se pudo comprobar en qué listas está el código. Están más abajo, en «Los documentos»."; });
   };
   // Texto sin tildes ni mayúsculas, con el mismo largo que el original para poder resaltar el fragmento.
   const plano = s => { const p = sinT(s); return p.length === s.length ? p : Array.from(s, c => { const x = sinT(c); return x.length === c.length ? x : c; }).join(""); };
@@ -85,8 +87,10 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
     q, salida: document.getElementById("r-txt"), archivo: "textos.json", paso: 15, espera: 200, extra: listas,
     listo: d => { T = d.map(x => ({...x, texto: x.texto.normalize("NFC")})); },
     buscar: v => {
-      // Entre palabras vale cualquier espacio o salto de línea.
-      const re = new RegExp(v.split(" ").map(x => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s+"), "g"), res = [];
+      v = sinPrefijo(v);
+      const cod = /^\d[\d.\s]*$/.test(v) ? v.replace(/\D/g, "") : "";
+      // Entre palabras vale cualquier espacio o salto de línea; un código se encuentra con puntos o sin ellos.
+      const re = new RegExp(cod.length >= 6 && cod.length <= 10 ? cod.split("").join("[. ]?") : v.replace(/\bdraw[ -]?back\b/g, "draw back").split(" ").map(x => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s+").replace("draw\\s+back", "draw[\\s-]*back"), "g"), res = [];
       T.forEach(d => {
         d.plano = d.plano || plano(d.texto);
         let n = 0; const frag = [];
@@ -126,8 +130,9 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
     q, filtro, salida: t.closest(".tw") || t, archivo: cfg.archivo, paso: 80, espera: 150,
     listo: d => { P = d; if (cfg.listo) cfg.listo(d); P.forEach(r => { r.busca = junta(r[1]); }); },
     buscar: v => {
-      const dig = v.replace(/\D/g, ""), esCod = /^\d[\d.\s]*$/.test(v);
-      return P.filter(r => (!filtro || !filtro.checked || cfg.filtro.prueba(r)) && (esCod ? (cfg.codigos ? cfg.codigos(r) : [r[0]]).some(c => c.replace(/\D/g, "").startsWith(dig)) : r.busca.includes(v)));
+      const crudo = v; v = sinPrefijo(v);
+      const dig = v.replace(/\D/g, ""), conNcm = /^ncm/.test(crudo) && crudo !== v && P.some(r => r.busca.includes(" ncm ")), esCod = /^\d[\d.\s]*$/.test(v);
+      return P.filter(r => (!filtro || !filtro.checked || cfg.filtro.prueba(r)) && (conNcm ? r.busca.includes(" ncm " + dig) : esCod ? (cfg.codigos ? cfg.codigos(r) : [r[0]]).some(c => { const x = c.replace(/\D/g, ""); return x.startsWith(dig) || (x.length >= 4 && dig.startsWith(x)); }) : r.busca.includes(v)));
     },
     pintar: (el, res) => {
       el.innerHTML = '<table id="t-prod"><thead><tr>' + cfg.columnas.map(c => `<th>${c}</th>`).join("") + "</tr></thead><tbody>" +

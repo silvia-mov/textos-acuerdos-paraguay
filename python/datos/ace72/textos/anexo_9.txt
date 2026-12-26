@@ -362,7 +362,7 @@ Dónde: Ppmt=Vtcif/Qmt
         Acp es el activador por precio que se deberá notificar, entre las Partes Signatarias,
         en los primeros veinte (20) días del mes de enero y tendrán vigencia anual.
 La fórmula del cálculo del activador por precio (Acp) será la siguiente para un producto “x”:
-Acp = Vtcif1a36/Qmt1a36
+Acp = ΣVtcif1a36/ΣQmt1a36
 
 En el caso de las partidas arancelarias que contengan varios productos, se deberán notificar
 tantos precios de activación como productos contemplados en las mismas.

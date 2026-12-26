@@ -2168,7 +2168,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
 6302.60.00  Ropa de tocador o de cocina, de tejido de toalla
             con bucles, de algodón
-                                                                    50
+                                                                    30
 
 6304        LOS DEMAS ARTICULOS DE MOBLAJE, CON EXCLUSION DE
             LOS DE LA PARTIDA 9404.

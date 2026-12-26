@@ -451,13 +451,13 @@ Diseño de Interiores 87907
       2. SERVICIOS DE COMUNICACIONES
       Para la prestación de servicios de comunicaciones se requiere la autorización del Poder Ejecutivo.
       C. Servicios de Telecomunicaciones
-      Servicios de telecomunicaciones significa el transporte de las señales electromagnéticas - sonido, datos, imagen y cualquier combinación de ellos, excluyendo los
+     • Servicios de telecomunicaciones significa el transporte de las señales electromagnéticas - sonido, datos, imagen y cualquier combinación de ellos, excluyendo los
           servicios de radiodifusión o distribución por cable de programación de radio o televisión por suscripción y la provisión de Servicios de valor agregado.
-      Los compromisos en este sector no cubren la actividad económica que consiste en la provisión de contenidos que requieren los servicios de telecomunicaciones
+     • Los compromisos en este sector no cubren la actividad económica que consiste en la provisión de contenidos que requieren los servicios de telecomunicaciones
           para su transporte.
-      Los servicios de telecomunicaciones que conforme a la legislación nacional deban ser otorgados bajo el régimen de concesión o autorización previa, se regirán por el
+     • Los servicios de telecomunicaciones que conforme a la legislación nacional deban ser otorgados bajo el régimen de concesión o autorización previa, se regirán por el
           ordenamiento jurídico nacional y por las condiciones contractuales que se hayan convenido con el prestador del servicio.
-      Los servicios de telefonía básica, telégrafo y télex están sujetos a exclusividad de Antel.
+     • Los servicios de telefonía básica, telégrafo y télex están sujetos a exclusividad de Antel.
        a.             Servicios       1. Ninguna.                                                    1. Ninguna.
 telefónicos móviles CCP               2. Ninguna.                                                    2. Ninguna.
 75213                                 3. Ninguna.                                                    3. Ninguna.

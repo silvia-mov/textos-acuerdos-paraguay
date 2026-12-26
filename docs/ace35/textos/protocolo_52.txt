@@ -1346,7 +1346,7 @@ C.- Cumplirán con el requisito de valor agregado en los países signatarios del
 7009.91.00   Sin enmarcar
 7009.92.00   Enmarcados
 7013.32.00   De vidrio con un coeficiente de dilatación lineal inferior o igual a 5x10-6 por Kelvin,
-             entre 0 C y 300 C
+             entre 0 °C y 300 °C
 7014.00.00   VIDRIO PARA SEÑALIZACIÓN Y ELEMENTOS DE ÓPTICA DE VIDRIO (EXCEPTO
              LOS DE LA PARTIDA 7015), SIN TRABAJAR ÓPTICAMENTE.
 8207.11.00   Con la parte operante de carburos metálicos sinterizados o de "cermets"
@@ -3685,7 +3685,7 @@ F.   Las empresas deberán realizar actividades de ingeniería referentes al
       ICR = Índice de Contenido Regional
 
                             Sumatoria de Importaciones CIF de piezas de terceros países
-                                                                                       } x 100  60%
+                                                                                       } x 100 ≥ 60%
                   _        __________________________________________________________________________
       ICR = { 1
                              Precio FOB de exportación del vehículo
@@ -3710,7 +3710,7 @@ F.   Las empresas deberán realizar actividades de ingeniería referentes al
       igual al 50% calculado con la siguiente fórmula:
 
            Sumatoria de importaciones CIF de piezas de terceros países
-{1-       ---------------------------------------------------------------------------- } x 100  50%
+{1-       ---------------------------------------------------------------------------- } x 100 ≥ 50%
                        Precio FOB de exportación del vehículo
 
 2.    En el caso de vehículos de modelos nuevos, los índices de contenido regional

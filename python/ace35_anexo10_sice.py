@@ -1,4 +1,6 @@
-"""ACE 35, Anexo 10, «Preferencias otorgadas por Chile», desde la copia en texto del SICE (OEA): las filas que Chile
+"""Reemplazado: las tablas publicadas salen ahora del original de la ALADI (ver ace35_revision.py). Queda como control.
+
+ACE 35, Anexo 10, «Preferencias otorgadas por Chile», desde la copia en texto del SICE (OEA): las filas que Chile
 otorga a Paraguay con su margen de preferencia inicial (1996). Reemplaza la lectura por OCR del PDF de la ALADI.
 Uso: python3 ace35_anexo10_sice.py <salida.csv> <PDF a_10ch_1> <PDF a_10ch_2> …"""
 import csv

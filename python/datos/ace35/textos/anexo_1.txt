@@ -6512,7 +6512,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             elaboración de bebidas:
 2106.90.21  Concentrados a base de extractos vegetales de la
             partida 1302
-            partida 1302
                                                                     70
 
 
@@ -13513,6 +13512,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             GENEROS DE PUNTO (EXCLUIDO EL CROCHE O GANCHILLO)
             TUBULARES UTILIZADOS PARA SU FABRICACION, INCLUSO
             IMPREGNADOS.
+                                                                    80
                                                                          MANGUITOS DE INCANDESCENCIA PARA LAMPARA
                                                                          A KEROSENE
                                                                           80 - Vigente desde 1/10/96 al 31/12/96
@@ -13615,6 +13615,8 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                           95 - Vigente desde 1/01/02 al 31/12/02
                                                                           98 - Vigente desde 1/01/03 al 31/12/03
                                                                          100 - Vigente a partir del 1/01/04
+
+                                                                    80
                                                                          LOS DEMAS, DE CARBURO DE SILICIO
                                                                           80 - Vigente desde 1/10/96 al 31/12/96
                                                                           83 - Vigente desde 1/01/97 al 31/12/97
@@ -23998,7 +24000,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 0303.75.00  Escualos
                                                                    100
 
-0303.76.01  Anguilas («Anguilla spp.»)
+0303.76.00  Anguilas («Anguilla spp.»)
                                                                    100
 
 0303.77.00  Robalos («Dicentrarchus labrax, Dicentrarchus
@@ -24877,9 +24879,9 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                           94 - Vigente desde 1/01/03 al 31/12/03
                                                                          100 - Vigente a partir del 1/01/04
 
-                                                                    60
+                                                                    40
                                                                          LOS DEMAS
-                                                                          60 - Vigente desde 1/10/96 al 31/12/96
+                                                                          40 - Vigente desde 1/10/96 al 31/12/96
 
 
                                           454

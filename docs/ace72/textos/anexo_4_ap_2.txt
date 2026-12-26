@@ -308,7 +308,7 @@ NALADISA 96                                                DESCRIPCIÓN
  *84293000    Traíllas (scrapers)
  *84294000    Compactadoras y apisonadoras (aplanadoras)
  *84295100    Cargadoras y palas cargadoras de carga frontal
- *84295200    Máquinas cuya superestructura pueda girar 360
+ *84295200    Máquinas cuya superestructura pueda girar 360°
  *84295900    Las demás
  *84303100    Autopropulsadas
  *84304100    Autopropulsadas

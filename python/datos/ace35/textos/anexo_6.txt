@@ -1321,7 +1321,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          URUGUAY EN EL ANEXO 7
                                                                          *****************************************
 
-1006.40.00  Arroz
+1006.40.00  Arroz partido
 
 
                                            25

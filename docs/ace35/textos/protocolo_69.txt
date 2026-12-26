@@ -5346,6 +5346,7 @@ NALADISA 1996
 40161000 De caucho celular Partes de vehículos automóviles o
 tractores y de máquinas o aparatos no
 domésticos de los Capítulos 84, 85 o
+90
 40169100 Revestimientos para el suelo y alfombras
 40169300 Juntas o empaquetaduras
 42040030 Juntas Únicamente cortadas y conformadas

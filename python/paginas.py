@@ -14,6 +14,7 @@ import pandas as pd
 import uso
 import linea_svg
 import aranceles
+from csv_a_excel import convertir
 
 RAIZ = Path(__file__).resolve().parent.parent
 DOCS = RAIZ / "docs"
@@ -358,10 +359,7 @@ def bilaterales(clave, socio, carpeta, nota="No forman parte del acuerdo, pero l
     nombre = f"acuerdos_bilaterales_paraguay_{clave.split('_')[1]}"
     (DOCS / carpeta / "tablas").mkdir(exist_ok=True)
     d.to_csv(DOCS / carpeta / "tablas" / f"{nombre}.csv", index=False, encoding="utf-8-sig")
-    try:
-        d.to_excel(DOCS / carpeta / "tablas" / f"{nombre}.xlsx", index=False)
-    except Exception:
-        pass
+    convertir(DOCS / carpeta / "tablas" / f"{nombre}.csv")
     filas = "".join(f'<tr><td>{e(r.FECHA)}</td><td>{e(r.ACUERDO)}</td><td class="chica">{e(r.TEMA)}</td></tr>' for r in d.itertuples())
     return (f'<h2>Otros acuerdos bilaterales de Paraguay con {socio} ligados al comercio</h2>\n'
             f'<p class="chica">{nota} Fuente: consulta de tratados del Ministerio de Relaciones Exteriores del Paraguay (solo los títulos; los textos no están aquí).</p>\n'
@@ -378,8 +376,8 @@ VIG36 = vigencia_protocolos("ace36", "Bolivia", 28, "«No corresponde»: es un a
              '<a href="http://www.ccpci.economia.gob.mx/swb/work/models/montevideo/Template/1/1/boletines_integracion/2002/integracion_julio.pdf">Informe de Integración de julio de 2002</a> '
              'de la oficina de la Secretaría de Economía de México en Montevideo.') + normas_bolivia() + bilaterales(
     "ace36_bolivia", "Bolivia", "ace36", "No forman parte del ACE 36, pero lo complementan: depósitos francos en Villeta, energía, inversiones, aduanas y fronteras.")
-ARANCELES_CHILE_BASE = """<h2>Qué tan protegido está el mercado de Chile</h2>
-<p>Chile tiene uno de los aranceles más bajos y parejos de la región: casi todo paga lo mismo, así que no hay sectores con picos. Con el ACE 35, Paraguay entra con 0% donde otros países pagan 6%.</p>
+ARANCELES_CHILE_BASE = """<h2>El arancel de Chile para los demás países</h2>
+<p>Casi todos los productos pagan 6%. Con el ACE 35, Paraguay entra con 0%, salvo las mercaderías usadas.</p>
 <div class="disp">
 <div class="card"><div class="v">6%</div><h3>Arancel general (NMF) en 2026</h3><p>Lo paga el 99,4% de los productos (5.572 de 5.604 subpartidas). Promedio simple: 5,98%.</p><div class="src">OMC, base de datos integrada, SA 2022</div></div>
 <div class="card"><div class="v">0%</div><h3>Las pocas excepciones</h3><p>Solo 32 subpartidas pagan menos de 6%: sobre todo aeronaves, drones y barcos, y algunos libros e impresos.</p><div class="src">OMC, base de datos integrada</div></div>
@@ -448,14 +446,14 @@ ACUERDOS = [
         lead="El texto del Acuerdo de 1996, sus anexos y los 69 protocolos adicionales, tomados de la ALADI y pasados a texto, incluido el "
              "Acuerdo Comercial Chile–Paraguay de 2021. Y un buscador con el régimen de origen vigente, que tiene una lista propia para lo que Paraguay le vende a Chile.",
         kpis=[("25/06/1996", "firmado en Potrero de los Funes (Argentina)"), ("1/10/1996", "empezó la desgravación"),
-              ("2014", "último cronograma: desde entonces, 100% de preferencia, salvo las mercaderías usadas"), kpi_uso("CL", "Chile")],
+              ("2015", "último cronograma: desde entonces, 100% de preferencia, salvo las mercaderías usadas"), kpi_uso("CL", "Chile")],
         linea=[("25/06/1996", "Firma del Acuerdo.", False),
-               ("1/10/1996", "Empiezan las preferencias para todo el universo de productos.", False),
+               ("1/10/1996", "Empiezan las preferencias: 40% para los productos que no están en ningún anexo. Los Anexos 3, 4, 6, 8 y 9 arrancan en 0% y se desgravan más tarde.", False),
                ("13/04/2004", "Entra en vigor el Protocolo 37, firmado el 02/07/2003: trato Chile–Paraguay de las autopartes del Anexo 4 (100% en 2006; un listado, en 2008).", True),
                ("2004", "100% para el cronograma general y el Anexo 1.", False),
                ("2006", "100% para los Anexos 2 y 3.", False),
-               ("2011 y 2012", "100% para los productos sensibles (Anexos 6 y 8).", False),
-               ("2014", "100% para el Anexo 9: termina el Programa de Liberación. Las mercaderías usadas quedan fuera.", False),
+               ("2011 y 2012", "100% para los productos sensibles (Anexos 6 y 8). Entre Paraguay y Chile, el Protocolo 51 adelantó el Anexo 6 al 100% desde el 1/1/2009.", False),
+               ("2015", "100% para el Anexo 9 (trigo y harina de trigo), según el cronograma del Protocolo 44: termina el Programa de Liberación. El Acuerdo de 1996 preveía 2014. Las mercaderías usadas quedan fuera.", False),
                               ("05/11/2019", "Protocolo 63: entra en vigor un nuevo Régimen de Origen (Paraguay: Decreto N° 1.274/2019).", True),
                ("1/12/2021", "Paraguay y Chile firman en Santiago un Acuerdo Comercial bilateral de 19 capítulos.", True),
                ("15/02/2022", "Protocolo 66: ese Acuerdo Comercial Chile–Paraguay se incorpora al ACE 35 (rige solo entre los dos países).", True),
@@ -465,14 +463,14 @@ ACUERDOS = [
                ("19/03/2026", "Chile publica el Decreto N° 172 y su aduana empieza a aplicar el Protocolo 69 a Paraguay. Para lo importado desde el 24/11/2025, los derechos pagados se devuelven a pedido, dentro de los 6 meses de la importación.", True)],
         disposiciones=[
             ("19", "capítulos del Acuerdo Comercial Chile–Paraguay", "Facilitación del comercio, buenas prácticas regulatorias, medidas sanitarias, obstáculos técnicos, servicios, comercio electrónico, competencia, mipymes, cadenas de valor, asuntos laborales, medio ambiente, género, cooperación, transparencia y anticorrupción, administración y solución de controversias.", "Protocolo 66, vigente desde el 14/02/2024"),
-            ("194", "productos con origen diferenciado", "Para lo que Paraguay exporta a Chile hay requisitos de origen propios (Apéndice 2 del Régimen de Origen), en general salto de partida o 50% de contenido regional.", "Protocolos 68 y 69"),
+            ("194", "productos con origen diferenciado", "Para lo que Paraguay exporta a Chile hay requisitos de origen propios (Apéndice 2 del Régimen de Origen), 152 piden salto de partida y 50% de contenido regional; 38, una de las dos cosas; 3, 40% de contenido regional, y 1, 50%.", "Protocolos 68 y 69"),
             ("2038", "plazo del origen diferenciado", "Vence el 31/12/2038 y se extiende de a cinco años, salvo que Paraguay o Chile avisen con nueve meses de anticipación.", "Protocolo 69, Anexo, art. 4.7"),
             ("6 meses", "devolución en Chile por el Protocolo 69", "El Protocolo rige entre los dos países desde el 24/11/2025, pero Chile publicó su decreto el 19/03/2026 y desde ese día lo aplica su aduana. Para las importaciones del período anterior, la preferencia se puede reconocer con la devolución de los derechos pagados: el plazo para pedirla es de 6 meses desde la importación y hay que presentar el certificado de origen original.", 'Aduanas de Chile, <a href="https://www.aduana.cl/aduana/site/docs/20070711/20070711131941/n__51_circular___19_03_2026.pdf">Oficio Circular N° 51</a> (19/03/2026) y <a href="https://www.aduana.cl/aduana/site/docs/20070711/20070711131941/n__1287_resolucion___23_03_2026.pdf">Resolución N° 1287</a> (23/03/2026)'),
             ("Puertos", "valor de los materiales para Paraguay", "Para calcular el valor de los materiales no originarios, Paraguay puede tomar como destino cualquier puerto marítimo o fluvial de las Partes, incluidos depósitos y zonas francas.", "Protocolo 69, Anexo, definiciones"),
-            ("Autopartes", "trato Chile–Paraguay del Anexo 4", "Cronograma propio: 100% en 2006 y, para un listado de autopartes, en 2008.", "Protocolo 37, vigente desde el 13/04/2004"),
+            ("Autopartes", "trato Chile–Paraguay del Anexo 4", "Sin preferencia hasta el 31/12/1999. Después, cronograma propio: 100% en 2006 y, para un listado de autopartes, en 2008.", "Protocolo 37, vigente desde el 13/04/2004"),
             ("Carne", "cupos de Chile a Paraguay", "El Anexo 7 fijó cupos de carne bovina. El Protocolo 2 (1997) sumó toneladas por una sola vez. El Protocolo 29 (2002) no cambió el cupo de 3.500 toneladas de carne congelada: permitió usarlo para carne fresca o refrigerada mientras durara la restricción sanitaria de Chile.", "Protocolos 2 y 29"),
-            ("298", "productos con arancel residual de Paraguay", "Paraguay cobraba a Chile un arancel propio (Lista de Adecuación) para 298 productos, por ejemplo 27% para la carne en 1996; bajó año a año hasta 0% en 2006.", "Anexo 12, Paraguay"),
-            ("50%", "márgenes iniciales de 1996", "En el Anexo 10, Chile dio a Paraguay márgenes iniciales de 50% o 34% para 243 productos (aves, huevos, tomates, avena y otros); Paraguay dio a Chile 30% o 12% para 95. Hoy todos tienen 100%.", "Anexo 10"),
+            ("305", "productos con arancel residual de Paraguay", "Paraguay cobraba a Chile un arancel propio (Lista de Adecuación) para 305 productos, por ejemplo 27% para la carne en 1996; bajó año a año hasta 0% en 2006.", "Anexo 12, Paraguay"),
+            ("50%", "márgenes iniciales de 1996", "En el Anexo 10, Chile dio a Paraguay márgenes iniciales de 50% o 34% para 243 productos (aves, huevos, tomates, avena y otros); Paraguay dio a Chile 30% o 12% para 96. Otros 82 están al 30% en la lista del MERCOSUR sin nombrar a ningún país; la tabla los marca aparte. Hoy todos tienen 100%.", "Anexo 10"),
             ("0%", "mercaderías usadas", "No se benefician del Programa de Liberación. La ALADI registra sin preferencia los neumáticos usados (4012.20.00) y la ropa y otros artículos usados (6309.00.00).", "Acuerdo, artículo 2, literal l; consolidado de preferencias de la ALADI")],
         despues_uso=VIG35, aranceles=ARANCELES_CHILE,
         productos=BUSCA.format(texto="Requisitos específicos de origen del régimen vigente (Protocolo 69): los que valen para todas las Partes y los especiales para lo que Paraguay exporta a Chile.", ej="soja, 3923, prendas"),
@@ -487,19 +485,19 @@ window.PRODUCTOS = {archivo: "origen.json", columnas: ["Código", "Producto", "L
                    ("Vigencia de los 69 protocolos entre Paraguay y Chile", "tablas/vigencia_protocolos"),
                    ("Normas con las que Paraguay incorporó el Acuerdo y sus protocolos", "tablas/normas_paraguay"),
                    ("Márgenes iniciales de Chile a Paraguay en 1996 (Anexo 10, 243 productos)", "tablas/chile_a_paraguay_margenes_iniciales_1996"),
-                   ("Márgenes iniciales de Paraguay a Chile en 1996 (Anexo 10, 95 productos)", "tablas/paraguay_a_chile_margenes_iniciales_1996"),
-                   ("Lista de Adecuación de Paraguay: arancel para Chile año por año, 1996–2006 (Anexo 12, 298 productos)", "tablas/paraguay_lista_adecuacion_anexo12"),
+                   ("Márgenes iniciales de Paraguay a Chile en 1996 (Anexo 10, 96 productos, y 82 de la lista del MERCOSUR sin país)", "tablas/paraguay_a_chile_margenes_iniciales_1996"),
+                   ("Lista de Adecuación de Paraguay: arancel para Chile año por año, 1996–2006 (Anexo 12, 305 productos)", "tablas/paraguay_lista_adecuacion_anexo12"),
                    ("Nomenclatura NALADISA 2012 del Protocolo 60 con la preferencia de Chile: 6.811 códigos con 100% (planilla de Brasil, descripciones en portugués; una columna aclara los 2 de mercaderías usadas)", "tablas/naladisa_2012_preferencias_chile")],
         nota_docs="Cada documento lleva sus fechas (firma, depósito y la del encabezado), su vigencia según la ALADI, cómo se obtuvo el texto y el enlace al original. Los que dicen «escaneado; texto comprobado» se leyeron con OCR y se comprobaron con el original; ante cualquier duda, vale el original de la ALADI.",
         como="<p>Los textos salen de los archivos que publica la <b>ALADI</b> para el ACE 35, sin copias repetidas. Los que tienen texto se leyeron con <code>pdftotext</code> y se compararon con el PDF. Los demás son imágenes escaneadas, sobre todo los de 1996 a 1998.</p>"
              "<p><b>Escaneados con doble control:</b> el Acuerdo, las notas complementarias a los artículos 5, 6 y 7, los Anexos 9, 13 y 14, el Protocolo sobre Integración Física, los Protocolos 1 a 14, las actas de rectificación 1 a 3 del Acuerdo, las páginas escaneadas de otras cinco, el Anexo 15 en portugués y la Decisión N° 02/2024 Brasil–Chile se leyeron dos veces con OCR y se comprobaron con la imagen de cada página. Los Acuerdos Comerciales Chile–Argentina (Protocolo 61) y Chile–Paraguay (Protocolo 66) también están escaneados en la ALADI: se usan las copias digitales que publica el World Trade Institute, comparadas página por página con dos lecturas del original. El Acuerdo de Libre Comercio Chile–Brasil (Protocolo 64) se leyó tres veces con OCR y se comprobaron con la imagen las palabras, los números y los títulos dudosos.</p>"
-             "<p><b>Listas de 1996:</b> los Anexos 1, 2, 3, 5 a 8, 10 y 11 se leyeron dos veces con OCR y un programa aparte volvió a leer los códigos y los números por la forma de cada cifra. Todo lo que no coincidía se miró en la imagen. Al final se comparó la descripción de cada producto entre un anexo y otro.</p>"
+             "<p><b>Listas de 1996:</b> los Anexos 1 a 8, 10 y 11 se leyeron dos veces con OCR y un programa aparte volvió a leer los códigos y los números por la forma de cada cifra. Todo lo que no coincidía se miró en la imagen. Al final se comparó la descripción de cada producto entre un anexo y otro.</p>"
              "<p>Las tablas del Régimen de Origen se leyeron celda por celda (<code>pdfplumber</code>): los 805 requisitos del Apéndice 1 están numerados del 1 al 805 sin huecos. Las fechas, la vigencia y la síntesis de cada protocolo salen de las fichas de la ALADI.</p>"
-             "<p>Del <b>SICE de la OEA</b> se tomaron el Anexo 4 (autopartes de Paraguay), las listas de Adecuación del Anexo 12 de los cuatro países, las notas complementarias de Paraguay, el Anexo 15 y las listas del Anexo 10 entre Chile y Paraguay (243 y 95 productos). El Anexo 15 enumera las normas del MERCOSUR sobre transporte vigentes en 1996; la Comisión Administradora debía identificar cuáles aplicar también con Chile (Artículo 38 del Acuerdo).</p>"
+             "<p>Del <b>SICE de la OEA</b> se tomaron los textos de las listas de Adecuación del Anexo 12 de los cuatro países, las notas complementarias de Paraguay y el Anexo 15. La tabla de la lista de Paraguay (305 productos) se controló y se completó con las 107 hojas escaneadas de la ALADI. Las dos tablas del Anexo 10 entre Chile y Paraguay salen del texto de la ALADI. El Anexo 15 enumera las normas del MERCOSUR sobre transporte vigentes en 1996; la Comisión Administradora debía identificar cuáles aplicar también con Chile (Artículo 38 del Acuerdo).</p>"
              "<p>De la página del ACE 35 en <b>Siscomex</b> (Brasil) son la ficha técnica y el manual del régimen de origen (en portugués), la Decisión N° 02/2024 de la Comisión Administradora del Acuerdo de Libre Comercio Brasil–Chile y la planilla de preferencias en NALADISA 2012, que pone 100% en sus 6.811 códigos. El consolidado de preferencias de la ALADI registra 100% en todos menos dos, los de mercaderías usadas.</p>"
              "<p>De los Protocolos 21, 31, 39, 52 y 53 está la versión rectificada, que es la que publica la ALADI.</p>"),
     dict(
-        carpeta="ace58", aranceles=aranceles.seccion("peru", "Perú", "ace58", DOCS, "Perú tiene uno de los aranceles más bajos de la región: 2,3% de promedio, dos de cada tres productos entran libres para todos y ninguno paga más de 11%. Por eso la preferencia del ACE 58 le da a Paraguay poca ventaja frente a otros proveedores, salvo en prendas, calzado y textiles, donde Perú cobra 11%.", tarjetas_peru), despues_uso=bilaterales("ace58_peru", "Perú", "ace58") + "\n<h2>Cuánto tardó el libre comercio con Perú</h2>\n" + dw("qr1AB", "Desgravación del acuerdo con Perú", 520), uso=uso.seccion("PE", "Perú", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011."), sigla="ALADI/AAP.CE/58", nombre="MERCOSUR–Perú", socio="Perú",
+        carpeta="ace58", aranceles=aranceles.seccion("peru", "Perú", "ace58", DOCS, "El arancel general de Perú promedia 2,3%. Dos de cada tres productos entran libres para todos y el más alto es 11%: lo pagan casi todas las prendas, el calzado y los demás artículos textiles de los capítulos 61 a 64, y una parte de los hilados y tejidos. Entre Perú y Paraguay, los textiles sin requisito de origen tienen el programa en suspenso (ver «Qué dice el Acuerdo»).", tarjetas_peru), despues_uso=bilaterales("ace58_peru", "Perú", "ace58") + "\n<h2>Cuánto tardó el libre comercio con Perú</h2>\n" + dw("qr1AB", "Desgravación del acuerdo con Perú", 520), uso=uso.seccion("PE", "Perú", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011."), sigla="ALADI/AAP.CE/58", nombre="MERCOSUR–Perú", socio="Perú",
         titulo="ACE 58 MERCOSUR–Perú: texto completo y preferencias producto por producto para Paraguay",
         descripcion="El ACE 58 (MERCOSUR–Perú) ordenado y buscable: texto del Acuerdo, 10 anexos, 6 protocolos y un buscador "
                     "con el cronograma de desgravación de cada producto entre Paraguay y Perú.",
@@ -525,7 +523,7 @@ window.PRODUCTOS = {archivo: "origen.json", columnas: ["Código", "Producto", "L
             ("95% o 100%", "maíz amarillo duro", "De Perú a Paraguay (ítem 1005.90.20), la ALADI registra 95% con un cupo anual de 60.000 toneladas, y la aduana de Perú, 100% desde 2017 y sin marca de cupo. El Protocolo 4 fija el 95% como margen inicial, con cronograma D6. El arancel general de Perú para este maíz es 0% en 2026.", "Protocolo 4, artículo 4; ALADI (23/12/2026) y SUNAT (22/12/2026)"),
             ("100%", "10 productos para Perú", "Paraguay otorga 100% de preferencia en fosfato dicálcico, maquillaje y cosméticos, y accesorios de tubería de hierro o acero.", "Protocolo 4, artículo 5"),
             ("{sus} de {textiles}", "textiles en suspenso", "Entre Perú y Paraguay, el programa está en suspenso para los textiles (capítulos 50 a 63) sin requisito de origen en el Apéndice 2 del Anexo V. Solo se mantienen las preferencias del AAP.R N° 20. De los {textiles} códigos textiles, {con} tienen requisito de origen, {sus} están en suspenso y uno es ropa usada ({usado_cod}). En la lista consolidada de ese acuerdo, Perú no dio textiles a Paraguay y Paraguay dio 44% a tres productos: suéteres de fibras acrílicas.", "Anexo II-B y Protocolo de Adecuación del AAP.R N° 20"),
-            ("D5 y D6", "márgenes fijos", "Los productos de estas categorías mantienen su margen inicial hasta que el cronograma lo alcanza; llegan a 100% en 2017.", "Anexo II-B"),
+            ("D5 y D6", "márgenes iniciales de Perú", "En lo que da Perú, los productos de estas categorías mantienen su margen inicial hasta que el cronograma lo alcanza; llegan a 100% en 2017.", "Anexo II-B y Apéndice VIII"),
             ("Zonas francas", "fuera del programa", "El Programa de Liberación no comprende las mercaderías elaboradas en zonas francas o áreas aduaneras especiales.", "Anexo II-B"),
             ("Origen", "requisitos Paraguay–Perú", "El Anexo V tiene un apéndice propio con los requisitos específicos de origen entre Paraguay y Perú.", "Anexo V, Apéndice 2"),
             ("Medidas", "especiales", "Las Partes pueden suspender o reducir la preferencia si las importaciones de ciertos productos crecen mucho o llegan a precios muy bajos.", "Anexo X")],
@@ -580,7 +578,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
              "<p>La NCM se calculó en tres pasos: NALADISA 1996 a SA 2002 con la tabla de Naciones Unidas, SA 2002 a la NCM de 2002 y de ahí a la de noviembre de 2026 con las <a href=\"https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur\">correlaciones de la NCM</a>. Si a un código le llegan productos con tratamientos distintos, dice «Tratamiento mixto».</p>"
              "<p>Paraguay incorporó el Acuerdo con el <a href=\"textos/paraguay_decreto_7110_2006.txt\">Decreto 7.110 del 06/02/2006</a>. El original está escaneado en el <a href=\"https://decretos.presidencia.gov.py/\">portal de decretos de la Presidencia</a>. Se transcribió mirando la imagen y se comparó con una lectura con OCR.</p>"),
     dict(
-        carpeta="ace36", aranceles=aranceles.seccion("bolivia", "Bolivia", "ace36", DOCS, "Bolivia protege mucho más que Chile: el 61% de sus productos paga 10% o más, y la confección, el calzado y los muebles llegan a 40%. Con el ACE 36 casi todo lo de Paraguay entra con 0%, así que la ventaja frente a terceros es grande justo en esos sectores. Desde 2024 Bolivia es Estado Parte del MERCOSUR y tiene hasta 2028 para adoptar el Arancel Externo Común."), despues_uso=VIG36, uso=uso.seccion("BO", "Bolivia", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011."), sigla="ALADI/AAP.CE/36", nombre="MERCOSUR–Bolivia", socio="Bolivia",
+        carpeta="ace36", aranceles=aranceles.seccion("bolivia", "Bolivia", "ace36", DOCS, "El arancel general de Bolivia promedia 11,6%. El 61% de los productos paga 10% o más, y el más alto es 40%: lo pagan todas las prendas y los muebles, y la mayor parte del calzado y de los demás artículos textiles. Con el ACE 36, casi todo lo originario de Paraguay entra con 0%. Desde 2024 Bolivia es Estado Parte del MERCOSUR y tiene hasta 2028 para adoptar el Arancel Externo Común."), despues_uso=VIG36, uso=uso.seccion("BO", "Bolivia", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011."), sigla="ALADI/AAP.CE/36", nombre="MERCOSUR–Bolivia", socio="Bolivia",
         titulo="ACE 36 MERCOSUR–Bolivia: texto completo, anexos y protocolos",
         descripcion="El ACE 36 (MERCOSUR–Bolivia) ordenado y buscable: texto del Acuerdo, 11 anexos, el Protocolo de "
                     "Integración Física y 34 protocolos adicionales, con fecha y síntesis de cada uno.",
@@ -623,7 +621,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
         nota_busca="Busca en 24 textos: el Acuerdo, los anexos de texto corrido, los protocolos y la guía de Brasil. Las otras 13 son listas de productos y no entran en la búsqueda; si escribís un código (por ejemplo, 15079000), aparecen los enlaces a las listas donde está.",
         script='<script>window.LISTAS_TXT = "listas.json";</script>',
         leyenda="Barra clara: antes de regir · oscura: en vigor hasta hoy (para Paraguay, con Ecuador y Venezuela; con Colombia, ver el ACE 72)",
-        aranceles=aranceles.seccion("ecuador", "Ecuador", "ace59", DOCS, "El arancel general de Ecuador es de 13,3% en promedio y un tercio de los productos con dato paga 20% o más. Los promedios más altos están en textiles, calzado y prendas, donde muchos aranceles son específicos (por kilo o por par) y la OMC los convierte a porcentaje, por eso pasan de 100%. También la carne paga 36%. La ventaja concreta depende de cada producto: hay preferencias fijas menores a 100%, cupos y requisitos de origen.", tarjetas_ecuador), despues_uso=bilaterales("ace59_ecuador", "Ecuador", "ace59", "No forman parte del ACE 59, pero lo complementan. Incluye el acuerdo bilateral de complementación económica de 1994, antecedente del ACE 59.") + bilaterales("ace59_venezuela", "Venezuela", "ace59", "No forman parte del ACE 59, pero lo complementan: sobre todo energía (petróleo venezolano) e inversiones. El Acuerdo de Alcance Parcial de 2008 es el AAP.CE N° 64 de la ALADI; sobre su entrada en vigor, la ficha de la ALADI dice «No se cuenta con información» (consultada el 23/12/2026)."), uso=uso.seccion("EC", "Ecuador", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011.") + "\n" +
+        aranceles=aranceles.seccion("ecuador", "Ecuador", "ace59", DOCS, "El arancel general de Ecuador es de 13,3% en promedio y un tercio de los productos con dato paga 20% o más. Los promedios más altos están en textiles, calzado y prendas, donde muchos aranceles son específicos (por kilo o por par) y la OMC los convierte a porcentaje, por eso pasan de 100%. La carne paga 36% en promedio. Lo que se paga con el acuerdo depende de cada producto: hay preferencias fijas menores a 100%, cupos y requisitos de origen.", tarjetas_ecuador), despues_uso=bilaterales("ace59_ecuador", "Ecuador", "ace59", "No forman parte del ACE 59, pero lo complementan. Incluye el acuerdo bilateral de complementación económica de 1994, antecedente del ACE 59.") + bilaterales("ace59_venezuela", "Venezuela", "ace59", "No forman parte del ACE 59, pero lo complementan: sobre todo energía (petróleo venezolano) e inversiones. El Acuerdo de Alcance Parcial de 2008 es el AAP.CE N° 64 de la ALADI; sobre su entrada en vigor, la ficha de la ALADI dice «No se cuenta con información» (consultada el 23/12/2026)."), uso=uso.seccion("EC", "Ecuador", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011.") + "\n" +
             uso.seccion("VE", "Venezuela", 2011, titulo="Y para venderle a Venezuela") + "\n" +
             uso.seccion("CO", "Colombia", 2011, hasta=2018, titulo="Colombia, mientras regía el ACE 59 (2011–2018)",
                         texto_extra="Desde 2019, el comercio con Colombia se rige por el ACE 72 (<a href=\"../ace72/\">ver su página</a>)."), sigla="ALADI/AAP.CE/59", nombre="MERCOSUR–Colombia, Ecuador y Venezuela", socio="Ecuador",
@@ -1474,12 +1472,12 @@ def kpi_ace72():
 def uso_ace72():
     p = DOCS / "ace72" / "index.html"
     h = p.read_text(encoding="utf-8")
-    i = h.index("<h2>Paraguay usa poco el acuerdo")
+    i = h.index("<h2>Cuánto usa Paraguay el acuerdo")
     j = h.index("</p>", h.index('<p class="note">', i)) + 4
-    nuevo = (uso.seccion("CO", "Colombia", 2019, titulo="Paraguay usa poco el acuerdo para venderle a Colombia",
+    nuevo = (uso.seccion("CO", "Colombia", 2019, 
                          texto_extra=" El acuerdo rige entre Paraguay y Colombia desde el 29/01/2019; el cambio de 2019 se compara con 2018, "
                                      "cuando regía el ACE 59.")
-             + '\n<p class="note">' + uso.NOTA + " Las importaciones desde Colombia con el ACE 72 fueron USD 30,2 millones en 2025.</p>")
+             + '\n<p class="note">' + uso.NOTA + " Las importaciones desde Colombia con el ACE 72 fueron USD 27,8 millones FOB en 2025.</p>")
     p.write_text(h[:i] + nuevo + h[j:], encoding="utf-8")
 
 
@@ -1530,16 +1528,16 @@ def contingentes_ace72():
     cc, cs = tot(G[0]); pc, ps = tot(G[2])
     tarjetas = [
         (f"{uso.num(100 * cc / (cc + cs), 0)}%", "Carne bovina deshuesada, despojos, carne salada y tripas",
-         f"Vendió {t(cc + cs)} t a Colombia entre 2019 y 2026 y solo {t(cc)} t con el acuerdo.",
+         f"Vendió {t(cc + cs)} t a Colombia entre 2019 y 2026, de ellas {t(cc)} t con el acuerdo.",
          "Cupo de 3.299 t, con 2% más por año (unas 3.789 t en 2026), compartido con todo el MERCOSUR. Fuera del cupo, preferencia fija: 25% para la carne y los despojos; 14,3% para las tripas y estómagos (partida 0504)."),
         ("100%", "Preparaciones y conservas de carne",
-         f"Vendió {t(pc + ps)} t entre 2023 y 2025, todas con el acuerdo: mucho más que el cupo.",
+         f"Vendió {t(pc + ps)} t entre 2022 y 2026, todas con el acuerdo y por encima del cupo de cada año.",
          "Cupo de 4.538 kg por año, solo para Paraguay. Lo que pasa del cupo entra con 70% de preferencia fija."),
         ("—", "Cortes finos de carne bovina",
          "No tienen código propio en la NCM: se cuentan con la carne deshuesada.",
          "Cupo de 5.294 t para todo el MERCOSUR, pero son categoría C: 100% desde 2018, así que el cupo ya no limita."),
-        ("0 t", "Leche en polvo y leche maternizada",
-         "Paraguay no le vendió estos productos a Colombia entre 2019 y 2026.",
+        (f"{t(sum(tot(G[1])))} t", "Leche en polvo y leche maternizada",
+         f"Vendió {t(sum(tot(G[1])))} t de leche en polvo en 2026, sin declarar el acuerdo, y nada de leche maternizada entre 2019 y 2026.",
          "Leche en polvo: 303 t por año, solo Paraguay, sin rebaja fuera del cupo. Leche maternizada: 300 t, todo el MERCOSUR, categoría C.")]
     cards = "".join(f'<div class="card"><div class="v">{v}</div><h3>{h}</h3><p>{p}</p><div class="src">{s}</div></div>'
                     for v, h, p, s in tarjetas)
@@ -1548,10 +1546,10 @@ def contingentes_ace72():
     graf2 = grafico_cupo(d, G[2], lambda a: 4.538, "Conservas de carne vendidas a Colombia (toneladas)", "4,5 t")
     ley = ('<div class="ley"><span><i style="background:var(--s3)"></i>Con el ACE 72</span><span><i style="background:var(--s4)"></i>Sin acuerdo</span>'
            '<span><i style="background:none;border-top:2px dashed var(--text);border-radius:0;height:0;width:18px;vertical-align:3px"></i>Cupo</span></div>')
-    html_ = ('<h2>Los contingentes: Paraguay casi no usa los de carne</h2>\n'
+    html_ = ('<h2>Los contingentes: el cupo y lo que vendió Paraguay</h2>\n'
              '<p>Colombia da a Paraguay rebaja total para una cantidad fija por año (Paraguay no da contingentes a Colombia). '
-             'El de carne alcanzaba de sobra para todo lo vendido, pero casi todo se vendió pagando el arancel completo. '
-             'Las conservas de carne, en cambio, usan el acuerdo y pasan el cupo.</p>\n'
+             f'Lo vendido de carne quedó cada año por debajo del cupo de todo el MERCOSUR, y el {uso.num(100 * cs / (cc + cs), 0)}% salió sin declarar el acuerdo. '
+             'Las conservas de carne se vendieron con el acuerdo y pasaron el cupo.</p>\n'
              f'<div class="disp dos">{cards}</div>\n'
              f'<div class="card">{ley}<div class="grafs">{graf1}{graf2}</div>'
              '<p class="note">* Enero a noviembre. Toneladas netas de los despachos de exportación definitivos de la DNIT con destino a Colombia, '
@@ -1563,7 +1561,7 @@ def contingentes_ace72():
     p = DOCS / "ace72" / "index.html"
     h = p.read_text(encoding="utf-8")
     i = h.index("<h2>Los contingentes")
-    j = h.index("<h2>Paraguay usa poco el acuerdo")
+    j = h.index("<h2>Cuánto usa Paraguay el acuerdo")
     p.write_text(h[:i] + html_ + h[j:], encoding="utf-8")
 
 
@@ -1585,9 +1583,8 @@ def aranceles_ace72():
     if ini in h:
         h = h[:h.index(ini)] + h[h.index(fin) + len(fin):].lstrip("\n")
     sec = ini + "\n" + aranceles.seccion("colombia", "Colombia", "ace72", DOCS,
-        "Colombia cobra 6,7% de promedio y la mitad de los productos entra libre para todos, pero tiene picos altos justo en lo que Paraguay "
-        "vende o podría vender: 33% para la carne, 38% para los lácteos y 40% para las prendas. Ahí la preferencia del ACE 72 "
-        "(y los contingentes de carne) valen mucho.") + "\n" + fin + "\n\n"
+        "El arancel general de Colombia promedia 6,7% y la mitad de los productos entra libre para todos. Los promedios más altos están en las "
+        "prendas (40%), los lácteos (38%) y la carne (33%).") + "\n" + fin + "\n\n"
     i = h.index("<!-- bilaterales -->")
     p.write_text(h[:i] + sec + h[i:], encoding="utf-8")
 

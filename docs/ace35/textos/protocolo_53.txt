@@ -111,6 +111,7 @@ teniendo en cuenta las disciplinas que sean establecidas en conformidad con el
 mandato contenido en el artículo XV del Acuerdo General sobre Comercio de
 Servicios, que forma parte del Acuerdo de Marrakech por el que se establece la
 Organización Mundial de Comercio (AGCS).
+1
 
 Tres años después de la entrada en vigencia del presente Protocolo, las Partes Contratantes
 examinarán la inclusión de servicios aéreos especializados en el ámbito del Presente Protocolo.
@@ -161,6 +162,7 @@ dispense a sus propios servicios similares o proveedores de servicios similares2
 servicios y a los proveedores de servicios de la otra Parte Signataria un trato
 formalmente idéntico o formalmente diferente al que dispense a sus propios servicios
 similares y proveedores de servicios similares.
+2
 
 No se interpretará que los compromisos específicos asumidos en virtud del presente artículo obligan a
 as Partes Signatarias a compensar desventajas competitivas intrínsecas que resulten del carácter
@@ -218,6 +220,7 @@ contraigan tales compromisos, en cada Lista se especificarán:
 (b) las condiciones y salvedades en materia de trato nacional; y
 (c) las obligaciones relativas a los compromisos adicionales a los que se hace
 referencia en el artículo VI (Compromisos adicionales).
+3
 El literal (c) del párrafo 2 no abarca las medidas de una Parte Signataria que limitan los insumos
 destinados al suministro de servicios.
 
@@ -370,6 +373,7 @@ incumplimiento de los contratos de servicios;
 el tratamiento y la difusión de datos personales y la protección
 del carácter confidencial de los registros y cuentas individuales;
 (iii) la seguridad.
+4
 
 La excepción de orden público únicamente podrá invocarse cuando se plantee una amenaza verdadera
 y suficientemente grave para uno de los intereses fundamentales de la sociedad.
@@ -425,6 +429,7 @@ Artículo XIV. Balanza de pagos
 balanza de pagos, una Parte Signataria podrá adoptar o mantener medidas restrictivas
 respecto del comercio de servicios, con inclusión de los pagos y transferencias por
 concepto de transacciones referentes al comercio de servicios.
+5
 
 Para mayor certeza, el artículo XIII está sujeto al Anexo I.
 
@@ -475,6 +480,7 @@ de este Protocolo impedirá a las Partes Signatarias, en la aplicación de las
 disposiciones pertinentes de su legislación fiscal, distinguir entre proveedores de
 servicios que no se encuentran en la misma situación, en particular por lo que se
 refiere a su lugar de residencia o al lugar donde está invertido su patrimonio.
+6
 
 Sobre esta materia, Chile y Uruguay se regirán por el Anexo II.
 
@@ -572,6 +578,7 @@ física/natural que resida en el territorio de esa Parte Signataria o de cualqui
 otra Parte Signataria y que, con arreglo a la legislación de esa Parte Signataria,
 sea nacional de esa Parte Signataria o tenga el derecho de residencia
 permanente en esa Parte Signataria;
+7
 
 Cuando el servicio no sea prestado por una persona jurídica directamente, sino a través de otras formas
 de presencia comercial de una persona jurídica de las Partes Signatarias, por ejemplo una sucursal o una
@@ -1122,6 +1129,7 @@ B. Servicios de correos 1) Ninguna 1) Ninguna
 compromisos horizontales. compromisos horizontales.
 2.C. SERVICIOS DE
 TELECOMUNICACIONES
+1
 
 Todos los Esta oferta no incluye la provisión de facilidades
 subsectores satelitales de los satélites artificiales geoestacionarios del
@@ -1152,6 +1160,7 @@ horizontales. horizontales.
 3) Ninguna 3) Ninguna
 4) Sin consolidar excepto lo indicado en los compromisos 4) Sin consolidar excepto lo indicado en los compromisos
 horizontales. horizontales.
+1
 
 La República Argentina considera fuera del alcance de esta Lista a la "distribución por cable o radiodifusión de programas de radio o de televisión" en concordancia con el punto 2.b del Anexo sobre Telecomunicaciones del AGCS.
 La plena vigencia del contenido total o parcial de la Lista de la República Argentina está sujeta a un proceso de aprobación por parte del Congreso Nacional y ratificación por el Poder Ejecutivo, conforme a las disposiciones constitucionales
@@ -1737,9 +1746,11 @@ representación judicial por extranjeros. Si se trata de asesoramiento represent
 suministrado por abogados, deben ser observadas, además, las suministrado por abogados, deben ser observadas, además, las
 restricciones relativas a servicios jurídicos3. restricciones relativas a servicios jurídicos.
 4) Sin consolidar, excepto lo indicado en los compromisos horizontales. 4) Sin consolidar, excepto lo indicado en los compromisos horizontales.
+2
 
 Está prohibido el ejercicio de la representación judicial por extranjeros, por si o por terceros, directa o indirectamente. La inscripción en la asociación de clase de los abogados (Orden de los Abogados del Brasil) tendrá validez equivalente a aquella de
 la visa de permanencia, en aquellos casos en que no es exigida la visa de residencia.
+3
 Está prohibido el ejercicio de representación judicial por extranjeros, por si o por terceros, directa o indirectamente. El registro en la asociación de clase correspondiente tendrá plazo de validez equivalente a aquella de la visa de permanencia, en
 aquellos casos en que no es exigida la visa de residencia. Todas las sociedades de abogados deben constituirse bajo la forma de Sociedad Civil. La sociedad de abogados extranjera sólo podrá proveer consultoría en el Derecho chileno. Todas las
 sociedades de abogados deben constituirse sólo por personas físicas, abogados registrados en el Orden de los Abogados del Brasil, brasileños o extranjeros, pero residentes en el País. Las sociedades de abogados solamente pueden suministrar
@@ -1844,6 +1855,7 @@ tripulación (CPC 83104, 3) Las sociedades de arrendamiento mercantil deben adop
 excluyendo la concesión jurídica de sociedades anónimas.
 de servicios aéreos 4) Sin consolidar, excepto lo indicado en los compromisos horizontales 4) Sin consolidar, excepto lo indicado en los compromisos
 públicos4) horizontales
+4
 
 Si, por alguna razón, se utilizar la aeronave en el servicio aéreo público, se aplicarán las disposiciones de los Reglamentos Brasileños de Homologación Aeronáutica.
 
@@ -1898,6 +1910,7 @@ e) Servicios de ensayos y análisis 2) Ninguna 2) Ninguna
 técnicos (CPC 8676), excepto para los 3) Ninguna5 3) Ninguna
 sectores regulados (campo 4) Sin consolidar, excepto lo indicado en los compromisos horizontales 4) Sin consolidar, excepto lo indicado en los compromisos
 compulsorio), en los modos 1 y 2. horizontales
+5
 
 Para los servicios de inspección, ensayos, calibración, certificación y acreditación deberán ser atendidas las normas técnicas, guías y reglamentos técnicos adoptados por las autoridades acreditadoras, órganos reglamentadores y
 entidades de certificación acreditadas.
@@ -2608,6 +2621,7 @@ de personalidad jurídica para las corporaciones y fundaciones.
 (2) Ninguna. (2) Ninguna.
 (4) Sin consolidar, excepto lo indicado en los (4) Sin consolidar, excepto lo indicado en los compromisos horizontales.
 compromisos horizontales.
+6
 
 Si la realización de la asesoría implicara la comparecencia ante Tribunales de Justicia u órganos administrativos chilenos, la misma deberá ser efectuada por parte de un abogado habilitado en el país para el ejercicio de la profesión y que
 cumpla con el requisito de ser nacional. El mismo requisito debe ser cumplido para el caso que se requiera presentar algún escrito o realizar algún trámite formal ante dichos Tribunales u órganos administrativos. La prestación de la asesoría
@@ -2659,6 +2673,7 @@ arquitectónico (3) Ninguna (3) Ninguna
 (CCP 86711) (4) Sin consolidar, excepto lo indicado en los compromisos (4) Sin consolidar, excepto lo indicado en los compromisos horizontales.
 Diseño arquitectónico horizontales.
 (CCP 86712)
+7
 
 Se refiere única y exclusivamente a materias relativas a derecho internacional público y derecho extranjero. Si la realización de la asesoría implicara la comparecencia ante Tribunales de Justicia u órganos administrativos chilenos, la
 misma deberá ser efectuada por parte de un abogado habilitado en el país para el ejercicio de la profesión y que cumpla con el requisito de ser nacional. El mismo requisito debe ser cumplido para el caso que se requiera presentar algún
@@ -2711,9 +2726,11 @@ c. Servicios de
 procesamiento de datos (1), (2), (3) Ninguna (1), (2), (3) Ninguna
 (CCP 843) (4) Sin consolidar, excepto lo indicado en los (4) Sin consolidar, excepto lo indicado en los compromisos
 compromisos horizontales. horizontales.
+8
 
 Sólo se incluyen servicios que requieran la pericia de los arquitectos; la elaboración y presentación del material de promoción, el levantamiento de planos definitivos, la representación constante en el solar durante la fase de
 construcción, el suministro de manuales de instrucciones
+9
 Sólo se incluyen servicios de ingeniería geotécnica prestados por ingenieros y arquitectos dotados de los conocimientos necesarios para concebir proyectos diversos, los servicios de ingeniería de superficies subterráneas, que consisten
 en la valoración, estudio de la contaminación y control de calidad de los recursos acuíferos subterráneos, los servicios técnicos especializados en programas de inspección, detección y control de la corrosión y la investigación de fallos.
 
@@ -3100,12 +3117,18 @@ b. Transmisión de datos (3) Condicionado a la concesión de servicios limitados
 (4) Sin consolidar, excepto lo indicado en los compromisos horizontales. limitados
 c. Correo electrónico (4) Sin consolidar, excepto lo indicado en los
 compromisos horizontales.
+10
 
 Se entenderá que el término «despacho» comprende la «admisión», el «transporte» y la «entrega».
+11
 La expresión «objetos de correspondencia» hace referencia a objetos despachados por cualquier clase de operador comercial, sea público o privado.
+12
 Por ejemplo, cartas y postales.
+13
 Entre otros, libros, catálogos, etc.
+14
 Revistas, diarios y publicaciones periódicas.
+15
 Los servicios de envío urgente pueden incluir, además de mayor celeridad y fiabilidad, elementos de valor añadido como la recogida desde el punto de envío, la entrega en persona al destinatario, la localización y el seguimiento del
 envío, la posibilidad de modificar el destino y el destinatario de éste una vez enviado o el acuse de recibo.
 
@@ -3151,6 +3174,7 @@ f. Servicios de facsímil horizontales. compromisos horizontales.
 (CCP 7521** + 7529**)
 g. Servicios de circuitos privados arrendados
 (CCP 7522** + 7523**)
+16
 
 Los dos asteriscos (**) indican que el servicio especificado se refiere únicamente a la gama de actividades que abarca la partida correspondiente de la CCP (por ejemplo, los servicios de correo vocal están incluidos en la
 partida 7523 de la CCP).
@@ -3388,6 +3412,7 @@ complementarios y auxiliares. No obstante, la Dirección General del Territorio 
 podrá autorizar la contratación de personal extranjero cuando el Director General del Territorio Marítimo y de Marina Mercante lo
 ello sea indispensable, exceptuando al capitán, que será siempre disponga por resolución fundada.
 nacional chileno.
+17
 
 «Otras formas de presencia comercial para el suministro de servicios de transporte marítimo internacional» significa que los proveedores de servicios de transporte marítimo internacional de la otra Parte pueden desempeñar a nivel local todas
 las actividades necesarias para suministrar a sus clientes un servicio de transporte parcial o totalmente integrado, uno de cuyos elementos esenciales es el trasporte marítimo (no obstante, este compromiso no se interpretará de manera que limite
@@ -3949,7 +3974,7 @@ de viajes y organización de 2) Ninguna 2) Ninguna
 viajes en grupo de 3) Ninguna 3) Ninguna
 Operadores de Turismo 4) No consolidado, excepto para lo indicado en la sección 4) No consolidado, excepto para lo indicado en la sección
 receptivo. horizontal. horizontal.
-C.- Servicios de guías de 1) Ninguna 1) Ninguna
+C.- Servicios de guías de 1) Ninguna* 1) Ninguna
 Turismo (CCP 7472) 2) Ninguna 2) Ninguna
 3) Ninguna 3) Ninguna
 4) No consolidado, excepto para lo indicado en los compromisos 4) No consolidado, excepto para lo indicado en los compromisos
@@ -3972,7 +3997,7 @@ extranjeros.
 4) No consolidado, excepto para lo indicado en los 4) No consolidado, excepto para lo indicado en los compromisos
 compromisos horizontales. horizontales.
 
-
+*
 Según lo estipulado en la Ley de Turismo Nº 2828/05.
 
 REPUBLICA DEL PARAGUAY
