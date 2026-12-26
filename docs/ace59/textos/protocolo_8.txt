@@ -56,6 +56,7 @@ _____________
 ANEXO
 
 NALADISA DESCRIPCIÓN
+96
 02032910 Tocino entreverado
 02041000 Canales o medias canales de cordero, frescas o refrigeradas
 02042100 En canales o medias canales
@@ -104,6 +105,7 @@ salmones del Atlántico (Salmo salar) y salmones del Danubio (Hucho hucho)
 03026100 Sardinas (Sardina pilchardus, Sardinops spp.), sardinelas (Sardinella spp.) y espadines (Sprattus
 
 NALADISA DESCRIPCIÓN
+96
 sprattus)
 03026200 Eglefinos (Melanogrammus aeglefinus)
 03026300 Carboneros (Pollachius virens)
@@ -155,6 +157,7 @@ salmones del Atlántico (Salmo salar) y salmones del Danubio (Hucho hucho)
 08021200 Sin cáscara
 
 NALADISA DESCRIPCIÓN
+96
 08023100 Con cáscara
 08023200 Sin cáscara
 08024000 Castañas (Castanea spp.)
@@ -206,6 +209,7 @@ contenido inferior o igual a 3 kg
 09062000 Trituradas o pulverizadas
 
 NALADISA DESCRIPCIÓN
+96
 09081000 Nuez moscada
 09082000 Macis
 09083000 Amomos y cardamomos
@@ -257,6 +261,7 @@ NALADISA DESCRIPCIÓN
 12021090 Los demás
 
 NALADISA DESCRIPCIÓN
+96
 12022000 Sin cáscara, incluso quebrantados
 12050090 Las demás
 12079290 Las demás
@@ -308,6 +313,7 @@ NALADISA DESCRIPCIÓN
 16024200 Paletas y trozos de paleta
 
 NALADISA DESCRIPCIÓN
+96
 16030011 En pasta
 16030012 En polvo
 16030019 Los demás
@@ -362,6 +368,7 @@ grasas, queso o frutos
 20060022 De naranjas
 
 NALADISA DESCRIPCIÓN
+96
 20060029 Las demás
 20060031 Jengibre
 20079190 Los demás
@@ -414,6 +421,7 @@ disuelto,igual o superior a 1 bar, pero inferior a 3 bar
 22059090 Los demás
 
 NALADISA DESCRIPCIÓN
+96
 22060010 Sidra
 22060090 Las demás
 22082010 De vino (por ejemplo: coñac, "brandy", pisco)
@@ -467,6 +475,7 @@ NALADISA DESCRIPCIÓN
 28261120 De sodio
 
 NALADISA DESCRIPCIÓN
+96
 28261200 De aluminio
 28261900 Los demás
 28262000 Fluorosilicatos de sodio o potasio
@@ -520,6 +529,7 @@ NALADISA DESCRIPCIÓN
 28352300 De trisodio
 
 NALADISA DESCRIPCIÓN
+96
 28352400 De potasio
 28352900 Los demás
 28353910 Pirofosfato tetrasódico
@@ -573,6 +583,7 @@ excepto las de metal precioso.
 29031100 Clorometano (cloruro de metilo) y cloroetano (cloruro de etilo)
 
 NALADISA DESCRIPCIÓN
+96
 29031400 Tetracloruro de carbono
 29031910 1,1,1-Tricloroetano (metilcloroformo)
 29032200 Tricloroetileno
@@ -625,6 +636,7 @@ NALADISA DESCRIPCIÓN
 29082090 Los demás
 
 NALADISA DESCRIPCIÓN
+96
 29089010 Derivados solamente nitrados y sus sales
 29089090 Los demás
 29091100 Eter dietílico (óxido de dietilo)
@@ -678,6 +690,7 @@ nitrosados
 29153200 Acetato de vinilo
 
 NALADISA DESCRIPCIÓN
+96
 29153300 Acetato de n-butilo
 29153400 Acetato de isobutilo
 29153500 Acetato de 2-etoxietilo
@@ -732,6 +745,7 @@ NALADISA DESCRIPCIÓN
 29181520 Citrato de hierro
 
 NALADISA DESCRIPCIÓN
+96
 29181610 Acido glucónico
 29181620 Gluconato de calcio
 29181630 Gluconato de sodio
@@ -783,6 +797,7 @@ halogenuros, peróxidos, peroxiácidos y sus derivados
 29232000 Lecitinas y demás fosfoaminolípidos
 
 NALADISA DESCRIPCIÓN
+96
 29239000 Los demás
 29241000 Amidas acíclicas (incluidos los carbamatos) y sus derivados; sales de estos productos
 29242130 Diurón
@@ -833,6 +848,7 @@ NALADISA DESCRIPCIÓN
 29379290 Los demás
 
 NALADISA DESCRIPCIÓN
+96
 29379919 Las demás
 29379999 Los demás
 29381000 Rutósido (rutina) y sus derivados
@@ -884,6 +900,7 @@ reabsorbibles estériles para cirugía u odontología
 32042000 Productos orgánicos sintéticos del tipo de los utilizados para el avivado fluorescente
 
 NALADISA DESCRIPCIÓN
+96
 32049000 Los demás
 32050010 En polvo o polvo cristalino
 32050020 En dispersiones concentradas (en placas, trozos y similares)
@@ -934,6 +951,7 @@ obtenidas por enflorado o maceración
 33059000 Las demás
 
 NALADISA DESCRIPCIÓN
+96
 33061000 Dentífricos
 33062000 Hilo utilizado para limpieza de los espacios interdentales (hilo dental)
 33069000 Los demás
@@ -985,6 +1003,7 @@ lustrar metal
 35030020 Ictiocola
 
 NALADISA DESCRIPCIÓN
+96
 35030090 Las demás
 35040011 Peptonas de carne
 35040012 Peptonato de hierro
@@ -1035,6 +1054,7 @@ para diapositivas
 37079090 Los demás
 
 NALADISA DESCRIPCIÓN
+96
 38012000 Grafito coloidal o semicoloidal
 38019010 Preparaciones lubricantes (incluidas las preparaciones para el desmoldeo)
 38019090 Las demás
@@ -1085,6 +1105,7 @@ NALADISA DESCRIPCIÓN
 38200000 Preparaciones anticongelantes y líquidos preparados para descongelar.
 
 NALADISA DESCRIPCIÓN
+96
 38210000 Medios de cultivo preparados para el desarrollo de microorganismos.
 38220021 De productos del Capítulo 48
 38231100 Acido esteárico
@@ -1135,6 +1156,7 @@ Seger)
 39111010 Resinas de cumarona-indeno
 
 NALADISA DESCRIPCIÓN
+96
 39111090 Los demás
 39119000 Los demás
 39122010 Sin plastificar
@@ -1185,6 +1207,7 @@ NALADISA DESCRIPCIÓN
 39209200 De poliamidas
 
 NALADISA DESCRIPCIÓN
+96
 39209300 De resinas amínicas
 39209400 De resinas fenólicas
 39209900 De los demás plásticos
@@ -1235,6 +1258,7 @@ NALADISA DESCRIPCIÓN
 40051010 Mezclas maestras
 
 NALADISA DESCRIPCIÓN
+96
 40051020 Placas, hojas o tiras, del tipo de las utilizadas para reparación en caliente de cámaras de aire o de
 neumáticos
 40051090 Los demás
@@ -1286,6 +1310,7 @@ de la cuadrada o rectangular
 42029200 Con la superficie exterior de hojas de plástico o materia textil
 
 NALADISA DESCRIPCIÓN
+96
 42031090 Las demás
 42032100 Diseñados especialmente para la práctica del deporte
 42032910 Especiales de protección para cualquier profesión u oficio
@@ -1336,6 +1361,7 @@ China, de Mongolia o del Tibet
 44113100 Sin trabajo mecánico ni recubrimiento de superficie
 
 NALADISA DESCRIPCIÓN
+96
 44113900 Los demás
 44119100 Sin trabajo mecánico ni recubrimiento de superficie
 44119900 Los demás
@@ -1387,6 +1413,7 @@ NALADISA DESCRIPCIÓN
 esté constituido por fibras de madera obtenidas por procedimiento químico
 
 NALADISA DESCRIPCIÓN
+96
 48044900 Los demás
 48045100 Crudos
 48045200 Blanqueados uniformemente en la masa y en los que más del 95% en peso del contenido total de fibra
@@ -1440,6 +1467,7 @@ vista con materia trenzable, incluso tejida en forma plana o paralelizada
 hectográficos
 
 NALADISA DESCRIPCIÓN
+96
 48161020 Papel carbón (carbónico) para duplicadores (multicopiadores) hectográficos
 48161090 Los demás
 48162000 Papel autocopia
@@ -1492,6 +1520,7 @@ o igual al 85% en peso
 50079000 Los demás tejidos
 
 NALADISA DESCRIPCIÓN
+96
 51012100 Lana esquilada
 51012900 Las demás
 51013000 Carbonizada
@@ -1544,6 +1573,7 @@ pero inferior o igual al número métrico 80)
 52052390 Los demás
 
 NALADISA DESCRIPCIÓN
+96
 52052600 De título inferior a 125 decitex pero superior o igual a 106,38 decitex (superior al número métrico 80
 pero inferior o igual al número métrico 94)
 52052700 De título inferior a 106,38 decitex pero superior o igual a 83,33 decitex (superior al número métrico 94
@@ -1607,6 +1637,7 @@ número métrico 52 pero inferior o igual al número métrico 80, por hilo senci
 52064500 De título inferior a 125 decitex por hilo sencillo (superior al número métrico 80 por hilo sencillo)
 
 NALADISA DESCRIPCIÓN
+96
 52071000 Con un contenido de algodón superior o igual al 85% en peso
 52079000 Los demás
 52081300 De ligamento sarga, incluido el cruzado, de curso inferior o igual a 4
@@ -1658,6 +1689,7 @@ NALADISA DESCRIPCIÓN
 52113100 De ligamento tafetán
 
 NALADISA DESCRIPCIÓN
+96
 52113200 De ligamento sarga, incluido el cruzado, de curso inferior o igual a 4
 52113900 Los demás tejidos
 52114100 De ligamento tafetán
@@ -1709,6 +1741,7 @@ NALADISA DESCRIPCIÓN
 53092900 Los demás
 
 NALADISA DESCRIPCIÓN
+96
 53101000 Crudos
 53109000 Los demás
 53110011 De ramio
@@ -1760,6 +1793,7 @@ NALADISA DESCRIPCIÓN
 54078300 Con hilados de distintos colores
 
 NALADISA DESCRIPCIÓN
+96
 54078400 Estampados
 54079100 Crudos o blanqueados
 54079200 Teñidos
@@ -1811,6 +1845,7 @@ NALADISA DESCRIPCIÓN
 55095200 Mezclados exclusiva o principalmente con lana o pelo fino
 
 NALADISA DESCRIPCIÓN
+96
 55095300 Mezclados exclusiva o principalmente con algodón
 55095900 Los demás
 55096100 Mezclados exclusiva o principalmente con lana o pelo fino
@@ -1862,6 +1897,7 @@ NALADISA DESCRIPCIÓN
 55144100 De fibras discontinuas de poliéster, de ligamento tafetán
 
 NALADISA DESCRIPCIÓN
+96
 55144200 De fibras discontinuas de poliéster, de ligamento sarga, incluido el cruzado, de curso inferior o igual a 4
 55144300 Los demás tejidos de fibras discontinuas de poliéster
 55144900 Los demás tejidos
@@ -1913,6 +1949,7 @@ NALADISA DESCRIPCIÓN
 56041000 Hilos y cuerdas de caucho revestidos de textiles
 
 NALADISA DESCRIPCIÓN
+96
 56042010 Con caucho
 56042020 Con plástico
 56049010 Imitaciones de "catgut"
@@ -1964,6 +2001,7 @@ tejidas a mano
 58012400 Terciopelo y felpa por urdimbre, sin cortar (rizados)
 
 NALADISA DESCRIPCIÓN
+96
 58012500 Terciopelo y felpa por urdimbre, cortados
 58012600 Tejidos de chenilla
 58013100 Terciopelo y felpa por trama, sin cortar
@@ -2016,6 +2054,7 @@ cartonaje, estuchería o usos similares
 59022010 Impregnadas con caucho
 
 NALADISA DESCRIPCIÓN
+96
 59022090 Las demás
 59029010 Impregnadas con caucho
 59029090 Las demás
@@ -2069,6 +2108,7 @@ análogos, incluidos los de cabello
 60029300 De fibras sintéticas o artificiales
 
 NALADISA DESCRIPCIÓN
+96
 60029900 Los demás
 61011000 De lana o pelo fino
 61012000 De algodón
@@ -2120,6 +2160,7 @@ NALADISA DESCRIPCIÓN
 61046200 De algodón
 
 NALADISA DESCRIPCIÓN
+96
 61046300 De fibras sintéticas
 61046910 De fibras artificiales
 61046990 Los demás
@@ -2172,6 +2213,7 @@ NALADISA DESCRIPCIÓN
 61169200 De algodón
 
 NALADISA DESCRIPCIÓN
+96
 61169300 De fibras sintéticas
 61169900 De las demás materias textiles
 61171000 Chales, pañuelos de cuello, bufandas, mantillas, velos y artículos similares
@@ -2224,6 +2266,7 @@ NALADISA DESCRIPCIÓN
 62046100 De lana o pelo fino
 
 NALADISA DESCRIPCIÓN
+96
 62046910 De fibras artificiales
 62046990 Los demás
 62051000 De lana o pelo fino
@@ -2275,6 +2318,7 @@ NALADISA DESCRIPCIÓN
 63021000 Ropa de cama, de punto
 
 NALADISA DESCRIPCIÓN
+96
 63022200 De fibras sintéticas o artificiales
 63022900 De las demás materias textiles
 63023200 De fibras sintéticas o artificiales
@@ -2326,6 +2370,7 @@ la venta al por menor.
 64019900 Los demás
 
 NALADISA DESCRIPCIÓN
+96
 64021200 Calzado de esquí y calzado para la práctica de "snowboard" (tabla para nieve)
 64022000 Calzado con la parte superior de tiras o bridas fijas a la suela por tetones (espigas)
 64023000 Los demás calzados, con puntera metálica de protección
@@ -2377,6 +2422,7 @@ tocados
 67010000 Pieles y demás partes de ave, con sus plumas o plumón; plumas, partes de plumas, plumón y artículos
 
 NALADISA DESCRIPCIÓN
+96
 de estas materias, excepto los productos de la partida N. 05.05 y los cañones y astiles de plumas,
 trabajados.
 67041100 Pelucas que cubran toda la cabeza
@@ -2428,6 +2474,7 @@ los que la superficie mayor pueda inscribirse en un cuadrado de lado inferior a 
 70031990 Las demás
 
 NALADISA DESCRIPCIÓN
+96
 70032000 Placas y hojas, armadas
 70033000 Perfiles
 70042020 Con espesor superior a 10 mm
@@ -2481,6 +2528,7 @@ abalorio
 71039920 Opalos
 
 NALADISA DESCRIPCIÓN
+96
 71039930 Topacio
 71039940 Turmalinas
 71039950 Agatas
@@ -2534,6 +2582,7 @@ metal precioso
 73071100 De fundición no maleable
 
 NALADISA DESCRIPCIÓN
+96
 73071900 Los demás
 73072100 Bridas
 73072200 Codos, curvas y manguitos, roscados
@@ -2587,6 +2636,7 @@ NALADISA DESCRIPCIÓN
 74072930 Los demás perfiles
 
 NALADISA DESCRIPCIÓN
+96
 74081900 Los demás
 74082100 A base de cobre-cinc (latón)
 74082200 A base de cobre-níquel (cuproníquel) o de cobre-níquel-cinc (alpaca)
@@ -2640,6 +2690,7 @@ NALADISA DESCRIPCIÓN
 76041030 Los demás perfiles
 
 NALADISA DESCRIPCIÓN
+96
 76042100 Perfiles huecos
 76042920 Perfiles
 76051900 Los demás
@@ -2694,6 +2745,7 @@ similares), de espesor inferior o igual a 0,2 mm (sin incluir el soporte); polvo
 82054000 Destornilladores
 
 NALADISA DESCRIPCIÓN
+96
 82056000 Lámparas de soldar y similares
 82058000 Yunques; fraguas portátiles; muelas de mano o pedal, con bastidor
 82059000 Juegos de artículos de dos o más de las subpartidas anteriores
@@ -2746,6 +2798,7 @@ diversos, de metal común, excepto los de la partida N. 94.05.
 83112000 Alambre "relleno" para soldadura de arco, de metal común
 
 NALADISA DESCRIPCIÓN
+96
 83113000 Varillas recubiertas y alambre "relleno" para soldar al soplete, de metal común
 83119000 Los demás, incluidas las partes
 84011000 Reactores nucleares
@@ -2799,6 +2852,7 @@ calor
 84189100 Muebles concebidos para incorporarles un equipo de producción de frío
 
 NALADISA DESCRIPCIÓN
+96
 84191100 De calentamiento instantáneo, de gas
 84191900 Los demás
 84193200 Para madera, pasta para papel, papel o cartón
@@ -2852,6 +2906,7 @@ de vagonetas, etc. e instalaciones similares para la manipulación de material m
 84303900 Las demás
 
 NALADISA DESCRIPCIÓN
+96
 84306200 Traíllas ("scrapers")
 84311000 De máquinas o aparatos de la partida N. 84.25
 84312000 De máquinas o aparatos de la partida N. 84.27
@@ -2904,6 +2959,7 @@ NALADISA DESCRIPCIÓN
 84432900 Los demás
 
 NALADISA DESCRIPCIÓN
+96
 84433000 Máquinas y aparatos para imprimir, flexográficos
 84434000 Máquinas y aparatos para imprimir, heliográficos (huecograbado)
 84436000 Máquinas auxiliares
@@ -2956,6 +3012,7 @@ máquinas para unir cartones después de perforados
 84552100 Para laminar en caliente o combinados para laminar en caliente y en frío
 
 NALADISA DESCRIPCIÓN
+96
 84552200 Para laminar en frío
 84553000 Cilindros de laminadores
 84559000 Las demás partes
@@ -3007,6 +3064,7 @@ NALADISA DESCRIPCIÓN
 84629900 Las demás
 
 NALADISA DESCRIPCIÓN
+96
 84631000 Bancos de estirar barras, tubos, perfiles, alambres o similares
 84632000 Máquinas laminadoras de hacer roscas
 84633000 Máquinas para trabajar alambre
@@ -3059,6 +3117,7 @@ entrada y unidad de salida
 84768100 Con dispositivo de calentamiento o refrigeración, incorporado
 
 NALADISA DESCRIPCIÓN
+96
 84768900 Las demás
 84769000 Partes
 84771000 Máquinas de moldear por inyección
@@ -3111,6 +3170,7 @@ emulsionar o agitar
 85093000 Trituradoras de desperdicios de cocina
 
 NALADISA DESCRIPCIÓN
+96
 85094000 Trituradoras y mezcladoras de alimentos; extractoras de jugo de frutos u hortalizas
 85098000 Los demás aparatos
 85099000 Partes
@@ -3163,6 +3223,7 @@ de inmersión
 85251010 De radiodifusión
 
 NALADISA DESCRIPCIÓN
+96
 85251020 De televisión
 85251090 Los demás
 85253000 Cámaras de televisión
@@ -3215,6 +3276,7 @@ de fotocátodo
 85407900 Los demás
 
 NALADISA DESCRIPCIÓN
+96
 85408100 Tubos receptores o amplificadores
 85408900 Los demás
 85409100 De tubos catódicos
@@ -3266,6 +3328,7 @@ para ensayos y vagonetas de inspección de vías).
 86063000 Vagones de descarga automática, excepto los de las subpartidas Ns. 8606.10 u 8606.20
 
 NALADISA DESCRIPCIÓN
+96
 86069100 Cubiertos y cerrados
 86069200 Abiertos, con pared fija de altura superior a 60 cm
 86069900 Los demás
@@ -3318,6 +3381,7 @@ personas y mercancías
 89052000 Plataformas de perforación o explotación, flotantes o sumergibles
 
 NALADISA DESCRIPCIÓN
+96
 89059000 Los demás
 89060000 Los demás barcos, incluidos los navíos de guerra y barcos de salvamento que no sean de remos.
 89071000 Balsas inflables
@@ -3371,6 +3435,7 @@ fotográfico
 90105000 Los demás aparatos y material para laboratorios fotográfico o cinematográfico; negatoscopios
 
 NALADISA DESCRIPCIÓN
+96
 90106000 Pantallas de proyección
 90109000 Partes y accesorios
 90111000 Microscopios estereoscópicos
@@ -3424,6 +3489,7 @@ exposiciones), no susceptibles de otros usos.
 90249000 Partes y accesorios
 
 NALADISA DESCRIPCIÓN
+96
 90258000 Los demás instrumentos
 90271000 Analizadores de gases o humos
 90272000 Cromatógrafos e instrumentos de electroforesis
@@ -3477,6 +3543,7 @@ aparatos, instrumentos o artículos del Capítulo 90.
 91101100 Mecanismos completos, sin montar o parcialmente montados ("chablons")
 
 NALADISA DESCRIPCIÓN
+96
 91101200 Mecanismos incompletos, montados
 91101900 Mecanismos "en blanco" ("ébauches")
 91109000 Los demás
@@ -3532,6 +3599,7 @@ porras), excepto las de la partida N. 93.07.
 93062100 Cartuchos
 
 NALADISA DESCRIPCIÓN
+96
 93062900 Los demás
 93063000 Los demás cartuchos y sus partes
 93069000 Los demás
@@ -3585,6 +3653,7 @@ ambulantes.
 96032900 Los demás
 
 NALADISA DESCRIPCIÓN
+96
 96033000 Pinceles y brochas para pintura artística, pinceles para escribir y pinceles similares para aplicación de
 cosméticos
 96034000 Pinceles y brochas para pintar, enlucir, barnizar o similares (excepto los de la subpartida N. 9603.30);

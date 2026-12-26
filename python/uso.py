@@ -56,7 +56,7 @@ def resumen(codigo, desde):
     return ult, r.DNIT_EXPORTADO_USD / 1e6, 100 * r.DNIT_CON_ACUERDO_USD / r.DNIT_EXPORTADO_USD
 
 
-NOTA = ("Cambio: frente al año anterior. * Enero a septiembre: no se compara con el año anterior, que está completo. FOB, despachos definitivos de la DNIT; "
+NOTA = ("Solo mercadería de origen paraguayo: no cuenta lo que se reexporta. Cambio: frente al año anterior. * Enero a septiembre: no se compara con el año anterior, que está completo. FOB, despachos definitivos de la DNIT; "
         "▲ sube, ▼ baja; el cambio del porcentaje se mide en puntos. «Con preferencia»: exportaciones que usaron algún acuerdo "
         "comercial con ese socio. Datos y método: <a href=\"https://silvia-mov.github.io/comercio-exterior-paraguay-acuerdos/\">"
         "Comercio exterior de Paraguay y acuerdos comerciales</a>. Una parte de lo que no usa el acuerdo puede no tener rebaja o no "
@@ -66,6 +66,6 @@ NOTA = ("Cambio: frente al año anterior. * Enero a septiembre: no se compara co
 def seccion(codigo, socio, desde, titulo=None, hasta=9999, texto_extra=""):
     ult, exp, pct = resumen(codigo, desde) if hasta == 9999 else (None, None, None)
     t = titulo or f"Cuánto usa Paraguay el acuerdo para venderle a {socio}"
-    intro = (f"<p>En {ult}, Paraguay exportó a {socio} USD {num(exp)} millones según los despachos de la DNIT, y el "
+    intro = (f"<p>En {ult}, Paraguay exportó a {socio} USD {num(exp)} millones de mercadería de origen paraguayo, según los despachos de la DNIT, y el "
              f"<b>{num(pct, 0)}%</b> usó una preferencia.{texto_extra}</p>") if ult else f"<p>{texto_extra}</p>"
     return f"<h2>{t}</h2>\n{intro}\n{tabla(codigo, socio, desde, hasta)}"

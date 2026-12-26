@@ -1,4 +1,4 @@
-"""Sección «Qué tan protegido está el mercado de …» con los aranceles de la OMC (Tariff & Trade Data): arancel NMF
+"""Sección «El arancel de … para los demás países» con los aranceles de la OMC (Tariff & Trade Data): arancel NMF
 aplicado por subpartida de 6 dígitos y arancel consolidado. Muestra el promedio, cuántos productos entran libres,
 dónde se concentran los aranceles altos (por capítulo del Sistema Armonizado) y el techo consolidado."""
 import html
@@ -58,16 +58,16 @@ def seccion(pais, socio, carpeta, docs, contexto="", textos=None):
     out.sort_values("SA_6_DIGITOS").to_csv(docs / carpeta / "tablas" / f"aranceles_{pais}_omc.csv", index=False, encoding="utf-8-sig")
     tarjetas = [
         (f"{num(v.mean())}%", f"Arancel general (NMF) promedio en {anio}", f"Promedio simple de {num(n, 0)} subpartidas. Con el acuerdo, Paraguay entra con 0% en casi todo."),
-        (f"{num(100 * libres / n, 0)}%", "Productos que entran libres para todos", f"{num(libres, 0)} subpartidas con arancel 0. En el resto, el acuerdo le da a Paraguay una ventaja frente a terceros."),
-        (f"{num(100 * altos / n, 0)}%", "Productos con arancel de 20% o más", f"{num(altos, 0)} subpartidas: ahí la preferencia del acuerdo vale más."),
-        (f"{num(techo, 0)}%", "Techo consolidado en la OMC", "Lo máximo que puede cobrar a quienes no tienen acuerdo (valor más frecuente)."),
+        (f"{num(100 * libres / n, 0)}%", "Productos que entran libres para todos", f"{num(libres, 0)} subpartidas con arancel 0. En el resto, la rebaja del acuerdo reduce lo que se paga."),
+        (f"{num(100 * altos / n, 0)}%", "Productos con arancel de 20% o más", f"{num(altos, 0)} de {num(n, 0)} subpartidas."),
+        (f"{num(techo, 0)}%", "Techo consolidado en la OMC", "Es el valor más frecuente. Cada producto tiene su propio techo: lo máximo que se puede cobrar a quienes no tienen acuerdo."),
     ]
     for i, t in (textos(out.NMF_APLICADO, out.CONSOLIDADO_OMC) if textos else {}).items():
         tarjetas[i] = (*tarjetas[i][:2], t)
     cards = "".join(f'<div class="card"><div class="v">{v_}</div><h3>{h}</h3><p>{p}</p><div class="src">OMC, Tariff &amp; Trade Data</div></div>'
                     for v_, h, p in tarjetas)
-    return (f'<h2>Qué tan protegido está el mercado de {socio}</h2>\n<p>{contexto}</p>\n<div class="disp dos">{cards}</div>\n'
-            f'<h3>Dónde se concentran los aranceles altos</h3>\n<div class="card"><div class="grupos">{barras}</div>'
+    return (f'<h2>El arancel de {socio} para los demás países</h2>\n<p>{contexto}</p>\n<div class="disp dos">{cards}</div>\n'
+            f'<h3>Los capítulos con el promedio más alto</h3>\n<div class="card"><div class="grupos">{barras}</div>'
             '<p class="note">Arancel NMF aplicado promedio por capítulo del Sistema Armonizado (capítulos con 5 subpartidas o más). '
             f'Aranceles por subpartida: <a href="tablas/aranceles_{pais}_omc.csv" download>CSV</a> · <a href="tablas/aranceles_{pais}_omc.xlsx" download>Excel</a>. '
             'Fuente: OMC, Tariff &amp; Trade Data (descargado el 26/11/2026). El arancel aplicado de la OMC no incluye las preferencias de los acuerdos.</p></div>\n'
@@ -95,6 +95,9 @@ def nombre_es(t, pais_es):
     return " - ".join(otros).strip(" -")
 
 
+FALTAN = {"chile": " y los de Chile con Estados Unidos, la Unión Europea, Canadá y México"}
+
+
 def competidores(pais, socio):
     """Quién más entra con preferencia al mercado del socio (indicadores de la OMC, promedio simple)."""
     p = DATOS / f"{pais}_preferenciales.csv"
@@ -105,6 +108,6 @@ def competidores(pais, socio):
     d = d.sort_values("simple_average")
     filas = "".join(f'<tr><td>{e(r.N)}</td><td>{num(r.simple_average, 2)}%</td></tr>' for r in d.itertuples())
     return (f'<h3>Quién más entra a {socio} con preferencia</h3>\n<p class="chica">Acuerdos de {socio} notificados a la OMC y el arancel '
-            'promedio que pagan esos socios. Paraguay no es el único que entra con 0% o casi: compite con ellos. La OMC no incluye los '
-            f'acuerdos del MERCOSUR en esta lista.</p>\n<div class="tw"><table class="num"><thead><tr><th>Socio</th><th>Arancel promedio que paga</th></tr></thead><tbody>'
+            'promedio que pagan esos socios. La lista es la que trae esa base y no está completa: faltan, por ejemplo, los acuerdos del '
+            f'MERCOSUR{FALTAN.get(pais, "")}.</p>\n<div class="tw"><table class="num"><thead><tr><th>Socio</th><th>Arancel promedio que paga</th></tr></thead><tbody>'
             + filas + '</tbody></table></div><p class="note">Fuente: OMC, Tariff &amp; Trade Data, indicadores de aranceles preferenciales (2026).</p>')

@@ -177,8 +177,8 @@ f) Los productos comprendidos en las partidas arancelarias 8701; 8702; 8703;
 Partes Signatarias cuando alcancen un índice de contenido regional (ICR) mínimo del
 60%, calculado a través de la siguiente fórmula:
 
- del valor CIF de las autopartes importadas de extrazona
-ICR = {1 - ____________________________________________} X 100  60 %
+Σ del valor CIF de las autopartes importadas de extrazona
+ICR = {1 - ____________________________________________} X 100 ≥ 60 %
 
 valor del bien final ex – fábrica, antes de impuestos
 

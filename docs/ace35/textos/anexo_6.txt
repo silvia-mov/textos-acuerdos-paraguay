@@ -1,4 +1,4 @@
-[Nota de esta página: no forma parte del documento. Es una lista histórica de 1996. El original es una tabla. Acá cada producto va en su línea y, debajo, su preferencia y su observación. Fuente: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace35/web/ACE_035_Anexo_6.pdf]
+[Nota de esta página: no forma parte del documento. Es una lista histórica de 1996. Después la modificaron, entre otros, los Protocolos 5 y 14; entre Paraguay y Chile, el Protocolo 51 (100% desde el 1/1/2009). El original es una tabla. Acá cada producto va en su línea y, debajo, su preferencia y su observación. Fuente: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace35/web/ACE_035_Anexo_6.pdf]
 [Fin de la nota. Desde aquí, el texto del documento.]
 
 ANEXO 6
@@ -1324,7 +1324,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          URUGUAY EN EL ANEXO 7
                                                                          *****************************************
 
-1006.40.00  Arroz
+1006.40.00  Arroz partido
 
 
                                            25

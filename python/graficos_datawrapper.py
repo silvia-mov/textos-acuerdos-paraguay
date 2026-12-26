@@ -57,6 +57,7 @@ def ventaja_real(carpeta_dnit):
                                  usecols=["SE_CUENTA", "PAIS ORIGEN", "PAIS PROCEDENCIA/DESTINO", "POSICION", "FOB DOLAR"])
                    for a in (2023, 2024, 2025)])
     x = x[(x["SE_CUENTA"] == "SI") & x["PAIS ORIGEN"].isin(["PARAGUAY", "PY - PARAGUAY"])]   # solo mercadería paraguaya
+    x["DESTINO"] = x["PAIS PROCEDENCIA/DESTINO"].str.split(" - ").str[-1]   # algunas filas dicen «CO - COLOMBIA»
     x["SA6"] = x["POSICION"].str.replace(".", "", regex=False).str[:6]
     filas = []
     for clave, nombre, archivo, carpeta in SOCIOS:
@@ -64,7 +65,7 @@ def ventaja_real(carpeta_dnit):
                         dtype={"SA_6_DIGITOS": str})
         col = [c for c in t.columns if c.startswith("NMF")][0]
         nmf = pd.to_numeric(t.set_index("SA_6_DIGITOS")[col], errors="coerce")
-        e = x[x["PAIS PROCEDENCIA/DESTINO"] == clave].groupby("SA6")["FOB DOLAR"].sum()
+        e = x[x["DESTINO"] == clave].groupby("SA6")["FOB DOLAR"].sum()
         m = pd.DataFrame({"FOB": e}).join(nmf.rename("NMF")).dropna()
         filas.append({"SOCIO": nombre,
                       "PCT_ARANCEL_SIN_VENTAJA": round(100 * (nmf.dropna() == 0).mean(), 1),

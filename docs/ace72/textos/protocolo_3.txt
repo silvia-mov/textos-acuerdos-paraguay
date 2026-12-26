@@ -50,10 +50,10 @@ y aduaneros correspondientes, las operaciones comerciales efectuadas en su marco
 deberán constar en el campo “Normas” del Certificado de Origen, identificadas de la
 siguiente forma:
 
- Sector Automotor:
+• Sector Automotor:
 “Anexo II, Apéndice 5.2, Artículo XX (según corresponda)”
 
- Sector Plástico y Químico:
+• Sector Plástico y Químico:
 “Anexo II, Apéndice 5.3, Artículo XX (según corresponda).”
 
 En el caso del Anexo II Apéndice 5.3, dado que los cupos están expresados en

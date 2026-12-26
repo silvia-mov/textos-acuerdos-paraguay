@@ -457,7 +457,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             quillos y obleas ("gaufrettes", "wafers") y
             "waffles" ("gaufres"), incluso rellenos
 1905.30.10  Galletas dulces
-                                                                    50
+                                                                    30
                                                                          *****************************************
                                                                          VER PREFERENCIA OTORGADA POR BRASIL EN
                                                                          ANEXO 5
@@ -1728,7 +1728,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
             FUNDICION, DE HIERRO O DE ACERO.
 7311.00.00  RECIPIENTES PARA GASES COMPRIMIDOS O LICUADOS, DE
             FUNDICION, DE HIERRO O DE ACERO.
-                                                                    50
+                                                                    30
 
 7313        ALAMBRE DE PUAS, DE HIERRO O DE ACERO; ALAMBRE
             (INCLUIDO EL ALAMBRE DOBLE) O FLEJE, TORCIDOS,
@@ -2328,8 +2328,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                     30
 
 9503.49.00  Los demás
-                                                                     0
-
                                                                     30
 
 9503.70.00  Los demás juguetes presentados en juegos o

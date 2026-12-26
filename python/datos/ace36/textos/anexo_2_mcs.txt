@@ -5167,7 +5167,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 3004.20.00  (Cont.)
                                                                          PREFERENCIA OTORGADA POR PARAGUAY
 
-                                                                         *****************************************
+                                                                         A BASE DE AREOMICINA
                                                                           30 - VIGENTE DESDE 28/02/97 AL 31/12/97
                                                                           35 - VIGENTE DESDE 1/01/98 AL 31/12/98
                                                                           40 - VIGENTE DESDE 1/01/99 AL 31/12/99
@@ -6109,7 +6109,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          100 - VIGENTE A PARTIR DEL 1/01/06
 
 3917        TUBOS Y ACCESORIOS DE TUBERIA (POR EJEMPLO:
-            JUNTAS, CODOS, EMPALMES DE PLASTICO.
             JUNTAS, CODOS, EMPALMES (RACORES)), DE PLASTICO.
 
 
@@ -7642,7 +7641,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          PREFERENCIA OTORGADA POR ARGENTINA
 
                                                                          EXCEPTO:
-                                                                         *****************************************
+                                                                         -MADERA MACHIHEMBRADA
                                                                          -LISTONES Y MOLDURAS PARA MUEBLES,MARCOS
                                                                          DECORADOS INTERIORES,CONDUCCIONES ELEC-
                                                                          TRICAS Y ANALOGOS
@@ -13753,8 +13752,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                           90 - VIGENTE DESDE 1/01/05 AL 31/12/05
                                                                          100 - VIGENTE A PARTIR DEL 1/01/06
 
-8402        CALDERAS DE VAPOR (GENERADORES DE VAPOR),
-            CALDERAS DE VAPOR (GENERADORES DE VAPOR), EXCEPTO
+8402        CALDERAS DE VAPOR (GENERADORES DE VAPOR), EXCEPTO
 
 
                                           247

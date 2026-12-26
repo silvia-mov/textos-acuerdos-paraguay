@@ -4807,6 +4807,7 @@ La República de Chile otorga a la República del Paraguay un régimen de origen
 conforme se transcribe a continuación:
 
 NALADISA Descripción Requisito de Origen
+2012
 3808 INSECTICIDAS, RATICIDAS, FUNGICIDAS, HERBICIDAS, INHIBIDORES DE Valor de Contenido
 GERMINACIÓN Y REGULADORES DEL CRECIMIENTO DE LAS PLANTAS, Regional de 50%
 DESINFECTANTES Y PRODUCTOS SIMILARES, PRESENTADOS EN
@@ -4867,6 +4868,7 @@ Contenido Regional de 50%
 Contenido Regional de 50%
 
 NALADISA Descripción Requisito de Origen
+2012
 6104.23.00 De fibras sintéticas Salto de partida y Valor de
 Contenido Regional de 50%
 6104.29 De las demás materias textiles
@@ -4933,6 +4935,7 @@ Contenido Regional de 50%
 Contenido Regional de 50%
 
 NALADISA Descripción Requisito de Origen
+2012
 6108.22.00 De fibras sintéticas o artificiales Salto de partida y Valor de
 Contenido Regional de 50%
 6108.29.00 De las demás materias textiles Salto de partida y Valor de
@@ -5000,6 +5003,7 @@ Contenido Regional de 50%
 6115.20 Medias de mujer de título inferior a 67 decitex, por hilo sencillo
 
 NALADISA Descripción Requisito de Origen
+2012
 6115.20.10 De fibras sintéticas o artificiales Salto de partida y Valor de
 Contenido Regional de 50%
 6115.9 Los demás:
@@ -5067,6 +5071,7 @@ Contenido Regional de 50%
 6203.29 De las demás materias textiles
 
 NALADISA Descripción Requisito de Origen
+2012
 6203.29.10 De fibras artificiales Salto de partida y Valor de
 Contenido Regional de 50%
 6203.29.90 Los demás Salto de partida y Valor de
@@ -5132,6 +5137,7 @@ Contenido Regional de 50%
 Contenido Regional de 50%
 
 NALADISA Descripción Requisito de Origen
+2012
 6204.6 Pantalones largos, pantalones con peto, pantalones cortos (calzones) y
 "shorts":
 6204.62.00 De algodón Salto de partida y Valor de
@@ -5199,6 +5205,7 @@ Contenido Regional de 50%
 56.03, 59.03, 59.06 ó 59.07.
 
 NALADISA Descripción Requisito de Origen
+2012
 6210.10.00 Con productos de las partidas Ns. 56.02 ó 56.03 Salto de partida y Valor de
 Contenido Regional de 50%
 6210.30.00 Las demás prendas de vestir del tipo de las citadas en las subpartidas Ns. Salto de partida y Valor de
@@ -5265,6 +5272,7 @@ Contenido Regional de 50%
 6301 Mantas.
 
 NALADISA Descripción Requisito de Origen
+2012
 6301.20.00 Mantas de lana o pelo fino (excepto las eléctricas) Salto de partida o Valor de
 Contenido Regional de 50%
 6301.30.00 Mantas de algodón (excepto las eléctricas) Salto de partida o Valor de
@@ -5332,6 +5340,7 @@ deslizadores o vehículos terrestres; artículos de acampar.
 Contenido Regional de 50%
 
 NALADISA Descripción Requisito de Origen
+2012
 6306.9 Los demás:
 6306.91.00 De algodón Salto de partida o Valor de
 Contenido Regional de 50%
@@ -5960,5 +5969,6 @@ Teatinos 180, Piso 11
 (Santiago)
 Tel: (562) 28275533
 __________________________
+1
 
 O sus sucesoras.

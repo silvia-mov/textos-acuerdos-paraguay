@@ -42,7 +42,7 @@ Regla Específica de Origen
 ICR = Índice de Contenido Regional
 
 Sumatoria de Importaciones CIF de piezas de terceros países
-} x 100  60%
+} x 100 ≥ 60%
 _ __________________________________________________________________________
 ICR = { 1
 Precio FOB de exportación del vehículo
@@ -65,7 +65,7 @@ Requisitos Específicos de Origen Chile – Uruguay
 igual al 50% calculado con la siguiente fórmula:
 
 Sumatoria de importaciones CIF de piezas de terceros países
-{1- ---------------------------------------------------------------------------- } x 100  50%
+{1- ---------------------------------------------------------------------------- } x 100 ≥ 50%
 Precio FOB de exportación del vehículo
 
 2. En el caso de vehículos de modelos nuevos, los índices de contenido regional

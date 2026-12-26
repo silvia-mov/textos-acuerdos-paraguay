@@ -13,7 +13,7 @@
 
                                                  LISTA DE ADECUACIÓN
 
-                CODIGO DESCRIPCI�N 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006
+                CODIGO DESCRIPCIÓN 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006
                NALADISA
                           En canales o
           1    0201.10.00                    10 9  8  7  6    5    4    3    2    1    0

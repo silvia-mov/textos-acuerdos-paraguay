@@ -40,11 +40,13 @@ c) “Red pública de telecomunicaciones”: es el conjunto de sistemas de trans
 conmutación que permite las telecomunicaciones entre dos o más puntos terminales
 definidos de una red que se requiere para proveer servicios de telecomunicaciones al
 público en general.
+1
 
 "El comercio de servicios de telecomunicaciones" se entenderá de acuerdo con la definición que figura en el literal a) del Artículo
 III del Protocolo, y comprende tanto la provisión de redes y servicios de transporte de telecomunicaciones prestados al público
 en general, como -en los casos y en los términos en que lo contemple la legislación interna de las Partes Signatarias- los
 servicios de valor agregado –.
+2
 “Radiodifusión” “Se entenderá tal como está dispuesto en la legislación relevante de cada Parte Signataria”.
 3De acuerdo con la legislación brasileña el concepto de servicios de telecomunicaciones utilizado en este Anexo se aplica
 solamente a los servicios de telecomunicaciones de interés colectivo.
@@ -185,6 +187,7 @@ universal6 que desee adoptar o mantener.
 5Las disposiciones de este párrafo y la definición de oferta de interconexión de referencia no se aplican
 
 a la República del Paraguay.
+6
 De acuerdo con la legislación brasileña, las obligaciones de servicio universal se aplican solamente a
 los prestadores en régimen público.
 

@@ -82,7 +82,7 @@ NALADISA                DESCRIPCION                                REQUISITO
            -- Para estaciones VSAT (Very Small
            Aperture Terminal”), sin conjunto antena
            reflector.
-               - De telefonía celular:
+               - De telefonía celular:
 
                -- Para estación base.
                -- Terminales fijas, sin fuente propia de
@@ -136,7 +136,7 @@ NALADISA                DESCRIPCION                                REQUISITO
 
                 - De pequeña capacidad, basadas en microprocesadores, con capacidad de
                 instalación dentro del mismo gabinete de unidades de memoria de la
-             subpartida 8471.93, pudiendo contener múltiples conectores de expansión
+             subpartida 8471.93, pudiendo contener múltiples conectores de expansión
              (“slots”) y valor FOB inferior o igual U$S 12.500 por unidad.
 
              - De media capacidad, pudiendo contener como máximo una unidad de
@@ -190,7 +190,7 @@ NALADISA                DESCRIPCION                                REQUISITO
              fluorescente, con velocidad de hasta 4,5 m/s y paso de 1,4 mm.
 
 8471.93.00   Excepto las siguientes mercaderías:
-             - Unidades de disco magnéticos.
+             - Unidades de disco magnéticos.
 
              - Unidades de discos para lectura o grabaciones de datos por medios ópticos.
 
@@ -244,7 +244,7 @@ NALADISA                DESCRIPCION                                REQUISITO
 8473.40.00   Excepto las siguientes mercaderías:
 
              - Circuitos impresos con componentes eléctricos o electrónicos montados.
-             - De distribuidores (dispensadores) automáticos de billetes de banco, inclui-
+             - De distribuidores (dispensadores) automáticos de billetes de banco, inclui-
              dos los que puedan efectuar otras operaciones bancarias.
 
              - De máquinas del tipo de las usadas en cajas de banco, con dispositivo para
@@ -299,7 +299,7 @@ NALADISA                DESCRIPCION                                REQUISITO
 
              - Los demás instrumentos y aparatos para la regulación o el control de
              magnitudes no eléctricas.
-A.   Montaje y soldadura de todos los componentes en las placas de circuito
+A.   Montaje y soldadura de todos los componentes en las placas de circuito
      impreso.
 
 B.   Montaje de las partes eléctricas y mecánicas, totalmente desagregadas a
@@ -352,7 +352,7 @@ A.   Montaje y soldadura de todos los componentes en las placas de circuito
      de red local o emulación de terminal, estas placas también deberán tener el
      montaje y soldadura de todos los componentes en las placas de circuito
      impreso.
-B.   Montaje de las partes eléctricas y mecánicas, totalmente desagregadas a
+B.   Montaje de las partes eléctricas y mecánicas, totalmente desagregadas a
      nivel básico de componentes.
 
 C.   Integración de las placas de circuito impreso y de las partes eléctricas y
@@ -407,7 +407,7 @@ C.   Integración de las placas de circuito impreso y de las partes eléctricas 
      una unidad de entrada y otra de salida de la subpartida 8471.92 con
      capacidad de instalación dentro del mismo gabinete de unidades de memoria
      de la subpartida 8471.93, pudiendo contener múltiples conectores de
-     expansión (“slots”), y valor FOB inferior o igual a U$S 46.000, por unidad.
+     expansión (“slots”), y valor FOB inferior o igual a U$S 46.000, por unidad.
 
      -- De computadoras de gran capacidad, pudiendo contener como máximo una
      unidad de entrada y otra de salida de la subpartida 8471.92, con capacidad
@@ -461,7 +461,7 @@ A.   Montaje y soldadura de todos los componentes en el conjunto de placas de
      d) unidad de control integrada/interfase; e) soporte y diagnóstico de sistema
      o, alternativa, el montaje de por lo menos 3 (tres) placas de circuitos impresos
      que implementen cualquiera de estas funciones.
-B.   Montaje e integración de las placas de circuito impreso y de los conjuntos
+B.   Montaje e integración de las placas de circuito impreso y de los conjuntos
      eléctricos y mecánicos en la formación del producto final.
 
 C.   Cuando el montaje del producto se realice con conjuntos en forma de cajón,
@@ -516,7 +516,7 @@ E.   Para la producción de discos magnéticos con capacidad de almacenaje
 
 07   - Circuitos impresos montados con componentes eléctricos o electrónicos de
      los aparatos del ítem:
-     8473.29.00 Exclusivamente de cajas registradoras del ítem 8470.50.00.
+     8473.29.00 Exclusivamente de cajas registradoras del ítem 8470.50.00.
      8473.30.00 Excepto las placas de memoria con una superficie inferior o igual
                 a 50 cm2.
      8473.40.00 Todas las mercaderías.
@@ -570,7 +570,7 @@ E.   Los circuitos integrados bipolares con tecnología superior a 5 micrones
 
 F.   Los circuitos integrados monolíticos proyectados en uno de las Partes
      Signatarias están exentos de realizar las etapas “A” y “B” anteriores.
-10   - Componentes a película espesa o a película fina (ítem 8542.20.00).
+10   - Componentes a película espesa o a película fina (ítem 8542.20.00).
 
 A.   Procesamiento físico-químico sobre sustrato.
 
@@ -623,7 +623,7 @@ G.   Los cables ópticos deberán utilizar fibras ópticas que atiendan el requi
      específico de origen definido para las mismas.
 
 13   - Exclusivamente fibras ópticas (ítem 9001.10.00).
-A.   Procesamiento físico-químico que resulte en la obtención de la preforma.
+A.   Procesamiento físico-químico que resulte en la obtención de la preforma.
 
      Estiramiento de la fibra.
 B.
@@ -640,4 +640,4 @@ F.   Las empresas deberán realizar actividades de ingeniería referentes al
 
 
                              __________
-
+

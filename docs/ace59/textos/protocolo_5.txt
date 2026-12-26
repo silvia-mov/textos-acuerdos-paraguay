@@ -1,4 +1,4 @@
-[Nota de esta página: no forma parte del documento. Según la ALADI, rige entre Paraguay y Colombia desde el 31/12/2010 y no entró en vigor entre Paraguay y Ecuador ni entre Paraguay y Venezuela (consultado el 23/12/2026). Los artículos 5 y 7 tratan de Paraguay y Colombia. Los artículos 9 y 10 tratan de Paraguay y Ecuador: por eso la lista de Paraguay conserva «Ver Apéndice 4.8» en 1604.13.90 y «B11.d» en 1604.19.00. Original: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace59/ACE_059_005.pdf]
+[Nota de esta página: no forma parte del documento. Según la ALADI, rige entre Paraguay y Colombia desde el 31/12/2010 y no entró en vigor entre Paraguay y Ecuador ni entre Paraguay y Venezuela (consultado el 23/12/2026). Paraguay lo incorporó con el Decreto N° 5.927 del 31/12/2010 (original: https://decretos.presidencia.gov.py/api/norma/download/69b3fba6a5fa691145b83c16). Los artículos 5 y 7 tratan de Paraguay y Colombia. Los artículos 9 y 10 tratan de Paraguay y Ecuador: por eso la lista de Paraguay conserva «Ver Apéndice 4.8» en 1604.13.90 y «B11.d» en 1604.19.00. Original: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace59/ACE_059_005.pdf]
 [Fin de la nota. Desde aquí, el texto del documento.]
 
 ALADI/AAP.CE/59.5
@@ -896,6 +896,7 @@ Preferencias otorgadas por la República de Colombia a la República Federativa 
 Se incluyen en este Apéndice los siguientes ítem.
 NALADISA
 Descripción NALADISA 96 Observaciones Cronograma Nota
+96
 
 25131100 En bruto o en trozos irregulares, incluida la A6 40% de preferencia fija hasta el 31/12/2005. A partir de
 quebrantada (grava de piedra pómez o "bimskies") 01/01/2006 continúa el Programa de Liberación Comercial.
@@ -934,6 +935,7 @@ cuya anchura sea inferior al doble del espesor 01/01/2006 continúa el Programa 
 
 NALADISA
 Descripción NALADISA 96 Observaciones Cronograma Nota
+96
 
 74020020 Anodos para refinado electrolítico A6 40% de preferencia fija hasta el 31/12/2005. A partir de
 01/01/2006 continúa el Programa de Liberación Comercial.
@@ -2007,6 +2009,7 @@ Preferencias otorgadas por la República del Paraguay a la República del Ecuado
 
 NALADISA
 Descripción NALADISA 96 Observaciones Cronograma Notas Modificaciones introducidas
+96
 16041390 Los demás De pescado tipo sardina B11.j Se elimina este ítem de este
 Apéndice
 16041390 Los demás Excepto de pescado tipo sardina B11.d Se elimina este ítem de este

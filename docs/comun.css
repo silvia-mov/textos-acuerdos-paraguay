@@ -119,7 +119,7 @@ small { font-size: max(12px, .75em); }
 }
 /* Gráficos de Datawrapper: interactivos en pantalla */
 .dw-embed { display: block; }
-@media print { .dw-embed { display: none !important; } }
+@media print { .dw-embed { display: none !important; } .gk, .gk div, .pila span, .ley i, .cat { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
 
 /* Cifras en anillos: el porcentaje llena el anillo; las demás cifras van en un círculo de línea fina */
 .kpi.anillo-kpi { background: none !important; border: none !important; box-shadow: none !important; padding: 6px 4px !important;

@@ -3,20 +3,19 @@ Fuente: https://www.gov.br/siscomex (página impresa el 26/11/2026)
 
 Mercosul – Cuba (ACE 62)
 Publicado em 23/03/2022 17h32 Atualizado em 12/12/2023 16h05
-    
- Sobre o Acordo
+Sobre o Acordo
 O Acordo de Complementação Econômica nº 62 (ACE 62) foi firmado entre Mercosul e Cuba em 21 de julho de 2006, com o objetivo de impulsionar o intercâmbio comercial entre as Partes, por meio
 da redução ou eliminação de tarifas de importação e demais restrições aplicadas à importação dos produtos negociados. O ACE 62 foi incorporado ao ordenamento jurídico brasileiro pelo Decreto nº
 6.068, de 26 de março de 2007, tendo entrado em vigor bilateralmente entre Brasil e Cuba em 02 de julho de 2007.
 A partir da entrada em vigor do ACE 62, as preferências tarifárias, os respectivos normativos e os Protocolos Adicionais negociados no âmbito do ACE 43 (Brasil-Cuba) foram tornados sem efeito. As
 disposições do ACE 43 e de seus Protocolos Adicionais que não resultem incompatíveis com o ACE 62, não obstante, permanecem em vigor.
- Preferências tarifárias
+Preferências tarifárias
 Normativo: Anexos I, II e III do ACE 62 (Decreto nº 6.068, de 26 de março de 2007)
 Nomenclatura: Naladi/SH 2002
 Cobertura: 1.242 linhas tarifárias outorgadas pelo Brasil (18,9% do universo tarifário) e 2.720 linhas tarifárias recebidas pelo Brasil (41,5% do universo tarifário)
 ▪ Preferências outorgadas pelo Brasil
 ▪ Preferências recebidas pelo Brasil
- Regras de Origem
+Regras de Origem
 O Regime de Origem desse Acordo encontra-se no Anexo IV do ACE 62.
 O modelo de Certificado de Origem do Acordo pode ser encontrado no Apêndice 1 ao Anexo IV do ACE 62.
 Tendo em vista que o Regime de Origem não é um Protocolo Adicional ao Acordo, e sim um Anexo, observa-se que devem ser feitas as seguintes alterações com relação ao preenchimento do
@@ -25,7 +24,7 @@ Certificado de Origem (Artigo 4º):
 ▪ leia-se: “Identificação do requisito no Certificado de Origem: ACE nº 62 – Anexo IV – Artigo 4º , inciso a)”.
 Esse procedimento deve ser adotado em todos os incisos (“a” a “g”) do Artigo 4º, conforme Decreto nº 6.903, de 20 de julho de 2009.
 Maiores informações sobre o Regime de Origem estão dispostas na Ficha Técnica do ACE 62.
- Temas não tarifários
+Temas não tarifários
 Defesa Comercial e Salvaguardas Bilaterais
 O Acordo de Complementação Econômica nº 62, Mercosul – Cuba, prevê disposições sobre mecanismos multilaterais de defesa comercial (Capítulo VI – “Medidas Antidumping e Compensatórias”,
 Art. 14 do Capítulo V – “Cláusulas de Salvaguarda” e Art. 2º do e Anexo V – “Regime de Salvaguardas”), bem como sobre salvaguardas bilaterais (Art. 13 do Capítulo V – “Cláusulas de Salvaguarda” e
@@ -43,8 +42,8 @@ redução (parcial ou total) da margem de preferência tarifária vigente para o
 por mais 1 (um) ano, mediante procedimento de revisão. Para que uma medida possa ser reaplicada sobre um mesmo produto, deverá ser respeitado o intervalo de 01 (um) ano, contado do fim da
 vigência de medida de salvaguarda bilateral anterior.
 Mais informações sobre os mecanismos de defesa comercial (guias, cadernos, estatísticas) e sobre as investigações em curso e as medidas em vigor Brasil, bem como sobre as investigações em
-curso e as medidas em vigor em outros países que afetam exportações brasileiras podem ser acessadas em: https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/defesa-comercial-einteresse-publico.
- Textos e outros documentos do Acordo
+curso e as medidas em vigor em outros países que afetam exportações brasileiras podem ser acessadas em: https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/defesa-comercial-e-interesse-publico.
+Textos e outros documentos do Acordo
 Documento
 Descrição
 Texto do Acordo Estabelece normas para a regulamentação do Acordo.

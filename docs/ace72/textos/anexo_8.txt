@@ -333,7 +333,7 @@ Medida contranotificada: _________________________________________________
 
 1. País que aplica la medida: _________________________________________
 
- Institución responsable de la aplicación de la medida: _________________
+• Institución responsable de la aplicación de la medida: _________________
 
 2. Número de Notificación en la OMC: ________________ (Cuando sea del caso)
 
@@ -343,25 +343,25 @@ Medida contranotificada: _________________________________________________
 
 5. Punto de contacto de la Institución responsable de la contranotificación: _____
 
- Institución responsable de contranotificar: ___________________________
+• Institución responsable de contranotificar: ___________________________
 
- Nombre de la División: __________________________________________
+• Nombre de la División: __________________________________________
 
- Nombre del funcionario responsable: _______________________________
+• Nombre del funcionario responsable: _______________________________
 
- Cargo del funcionario responsable: ________________________________
+• Cargo del funcionario responsable: ________________________________
 
- Teléfono, fax, e-mail y dirección postal: _____________________________
+• Teléfono, fax, e-mail y dirección postal: _____________________________
 
 6. Producto(s) afectado(s) por la medida: ________________________________
 
- Subpartida (s) arancelaria(s): _____________________________________
+• Subpartida (s) arancelaria(s): _____________________________________
 
- Descripción del producto(s) (especificar): ___________________________
+• Descripción del producto(s) (especificar): ___________________________
 
 7. ¿Existe norma internacional? Sí ________ No _________
 
- Si existe, listar la norma(s), directriz(ces) o recomendación(es)
+• Si existe, listar la norma(s), directriz(ces) o recomendación(es)
 internacional(es) específica(s): ____________________________________
 
 8. Objetivo o razón de ser de la contranotificación: ________________________

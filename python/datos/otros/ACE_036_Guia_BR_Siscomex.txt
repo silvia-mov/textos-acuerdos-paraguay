@@ -3,27 +3,26 @@ Fuente: https://www.gov.br/siscomex (página impresa el 26/11/2026)
 
 [ACE 36] Mercosul - Bolívia
 Publicado em 23/03/2022 17h32 Atualizado em 05/12/2023 17h05
-    
- Sobre o Acordo
+Sobre o Acordo
 O Acordo de Complementação Econômica nº 36 (ACE 36) foi firmado entre os países do Mercosul e Bolívia em 17 de dezembro de 1996, com o objetivo de estabelecer uma área de livre comércio
 entre as Partes, bem como de promover o desenvolvimento, os investimentos recíprocos, a integração física e a cooperação econômica, energética, científica e
 tecnológica. O compromisso foi internalizado no Brasil pelo Decreto nº 2.240, de 28 de maio de 1997.
 O ACE 36 foi o segundo acordo de livre comércio celebrado pelo Mercosul, e a Bolívia foi o segundo país a se tornar Estado Associado do bloco.
 Ao amparo do ACE 36, atualmente todo o universo tarifário já está desgravado (ou seja, livre da cobrança de imposto de importação), situação que foi alcançada em 1º de janeiro de 2014.
- Preferências tarifárias
+Preferências tarifárias
 Normativo: Anexos 1 a 7 do ACE 36
 Nomenclatura: Naladi/SH 1996 (Decreto nº 2.240, de 28 de maio de 1997)
 Cobertura: 6.524 linhas tarifárias (100% do universo tarifário)
 ▪ Preferências recebidas pelo Brasil
 ▪ Preferências outorgadas pelo Brasil
- Regras de origem
+Regras de origem
 O Regime de Origem desse Acordo encontra-se no Anexo IX.
 O modelo de Certificado de Origem do Acordo pode ser encontrado no Apêndice 3 ao Anexo IX. O 32º Protocolo Adicional ao ACE 36, que entrou em vigor 20 de julho de 2024, modifica o título do
 Formulário do Certificado de Origem.
 Por sua vez, o 33º Protocolo Adicional ao ACE 36, em vigor a partir de 24 de julho de 2025, atualiza as disposições do acordo sobre a acumulação de origem estendida, permitindo a utilização de
 insumos da Colômbia, Equador e Peru, sob certas condições.
 Maiores informações sobre o Regime de Origem estão dispostas na Ficha Técnica do ACE 36.
- Temas não tarifários
+Temas não tarifários
 Defesa Comercial e Salvaguardas Bilaterais
 O Acordo de Complementação Econômica nº 36, Mercosul – Bolívia, prevê disposições sobre mecanismos multilaterais de defesa comercial (Título V – “Práticas Desleais do Comércio Internacional e
 Práticas Restritivas da Concorrência” e Art. 1º do Anexo 10 – “Aplicação de Medidas de Salvaguarda”), bem como sobre salvaguardas bilaterais (Título VII – “Salvaguardas” e Anexo 10 – “Aplicação de
@@ -41,11 +40,11 @@ sujeito à medida. Essas medidas poderão ser aplicadas por um prazo de 2 (dois)
 Para que uma medida possa ser reaplicada sobre um mesmo produto, deverá ser respeitado intervalo equivalente ao período total em que a medida anterior ficou em vigor, contado do fim da
 vigência de medida de salvaguarda bilateral anterior, com a condição de que esse período de não aplicação seja de, no mínimo, 1 (um) ano.
 Mais informações sobre os mecanismos de defesa comercial (guias, cadernos, estatísticas) e sobre as investigações em curso e as medidas em vigor Brasil, bem como sobre as investigações em
-curso e as medidas em vigor em outros países que afetam exportações brasileiras podem ser acessadas em: https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/defesa-comercial-einteresse-publico.
+curso e as medidas em vigor em outros países que afetam exportações brasileiras podem ser acessadas em: https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/defesa-comercial-e-interesse-publico.
 Serviços (Título XIII)
 Por meio desse item, as Partes comprometeram-se a promover a adoção de medidas para facilitar a prestação de serviços. Para tal fim, as Partes previram, entre outras iniciativas, a encomenda de
 estudos sobre o tema, tendo em vista as disposições vigentes na Organização Mundial do Comércio (OMC).
- Textos e outros documentos do Acordo
+Textos e outros documentos do Acordo
 Documento
 Descrição
 Vigência / Internalização

@@ -1,3 +1,6 @@
+[Nota de esta página: no forma parte del documento. El texto es la copia del SICE de la OEA. El PDF de la ALADI (107 hojas) trae 305 productos, con observaciones, y difiere en algunos códigos y en el arancel de 2005 de diez productos: la tabla para descargar sigue a la ALADI. El Protocolo 5 agregó después una observación a los cigarrillos (2402.20.00). Fuente: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace35/web/ACE_035_Anexo_12_PY.pdf]
+[Fin de la nota. Desde aquí, el texto del documento.]
+
 Acuerdo de Complementación Económica Mercosur - Chile
                                                 ACE No35
 
@@ -5,7 +8,7 @@ Acuerdo de Complementación Económica Mercosur - Chile
 
                                                  LISTA DE ADECUACIÓN
 
-                CODIGO DESCRIPCI�N 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006
+                CODIGO DESCRIPCIÓN 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006
                NALADISA
                           En canales o
           1    0201.10.00                    10 9  8  7  6    5    4    3    2    1    0

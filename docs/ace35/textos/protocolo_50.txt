@@ -63,6 +63,7 @@ La República de Chile otorga a la República del Paraguay un régimen de origen
 conforme se transcribe a continuación:
 
 NALADISA Descripción Requisito de Origen
+96
 
 3808 INSECTICIDAS, RATICIDAS, FUNGICIDAS, HERBICIDAS, INHIBIDORES valor agregado regional de
 DE GERMINACIÓN Y REGULADORES DEL CRECIMIENTO DE LAS 50%
@@ -123,6 +124,7 @@ agregado regional de 50%
 61042200 De algodón Salto de partida y valor
 
 NALADISA Descripción Requisito de Origen
+96
 
 agregado regional de 50%
 61042300 De fibras sintéticas Salto de partida y valor
@@ -189,6 +191,7 @@ baño, batas de casa y artículos similares, de punto, para mujeres o niñas.
 agregado regional de 50%
 
 NALADISA Descripción Requisito de Origen
+96
 
 61082 Bragas (bombachas, calzones) (incluso las que no llegan hasta la cintura):
 61082100 De algodón Salto de partida y valor
@@ -255,6 +258,7 @@ calcetería, incluso para várices, de punto.
 61151100 De fibras sintéticas de título inferior a 67 decitex por hilo sencillo Salto de partida y valor
 
 NALADISA Descripción Requisito de Origen
+96
 
 agregado regional de 50%
 611519 De las demás materias textiles
@@ -321,6 +325,7 @@ agregado regional de 50%
 pantalones con peto, pantalones cortos (calzones) y "shorts" (excepto de
 
 NALADISA Descripción Requisito de Origen
+96
 
 baño), para hombres o niños.
 62032 Conjuntos:
@@ -386,6 +391,7 @@ agregado regional de 50%
 62045200 De algodón Salto de partida y valor
 
 NALADISA Descripción Requisito de Origen
+96
 
 agregado regional de 50%
 62045300 De fibras sintéticas Salto de partida y valor
@@ -452,6 +458,7 @@ agregado regional de 50%
 62089200 De fibras sintéticas o artificiales Salto de partida y valor
 
 NALADISA Descripción Requisito de Origen
+96
 
 agregado regional de 50%
 62089900 De las demás materias textiles Salto de partida y valor
@@ -518,6 +525,7 @@ agregado regional de 50%
 agregado regional de 50%
 
 NALADISA Descripción Requisito de Origen
+96
 
 6216 Guantes, mitones y manoplas.
 62160000 Guantes, mitones y manoplas. Salto de partida y valor
@@ -584,6 +592,7 @@ agregado regional de 50%
 63052000 De algodón Salto de partida o valor
 
 NALADISA Descripción Requisito de Origen
+96
 
 agregado regional de 50%
 63053 De materias textiles sintéticas o artificiales:

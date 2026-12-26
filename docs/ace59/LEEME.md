@@ -40,6 +40,20 @@ Las arma `python/ace59_preferencias.py`. La preferencia es la rebaja sobre el ar
 - Quedan fuera de las tablas de preferencias los productos sin nota y los que tienen un cronograma propio escrito en la nota (por
   ejemplo, 15071000, 15179010, 15179020 y 15179090, que llegaron al 100% el 01/01/2018).
 
+## Franja de precios
+
+Las arma `python/franja_precios.py` con dos fuentes oficiales, consultadas el 26/12/2026.
+
+- `tablas/ecuador_franja_precios`: 296 filas y 207 subpartidas del arancel de Ecuador con franja de precios, como producto
+  marcador o vinculado. Fuente: [consulta de arancel de la aduana de Ecuador](https://mesadeservicios.aduana.gob.ec/arancel/).
+- `tablas/can_franja_precios_quincenal`: precio de referencia, derecho variable (negativo si es rebaja) y arancel total de
+  los 13 productos marcadores en 166 circulares. Fuente: [Comunidad Andina](https://www.comunidadandina.org/franja-de-precios/);
+  `ENLACE_CIRCULAR` lleva al PDF de cada una. El arancel total es el general: no descuenta las preferencias del Acuerdo.
+  Faltan las circulares 417 a 442, 444, 446, 448 y 450 a 600 (la tabla de derechos no se pudo leer del texto del PDF) y la
+  608 (no se encontró en el sitio). En la circular 667, el precio del aceite crudo de soya y del de palma es 1.217 y 1.101
+  en el comunicado y 1.262 y 1.075 en la resolución del mismo PDF; la tabla usa el comunicado. El PDF de la circular 635
+  trae el comunicado de la primera quincena de septiembre de 2021 y la resolución de la segunda; la tabla usa el comunicado.
+
 ## Vigencia
 
 Para Paraguay, la relación con Colombia se rige hoy por el ACE 72 (vigente para Paraguay desde 2019). El Protocolo 4

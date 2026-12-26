@@ -5,7 +5,9 @@
   fechas.csv        síntesis, firma, depósito, encabezado, vigencia y enlaces, según las fichas de la ALADI (24/12/2026)
   avisos.csv        advertencias de esta página: salen en la lista, la búsqueda y arriba del .txt, separadas del texto
 
-También copia a docs/ace35/tablas las normas de Paraguay y la vigencia de los protocolos, y anota en la tabla
+También copia a docs/ace35/tablas las normas de Paraguay, la vigencia de los protocolos y la Lista de Adecuación de
+Paraguay (Anexo 12, 305 productos, controlada con las 107 hojas escaneadas de la ALADI), arma las dos tablas del
+Anexo 10 (ace35_anexo10.py) y anota en la tabla
 NALADISA 2012 los dos códigos de mercaderías usadas que la ALADI registra fuera del Programa de Liberación.
 Lo llama ace35_armar.py al final; también se puede correr solo, sobre lo ya publicado:
     python python/ace35_revision.py
@@ -16,6 +18,8 @@ from pathlib import Path
 
 import pandas as pd
 
+import ace35_anexo10
+from ace35_armar import ANEXOS
 from csv_a_excel import convertir
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -24,6 +28,8 @@ SALIDA = RAIZ / "docs" / "ace35"
 FECHAS = ["FECHA_FIRMA", "FECHA_DEPOSITO", "FECHA_ENCABEZADO", "VIGENCIA_PARAGUAY", "VIGENCIA", "ENLACE_ORIGINAL", "ENLACE_FICHA"]
 BASE = ["ID", "TITULO", "SINTESIS", "GRUPO", "FECHA", "ARCHIVO_ALADI", "PAGINAS", "LECTURA", "LISTA"]
 USADAS = {"4012.20.00": "neumáticos usados", "6309.00.00": "ropa y otros artículos usados"}
+PAGINAS = {"anexo_4": "20", "anexo_12_ar": "74", "anexo_12_br": "10", "anexo_12_uy": "315", "anexo_12_py": "107"}  # las del PDF de la ALADI
+TITULOS = {f"anexo_{n}": ANEXOS[n] for n in ("4", "9")}
 FIN = "[Fin de la nota. Desde aquí, el texto del documento.]\n\n"
 
 
@@ -41,10 +47,12 @@ def iso(f):
 
 
 def tablas():
-    for origen, destino in (("ace35_normas_paraguay.csv", "normas_paraguay.csv"), ("ace35_vigencia.csv", "vigencia_protocolos.csv")):
+    for origen, destino in (("ace35_normas_paraguay.csv", "normas_paraguay.csv"), ("ace35_vigencia.csv", "vigencia_protocolos.csv"),
+                            ("ace35_anexo12_py.csv", "paraguay_lista_adecuacion_anexo12.csv")):
         d = pd.read_csv(DATOS.parent / origen, dtype=str).fillna("")
         d.to_csv(SALIDA / "tablas" / destino, index=False, encoding="utf-8-sig")
         convertir(SALIDA / "tablas" / destino)
+    ace35_anexo10.main()
     p = SALIDA / "tablas" / "naladisa_2012_preferencias_chile.csv"
     d = pd.read_csv(p, dtype=str, encoding="utf-8-sig").fillna("")
     d["OBSERVACION"] = d.NALADISA_2012.map(
@@ -60,6 +68,8 @@ def revisar():
     cat = pd.read_csv(SALIDA / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")[BASE]
     assert set(cat.ID) == set(fechas.index) == set(rev.index)
     cat["ARCHIVO_ALADI"] = cat.ARCHIVO_ALADI.where(cat.ID != "ley_py_1038_1997", "(ley de Paraguay)")
+    cat["PAGINAS"] = cat.ID.map(PAGINAS).fillna(cat.PAGINAS)
+    cat["TITULO"] = cat.ID.map(TITULOS).fillna(cat.TITULO)
     cat["SINTESIS"] = cat.ID.map(fechas.SINTESIS)
     cat["LECTURA"] = cat.ID.map(rev.LECTURA)
     cat["FECHA"] = cat.ID.map(fechas.FECHA_FIRMA).map(iso)
@@ -76,7 +86,7 @@ def revisar():
     docs, textos = json.loads((SALIDA / "indice.json").read_text(encoding="utf-8")), []
     for d in docs:
         r = filas.loc[d["id"]]
-        d |= {"sintesis": r.SINTESIS, "fecha": r.FECHA, "lectura": r.LECTURA}
+        d |= {"titulo": r.TITULO, "paginas": int(r.PAGINAS) if isinstance(d["paginas"], int) else r.PAGINAS, "sintesis": r.SINTESIS, "fecha": r.FECHA, "lectura": r.LECTURA}
         d |= {c.lower(): r[c] for c in FECHAS + ["REVISION", "AVISO"]}
         p = SALIDA / "textos" / f"{d['id']}.txt"
         t = separar(p.read_text(encoding="utf-8"))

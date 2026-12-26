@@ -4,7 +4,9 @@ Arma dos tablas en docs/ace59/tablas/ (CSV y Excel):
   1. ecuador_franja_precios: códigos del arancel de Ecuador marcados con franja (marcador o vinculado), según el
      buscador oficial de la aduana de Ecuador (SENAE, mesadeservicios.aduana.gob.ec/arancel).
   2. can_franja_precios_quincenal: precio de referencia, derecho variable (o rebaja) y arancel total de cada producto
-     marcador, según las circulares quincenales de la Secretaría General de la Comunidad Andina.
+     marcador, según las circulares quincenales de la Secretaría General de la Comunidad Andina
+     (www.comunidadandina.org/franja-de-precios). Las circulares 417 a 442, 444, 446, 448 y 450 a 600 no entran: la tabla
+     de derechos no se pudo leer del texto del PDF (en las revisadas está como imagen).
 La tabla de preferencias congeladas de Ecuador a Paraguay se arma aparte: python/ace59_preferencias.py.
 
 Uso: python python/franja_precios.py [carpeta_cache]
@@ -95,10 +97,11 @@ def leer_circular(pdf):
             if linea.strip().startswith(p):
                 resto = linea[linea.find(p) + len(p):]
                 pct = re.findall(r"-?\d+%", resto)
-                num = [n for n in re.findall(r"-?\d[\d,\.]*%?", resto) if not n.endswith("%")]
+                # cantidad de subpartidas y precio; los miles van con coma, punto o espacio según la circular (1,332; 1.332; 1 332)
+                num = re.match(r"\s*\d+\s+(\d{1,3}(?:[ ,.]\d{3})+|\d+)(?![\d%])", resto)
                 if len(pct) >= 2:
                     filas.append({"VIGENCIA_DESDE": desde, "PRODUCTO": p,
-                                  "PRECIO_REFERENCIA_USD_T": float(num[1].replace(",", "")) if len(num) > 1 else None,
+                                  "PRECIO_REFERENCIA_USD_T": float(re.sub(r"\D", "", num[1])) if num else None,
                                   "DERECHO_VARIABLE_PCT": float(pct[0][:-1]), "ARANCEL_TOTAL_NMF_PCT": float(pct[1][:-1]),
                                   "LECTURA": "texto del PDF"})
     return filas
@@ -139,7 +142,8 @@ def circulares_can(cache):
             if f["VIGENCIA_DESDE"] and c.get("publish_date") and sitio and \
                     abs((pd.Timestamp(f["VIGENCIA_DESDE"]) - pd.Timestamp(c["publish_date"])).days) > 60:
                 f = {**f, "VIGENCIA_DESDE": sitio, "LECTURA": f["LECTURA"] + " (fecha corregida con la del sitio)"}
-            filas.append({"CIRCULAR": int(cod), "VIGENCIA": c.get("duration"), "PUBLICADA": c.get("publish_date"), **f})
+            filas.append({"CIRCULAR": int(cod), "VIGENCIA": c.get("duration"), "PUBLICADA": c.get("publish_date"), **f,
+                          "ENLACE_CIRCULAR": f"{CAN}/can-files{com['url']}"})
     d = pd.DataFrame(filas).sort_values(["VIGENCIA_DESDE", "PRODUCTO"])
     guardar(d, "can_franja_precios_quincenal")
 

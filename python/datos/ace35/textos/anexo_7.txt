@@ -511,7 +511,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          PREFERENCIA VIGENTE HASTA EL 31/12/2005
 
-                                                                     0
                                                                          *****************************************
                                                                          VER REGIMEN APLICABLE A PARTIR DEL
                                                                          1/1/2006 EN ANEXO 6
@@ -820,7 +819,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          TIPO "RHIN" Y MAXIMO DE 13 GRADOS PARA
                                                                          TODOS
                                                                          4) RELACION ALCOHOL EN PESO/EXTRACTO SE-
-                                                                         CO REDUCIDO DE 5,2 PARA LOS VINOS "TIN-
+                                                                         CO REDUCIDO DE 5,2 PARA LOS VINOS TIN-
                                                                          TOS, DE 6,7 PARA LOS VINOS BLANCOS Y DE
                                                                          6,2 PARA LOS VINOS ROSADOS
                                                                          5) ACIDEZ VOLATIL MAXIMA DE 1,30 GRAMOS
@@ -832,7 +831,7 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          ORGANISMO ESTATAL COMPETENTE DEL PAIS
                                                                          EXPORTADOR EN EL QUE CONSTE LA VARIEDAD
                                                                          DE UVA PREDOMINANTE UTILIZADA EN LA ELA-
-                                                                         *****************************************
+                                                                         BORACION DEL VINO
                                                                          8) BOTELLAS DE CAPACIDAD DE 0,75 LITROS
                                                                          9) AÑEJAMIENTO: DOS AÑOS CALENDARIO MI-
                                                                          NIMO PARA VINOS TINTOS
@@ -860,7 +859,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
                                                                          CUPO ANUAL: 280.000 CAJAS DE 12 (DOCE)
                                                                          BOTELLAS DE 0,75 LITROS
 
-                                                                         ** PARA CANTIDADES IMPORTADAS POR ENCIMA
                                                                          ** PARA CANTIDADES IMPORTADAS POR ENCIMA
                                                                          DEL CUPO, VER REGIMEN APLICABLE EN
                                                                          ANEXO 6
@@ -2490,7 +2488,6 @@ NALADI/SA   DESCRIPCION                                          Pref.   OBSERVA
 
                                                                          PREFERENCIA VIGENTE HASTA EL 31/12/2006
 
-                                                                     0
                                                                          *****************************************
                                                                          VER REGIMEN APLICABLE A PARTIR DEL
                                                                          1/1/2007 EN ANEXO 6

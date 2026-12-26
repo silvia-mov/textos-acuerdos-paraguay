@@ -83,7 +83,7 @@ acuerdo a los diferentes ecosistemas regionales, según su caracterización de r
 
 Las principales acciones están orientadas a:
 
- Intervención en áreas con histórico de persistencia de FA y con debilidades
+• Intervención en áreas con histórico de persistencia de FA y con debilidades
 estructurales.
 a) Zona nororiental de Paraguay y Estados del Paraná y Mato Grosso do
 Sul en Brasil.
@@ -93,7 +93,7 @@ c) Proyectos de fronteras bi o trinacionales.
 d) Parte amazónica de Bolivia y triple frontera Argentina, Bolivia y
 Paraguay, en el Chaco sudamericano.
 
- Desarrollo de un Programa de Auditorias, con la coordinación de
+• Desarrollo de un Programa de Auditorias, con la coordinación de
 PANAFTOSA.
 
 Para consolidar el proceso en la etapa final de erradicación de la FA en
@@ -103,13 +103,13 @@ que comprometen tanto al MERCOSUR como a otras subregiones.
 
 Las mismas no son susceptibles de ser desglosadas y se refieren a:
 
- Sistema de Laboratorios de Diagnóstico y Control de Vacunas.
- Fortalecimiento de los Sistemas Nacionales y Continental de
+• Sistema de Laboratorios de Diagnóstico y Control de Vacunas.
+• Fortalecimiento de los Sistemas Nacionales y Continental de
 Información y Vigilancia.
- Producción de Vacunas de Calidad en Condiciones de Bioseguridad.
- Fortalecimiento del Nivel Local.
- Sistema de Prevención de Áreas Libres.
- Desarrollo de Programas de Capacitación, Asistencia Técnica y
+• Producción de Vacunas de Calidad en Condiciones de Bioseguridad.
+• Fortalecimiento del Nivel Local.
+• Sistema de Prevención de Áreas Libres.
+• Desarrollo de Programas de Capacitación, Asistencia Técnica y
 Comunicación Social.
 
 CAPITULO III
@@ -123,19 +123,19 @@ entre los países involucrados.
 Corresponden a las zonas bi o trinacionales de frontera del Cono Sur y Área
 Amazónica, descritas anteriormente:
 
- Zona de frontera Argentina-Brasil-Uruguay,
- Zona nor oriental de Paraguay y estados de Paraná y Matto Grosso do Sul
+• Zona de frontera Argentina-Brasil-Uruguay,
+• Zona nor oriental de Paraguay y estados de Paraná y Matto Grosso do Sul
 de Brasil,
- Zona de frontera del bajo Chaco de Paraguay y el norte de Argentina
+• Zona de frontera del bajo Chaco de Paraguay y el norte de Argentina
 (Formosa),
- Zona de frontera Argentina, Bolivia y Paraguay
- Zona de frontera Argentina-Chile
- Zona de frontera Brasil-Venezuela-Guyana.
- Zona de frontera Brasil -Colombia.
- Zona de frontera Beni-Pando (Bolivia) – Acre-Rondonia (Brasil).
- Zona de frontera Santa Cruz (Bolivia)- Mato Grosso-Mato Grosso do Sul
+• Zona de frontera Argentina, Bolivia y Paraguay
+• Zona de frontera Argentina-Chile
+• Zona de frontera Brasil-Venezuela-Guyana.
+• Zona de frontera Brasil -Colombia.
+• Zona de frontera Beni-Pando (Bolivia) – Acre-Rondonia (Brasil).
+• Zona de frontera Santa Cruz (Bolivia)- Mato Grosso-Mato Grosso do Sul
 (Brasil)
- Zona de frontera Bolivia-Chile-Perú
+• Zona de frontera Bolivia-Chile-Perú
 
 En estas zonas, se desarrollará un proceso de fortalecimiento a nivel local de los
 países involucrados, estableciendo programas de coordinación y cooperación.
@@ -176,10 +176,10 @@ c. Actividades
 
 Las actividades de esta línea de acción están contenidas en los documentos:
 
- Proyecto de Erradicación de FA en Subregión del Cono Sur; PLAN DE
+• Proyecto de Erradicación de FA en Subregión del Cono Sur; PLAN DE
 ACCIÓN ACUERDOS DE FRONTERA (Anexo N° 5 del Plan de Acción del
 PHEFA)
- Proyecto de Erradicación de FA, Subregión Amazónica y Brasil no
+• Proyecto de Erradicación de FA, Subregión Amazónica y Brasil no
 amazónico; PLAN DE ACCIÓN-ACUERDOS DE FRONTERA (Anexo N° 5
 del Plan de Acción del PHEFA).
 
@@ -301,23 +301,23 @@ b. Estrategia
 
 El logro del objetivo comprende el avance en los siguientes puntos:
 
- Eliminar toda manipulación de virus de aftosa donde no exista condiciones
+• Eliminar toda manipulación de virus de aftosa donde no exista condiciones
 de Bioseguridad P3+.
- Capacidad de diagnóstico primario de FA, con condiciones de Bioseguridad
+• Capacidad de diagnóstico primario de FA, con condiciones de Bioseguridad
 P3+ en las zonas que han sido declaradas libres de la enfermedad.
- Fortalecimiento de las capacidades de diagnóstico siguiendo los estándares
+• Fortalecimiento de las capacidades de diagnóstico siguiendo los estándares
 internacionales y de Bioseguridad de todos los laboratorios cualquiera sea
 el área de su ubicación.
 
- Fortalecer a nivel de los laboratorios nacionales la capacidad de
+• Fortalecer a nivel de los laboratorios nacionales la capacidad de
 diagnóstico diferencial.
- Avanzar sobre el establecimiento de sistemas de calidad en los laboratorios
+• Avanzar sobre el establecimiento de sistemas de calidad en los laboratorios
 de diagnóstico y control de vacunas en la región.
- Estandarizar a nivel de la región el uso del sistema de Expectativas de
+• Estandarizar a nivel de la región el uso del sistema de Expectativas de
 Protección como base del sistema de control de vacunas.
- Establecer parámetros básicos para el control de pureza (proteínas no
+• Establecer parámetros básicos para el control de pureza (proteínas no
 estructurales) de las vacunas.
- Establecer los parámetros para la implantación de Bancos de Antígenos y
+• Establecer los parámetros para la implantación de Bancos de Antígenos y
 Vacunas, elaboradas con cepas padronizadas para el Continente, para
 futuras eventuales emergencias.
 
@@ -380,19 +380,19 @@ vigilancia epidemiológica.
 
 b. Estrategia
 
- Mejorar la sensibilidad y especificidad de los sistemas nacionales de
+• Mejorar la sensibilidad y especificidad de los sistemas nacionales de
 vigilancia epidemiológica, que les permita detectar oportunamente las
 ocurrencias y estar preparados para actuar eficientemente ante la
 emergencia,
- Registro de datos e información sobre la ocurrencia de las enfermedades
+• Registro de datos e información sobre la ocurrencia de las enfermedades
 señaladas a nivel nacional y continental,
- Disponer de la información que permita demostrar la capacidad de
+• Disponer de la información que permita demostrar la capacidad de
 seguimiento y evaluación de los sistemas nacionales de vigilancia
 epidemiológica,
- Fortalecer el catastro ganadero a nivel local que permita demostrar la
+• Fortalecer el catastro ganadero a nivel local que permita demostrar la
 capacidad de control sobre las movilizaciones de ganado y acciones
 sanitarias.
- Contribuir al desarrollo de manuales y guías de atención de los eventos
+• Contribuir al desarrollo de manuales y guías de atención de los eventos
 sanitarios.
 
 c. Actividades
@@ -467,17 +467,17 @@ establecidas.
 
 Para ello se plantea:
 
- Fortalecer la estructura y gestión de las unidades veterinarias locales,
+• Fortalecer la estructura y gestión de las unidades veterinarias locales,
 mediante la articulación intersectorial e interinstitucional, así como con los
 agentes de la cadena productiva pecuaria, a nivel local,
- Actualización y mejoramiento de los recursos humanos vinculados a los
+• Actualización y mejoramiento de los recursos humanos vinculados a los
 sistemas de atención veterinaria local,
 
- Articular el funcionamiento de los sistemas de atención veterinaria como
+• Articular el funcionamiento de los sistemas de atención veterinaria como
 parte fundamental de Redes de Desarrollo local, en lo relacionado a los
 componentes de zoonosis y salud animal, en especial en las áreas de
 frontera,
- Implantar la realización de evaluaciones de los sistemas de atención
+• Implantar la realización de evaluaciones de los sistemas de atención
 veterinaria a nivel local, y contribuir a los procesos de participación,
 seguimiento y evaluación de los proyectos de desarrollo local.
 
@@ -522,16 +522,16 @@ en especial en el sector rural.
 
 a. Objetivo
 
- Fortalecer y consolidar la estrategia de prevención y erradicación
+• Fortalecer y consolidar la estrategia de prevención y erradicación
 continental de la FA, mediante la realización de Auditorías en todos los
 países del continente, en el marco de la iniciativa del GIEFA, desarrollando
 ciclos anuales de acuerdo a las prioridades establecidas en el Plan de
 Acción respectivo.
 
- Realizar el seguimiento del Plan de Acción del MERCOSUR Libre de Fiebre
+• Realizar el seguimiento del Plan de Acción del MERCOSUR Libre de Fiebre
 Aftosa, haciendo recomendaciones al CVP y al GIEFA, para apoyar la toma
 de decisiones hacia el logro de las metas.
- Asegurar la transparencia del proceso de erradicación de la FA y fortalecer
+• Asegurar la transparencia del proceso de erradicación de la FA y fortalecer
 los mecanismos de protección en las regiones y zonas libres de la
 enfermedad.
 

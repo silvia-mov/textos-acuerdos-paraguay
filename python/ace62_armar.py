@@ -49,7 +49,8 @@ DECRETO = "https://paraguay.justia.com/nacionales/decretos/decreto-1570-feb-24-2
 
 
 def texto(pdf):
-    return subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
+    t = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
+    return t.replace("\uf053", "Σ").replace("\uf0b3", "≥")  # la fuente Symbol de la fórmula del Anexo IV
 
 
 def une(s):

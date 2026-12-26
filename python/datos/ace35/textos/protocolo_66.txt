@@ -4386,7 +4386,7 @@ Modo de Suministro: 1) Suministro Transfronterizo 2) Consumo en el Exterior 3) P
  Modo de Suministro: 1) Suministro Transfronterizo 2) Consumo en el Exterior 3) Presencia Comercial          4) Movimiento de personas físicas
      SECTOR O                       Limitaciones al Acceso                        Limitaciones al Trato Nacional            Compromisos
     SUBSECTOR                           a los Mercados                                                                       Adicionales
-C.- Servicios de guías de      1) Ninguna                                    1) Ninguna
+C.- Servicios de guías de      1) Ninguna*                                    1) Ninguna
 Turismo (CCP 7472)             2) Ninguna                                     2) Ninguna
                                3) Ninguna                                     3) Ninguna
                                4) No consolidado, excepto para lo indicado en 4) No consolidado, excepto para lo indicado
@@ -4407,7 +4407,7 @@ servicios culturales (Excepto 3) Ninguna                                       3
 
 11. SERVICIOS DE TRANSPORTE
 
-     
+     *
          Según lo estipulado en la Ley de Turismo Nº 2828/05.
 
                                                                            Anexo 6.2-30

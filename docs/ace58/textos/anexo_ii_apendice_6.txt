@@ -412,7 +412,7 @@ NALADISA 96	Descripción	República del Perú
 51099000	De pelo fino		C2.c
 51099000	Excepto de pelo fino		B2
 
-51100000	Hilados de pelo ordinario o de crin (incluidos los hilados de crin entorchados), aunque estén acondicionados para la venta al por me­nor.
+51100000	Hilados de pelo ordinario o de crin (incluidos los hilados de crin entorchados), aunque estén acondicionados para la venta al por menor.
 51100000	Acondicionados para la venta al por menor		C2.c
 51100000	Excepto acondicionados para la venta al por menor		B2
 
