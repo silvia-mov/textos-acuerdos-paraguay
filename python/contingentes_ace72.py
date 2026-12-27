@@ -31,6 +31,8 @@ def main(carpeta):
             continue
         it = load_workbook(ruta, read_only=True)["Datos"].iter_rows(values_only=True)
         h = next(it)
+        # Desde el 26/12/2026 los Excel anuales tienen columnas limpias; se leen con los nombres de antes
+        h = [{"PAIS_PROC_DESTINO": "PAIS PROCEDENCIA/DESTINO", "KILO_NETO": "KILO NETO", "FOB_USD": "FOB DOLAR"}.get(c, c) for c in h]
         for r in it:
             r = dict(zip(h, r))
             g = grupo(r["POSICION"])
