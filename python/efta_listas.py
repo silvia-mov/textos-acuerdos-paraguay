@@ -44,7 +44,10 @@ def main():
         d = pd.read_excel(DATOS / arch, header=None, dtype=str).iloc[salto:, :len(cols)]
         d.columns = cols
         d = d.apply(lambda c: c.str.replace(r"\s+", " ", regex=True).str.strip())
-        d = d[d[cols[0]].notna() & d["CATEGORIA"].notna()].copy()       # solo las líneas con categoría (no los títulos)
+        # las líneas con categoría (no los títulos) y las dos de harina de soja de Noruega (2304001x y 2304001y), que traen arancel sin categoría
+        sin = d["CATEGORIA"].isna() & d[cols[0]].str.contains(r"^\d{7,8}[xy]?$", na=False) & d[cols[3]].notna()
+        assert list(d.loc[sin, cols[0]]) == (["2304001x", "2304001y"] if "noruega" in nombre else []), nombre
+        d = d[d[cols[0]].notna() & (d["CATEGORIA"].notna() | sin)].copy()
         corregir(d, nombre)
         d.to_csv(sal / f"{nombre}.csv", index=False, encoding="utf-8-sig")
         print(nombre, len(d), d["CATEGORIA"].value_counts().head(6).to_dict())

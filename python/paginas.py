@@ -1229,7 +1229,7 @@ window.PRODUCTOS = {archivo: "preferencias.json",
                     "firmado en 2025, en español: 16 capítulos, anexos y listas.",
         h1="El acuerdo del MERCOSUR con la <em>EFTA</em>, completo y en un solo lugar",
         lead="El texto del Acuerdo de Libre Comercio con Islandia, Liechtenstein, Noruega y Suiza, en la traducción al español que el Poder Ejecutivo envió al Congreso de Paraguay. "
-             "Para Paraguay todavía no está vigente: el proyecto de ley que lo aprueba sigue en el Senado (consulta del 24/12/2026).",
+             "Para Paraguay todavía no está vigente: el proyecto de ley que lo aprueba sigue en el Senado (consulta del 27/12/2026).",
         kpis=[("65", "documentos: 16 capítulos, 19 anexos con sus apéndices y 2 actas de entendimiento"),
               ("34", "indicaciones geográficas de Paraguay protegidas en Suiza y Liechtenstein"),
               ("Pendiente", "la entrada en vigor para Paraguay")],
@@ -1237,16 +1237,19 @@ window.PRODUCTOS = {archivo: "preferencias.json",
                ("16/09/2025", "Firma del Acuerdo en Río de Janeiro.", False),
                ("14/08/2026", "El Poder Ejecutivo envía el Acuerdo al Senado paraguayo (Mensaje N° 406, expediente S-2603906).", True),
                ("16/09/2026", "La Comisión de Relaciones Exteriores del Senado dictamina a favor (antes, el 25/08, la de Economía). En diciembre de 2026 sigue sin votarse en el plenario.", True),
-               ("01/10/2026", "Entra en vigor entre Brasil e Islandia.", False),
-               ("01/11/2026", "Entra en vigor entre Uruguay y Noruega.", False)],
+               ("01/10/2026", "Entra en vigor para Brasil y para Islandia.", False),
+               ("01/11/2026", "Entra en vigor para Uruguay y para Noruega.", False)],
         disposiciones=[
             ("Paraguay", "guarda un original y coordina al MERCOSUR", "Noruega es el depositario. El otro ejemplar original se archiva en Paraguay, que coordina las acciones de los Estados del MERCOSUR.", "Capítulo 16, Artículo 16.6"),
             ("País por país", "cómo entra en vigor", "Rige desde el primer día del tercer mes después de que al menos un Estado de la AELC y uno del MERCOSUR depositen su ratificación; para los demás, desde el tercer mes después de su propio depósito. También se puede aplicar de forma provisional.", "Capítulo 16, Artículo 16.5"),
             ("34", "indicaciones geográficas de Paraguay", "Suiza y Liechtenstein protegen 34 nombres paraguayos, entre ellos Ñanduti de Itaugua, Caña Paraguaya, Chipa de Coronel Bogado, Carne del Paraguay y Melaza de Caña Paraguaya.", "Anexo XVII, Apéndice, Adjunto I, sección C"),
             ("Maní y azúcar", "trato de Suiza solo para Paraguay", "Suiza libera de arancel el maní para siembra (1202.3000) únicamente a Paraguay. En azúcar de caña (1701.1300 y 1701.1400) le da un trato no menos favorable que el de su Sistema Generalizado de Preferencias, mientras Paraguay sea beneficiario.", "Anexo V, lista de compromisos de Suiza"),
-            ("El más bajo", "arancel que se cobra", "Al importar, el MERCOSUR aplica el más bajo entre el arancel de nación más favorecida y el de la lista del Acuerdo.", "Anexo II, Artículo 1, párrafo 4")],
+            ("El más bajo", "arancel que se cobra", "Al importar, el MERCOSUR aplica el más bajo entre el arancel de nación más favorecida y el de la lista del Acuerdo.", "Anexo II, Artículo 1, párrafo 4"),
+            ("3 años", "para activar las compras públicas", "La cobertura en contratación pública entre Paraguay y la AELC se aplica solo si Paraguay notifica su consentimiento dentro de los 3 años desde la entrada en vigor. Paraguay se reserva un margen de preferencia de 20% en el precio para bienes y servicios nacionales durante 20 años.", "Anexo XVIII, notas de Paraguay"),
+            ("Aduanas", "dos excepciones para Paraguay", "No se aplica a Paraguay ni a Uruguay la regla que impide exigir agentes de aduanas. La que impide exigir la legalización de facturas y certificados tampoco se aplica a Paraguay, siempre que use sus normas sin discriminar.", "Anexo VI, Artículos 10 y 13, notas 4 y 5")],
         productos=BUSCA.format(texto="Lo que prevé el Acuerdo para cada producto cuando rija para Paraguay. El año cero es el de la entrada en vigor. Los códigos son los de cada país: MERCOSUR (NCM 2025), Islandia, Noruega y Suiza. "
-                               "Noruega y Suiza anotan casi todos los productos industriales por capítulo entero, no por código.", ej="1201, maní, azúcar, 0202"),
+                               "Islandia, Noruega y Suiza anotan casi todos los productos industriales por capítulo o partida, no por código. "
+                               "Si el Acuerdo entra en vigor a mitad de año, el primer cupo se reduce en proporción (Anexos II, IV y V).", ej="1201, maní, azúcar, 0202"),
         script="""<script>
 window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Producto", "Quién da la preferencia", "Qué prevé el Acuerdo"],
   fila: r => [r[0], esc(r[1]), esc(r[3]), esc(r[4])]};
@@ -1255,7 +1258,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
         grupos=["Acuerdo", "Reglas de origen", "Listas arancelarias", "Otros anexos", "Servicios", "Inversiones", "Actas de entendimiento"],
         descargas=[("Anexo II: lo que el MERCOSUR otorga a la AELC (10.504 líneas NCM 2025, con la base arancelaria de Paraguay)", "tablas/anexo_ii_mercosur_otorga_a_la_aelc"),
                    ("Anexo III: lo que Islandia otorga al MERCOSUR (2.415 líneas)", "tablas/anexo_iii_islandia_otorga_al_mercosur"),
-                   ("Anexo IV: lo que Noruega otorga al MERCOSUR (1.722 líneas)", "tablas/anexo_iv_noruega_otorga_al_mercosur"),
+                   ("Anexo IV: lo que Noruega otorga al MERCOSUR (1.724 líneas)", "tablas/anexo_iv_noruega_otorga_al_mercosur"),
                    ("Anexo V: lo que Suiza y Liechtenstein otorgan al MERCOSUR (2.094 líneas)", "tablas/anexo_v_suiza_otorga_al_mercosur")],
         nota_docs="Textos en español del expediente del Senado, en versión digital (sin OCR). Cada documento dice cómo se comprobó. Ante cualquier duda, vale el original en inglés.",
         nota_pdf='Los PDF están en el <a href="https://silpy.congreso.gov.py/web/expediente/157989">expediente S-2603906</a> del Congreso (SILpy). '
@@ -1267,7 +1270,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "Los textos salen del Word, sin OCR, y coinciden palabra por palabra con los PDF. Las cifras se compararon además con el original en inglés.</p>"
              "<p>Las <b>listas arancelarias</b> (Anexos II a V) salen de las planillas Excel del mismo expediente y se compararon línea por línea con las del original en inglés que publica Brasil en <b>Siscomex</b>. "
              "La planilla de Noruega había perdido el cero inicial de los códigos y tenía cuatro porcentajes guardados como fracción; la de Islandia, un código mal escrito, y la de Suiza, dos aranceles sin la coma decimal: "
-             "se corrigieron según el original. Las tablas guardan solo las líneas con categoría de desgravación (sin los títulos de capítulo y partida).</p>"
+             "se corrigieron según el original. Las tablas guardan las líneas con categoría de desgravación (sin los títulos de capítulo y partida) y dos de residuos de soja de Noruega (2304.001x y 2304.001y), que en el original traen el arancel con la categoría en blanco.</p>"
              "<p>En los cuadros de servicios e inversiones, cada fila va en un renglón, con las columnas separadas por una barra vertical. "
              "Las fechas de la línea de tiempo y el estado de vigencia son los que publica la AELC (EFTA).</p>"),
     dict(
@@ -1283,7 +1286,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
               ("2.880", "líneas en las que el arancel de partida de Paraguay es menor que el de Brasil"),
               ("10.000 t", "de azúcar para refinar que Paraguay puede vender a la Unión Europea sin arancel")],
         linea=[("17/01/2026", "Firma del Acuerdo en Asunción.", False),
-               ("30/03/2026", "Se promulga y publica la Ley N° 7.634, que lo aprueba en Paraguay.", True),
+               ("30/03/2026", "Se promulga y publica la Ley N° 7.634, que lo aprueba en Paraguay (Gaceta Oficial N° 77).", True),
                ("13/04/2026", "El Grupo Mercado Común regula la gestión de los cupos (Resolución GMC N° 03/26).", False),
                ("01/05/2026", "Empieza la aplicación provisional.", True)],
         disposiciones=[
@@ -1292,9 +1295,13 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
             ("1.500 t", "de carne de cerdo", "Además del cupo del MERCOSUR, Paraguay tiene 1.500 toneladas por año libres de arancel.", "Anexo 2-A, sección B, punto 4, letra b)"),
             ("2 años", "sin subas para 4 líneas", "La Unión Europea no sube los aranceles de 2017 a cuatro productos de Paraguay, entre ellos las preparaciones a base de yerba mate.", "Artículo 2.4, apartado 5"),
             ("10 años", "para eliminar las tasas consulares", "Las formalidades consulares se eliminan en 3 años; Paraguay tiene 10.", "Artículo 2.6, apartado 3 y nota"),
-            ("3 años", "para activar las compras públicas", "La cobertura de Paraguay en contratación pública se aplica solo si Paraguay notifica su consentimiento a la Unión Europea en un plazo de 3 años.", "Anexo 12-D, nota")],
+            ("3 años", "para activar las compras públicas", "La cobertura de Paraguay en contratación pública se aplica solo si Paraguay notifica su consentimiento a la Unión Europea en un plazo de 3 años.", "Anexo 12-D, nota"),
+            ("8 años", "con otro límite de origen en 17 subpartidas", "Autopartes, guarniciones de fricción, partes de motores de explosión, limpiaparabrisas, cables y partes de asientos de Paraguay pueden llevar hasta 55% de materiales no originarios; el límite general de esas líneas es 50%.", "Anexo 3-B, notas 1 a 6"),
+            ("Salvaguardias", "excepción para Paraguay", "Si la Unión Europea aplica una salvaguardia bilateral al MERCOSUR en conjunto, Paraguay queda exento, salvo que la investigación demuestre que sus importaciones también causan el daño. Lo mismo rige para las provisionales y para vehículos.", "Artículos 9.5 y 9.15; Anexo 9-A, artículos 4 y 14"),
+            ("6 meses", "de transición en medidas sanitarias", "Si Paraguay identifica dificultades con una medida sanitaria o fitosanitaria propuesta por la Unión Europea, puede pedir consultas sobre condiciones alternativas, asistencia técnica o un período de 6 meses, prorrogable por otros 6.", "Artículo 6.19")],
         productos=BUSCA.format(texto="Los cronogramas del Acuerdo, con el arancel del que parte cada producto. El año cero es el de inicio de la aplicación. "
-                               "Los códigos son los de cada lista: NC 2013 en la Unión Europea y NCM 2012 en el MERCOSUR. Si el código cambió, también se encuentra con el de 2026.", ej="0202, stevia, yerba mate, 6109"),
+                               "Los códigos son los de cada lista: NC 2013 en la Unión Europea y NCM 2012 en el MERCOSUR. Si el código cambió, también se encuentra con el de 2026. "
+                               "En 2026 los cupos anuales rigen en proporción a los meses que van desde el 1 de mayo (Anexo 2-A, sección A, apartado 9).", ej="0202, stevia, yerba mate, 6109"),
         script="""<script>
 window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Producto", "Quién da la preferencia", "Arancel de partida", "Qué prevé el cronograma"],
   codigos: r => [r[0], ...r[5]],
@@ -1308,18 +1315,18 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
                    ("Cronograma de la Unión Europea con los códigos de 2026 (9.791 líneas)", "tablas/cronograma_ue_codigos_2026"),
                    ("Cronograma del MERCOSUR con los códigos de 2026 (10.728 líneas)", "tablas/cronograma_mercosur_codigos_2026")],
         nota_docs="Textos del Diario Oficial de la Unión Europea en español, con texto digital (sin OCR). Ante cualquier duda, vale el original.",
-        nota_pdf='El original es el <a href="https://eur-lex.europa.eu/eli/agree_internation/2026/184/oj/spa">Diario Oficial de la Unión Europea L 2026/184</a> del 27/02/2026. La fecha de promulgación de la Ley es la de la Biblioteca y Archivo Central del Congreso (BACN). Paraguay publicó el texto completo con la Ley N° 7.634 en la Gaceta Oficial N° 77 del 30/03/2026 (cuatro partes, 3.698 páginas).',
+        nota_pdf='El original es el <a href="https://eur-lex.europa.eu/eli/agree_internation/2026/184/oj/spa">Diario Oficial de la Unión Europea L 2026/184</a> del 27/02/2026. La fecha de promulgación de la Ley es la de la Biblioteca y Archivo Central del Congreso (BACN). Paraguay publicó el texto completo con la <a href="https://www.gacetaoficial.gov.py/index/detalle_publicacion/94976">Ley N° 7.634</a> en la Gaceta Oficial N° 77 del 30/03/2026 (cuatro partes, 3.698 páginas).',
         fuente_pie="Diario Oficial de la Unión Europea, L 2026/184 (27/02/2026), en español; Acuerdo Interino de Comercio, versión firmada en español (EU/MERCOSUR/ITA/es); versión en portugués (Siscomex); Ley N° 7.634/2026 (BACN); Resolución GMC N° 03/26",
         como="<p>El español es una de las lenguas auténticas del Acuerdo. Los textos y los dos cronogramas salen del <b>Diario Oficial de la Unión Europea</b>, en su edición digital en español, "
              "y se compararon palabra por palabra con la versión firmada (documentos EU/MERCOSUR/ITA/es). Las notas al pie van al final de cada documento.</p>"
              "<p>Los códigos, los aranceles de partida y las categorías de los <b>cronogramas</b> se compararon además con la versión en portugués que publica Brasil en <b>Siscomex</b>. "
-             "Hay dos diferencias, señaladas en la última columna de la tabla del MERCOSUR: en 0102.29.11 el español pone 42 como arancel de partida de Argentina y Brasil, y el portugués, 2; "
+             "Hay dos diferencias, señaladas en la última columna de la tabla del MERCOSUR: en 0102.29.11 el español pone 42 como arancel de partida de Brasil y Paraguay, y el portugués, 2; "
              "y el código 0102.39.11 está impreso con dos cifras de más en el español.</p>"
              "<p>En el cronograma del MERCOSUR, cada país tiene su propio tipo básico (el arancel desde el que se desgrava) y una categoría común. "
              "Las fechas de firma y de aplicación provisional son las de la Resolución GMC N° 03/26.</p>"
              "<p>Los <b>códigos de 2026</b> salen de las planillas que publica Brasil para <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/acordo-mercosul-ue/preferencias-tarifarias-na-exportacao-nc\">exportar</a> "
              "e <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/acordo-mercosul-ue/preferencias-tarifarias-na-importacao-ncm\">importar</a>, que unen cada código actual con el del cronograma. "
-             "Son de ayuda, no parte del Acuerdo: cuando la categoría de la planilla no coincide con la del cronograma, la tabla muestra las dos. La planilla del MERCOSUR es la que usa Brasil; el arancel de partida de Paraguay se tomó del cronograma oficial.</p>"),
+             "Son de ayuda, no parte del Acuerdo: cuando la categoría de la planilla no coincide con la del cronograma, la tabla y el buscador muestran las dos. La planilla del MERCOSUR es la que usa Brasil; el arancel de partida de Paraguay se tomó del cronograma oficial.</p>"),
     dict(
         carpeta="singapur", sigla="Ley N° 7.522/2025", nombre="MERCOSUR–Singapur", socio="Singapur",
         titulo="Acuerdo de Libre Comercio MERCOSUR–Singapur: texto completo y listas",

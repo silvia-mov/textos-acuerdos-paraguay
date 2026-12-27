@@ -14,8 +14,20 @@ TABLAS = RAIZ / "docs" / "efta" / "tablas"
 UNIDAD = {"Por 100 kg de peso bruto": "por 100 kg", "Cada uno": "por unidad"}
 
 
-def mercosur(c, base, nota):
-    base = "" if base in ("", "-") else f". Arancel de base de Paraguay: {base.replace('.', ',')}%"
+CHOCOLATE = "rebaja dentro de un cupo de {} toneladas el año 0, que sube cada año hasta {} desde el año 9; la rebaja va de 40% el año 0 a 100% desde el año 9"
+CUPOS = {"TRQ-CE": "libre de arancel dentro de un cupo de 990 toneladas por año, para todos los quesos de la lista juntos",
+         "TRQ-IF": "libre de arancel dentro de un cupo de 50 toneladas por año, para 1901.10.10, 1901.10.20 y 1901.10.90 juntos",
+         "TRQ-WN": "mitad del arancel dentro de un cupo de 10.000 litros el año 0, que sube 10.000 litros por año hasta 100.000 desde el año 9",
+         "TRQ-WC": CHOCOLATE.format("375,41", "1.119,89"), "TRQ-CH 1": CHOCOLATE.format("0,75", "1,25"), "TRQ-CH 2": CHOCOLATE.format("10,34", "28,80"),
+         "TRQ-CH 3": CHOCOLATE.format("201,21", "466,30") + ", para 1806.31.10 y 1806.31.20 juntos",
+         "TRQ-CH 4": CHOCOLATE.format("3.579,23", "10.340,00") + ", para 1806.32.10 y 1806.32.20 juntos", "TRQ-CH 5": CHOCOLATE.format("1.457,34", "4.067,64")}
+SOJA = {"2304001x": "Tortas y demás residuos sólidos de la extracción del aceite de soja (soya), para la alimentación animal: para alimento para peces",
+        "2304001y": "Tortas y demás residuos sólidos de la extracción del aceite de soja (soya), para la alimentación animal: los demás"}
+
+
+def mercosur(cod, c, base, nota):
+    cero = base == "0" and c not in ("0", "E")
+    base = "" if base in ("", "-") else f". Arancel de base de Paraguay: {base.replace('.', ',')}%" + (", ya parte de cero" if cero else "")
     c = c.replace("(*)", "")
     m = re.fullmatch(r"FP(\d+)%Y(\d+)", c)
     if c == "0":
@@ -27,9 +39,11 @@ def mercosur(c, base, nota):
     elif c == "E":
         t = "excluido: sin rebaja"
     else:
-        assert c.startswith("TRQ"), c
-        t = f"rebaja dentro de un cupo ({c}, ver el Anexo II)"
-    return t + base + (". Tiene una nota en la tabla" if nota else "")
+        t = CUPOS[c] + ". El cupo es de todo el MERCOSUR; fuera de él no hay compromiso"
+        nota = ""                                # la nota de estas líneas dice eso mismo
+    if cod == "2106.90.30":
+        t += ". Los productos de aceite de pescado con omega 3 quedan libres desde la entrada en vigor (Anexo II, nota 2)"
+    return t + base + (f". Nota de la lista: {nota}" if nota else "")
 
 
 def suiza(u, a, menos, esp):
@@ -55,7 +69,8 @@ def noruega(a, e):
         return "producto agrícola procesado: el arancel lo publica Noruega (Anexo IV, Artículo 2)"
     if len(a) > 30:
         return a if a == e else f"{a} {e}"
-    return " o ".join(x for x in (a, re.sub(r"^([\d,]+)", r"\1 coronas por kg", e)) if x and x != "-") or "ver la tabla"
+    e = re.sub(r"^([\d,]+)( S$)?", lambda m: f"{m[1]} coronas por {'pieza' if m[2] else 'kg'}", e)      # S: por pieza (encabezado del Anexo IV)
+    return " o ".join(x for x in (a, e) if x and x != "-") or "ver la tabla"
 
 
 def islandia(a, e):
@@ -76,12 +91,12 @@ def revisar():
     limpio = lambda x: re.sub(r"^[-\s]+", "", x)
     f = []
     d = leer(TABLAS / "anexo_ii_mercosur_otorga_a_la_aelc.csv")
-    f += [[c, limpio(x), 1, "Paraguay a los países de la EFTA", mercosur(k, b, n)]
+    f += [[c, limpio(x), 1, "Paraguay a los países de la EFTA", mercosur(c, k, b, n)]
           for c, x, k, b, n in zip(d.NCM_2025, d.DESCRIPCION, d.CATEGORIA, d.BASE_PARAGUAY, d.COMENTARIOS)]
     d = leer(TABLAS / "anexo_iii_islandia_otorga_al_mercosur.csv")
     f += [[c, limpio(x), 0, "Islandia a Paraguay", islandia(a, b)] for c, x, a, b in zip(d.iloc[:, 0], d.DESCRIPCION, d.AD_VALOREM_PCT, d.ESPECIFICO_ISK)]
     d = leer(TABLAS / "anexo_iv_noruega_otorga_al_mercosur.csv")
-    f += [[re.sub(r"^(\d{4})(\d{3,4}[xy]?)$", r"\1.\2", c), limpio(x), 0, "Noruega a Paraguay", noruega(a, b)]
+    f += [[re.sub(r"^(\d{4})(\d{3,4}[xy]?)$", r"\1.\2", c), SOJA.get(c, limpio(x)), 0, "Noruega a Paraguay", noruega(a, b)]
           for c, x, a, b in zip(d.iloc[:, 0], d.DESCRIPCION, d.ARANCEL_AD_VALOREM, d.ARANCEL_ESPECIFICO)]
     d = leer(TABLAS / "anexo_v_suiza_otorga_al_mercosur.csv")
     f += [[c, limpio(x), 0, "Suiza y Liechtenstein a Paraguay", suiza(u, a, m, s)]

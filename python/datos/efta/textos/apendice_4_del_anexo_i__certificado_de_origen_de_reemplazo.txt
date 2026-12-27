@@ -14,9 +14,9 @@ Fecha de ingreso de los bienes en el depósito aduanero
 
 6. Detalles de transporte | 7. Factura comercial / Número: Fecha:
 
-8. N. / o / de orden | 9. Número de posición arancelaria | 10. Descripción de los bienes | 11. Peso neto o cantidad neta | 12. Valor FOB en dólares | 13. Depósito aduanero y número de stock
+8. N.º de orden | 9. Número de posición arancelaria | 10. Descripción de los bienes | 11. Peso neto o cantidad neta | 12. Valor FOB en dólares | 13. Depósito aduanero y número de stock
 
-N. / o / de orden | 14. Criterio de origen (de conformidad con el Certificado de Origen que lo ampara)
+N.º de orden | 14. Criterio de origen (de conformidad con el Certificado de Origen que lo ampara)
 
 15. Observaciones
 

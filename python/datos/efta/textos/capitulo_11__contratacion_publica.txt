@@ -320,13 +320,13 @@ Listas de uso múltiple
 
 (b) si el anuncio se publica por medios electrónicos, sea accesible de manera permanente en un medio adecuado de los enunciados en el Apéndice 7 del Anexo XVIII (Contratación Pública).
 
-1. cuando el período de validez de una lista de uso múltiple sea de tres años o menos, la entidad contratante podrá publicar el anuncio una sola vez, al comienzo del período de validez de la lista, a condición de que el anuncio:
+2. cuando el período de validez de una lista de uso múltiple sea de tres años o menos, la entidad contratante podrá publicar el anuncio una sola vez, al comienzo del período de validez de la lista, a condición de que el anuncio:
 
 (a) indique el período de validez y que no se publicarán nuevos anuncios; y
 
 (b) se publique por un medio electrónico y sea accesible en forma continua durante el período de su validez.
 
-1. El anuncio mencionado en el párrafo 1 incluirá:
+3. El anuncio mencionado en el párrafo 1 incluirá:
 
 (a) una descripción de los bienes o servicios, o de las categorías de los mismos, para los que podrá utilizarse la lista;
 
@@ -338,9 +338,9 @@ Listas de uso múltiple
 
 (e) en la medida de lo posible, una indicación de que la lista podrá ser utilizada para las contrataciones alcanzadas por el presente Acuerdo, salvo que dicha indicación esté disponible públicamente a través de la información publicada en virtud del Artículo 11.11 (Información sobre el sistema de contratación).
 
-1. La entidad contratante permitirá que los proveedores soliciten su inclusión en una lista de uso múltiple en todo momento, e incorporará en dicha lista a todos los proveedores calificados, en un plazo razonablemente breve.
+4. La entidad contratante permitirá que los proveedores soliciten su inclusión en una lista de uso múltiple en todo momento, e incorporará en dicha lista a todos los proveedores calificados, en un plazo razonablemente breve.
 
-2. Cuando un proveedor no incluido en una lista de uso múltiple presente una solicitud de participación en una contratación basada en una lista de uso múltiple junto con todos los documentos requeridos al respecto, dentro del plazo establecido en el Apéndice 8 del Anexo XVIII (Contratación Pública), la entidad contratante examinará la solicitud. La entidad contratante no dejará de considerar al proveedor para la contratación alegando falta de tiempo para examinar la solicitud, a menos que, en casos excepcionales, debido a la complejidad de la contratación, la entidad no pueda completar el examen de la solicitud dentro del plazo establecido para la presentación de las ofertas.
+5. Cuando un proveedor no incluido en una lista de uso múltiple presente una solicitud de participación en una contratación basada en una lista de uso múltiple junto con todos los documentos requeridos al respecto, dentro del plazo establecido en el Apéndice 8 del Anexo XVIII (Contratación Pública), la entidad contratante examinará la solicitud. La entidad contratante no dejará de considerar al proveedor para la contratación alegando falta de tiempo para examinar la solicitud, a menos que, en casos excepcionales, debido a la complejidad de la contratación, la entidad no pueda completar el examen de la solicitud dentro del plazo establecido para la presentación de las ofertas.
 
 Artículo 11.17
 
