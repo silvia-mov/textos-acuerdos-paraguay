@@ -76,7 +76,7 @@
 1105.20.10,Pellets made from pieces of potatoes,25,25,,,
 1106.20.00,Of sago or of roots or tubers of heading 07.14,100,100,,,
 1107.10.90,Other,100,100,,,
-1201.00.00,"Soya beans, whether or not broken",25,25,10.000 t,"Margin of preference applicable to Paraguay and Uruguay only, within the confines of TRQ’s of 10 000 tons to Paraguay and 6 000 tons to Uruguay.",
+1201.00.00,"Soya beans, whether or not broken",25,25,10.000 t por año,"Margin of preference applicable to Paraguay and Uruguay only, within the confines of TRQ’s of 10 000 tons to Paraguay and 6 000 tons to Uruguay.",
 1205.10.00,Low erucic acid rape or colza seeds,25,25,,,
 1205.90.00,Other,25,25,,,
 1209.21.00,Lucerne (alfalfa) seed,100,100,,,
@@ -89,10 +89,10 @@
 1302.39.20,Modified,25,25,,,
 1502.00.00,"Fats of bovine animals, sheep or goats (excluding those of heading No. 15.03)",100,100,,,
 1503.00.00,"Lard stearin, lard oil, oleostearin, oleo-oil and tallow oil, not emulsified or mixed or otherwise prepared",25,25,,,
-1507.10.00,Soy bean oil,25,25,5.000 t,"Margin of preference to Paraguay only, within the confines of a TRQ of 5000 tons.",
+1507.10.00,Soy bean oil,25,25,5.000 t por año,"Margin of preference to Paraguay only, within the confines of a TRQ of 5000 tons.",
 1511.10.00,Crude oil,25,25,,,
 1511.90.00,Other,25,25,,,
-1512.11.00,Sunflower oil,25,25,4.000 t,"Margin of preference to Paraguay only, within the confines of a TRQ of 4000 tons.",
+1512.11.00,Sunflower oil,25,25,4.000 t por año,"Margin of preference to Paraguay only, within the confines of a TRQ of 4000 tons.",
 1513.11.00,Crude oil,25,25,,,
 1513.21.00,Crude oil,50,50,,,
 1513.29.00,Other,50,50,,,
@@ -569,7 +569,7 @@
 7412.10.90,Other,100,100,,,
 7413.00.90,Other,100,100,,,
 7419.99.90,Other,50,50,,,
-7604.29.15,"Bars and rods; of a maximum cross-sectional dimension exceeding 7,5 mm but not exceeding 160 mm",100,100,,,La lista publicada por Brasil dice 50
+7604.29.15,"Bars and rods; of a maximum cross-sectional dimension exceeding 7,5 mm but not exceeding 160 mm",50,50,,,La publicación uruguaya dice 100; el texto en inglés que publica la aduana de Sudáfrica (SARS) y la lista de Brasil dicen 50
 7604.29.90,Other,100,100,,,
 7605.11.90,Other,100,100,,,
 7605.21.00,Of which the maximum cross- sectional dimension exceeds 7mm,100,100,,,
@@ -701,7 +701,7 @@
 8418.99.20,"Other, for household refrigerators or freezers",50,50,,,
 8418.99.30,"Other, for display counters, cabinets, show-cases or the like",50,50,,,
 8418.99.90,Other,100,100,,,
-8419.11.10,Domestic type,100,100,,,La lista publicada por Brasil dice 10
+8419.11.10,Domestic type,10,10,,,La publicación uruguaya dice 100; el texto en inglés que publica la aduana de Sudáfrica (SARS) y la lista de Brasil dicen 10
 8419.11.20,Non-domestic type,100,100,,,
 8419.19.10,Domestic type,10,10,,,
 8419.60.00,Machinery for liquefying air or other gasses,100,100,,,
@@ -905,7 +905,7 @@
 8535.90.10,Switch cover plates; apparatus connectors,10,10,,,
 8535.90.90,Other,50,50,,,
 8536.10.00,Fuses,100,100,,,
-6536.20.15,"With casings of plastics or other insulating material, with a current rating not exceeding 800 A",10,10,,,La lista publicada por Brasil dice 8536.20.15
+8536.20.15,"With casings of plastics or other insulating material, with a current rating not exceeding 800 A",10,10,,,La publicación uruguaya dice 6536.20.15; el texto en inglés que publica la aduana de Sudáfrica (SARS) y la lista de Brasil dicen 8536.20.15
 8536.20.90,Other,100,100,,,
 8536.30.10,"Identifiable for use solely or principally with radio, radar, television, radio-telegraphic or radio-telephonic apparatus",50,50,,,
 8536.30.30,"Switch fuses, for a voltage of less than 500 V",50,50,,,

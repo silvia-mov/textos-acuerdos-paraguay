@@ -1,25 +1,39 @@
 """Revisión del acuerdo MERCOSUR–SACU: textos digitales comprobados con la Ley N° 4.560/2012, listas de preferencias
-(Anexos I y II) y requisitos específicos de origen (Apéndice II). Los datos están en python/datos/sacu/ (ver revision_comun.py).
+(Anexos I y II) y requisitos específicos de origen (Apéndice II). A las tres listas les agrega la partida y la subpartida en español
+(datos/sacu/partidas_es_sa2007.csv y partidas_es_sa2017.csv). Los datos están en python/datos/sacu/ (ver revision_comun.py).
 
 Lo llama sacu_armar.py al final; también se puede correr solo, sobre lo ya publicado:
     python python/sacu_revision.py
 """
+from csv_a_excel import convertir
+from israel_revision import rubro
 from revision_comun import RAIZ, aplicar, guardar_preferencias, leer
 
-# Traducción de esta página, solo para el buscador: productos de la lista de la SACU con un trato propio para Paraguay
-TRADUCCION = {"0202.30.00": "carne bovina congelada, deshuesada", "1001.10.00": "trigo duro", "1201.00.00": "soja", "1507.10.00": "aceite de soja",
-              "1512.11.00": "aceite de girasol", "6103.22.00": "conjuntos de algodón para hombres o niños, de punto", "6103.42.00": "pantalones de algodón para hombres o niños, de punto",
-              "6104.42.00": "vestidos de algodón, de punto", "6105.10.00": "camisas de algodón para hombres o niños, de punto"}
+
+def con_rubro(tabla, codigo, partidas):
+    """Agrega RUBRO_ES a una lista ya publicada y vuelve a hacer su Excel."""
+    es = {r.CODIGO: r.DESCRIPCION for r in leer(RAIZ / "python" / "datos" / "sacu" / f"{partidas}.csv").itertuples()}
+    p = RAIZ / "docs" / "sacu" / "tablas" / f"{tabla}.csv"
+    d = leer(p)
+    d["RUBRO_ES"] = [rubro(es, c.replace(".", "")) for c in d[codigo]]
+    assert d.RUBRO_ES.ne("").all()
+    d.to_csv(p, index=False, encoding="utf-8-sig")
+    convertir(p)
+    return d
+
+
+def producto(r, descripcion):
+    """Partida › subpartida › descripción de la lista, sin repetir la última."""
+    return r.RUBRO_ES if r.RUBRO_ES.split(" › ")[-1].lower() == descripcion.lower() else f"{r.RUBRO_ES} › {descripcion}"
 
 
 def revisar():
     aplicar("sacu")
-    t = RAIZ / "docs" / "sacu" / "tablas"
-    recibe, da = leer(t / "anexo_ii_sacu_otorga_al_mercosur.csv"), leer(t / "anexo_i_mercosur_otorga_a_sacu_ncm_2019.csv")
-    assert set(TRADUCCION) <= set(recibe.CODIGO_SACU_2007)
-    filas = [[r.CODIGO_SACU_2007, r.DESCRIPCION_EN + (f" ({TRADUCCION[r.CODIGO_SACU_2007]})" if r.CODIGO_SACU_2007 in TRADUCCION else ""), 0,
-              r.PREFERENCIA_PARAGUAY, r.CUPO_PARAGUAY, r.NOTA_ANEXO_EN] for r in recibe.itertuples()]
-    filas += [[r.NCM_2019, r.DESCRIPCION, 1, "" if r.PREFERENCIA_PARAGUAY == "0" else r.PREFERENCIA_PARAGUAY, "", r.NOTA] for r in da.itertuples()]
+    con_rubro("anexo_i_mercosur_otorga_a_sacu", "NCM_2007", "partidas_es_sa2007")
+    recibe = con_rubro("anexo_ii_sacu_otorga_al_mercosur", "CODIGO_SACU_2007", "partidas_es_sa2007")
+    da = con_rubro("anexo_i_mercosur_otorga_a_sacu_ncm_2019", "NCM_2019", "partidas_es_sa2017")
+    filas = [[r.CODIGO_SACU_2007, producto(r, r.DESCRIPCION_EN), 0, r.PREFERENCIA_PARAGUAY, r.CUPO_PARAGUAY, r.NOTA_ANEXO_EN] for r in recibe.itertuples()]
+    filas += [[r.NCM_2019, producto(r, r.DESCRIPCION), 1, "" if r.PREFERENCIA_PARAGUAY == "0" else r.PREFERENCIA_PARAGUAY, "", r.NOTA] for r in da.itertuples()]
     guardar_preferencias("sacu", filas)
 
 

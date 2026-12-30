@@ -954,7 +954,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 2007", "P
         h1="El acuerdo del MERCOSUR con la <em>Unión Aduanera de África del Sur</em>, completo y en un solo lugar",
         lead="El texto del Acuerdo y sus 7 anexos, que Paraguay aprobó por la Ley N° 4.560/2012, y la preferencia de cada producto entre Paraguay y la SACU. "
              "La SACU reúne a Sudáfrica, Botsuana, Lesoto, Namibia y Esuatini (antes Suazilandia).",
-        kpis=[("1.059", "productos en los que la SACU da una preferencia a Paraguay (467 con 100%)"),
+        kpis=[("1.059", "productos en los que la SACU da una preferencia a Paraguay (465 con 100%)"),
               ("1.038", "productos en los que Paraguay da una preferencia a la SACU (764 con 100%)"),
               ("15/12/2008", "firmado por el MERCOSUR en Salvador (Brasil); la SACU firmó en Maseru (Lesoto) el 3/4/2009"),
               ("23/01/2012", "promulgada la Ley N° 4.560, que lo aprueba en Paraguay"),
@@ -964,18 +964,20 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 2007", "P
                ("3/4/2009", "Firma de la SACU en Maseru (Lesoto).", False),
                ("6/12/2011", "El Congreso paraguayo sanciona la ley que lo aprueba.", True),
                ("23/01/2012", "Se promulga la Ley N° 4.560 (publicada el 25/01/2012).", True),
-               ("01/04/2016", "Entra en vigor: 30 días después de la última notificación de ratificación (Artículo 36).", False),
-               ("2026", "Primeras ventas de Paraguay a Sudáfrica con la preferencia según la DNIT.", True)],
+               ("01/04/2016", "Entra en vigor: 30 días después de la última notificación de ratificación (Artículo 36).", False)],
         disposiciones=[
             ("Depósito", "Paraguay guarda el Acuerdo por el MERCOSUR", "El Gobierno de Paraguay es el depositario por el MERCOSUR y, con la Secretaría de la SACU, notifica la fecha de entrada en vigor.", "Acuerdo, Artículos 40 y 41"),
-            ("Soja, carne y aceites", "cupos propios de Paraguay", "La SACU rebaja 25% del arancel dentro de cupos para Paraguay: soja (10.000 t), aceite de soja (5.000 t), aceite de girasol (4.000 t) y carne bovina deshuesada congelada (250 t por año).", "Anexo II"),
+            ("Soja, carne y aceites", "cupos propios de Paraguay", "La SACU da una preferencia de 25% dentro de cupos anuales para Paraguay: soja (10.000 t), aceite de soja en bruto (5.000 t), aceite de girasol en bruto (4.000 t) y carne bovina deshuesada congelada (250 t). El arancel de Sudáfrica escribe ese 25% de otra forma: dentro del cupo se paga «25% of the General Rate» (25% del arancel general).",
+             "Anexo II; <a href=\"https://www.sars.gov.za/legal-lprim-ce-sch1gen-general-notes-to-schedules-to-customs-and-excise-act/\">arancel de Sudáfrica, Notas Generales, nota M.4</a>"),
+            ("Cupos", "condiciones para usarlos", "Van del 1 de enero al 31 de diciembre y el saldo no pasa al año siguiente. El país que exporta controla el cupo: no puede emitir certificados de origen por más de lo asignado e informa cada seis meses a la Secretaría de la SACU. El producto no puede tener subsidios a la exportación ni ayudas internas que distorsionen el comercio y la producción, y el certificado de origen debe decirlo en el casillero 7. El cupo se reparte entre los cinco países de la SACU: en el reparto del primer año, Sudáfrica tiene el 80%.",
+             "<a href=\"https://www.sars.gov.za/legal-lprim-ce-sch1gen-general-notes-to-schedules-to-customs-and-excise-act/\">Arancel de Sudáfrica, Notas Generales, nota M.4</a>"),
             ("Trigo duro", "preferencia solo para Paraguay", "La SACU rebaja 50% del arancel del trigo duro de Paraguay, sin límite de cantidad.", "Anexo II"),
             ("Ropa de algodón", "solo Paraguay y Uruguay", "Conjuntos y pantalones para hombres, vestidos y camisas de punto, de algodón: 10% de rebaja desde el 1/1/2011, según el Anexo.", "Anexo II"),
             ("Industrias nacientes", "consultas si afectan a Paraguay", "Botsuana, Lesoto, Namibia y Esuatini pueden aplicar derechos para proteger industrias nacientes; si afectan las exportaciones preferenciales de Paraguay o Uruguay, deben notificar y abrir consultas.", "Acuerdo, Artículo 6, inciso e)"),
             ("MIC", "emite los certificados de origen", "En Paraguay, la autoridad para los certificados de origen del Acuerdo es el Ministerio de Industria y Comercio.", "Anexo III, Artículo 1"),
             ("Inglés", "el texto que prevalece", "El Acuerdo se firmó en español, portugués e inglés; en caso de duda, prevalece el inglés.", "Acuerdo, cierre")],
         productos=BUSCA.format(texto="La preferencia es la parte del arancel que se descuenta: con 100%, no se paga arancel. Lo que da Paraguay usa la NCM 2019. Lo que da la SACU usa códigos de 2007, que no siempre coinciden con los actuales. "
-                               "La lista de la SACU está en inglés: en ella conviene buscar por código. Entre paréntesis va la traducción de los productos con un trato propio para Paraguay.", ej="1201, 0202, 1507, cuero, papel"),
+                               "Se muestra la partida y la subpartida en español y, al final, la descripción de la lista, que en la de la SACU está en inglés.", ej="1201, 0202, 1507, cuero, papel"),
         script="""<script>
 const nota = {"Margin of preference is applicable to Argentina and Brazil only": "Solo para Argentina y Brasil", "Margin of preference is applicable to Brazil only": "Solo para Brasil",
   "Preference to Paraguay only, without quantitative restriction.": "Solo para Paraguay, sin límite de cantidad"};
@@ -983,7 +985,7 @@ const trad = n => nota[n] || (/^(Solamente|Excepto|Preferencia|Para) /.test(n) ?
 window.PRODUCTOS = {archivo: "preferencias.json",
   columnas: ["Código", "Producto", "Quién da la preferencia", "Preferencia"],
   fila: r => [r[0], esc(r[1]), r[2] ? "Paraguay a la SACU" : "La SACU a Paraguay",
-    (r[3] ? `<b>${r[3]}%</b>` : "<b>Sin preferencia</b>") + `<br><span class="chica">${r[4] ? "Cupo de Paraguay: " + esc(r[4]) : esc(trad(r[5]))}</span>`]};
+    (r[3] ? `<b>${r[3]}%</b>` : "<b>Sin preferencia</b>") + `<br><span class="chica">${r[4] ? "Cupo de Paraguay: " + esc(r[4]) + " (condiciones arriba)" : esc(trad(r[5]))}</span>`]};
 </script>""",
         ejemplo="Por ejemplo: salvaguardia, certificado de origen, zonas francas, industrias nacientes",
         grupos=["Acuerdo", "Ley paraguaya", "Listas de preferencias", "Régimen de origen", "Otros anexos"],
@@ -993,15 +995,17 @@ window.PRODUCTOS = {archivo: "preferencias.json",
                    ("Requisitos específicos de origen (Apéndice II del Anexo III, 265 filas)", "tablas/requisitos_origen")],
         nota_docs="Cada documento tiene el enlace a su fuente y dice cómo se comprobó. Ante cualquier duda, vale el original.",
         nota_pdf='El PDF de la ley no se publica aquí: está en la <a href="https://www.bacn.gov.py/leyes-paraguayas/3858/">Biblioteca y Archivo Central del Congreso (BACN)</a>.',
-        fuente_pie="Ley N° 4.560/2012, Biblioteca y Archivo Central del Congreso de la Nación (BACN); proyecto de ley en el Congreso de Paraguay (SILpy); Ley 18.818 de Uruguay (IMPO); listas de Brasil y de la Comisión de Comercio del MERCOSUR; fecha de vigencia: Ministerio de Relaciones Exteriores (tratado N° 1118) y Cancillería argentina",
+        fuente_pie="Ley N° 4.560/2012, Biblioteca y Archivo Central del Congreso de la Nación (BACN); proyecto de ley en el Congreso de Paraguay (SILpy); Ley 18.818 de Uruguay (IMPO); aduana de Sudáfrica (SARS): Acuerdo en inglés y arancel; listas de Brasil y de la Comisión de Comercio del MERCOSUR; fecha de vigencia: Ministerio de Relaciones Exteriores (tratado N° 1118) y Cancillería argentina",
         como="<p>La fecha de entrada en vigor (01/04/2016) es la del Sistema de Tratados del <b>Ministerio de Relaciones Exteriores</b> (tratado N° 1118, «vigente»); coincide con la Cancillería argentina y con el Decreto 8.703/2016 de Brasil.</p>"
              "<p>El Acuerdo y la <b>Ley N° 4.560/2012</b> se tomaron del texto de la página de la BACN. Los anexos de la ley están escaneados. Por eso se tomaron de dos textos digitales del mismo documento: "
              "el <a href=\"https://silpy.congreso.gov.py/web/descarga/expediente-2316\">proyecto de ley</a> que recibió el Congreso de Paraguay y la "
              "<a href=\"https://www.impo.com.uy/diariooficial/2012/03/12/separata.pdf\">publicación oficial de Uruguay</a> (Ley 18.818). Se compararon palabra por palabra entre sí y con la lectura de la ley; donde había una diferencia, se siguió la ley.</p>"
-             "<p>Las <b>listas de preferencias</b> (Anexos I y II) y el cuadro de requisitos de origen salen de la publicación de Uruguay, leída con un programa. Las listas están en inglés en el texto oficial. Los códigos y las preferencias se compararon con las listas que publica "
+             "<p>Las <b>listas de preferencias</b> (Anexos I y II) y el cuadro de requisitos de origen salen de la publicación de Uruguay, leída con un programa. Las listas están en inglés en el texto oficial, que es el idioma que prevalece. Los códigos y las preferencias se compararon con el texto en inglés que publica la aduana de Sudáfrica (<a href=\"https://www.sars.gov.za/legal-lprim-ce-sch10p7annexi-schedule-no-10-part-7-annex-i/\">Anexo I</a> y <a href=\"https://www.sars.gov.za/legal-lprim-ce-sch10p7annexii-schedule-no-10-part-7-annex-ii/\">Anexo II</a>) y con las listas que publica "
              "<a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-sacu\">Brasil</a>. La columna de Paraguay del Anexo I se comparó además con la "
              "<a href=\"https://documentos.mercosur.int/simfiles/docreunionanexos/74354_CCM_2019_ACTA05_ANE13_PT_Acordo_Mercosul-SACU_Lista_em_NCM_SH2017_d.xlsx\">lista de la Comisión de Comercio del MERCOSUR</a> de 2019, de donde sale también la descripción en español. El buscador usa esa lista para lo que da Paraguay. "
-             "Las diferencias están en la columna OBSERVACION de cada tabla.</p>"),
+             "Donde la publicación de Uruguay tiene un dato distinto (tres códigos y tres preferencias), se siguió el texto en inglés, que coincide con las otras listas. "
+             "Las diferencias están en la columna <code>OBSERVACION</code> de cada tabla. <code>NOTA_ANEXO_EN</code> trae las notas de la lista, que a veces limitan la preferencia a una parte del código.</p>"
+             "<p>La partida y la subpartida en español (columna <code>RUBRO_ES</code>) salen de la NALADISA 2007 para los Anexos I y II y de la NALADISA 2017 para la lista de 2019. Están para ubicar el producto y no son parte de la lista.</p>"),
     dict(
         carpeta="taiwan", sigla="Ley N° 5.932/2017", nombre="Paraguay–Taiwán", socio="Taiwán",
         titulo="Acuerdo de Cooperación Económica Paraguay–Taiwán: textos y listas",
