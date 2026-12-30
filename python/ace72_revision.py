@@ -5,6 +5,7 @@
   fechas.csv           firma, depósito, encabezado, vigencia y enlaces, según las fichas de la ALADI (24/12/2026)
   avisos.csv           advertencias de esta página: salen en la lista, la búsqueda y arriba del .txt, separadas del texto
   archivos_nuevos.csv  archivos que se sumaron al catálogo después del primer lote
+  origen_automotor.csv  códigos de las listas I, II y III del Anexo IV, Apéndice 2 (el asterisco es solo para Argentina y Brasil con Colombia)
   comentarios_preferencias.csv  comentario de algunos productos en la tabla de preferencias Paraguay–Colombia y en el buscador
 
 Lo llama ace72_armar.py al final; también se puede correr solo, sobre lo ya publicado:
@@ -26,6 +27,8 @@ TITULOS = {"entendimiento_br_co_2025": "Declaración de Cancilleres de Brasil y 
                                        "automotor: suspensión por un año de la denuncia del Apéndice 5.1 (ALADI/CR/di 5854)"}
 CORRIDOS = ("anexo_2_ap_5_1", "anexo_2_ap_5_2", "anexo_2_ap_5_3")   # articulado: también entra en el buscador de textos
 # PDF que tienen texto pero figuraban como leídos con OCR
+REPETIDOS = {"ef3ae4ac-dc4a-4190-861a-f3680b2ac860.pdf": "protocolo_2", "2_4_6_0_1_ACE_072_002.pdf": "protocolo_2",
+             "fdd5e2e0-748f-4676-babb-d5b59dd4dfcf.pdf": "protocolo_3"}   # el mismo archivo con otro nombre
 CON_TEXTO = ("1263fdf6", "7213a8cb", "72dcc61b", "7dab7767", "adcadd32", "af6dbd1e", "d6ab2f52")
 FIN = "[Fin de la nota. Desde aquí, el texto del documento.]\n\n"
 
@@ -49,6 +52,9 @@ def comentar():
     d = pd.read_csv(p, dtype=str, encoding="utf-8-sig").fillna("")
     assert com.index.isin(d.NALADISA_96).all()
     d["COMENTARIO"] = d.NALADISA_96.map(com).fillna("")
+    auto = leer("origen_automotor.csv").set_index("NALADISA_96").LISTA
+    assert auto.index.is_unique and auto.index.isin(d.NALADISA_96).all()
+    d["REQUISITO_ORIGEN_AUTOMOTOR"] = d.NALADISA_96.map(auto.map(lambda x: f"Sector automotor: Anexo IV, Apéndice 2, lista {x} ({'vehículos y máquinas' if x == 'I' else 'autopartes'})")).fillna("")
     d.to_csv(p, index=False, encoding="utf-8-sig")
     convertir(p)
     (SALIDA / "preferencias.json").write_text(json.dumps(d.values.tolist(), ensure_ascii=False), encoding="utf-8")
@@ -66,6 +72,8 @@ def revisar():
         cat.loc[(cat.ID == r.ID) & (cat.ESTADO == "texto"), "ESTADO"] = f"copia de {r.ID}"
     cat = pd.concat([cat, nuevos], ignore_index=True)
     cat.loc[cat.MD5.str[:8].isin(CON_TEXTO), "LECTURA"] = "texto del PDF"
+    cat["ESTADO"] = cat.ARCHIVO_ORIGINAL.map(REPETIDOS).map("repetido de {}".format, na_action="ignore").fillna(cat.ESTADO)
+    cat.loc[cat.ARCHIVO_ORIGINAL == "05_Ap", "ARCHIVO_ORIGINAL"] = "05_Apéndice_1.pdf"
     elegido = cat.ESTADO == "texto"
     cat.loc[elegido, "LECTURA"] = cat[elegido].ID.map(rev.LECTURA).fillna(cat[elegido].LECTURA)
     cat["TITULO"] = cat.ID.map(TITULOS).fillna(cat.TITULO)

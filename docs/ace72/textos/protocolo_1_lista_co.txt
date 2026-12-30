@@ -686,10 +686,10 @@ Servicios postales y de 1) Ninguna, excepto lo indicado en la nota número 1 del
 correo                         Anexo. En Colombia los servicios postales de correo número 1, 2, 4 y 5 del Anexo.
                                indicados en i) al iv), son prestados exclusivamente por Solamente personas jurídicas legalmente
 Servicios relacionados con
-                    1          el operador postal oficial o concesionario de correo.    establecidas en Colombia cuyo objeto social
-la manipulación de los
-                      2                                                                 principal sea la prestación de servicios
-envíos      postales ,    con
+                               el operador postal oficial o concesionario de correo.    establecidas en Colombia cuyo objeto social
+la manipulación [1] de los
+                                                                                        principal sea la prestación de servicios
+envíos postales [2], con
                                                                                         postales, podrán prestar servicios postales de
 independencia de que su
                                                                                         correo y de mensajería especializada en
@@ -704,7 +704,7 @@ comunicaciones escritas
 con       indicación       del
                                Anexo.                                                   número 1, 2 y 3 del Anexo.
 destinatario en cualquier
-tipo de medio físico3, a
+tipo de medio físico [3], a
                                En Colombia los servicios postales de correo indicados
 saber:
                                en i) al iv), son prestados exclusivamente por el
@@ -715,10 +715,10 @@ correo                         4)    Sin consolidar, excepto lo indicado en los
 -        Correo directo        compromisos horizontales
 ii)      Manipulación       de
 paquetes y bultos con
-indicación del destinatario4
+indicación del destinatario [4]
 iii)     Manipulación       de
 prensa con indicación del
-destinatario5
+destinatario [5]
 iv)      Manipulación       de
 los artículos objeto de los
 puntos i) a iii) supra
@@ -726,12 +726,11 @@ enviados        por     correo
 certificado o con valor
 declarado
  v)      Servicios          de
- entrega urgente6 para los
+ entrega urgente [6] para los
  artículos objeto de los
  puntos i) a iii) supra
 
-            1
-                Por "manipulación" se entiende el despacho, la clasificación, el transporte y la entrega.
+            [1] Por "manipulación" se entiende el despacho, la clasificación, el transporte y la entrega.
 
                                                                                       117
 
@@ -744,9 +743,9 @@ vi)      Manipulación de
 artículos carentes de
 indicación del destinatario
 vii)     Intercambio      de
-documentos7
+documentos [7]
 B. Servicios de                1) Ninguna                                                        1) Ninguna
-Telecomunicaciones8
+Telecomunicaciones [8]
                                2) Ninguna                                                        2) Ninguna
 Estos servicios no cubren
 la actividad económica
@@ -769,7 +768,7 @@ su transporte.
                                habilitación a que hace referencia el presente artículo
  de señales bajo cualquier
                                no incluye el derecho al uso del espectro radioeléctrico.
- forma electromagnética9
+ forma electromagnética [9]
                                                                                                  4) Sin consolidar, excepto lo indicado en los
  excluyendo los servicios
                                4) Sin consolidar, excepto lo indicado en los                     compromisos horizontales
@@ -782,15 +781,15 @@ su transporte.
  terrestres de radiodifusión
  sonora y de televisión
 
-             2 Por "envío postal" se entiende el manipulado por cualquier tipo de agente comercial, sea éste público o privado.
-             3 Por ejemplo, cartas, tarjetas postales.
-             4 Incluye libros, catálogos.
-             5 Revistas, diarios, publicaciones periódicas.
-    6 Los servicios de entrega urgente pueden comportar, además de una mayor rapidez y fiabilidad, elementos de valor añadido como la recogida en el punto de
+             [2] Por "envío postal" se entiende el manipulado por cualquier tipo de agente comercial, sea éste público o privado.
+             [3] Por ejemplo, cartas, tarjetas postales.
+             [4] Incluye libros, catálogos.
+             [5] Revistas, diarios, publicaciones periódicas.
+    [6] Los servicios de entrega urgente pueden comportar, además de una mayor rapidez y fiabilidad, elementos de valor añadido como la recogida en el punto de
 
     origen, la entrega personal al destinatario, la búsqueda y el seguimiento, la posibilidad de modificar el destino y el destinatario de los artículos una vez enviados y
     el acuse de recibo.
-    7 Suministro de medios, incluido el suministro de locales ad hoc y transporte realizado por un tercero, que permitan la autoentrega mediante intercambio mutuo de
+    [7] Suministro de medios, incluido el suministro de locales ad hoc y transporte realizado por un tercero, que permitan la autoentrega mediante intercambio mutuo de
 
     objetos de correspondencia entre usuarios que se hayan suscrito al servicio. La expresión «objetos de correspondencia» hace referencia a objetos despachados
     por cualquier clase de operador comercial, sea público o privado.
@@ -834,13 +833,12 @@ construcción de obras 2)     Ninguna                                           
                        4) No consolidado excepto para lo indicado en los                      4) No consolidado excepto para lo indicado en
                        compromisos horizontales.                                              los compromisos horizontales.
 
-     8En Colombia la provisión de redes y servicios de telecomunicaciones, que es un servicio público bajo la titularidad del estado, se habilita de manera general y
+     [8] En Colombia la provisión de redes y servicios de telecomunicaciones, que es un servicio público bajo la titularidad del estado, se habilita de manera general y
 
      causa una contraprestación periódica a favor del Fondo de Tecnología de la Información y las Telecomunicaciones. (artículo 10 ley 1341). Los servicios de
      telecomunicaciones incluyen los servicios de valor agregado que son los servicios de telecomunicaciones respecto de los cuales los proveedores “añaden valor” a
      la información de los clientes, mejorando su forma o contenido o mediante su almacenamiento y recuperación.
-     9
-      Estos servicios no incluyen información en línea y/o procesamiento de datos (incluyendo procesamiento de transacciones) (parte de la CPC 843) la
+     [9] Estos servicios no incluyen información en línea y/o procesamiento de datos (incluyendo procesamiento de transacciones) (parte de la CPC 843) la
      cual se encuentra en la sección 1.B. Servicios de informática.
 
                                                                                   119
@@ -868,7 +866,7 @@ con operador                        1 del Anexo.                                
 4.      SERVICIOS DE DISTRIBUCIÓN
 
 Estos compromisos no incluyen sectores en los cuales el gobierno establece un monopolio, de conformidad con el Artículo 336 de la Constitución Política
-de Colombia, con rentas dedicadas para servicio público o social 10. Esta limitación no afecta el Trato Nacional.
+de Colombia, con rentas dedicadas para servicio público o social [10]. Esta limitación no afecta el Trato Nacional.
 Estos compromisos no incluyen la distribución o venta de libros, revistas, publicaciones periódicas, o diarios electrónicos o impresos; de grabaciones de
 películas o videos; de grabaciones musicales en formato de audio o video; de música impresa o de música legible por máquinas; y de artesanías.
 La nota 1 del Anexo se aplica en este sector al Acceso a los Mercados en los Modos 1, 2 y 3.
@@ -881,8 +879,7 @@ comisionistas                 2)    Ninguna.                                    
                               4) No consolidado excepto para lo indicado en los         4) No consolidado excepto para lo indicado en
                               compromisos horizontales.                                 los compromisos horizontales.
 
-    10
-         A la fecha de firma de este Protocolo, Colombia tiene establecidos monopolios únicamente con respecto a licores y suerte y azar.
+    [10] A la fecha de firma de este Protocolo, Colombia tiene establecidos monopolios únicamente con respecto a licores y suerte y azar.
 
                                                                              120
 
@@ -1190,21 +1187,20 @@ emisiones
 activos;     por     ejemplo,
 administración de fondos          (i) servicios de custodia, a menos que estén
 en efectivo o de carteras         relacionados con la administración de un fondo de
-de valores, administración        inversión colectivo11;
+de valores, administración        inversión colectivo [11];
 de inversiones colectivas         (ii) servicios fiduciarios, no excluyendo la propiedad en
 en todas sus formas,              inversiones fiduciarias por un fondo de inversiones
-servicios de depósito y           colectivo12; y
+servicios de depósito y           colectivo [12]; y
 custodia,      y     servicios
                                   (iii) servicios de ejecución, a menos que estén
 fiduciarios; excluyendo la
                                   relacionados con la administración de un fondo de
 administración de fondos
-                                  inversión colectivo13.
+                                  inversión colectivo [13].
 
-    11
-       Colombia podrá exigir que un fondo de inversiones colectivo ubicado en el territorio de la Parte, retenga la responsabilidad en última instancia por la función de
+    [11] Colombia podrá exigir que un fondo de inversiones colectivo ubicado en el territorio de la Parte, retenga la responsabilidad en última instancia por la función de
     administración del fondo de inversiones colectivo, incluyendo los activos del fondo de inversiones colectivo.
-    12 Colombia podrá exigir que un fondo de inversiones colectivo ubicado en el territorio de la Parte, retenga la responsabilidad en última instancia por la función de
+    [12] Colombia podrá exigir que un fondo de inversiones colectivo ubicado en el territorio de la Parte, retenga la responsabilidad en última instancia por la función de
 
     administración del fondo de inversiones colectivo, incluyendo los activos del fondo de inversiones colectivo.
 
@@ -1252,8 +1248,7 @@ cualquiera      de      las
 actividades   enumeradas
 en los literales a) a k),
 
-    13
-      Colombia podrá exigir que un fondo de inversiones colectivo ubicado en el territorio de la Parte, retenga la responsabilidad en última instancia por la función de
+    [13] Colombia podrá exigir que un fondo de inversiones colectivo ubicado en el territorio de la Parte, retenga la responsabilidad en última instancia por la función de
     administración del fondo de inversiones colectivo, incluyendo los activos del fondo de inversiones colectivo
 
                                                                                    128
@@ -1580,7 +1575,7 @@ puerto en fecha posterior.
 
 En el caso de Colombia, por su ubicación geográfica, “cabotaje” es aquel que se realiza
 entre puertos continentales o insulares colombianos, de acuerdo con lo establecido en el
-Artículo 143 del Decreto 2324 de 198414 y el Artículo 2 del Decreto 804 de 200115.
+Artículo 143 del Decreto 2324 de 1984 [14] y el Artículo 2 del Decreto 804 de 2001 [15].
 
 1. Por "otras formas de presencia comercial para el suministro de servicios de transporte
 marítimo internacional" se entiende la posibilidad de que los proveedores de servicios de
@@ -1599,14 +1594,13 @@ transfronterizo.)
              servicios o proveedores con los que el vendedor de los servicios haya establecido
              acuerdos comerciales permanentes;
 
-14
-   DECRETO 2324 DE 1984: ARTICULO 143.- TRANSPORTE INTERNACIONAL Y DE CABOTAJE: Los
+[14] DECRETO 2324 DE 1984: ARTICULO 143.- TRANSPORTE INTERNACIONAL Y DE CABOTAJE: Los
 servicios de transporte marítimo pueden ser internacionales o de cabotaje. Los servicios internacionales se
 prestan entre puertos extranjeros y puertos colombianos y los de cabotaje entre puertos colombianos.
 PARAGRAFO: Cuando en desarrollo de una operación de transporte de cabotaje se efectúe cargue o
 descargue de mercancías o se embarque o desembarque pasajeros en un puerto extranjero, se considerará
 para todos los efectos como transporte internacional.
-15 DECRETO 804 DE 2001: Artículo 2: Definiciones: ….. Transporte marítimo de cabotaje: Es aquel que se
+[15] DECRETO 804 DE 2001: Artículo 2: Definiciones: ….. Transporte marítimo de cabotaje: Es aquel que se
 
 realiza entre puertos continentales o insulares colombianos
 

@@ -629,7 +629,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
         aranceles=aranceles.seccion("ecuador", "Ecuador", "ace59", DOCS, "El arancel general de Ecuador es de 13,3% en promedio y un tercio de los productos con dato paga 20% o más. Los promedios más altos están en textiles, calzado y prendas, donde muchos aranceles son específicos (por kilo o por par) y la OMC los convierte a porcentaje, por eso pasan de 100%. La carne paga 36% en promedio. Lo que se paga con el acuerdo depende de cada producto: hay preferencias fijas menores a 100%, cupos y requisitos de origen.", tarjetas_ecuador), despues_uso=bilaterales("ace59_ecuador", "Ecuador", "ace59", "No forman parte del ACE 59, pero lo complementan. Incluye el acuerdo bilateral de complementación económica de 1994, antecedente del ACE 59.") + bilaterales("ace59_venezuela", "Venezuela", "ace59", "No forman parte del ACE 59, pero lo complementan: sobre todo energía (petróleo venezolano) e inversiones. El Acuerdo de Alcance Parcial de 2008 es el AAP.CE N° 64 de la ALADI; sobre su entrada en vigor, la ficha de la ALADI dice «No se cuenta con información» (consultada el 23/12/2026)."), uso=uso.seccion("EC", "Ecuador", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011.") + "\n" +
             uso.seccion("VE", "Venezuela", 2011, titulo="Y para venderle a Venezuela") + "\n" +
             uso.seccion("CO", "Colombia", 2011, hasta=2018, titulo="Colombia, mientras regía el ACE 59 (2011–2018)",
-                        texto_extra="Desde 2019, el comercio con Colombia se rige por el ACE 72 (<a href=\"../ace72/\">ver su página</a>)."), sigla="ALADI/AAP.CE/59", nombre="MERCOSUR–Colombia, Ecuador y Venezuela", socio="Ecuador",
+                        texto_extra="Desde 2019, entre Paraguay y Colombia se aplica el ACE 72 (<a href=\"../ace72/\">ver su página</a>). Un decreto paraguayo de 2020 (N° 3959) mantiene también el ACE 59 con Colombia hasta que se cumplan los artículos 39 y 43 del ACE 72."), sigla="ALADI/AAP.CE/59", nombre="MERCOSUR–Colombia, Ecuador y Venezuela", socio="Ecuador",
         titulo="ACE 59 MERCOSUR–Colombia, Ecuador y Venezuela: texto completo y listas de Paraguay",
         descripcion="El ACE 59 (MERCOSUR–Comunidad Andina) ordenado y buscable: texto del Acuerdo, 9 anexos, 10 protocolos y "
                     "todas las listas de preferencias y de origen en las que participa Paraguay.",
@@ -1517,7 +1517,8 @@ def grafico_cupo(d, g, cupo, titulo, unidad_cupo):
         w = ancho * 0.56
         c, s = float(con[a]), float(sin[a])
         if s:
-            partes.append(f'<rect x="{x0:.1f}" y="{y(c + s):.1f}" width="{w:.1f}" height="{y(c) - y(c + s):.1f}" fill="var(--s4)" rx="2"><title>{a}: {uso.num(s, 0)} t sin acuerdo</title></rect>')
+            nd = f" (de ellas, {uso.num(x.OTRO_O_SIN_DATO_T[a], 0)} t sin el dato)" if x.OTRO_O_SIN_DATO_T[a] else ""
+            partes.append(f'<rect x="{x0:.1f}" y="{y(c + s):.1f}" width="{w:.1f}" height="{y(c) - y(c + s):.1f}" fill="var(--s4)" rx="2"><title>{a}: {uso.num(s, 0)} t sin acuerdo{nd}</title></rect>')
         if c:
             partes.append(f'<rect x="{x0:.1f}" y="{y(c):.1f}" width="{w:.1f}" height="{y(0) - y(c):.1f}" fill="var(--s3)" rx="2"><title>{a}: {uso.num(c, 0)} t con el ACE 72</title></rect>')
         tot = c + s
@@ -1553,7 +1554,7 @@ def contingentes_ace72():
          "Cupo de 5.294 t para todo el MERCOSUR, pero son categoría C: 100% desde 2018, así que el cupo ya no limita."),
         (f"{t(sum(tot(G[1])))} t", "Leche en polvo y leche maternizada",
          f"Vendió {t(sum(tot(G[1])))} t de leche en polvo en 2026, sin declarar el acuerdo, y nada de leche maternizada entre 2019 y 2026.",
-         "Leche en polvo: 303 t por año, solo Paraguay, sin rebaja fuera del cupo. Leche maternizada: 300 t, todo el MERCOSUR, categoría C.")]
+         "Leche y nata de la partida 0402 (en polvo, concentradas o azucaradas): 303 t por año en conjunto, solo Paraguay, sin rebaja fuera del cupo. Leche maternizada (1901.10.10): 300 t para todo el MERCOSUR en categoría A y el resto en categoría C, las dos en 100% desde 2018.")]
     cards = "".join(f'<div class="card"><div class="v">{v}</div><h3>{h}</h3><p>{p}</p><div class="src">{s}</div></div>'
                     for v, h, p, s in tarjetas)
     cupo_carne = lambda a: 3299 * 1.02 ** (a - 2019)
@@ -1599,7 +1600,9 @@ def aranceles_ace72():
         h = h[:h.index(ini)] + h[h.index(fin) + len(fin):].lstrip("\n")
     sec = ini + "\n" + aranceles.seccion("colombia", "Colombia", "ace72", DOCS,
         "El arancel general de Colombia promedia 6,7% y la mitad de los productos entra libre para todos. Los promedios más altos están en las "
-        "prendas (40%), los lácteos (38%) y la carne (33%).") + "\n" + fin + "\n\n"
+        "prendas (40%), los lácteos (38%) y la carne (33%). El arancel aplicado es de 2026 y usa los códigos del Sistema Armonizado de 2022; "
+        "el techo consolidado usa los de 2017. En algunos códigos el alcance cambió entre las dos ediciones, así que las dos cifras pueden no "
+        "ser de los mismos productos.", lambda a, b: {i: t for i, t in tarjetas_peru(a, b).items() if i < 2}) + "\n" + fin + "\n\n"
     i = h.index("<!-- bilaterales -->")
     p.write_text(h[:i] + sec + h[i:], encoding="utf-8")
 
@@ -1613,8 +1616,9 @@ LINEA_ACE72 = [
     ("11/06/2018", "Entra en vigor entre Colombia y Uruguay.", False),
     ("23/07/2018", "Se firma el Primer Protocolo Adicional, sobre servicios (sin vigor, según la ALADI).", False),
     ("14/01/2019", "Decreto N° 1113: Paraguay incorpora el Acuerdo a su ordenamiento jurídico.", True),
-    ("29/01/2019", "Entra en vigor entre Colombia y Paraguay, con todas las preferencias ya al 100%.", True),
+    ("29/01/2019", "Entra en vigor entre Colombia y Paraguay. Las categorías A a E ya daban 100%. Colombia aplica el Acuerdo de forma provisional.", True),
     ("04/09/2019", "Primera reunión de la Comisión Administradora del ACE 72, en Bogotá.", False),
+    ("19/08/2020", "Decreto N° 3959: Paraguay mantiene también el ACE 59 con Colombia hasta que se cumplan los artículos 39 y 43 del ACE 72, y acepta los certificados de origen de los dos.", True),
     ("07/07/2021", "Acta de Rectificación (fórmula del contenido regional en los acuerdos automotores).", False),
     ("01/12/2021", "Segunda reunión de la Comisión Administradora del ACE 72.", False),
     ("29/04/2022", "Se firman los Protocolos Segundo (Brasil–Colombia) y Tercero (Argentina–Colombia), sobre el certificado de origen. Paraguay no participa.", False),

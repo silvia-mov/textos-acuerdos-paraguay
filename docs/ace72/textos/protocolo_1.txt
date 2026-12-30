@@ -208,7 +208,7 @@ suministro identificados en el párrafo a) del Artículo III del presente Protoc
 cada Parte Signataria otorgará a los servicios y a los proveedores de servicios
 de otra Parte Signataria un trato no menos favorable que el previsto de
 conformidad con los términos, limitaciones y condiciones convenidos y lo
-especificado en su Lista de Compromisos Específicos1.
+especificado en su Lista de Compromisos Específicos [1].
 
 2. En los sectores en que se contraigan compromisos de acceso a los
 mercados, las medidas que ninguna Parte Signataria mantendrá ni adoptará,
@@ -225,7 +225,7 @@ b) limitaciones al valor total de los activos o transacciones de servicios en
 forma de contingentes numéricos o mediante la exigencia de una prueba
 de necesidades económicas;
 
-1 En la medida que un compromiso de acceso a mercado sea asumido por una Parte Signataria en su
+[1] En la medida que un compromiso de acceso a mercado sea asumido por una Parte Signataria en su
 Lista de Compromisos Específicos, y cuando el movimiento transfronterizo de capital es una parte
 esencial de un servicio suministrado a través del modo de suministro referido en el literal a) (i) del Artículo
 III de este Protocolo, esa Parte Signataria se compromete a permitir dicho movimiento de capital. En la
@@ -240,7 +240,7 @@ c) limitaciones al número total de operaciones de servicios o a la cuantía
 total de la producción de servicios, expresadas en unidades numéricas
 designadas, en forma de contingentes o mediante la exigencia de una
 prueba de necesidades económicas, excluidas las medidas que limitan
-los insumos destinados al suministro de servicios2;
+los insumos destinados al suministro de servicios [2];
 
 d) limitaciones al número total de personas físicas que puedan emplearse
 en un determinado sector de servicios o que un proveedor de servicios
@@ -281,7 +281,7 @@ menos favorable si modifica las condiciones de competencia en favor de los
 servicios o proveedores de servicios de una Parte Signataria en comparación
 con los servicios similares o los proveedores de servicios similares de otra
 Parte Signataria.
-2 El literal c) del párrafo 2 no abarca las medidas de una Parte Signataria que limitan los insumos
+[2] El literal c) del párrafo 2 no abarca las medidas de una Parte Signataria que limitan los insumos
 destinados al suministro de servicios.
 
 ~8~
@@ -310,7 +310,7 @@ aquellas medidas necesarias para proteger la integridad de sus fronteras y
 garantizar el movimiento ordenado de personas naturales a través de las
 mismas, siempre que tales medidas no se apliquen de manera que demoren o
 menoscaben indebidamente las ventajas resultantes para una Parte Signataria
-de los términos de un compromiso específico3.
+de los términos de un compromiso específico [3].
 
 3. El presente Protocolo no se aplica a las medidas que afecten a las personas
 naturales de una Parte Signataria que busquen acceso al mercado laboral de
@@ -328,7 +328,7 @@ b) proveer a las otras Partes Signatarias detalles acerca de publicaciones
 relevantes o sitios de Internet donde la información referida se encuentra
 disponible;
 
-3 El sólo hecho de requerir una visa para las personas físicas de algunas Partes Signatarias y no para
+[3] El sólo hecho de requerir una visa para las personas físicas de algunas Partes Signatarias y no para
 
 otras, no se considerará que anula o menoscaba los beneficios resultantes de un compromiso específico.
 
@@ -441,7 +441,7 @@ facilitarán, sin demora indebida, información referente al estado de la solici
 
 7. Al determinar si una Parte Signataria cumple la obligación establecida en el
 párrafo 5 se tendrán en cuenta las normas internacionales de las
-organizaciones internacionales competentes4 que aplique esa Parte Signataria.
+organizaciones internacionales competentes [4] que aplique esa Parte Signataria.
 
 8. Las Partes Signatarias podrán celebrar consultas periódicamente con el fin
 de determinar si es posible eliminar las restantes restricciones en materia de
@@ -468,7 +468,7 @@ a) nada de lo dispuesto en el presente Protocolo se interpretará en el
 sentido de exigir a esa Parte Signataria que reconozca la educación, la
 experiencia, las licencias, las matrículas o los certificados obtenidos en
 el territorio de otra Parte Signataria; y
-4 Por "organizaciones internacionales competentes"
+[4] Por "organizaciones internacionales competentes"
 se entiende los organismos internacionales de los
 que puedan ser miembros los organismos competentes de las Partes Signatarias.
 
@@ -682,9 +682,9 @@ carácter confidencial de los registros y cuentas individuales;
 d) incompatibles con el Artículo V, siempre que la diferencia de trato tenga
 por objeto garantizar la imposición o la recaudación equitativa o efectiva
 de impuestos directos respecto de los servicios o proveedores de
-servicios de otras Partes Signatarias5.
+servicios de otras Partes Signatarias [5].
 
-5 En las medidas qué tienen por objeto garantizar la imposición o recaudación equitativa o efectiva de
+[5] En las medidas qué tienen por objeto garantizar la imposición o recaudación equitativa o efectiva de
 
 impuestos directos están comprendidas las medidas adoptadas por una Parte Signataria en virtud de su
 régimen fiscal que:
@@ -850,3 +850,24 @@ La entrada en vigor y denuncia del presente Protocolo se regirán,
 respectivamente, por lo dispuesto en los Artículos 43 y 44 del Acuerdo.
 
 ~ 21 ~
+
+Hecho en la ciudad de Puerto Vallarta, Estados Unidos Mexicanos, a los
+veintitrés días del mes de julio de dos mil dieciocho, en dos originales, en idiomas
+español y portugués, siendo ambos textos igualmente válidos.
+
+[firma]
+Por la República Argentina
+
+[firma]
+Por la República Federativa de Brasil
+
+[firma]
+Por la República de Paraguay
+
+[firma]
+Por la República Oriental del Uruguay
+
+[firma]
+Por la República de Colombia
+
+~ 22 ~

@@ -23,6 +23,8 @@ RAIZ = Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / "docs" / "ace72"
 EXTRAS = [("decreto_py_1113_2019", "Paraguay, Decreto N° 1113/2019: incorpora el ACE 72 al ordenamiento jurídico nacional",
            "Normas de Paraguay", "2019-01-14", "4"),
+          ("decreto_py_3959_2020", "Paraguay, Decreto N° 3959/2020: modifica los artículos 2 y 3 del Decreto N° 1113/2019",
+           "Normas de Paraguay", "2020-08-19", "4"),
           ("guia_brasil_siscomex", "Brasil (Siscomex): página del ACE 72, resumen del Acuerdo y de sus protocolos (en portugués)",
            "Guías de otros países", "2022-08-02", "6")]
 TABLAS = ("anexo_2_ap", "anexo_4_ap_2", "anexo_4_ap_3", "protocolo_1_lista", "anexo_3", "anexo_4_ap_1")
