@@ -428,14 +428,14 @@ ACUERDOS = [
             ("Autos", "tienen sus propias reglas", "Paraguay comercia vehículos y autopartes con Argentina por el <a href=\"../ace13/\">ACE 13</a> y con Brasil por el <a href=\"../ace74/\">ACE 74</a>.", "Ficha descriptiva de la ALADI"),
             ("Tres", "protocolos esperan entrar en vigor", "El N° 223 cambia dos renglones de la lista de origen, el N° 224 cambia las rebajas por abastecimiento y el N° 225 los certificados derivados.", "Fichas de la ALADI, consultadas el 24/12/2026")],
         ejemplo="Por ejemplo: declaración de origen, zona franca, acumulación",
-        grupos=["Acuerdo y administración", "Régimen de origen", "Firmados y todavía sin vigencia", "Otros protocolos de origen, incluidos los derogados (solo enlaces)", "Zonas francas y depósitos (solo enlaces)",
-                "Rebajas de arancel por abastecimiento (solo enlaces)", "Regímenes especiales de importación (solo enlaces)", "Otros temas (solo enlaces)"],
-        nota_busca="Busca en el acuerdo, el régimen de origen, los protocolos transcriptos y el decreto de Paraguay. No busca en los protocolos que solo tienen enlace.",
-        nota_docs="Están completos los textos del acuerdo, del régimen de origen que se aplica hoy y de los tres protocolos sin vigencia. Los demás llevan su enlace al original y lo que informa la ficha de la ALADI.",
+        grupos=["Acuerdo y administración", "Régimen de origen", "Firmados y todavía sin vigencia", "Otros protocolos de origen, incluidos los derogados", "Zonas francas y depósitos",
+                "Rebajas de arancel por abastecimiento", "Regímenes especiales de importación", "Otros temas"],
+        nota_busca="Busca en el acuerdo, los protocolos, las actas y el decreto de Paraguay. En los protocolos escaneados no busca en las listas de productos.",
+        nota_docs="Cada protocolo tiene su texto, su enlace al original y lo que informa la ficha de la ALADI. En algunos protocolos escaneados de 1992 a 2001, las listas de productos están solo en el original: la nota de cada uno lo dice.",
         descargas=[("Requisitos específicos de origen por producto: 585 renglones, NCM 2022 (Protocolo N° 221)", "tablas/requisitos_especificos_de_origen_ncm_2022"),
                    ("Índice del ACE 18: 222 protocolos, 9 actas y 234 apéndices, con norma del MERCOSUR, tema, fechas, incorporación de Paraguay y enlaces", "tablas/protocolos_ace_18")],
         fuente_pie="ALADI (textos oficiales, fichas de vigencia y ficha descriptiva) y Ministerio de Industria y Comercio (Decreto N° 1.271/2024), consultados el 24/12/2026",
-        como="<p>Los protocolos salen de los PDF digitales de la <b>ALADI</b>, depositaria del acuerdo. Se leyeron dos veces con métodos distintos y se compararon palabra por palabra. El texto de 1991, el protocolo N° 18 y el decreto están escaneados: se transcribieron mirando la imagen y se compararon con lecturas con OCR.</p>"
+        como="<p>Los protocolos salen de los PDF digitales de la <b>ALADI</b>, depositaria del acuerdo. Se leyeron dos veces con métodos distintos y se compararon palabra por palabra. El texto de 1991, el protocolo N° 18 y el decreto están escaneados: se transcribieron mirando la imagen y se compararon con lecturas con OCR. Otros 40 documentos de 1992 a 2024 también están escaneados: se leyeron tres veces con OCR o se transcribieron de la imagen, y las partes dudosas se comprobaron mirando el original. Sus listas largas de códigos no se transcribieron, para no publicar un código mal leído.</p>"
              "<p><b>Preferencia:</b> la dice la <a href=\"http://www2.aladi.org/SitioALADI/documentos/FichasDescriptivasAcuerdos/FD_AAP.CE_18_Argentina_Brasil_Paraguay_Uruguay.pdf\">ficha descriptiva de la ALADI</a>, actualizada el 13/02/2026: 100% para todos los productos, menos el sector azucarero y el automotor.</p>"
              "<p><b>Vigencia:</b> es la de la <a href=\"https://www2.aladi.org/nsfaladi/textacdos.nsf/0f226c9002f6aebf03257491004226fe/40195bdb96bbb527032577420060ee26?OpenDocument\">ficha de la ALADI</a> de cada protocolo. Muchas fichas antiguas no la informan, y el índice lo dice. En el índice no encontré los protocolos N° 10, 15 y 29.</p>"
              "<p><b>Decreto N° 1.271:</b> está en la <a href=\"https://www.mic.gov.py/wp-content/uploads/2025/06/DECRETO1271_compressed-1_compressed.pdf\">página del Ministerio de Industria y Comercio</a>.</p>"),
@@ -1017,7 +1017,7 @@ window.PRODUCTOS = {archivo: "preferencias.json",
                ("23/10/2017", "Se promulga la Ley N° 5.932, que aprueba el Acuerdo.", True),
                ("28/02/2018", "Entra en vigor el Acuerdo: Taiwán elimina el arancel de 38 productos y empieza a bajar el de otros 16 en 5 o 6 etapas anuales.", True),
                ("12/06/2018", "Decisiones N° 1 y 2 del Comité Conjunto: reglas de procedimiento y puntos de contacto.", False),
-               ("05/09/2019", "Rigen las Decisiones N° 3 (azúcar) y N° 4 (30 productos más en Taiwán) y la N° 6 (13 productos con arancel fijado por Paraguay), según el MIC.", False),
+               ("05/09/2019", "Rigen las Decisiones N° 3 (azúcar) y N° 4 (30 productos más en Taiwán) y la N° 6 (13 productos con arancel fijado por Paraguay), según el MIC, y la N° 5 (fideos de arroz), según una nota de prensa que cita a la oficina de comercio de Taiwán.", False),
                ("15/01/2022", "Rige la Decisión N° 7: arancel cero en Taiwán para 11 productos, entre ellos carne de cerdo y extractos de yerba mate.", False),
                ("05/07/2025", "Rige la Decisión N° 8: 19 productos más en Taiwán, entre ellos miel, harina de trigo, alcohol etílico y prendas.", False)],
         disposiciones=[
@@ -1045,7 +1045,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "<p>Las <b>Decisiones N° 1 a 8</b> salen de las copias firmadas en chino, inglés y español que publica Taiwán (aquí, solo la parte en español). Los códigos y aranceles se compararon entre los tres idiomas. "
              "En ese sitio no encontré una Decisión N° 9 hasta diciembre de 2026.</p>"
              "<p>Las <b>fechas de vigencia</b> son las de las listas del MIC para <a href=\"https://www.mic.gov.py/lista-de-productos-de-la-republica-de-china-taiwan/\">Taiwán</a> y para "
-             "<a href=\"https://www.mic.gov.py/lista-de-productos-de-la-republica-de-py/\">Paraguay</a>, que también dan el arancel de 2025. Para la Decisión N° 5, el MIC no da fecha: dice que está vigente y cita el Decreto N° 9.367/2018. "
+             "<a href=\"https://www.mic.gov.py/lista-de-productos-de-la-republica-de-py/\">Paraguay</a>, que también dan el arancel de 2025. Para la Decisión N° 5 (fideos de arroz), el MIC dice que está vigente, sin fecha. La fecha sale de una nota de la agencia de noticias CNA, <a href=\"https://www.eyeontaiwan.com/preferential-tariffs-between-taiwan-paraguay-to-take-effect\">reproducida acá</a>: cita a la oficina de comercio de Taiwán (BOFT) y dice que las rebajas de los 14 rubros de Taiwán, fideos de arroz incluidos, empezaron el 05/09/2019. "
              "Donde la lista del MIC no coincide con el texto firmado, la tabla lo dice en la columna OBSERVACION.</p>"),
     dict(
         carpeta="egipto", sigla="Ley N° 5.563/2016", nombre="MERCOSUR–Egipto", socio="Egipto",

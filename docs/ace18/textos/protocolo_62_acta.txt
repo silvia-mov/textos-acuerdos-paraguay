@@ -1,0 +1,84 @@
+[Nota de esta página: no forma parte del documento. El original es un escaneado. Puede quedar alguna letra mal leída: ante una duda, vale el original. Fuente: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace18/ACE_018_062_ACR_001.pdf]
+[Fin de la nota. Desde aquí, el texto del documento.]
+
+ALADI/AAP.CE/18.62/ACR 1
+22 de setiembre de 2008
+
+ACTA DE RECTIFICACIÓN DE LA VERSIÓN EN IDIOMA ESPAÑOL DEL SEXAGÉSIMO SEGUNDO PROTOCOLO ADICIONAL AL ACUERDO DE COMPLEMENTACIÓN ECONÓMICA Nº 18
+
+En la ciudad de Montevideo, a los tres días del mes de setiembre de dos mil ocho, la Secretaría General de la Asociación Latinoamericana de Integración (ALADI), en uso de las facultades que le confiere la Resolución 30 del Comité de Representantes, como depositaria de los Acuerdos y Protocolos suscritos por los Gobiernos de los países miembros de la Asociación, y de conformidad con lo establecido en su artículo tercero, hace constar:
+
+Primero.- Que la Representación Permanente de Brasil ante la ALADI y el MERCOSUR, en ejercicio de la Presidencia Pro Tempore del MERCOSUR, mediante Nota Nº 181, de 13 de agosto de 2008, solicitó la emisión de un Acta de Rectificación para enmendar un error en la versión en idioma español del Anexo del Sexagésimo Segundo Protocolo Adicional al Acuerdo de Complementación Económica Nº 18 (ACE 18), conforme a la Fe de Erratas de Normas Nº 10/08 (relativa a la Directiva CCM Nº 10/07 - "Régimen de Origen MERCOSUR") emitida por la Secretaría del MERCOSUR.
+
+Segundo.- Que el error detectado en la versión en idioma español del Anexo del Sexagésimo Segundo Protocolo Adicional al Acuerdo de Complementación Económica Nº 18 (ACE 18) es el que a continuación se detalla:
+
+En el ítem NCM 8517.12.31, en la columna "Requisito de Origen"
+Donde dice:
+"REQUISITO: Cambio de Partida y que cumpla con el siguiente proceso productivo:"
+Debe decir:
+"REQUISITO: Cumplimiento del siguiente proceso productivo:"
+
+Tercero.- Que lo anterior fue puesto en conocimiento de las Representaciones Permanentes de Argentina, Brasil, Paraguay y Uruguay mediante la Nota ALADI/SUBSE-LC-360/08, de 19 de agosto de 2008, fijando un plazo de diez días calendario para recibir objeciones.
+
+Cuarto.- Que transcurrido el plazo fijado y no habiéndose formulado objeciones por parte de las Representaciones Permanentes de Argentina, Brasil, Paraguay y Uruguay, esta Secretaría General procede a testar, en la versión en idioma español del Anexo I del Sexagésimo Segundo Protocolo Adicional al ACE 18, en el ítem NCM 8517.12.31, en la columna "Requisito de Origen", el texto "Cambio de Partida y que cumpla con el siguiente proceso productivo:" e interlinear "Cumplimiento del siguiente proceso productivo:".
+
+Y para constancia, esta Secretaría General extiende la presente Acta de Rectificación, en el lugar y fecha indicados, en un original en idioma español y portugués, siendo ambos textos igualmente válidos.
+
+TESTADO:"Cambio de partida y que cumpla con el", NO VALE
+INTERLINEADO: "Cumplimiento del", VALE
+NCM 2007 | Requisito de Origen
+8517.12.13
+
+REQUISITO: Cambio de partida y que cumpla con el siguiente proceso productivo:A - Montaje como mínimo del 80% de las placas de circuito impreso por producto;B - Montaje y soldadura de todos los componentes en las placas de circuito impreso; C - Montaje de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes; y D - Integración de las placas de circuito impreso y de las partes eléctricas y mecánicas en la formación del producto final.
+
+8517.12.19
+
+REQUISITO: Cambio de partida y que cumpla con el siguiente proceso productivo:A - Montaje como mínimo del 80% de las placas de circuito impreso por producto;B - Montaje y soldadura de todos los componentes en las placas de circuito impreso; C - Montaje de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes; y D - Integración de las placas de circuito impreso y de las partes eléctricas y mecánicas en la formación del producto final.
+
+8517.12.21
+
+REQUISITO: Cambio de partida y que cumpla con el siguiente proceso productivo:A - Montaje como mínimo del 80% de las placas de circuito impreso por producto;B - Montaje y soldadura de todos los componentes en las placas de circuito impreso; C - Montaje de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes; y D - Integración de las placas de circuito impreso y de las partes eléctricas y mecánicas en la formación del producto final.
+
+8517.12.22
+
+REQUISITO: Cambio de partida y que cumpla con el siguiente proceso productivo:A - Montaje como mínimo del 80% de las placas de circuito impreso por producto;B - Montaje y soldadura de todos los componentes en las placas de circuito impreso; C - Montaje de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes; y D - Integración de las placas de circuito impreso y de las partes eléctricas y mecánicas en la formación del producto final.
+
+8517.12.23
+
+REQUISITO: Cambio de partida y que cumpla con el siguiente proceso productivo:A - Montaje como mínimo del 80% de las placas de circuito impreso por producto;B - Montaje y soldadura de todos los componentes en las placas de circuito impreso; C - Montaje de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes; y D - Integración de las placas de circuito impreso y de las partes eléctricas y mecánicas en la formación del producto final.
+
+8517.12.29
+
+REQUISITO: Cambio de partida y que cumpla con el siguiente proceso productivo:A - Montaje como mínimo del 80% de las placas de circuito impreso por producto;B - Montaje y soldadura de todos los componentes en las placas de circuito impreso; C - Montaje de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes; y D - Integración de las placas de circuito impreso y de las partes eléctricas y mecánicas en la formación del producto final.
+
+8517.12.31
+
+REQUISITO: [testado: Cambio de partida y que cumpla con el] [interlineado: Cumplimiento del] siguiente proceso productivo:A - Montaje como mínimo del 80% de las placas de circuito impreso por producto;B - Montaje y soldadura de todos los componentes en las placas de circuito impreso; C - Montaje de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes; y D - Integración de las placas de circuito impreso y de las partes eléctricas y mecánicas en la formación del producto final.
+
+8517.12.33
+
+REQUISITO: Cambio de partida y que cumpla con el siguiente proceso productivo:A - Montaje como mínimo del 80% de las placas de circuito impreso por producto;B - Montaje y soldadura de todos los componentes en las placas de circuito impreso; C - Montaje de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes; y D - Integración de las placas de circuito impreso y de las partes eléctricas y mecánicas en la formación del producto final.
+
+8517.12.39
+
+REQUISITO: Cambio de partida y que cumpla con el siguiente proceso productivo:A - Montaje como mínimo del 80% de las placas de circuito impreso por producto;B - Montaje y soldadura de todos los componentes en las placas de circuito impreso; C - Montaje de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes; y D - Integración de las placas de circuito impreso y de las partes eléctricas y mecánicas en la formación del producto final.
+
+8517.12.41
+
+REQUISITO: Cambio de partida y que cumpla con el siguiente proceso productivo: A - Montaje como mínimo del 80% de las placas de circuito impreso por producto;B - Montaje y soldadura de todos los componentes en las placas de circuito impreso; C - Montaje de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes; y D - Integración de las placas de circuito impreso y de las partes eléctricas y mecánicas en la formación del producto final.
+
+8517.12.49
+
+REQUISITO: Cambio de partida y que cumpla con el siguiente proceso productivo:A - Montaje como mínimo del 80% de las placas de circuito impreso por producto;B - Montaje y soldadura de todos los componentes en las placas de circuito impreso; C - Montaje de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes; y D - Integración de las placas de circuito impreso y de las partes eléctricas y mecánicas en la formación del producto final.
+
+8517.12.90
+
+REQUISITO: Cambio de partida y que cumpla con el siguiente proceso productivo:A - Montaje como mínimo del 80º de las placas de circuito impreso por producto;B - Montaje y soldadura de todos los componentes en las placas de circuito impreso; C - Montaje de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes; y D - Integración de las placas de circuito impreso y de las partes eléctricas y mecánicas en la formación del producto final.
+
+8517.18.20
+
+REQUISITO: Cambio de partida y que cumpla con el siguiente proceso productivo: A - Montaje como mínimo del 80% de las placas de circuito impreso por producto; B - Montaje y soldadura de todos los componentes en las placas de circuito impreso; C - Montaje de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes; y D - Integración de las placas de circuito impreso y de las partes eléctricas y mecánicas en la formación del producto final.
+
+8517.61.11
+
+REQUISITO: Cambio de partida y que cumpla con el siguiente proceso productivo:A - Montaje como mínimo del 80% de las placas de circuito impreso por producto;B - Montaje y soldadura de todos los componentes en las placas de circuito impreso; C - Montaje de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes; y D - Integración de las placas de circuito impreso y de las partes eléctricas y mecánicas en la formación del producto final.
