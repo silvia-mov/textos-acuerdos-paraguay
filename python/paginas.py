@@ -170,7 +170,7 @@ def documentos_ace58(orden):
 
 ROTULOS = (("eur-lex.europa.eu", "Diario Oficial de la UE"), ("aladi.org", "Original ALADI (PDF)"), ("sice.oas.org", "Página del SICE"), ("tlc.gov.co", "Página del Ministerio de Comercio de Colombia"),
            ("gacetaoficial", "Gaceta Oficial"), ("gov.br", "Página de Siscomex"), ("justia.com", "Texto en Justia Paraguay"),
-           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("mre.gov.py", "Original en el MRE"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"), ("decretos.presidencia.gov.py", "Original en la Presidencia (PDF)"), ("mic.gov.py", "Original en el MIC (PDF)"), ("fta.trade.gov.tw", "Original en el Ministerio de Asuntos Económicos de Taiwán (PDF)"))
+           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("mre.gov.py", "Original en el MRE"), ("silpy.congreso.gov.py/web/descarga/resolucion", "Ley sancionada, en el Congreso de Paraguay (parte 1 de 4)"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"), ("decretos.presidencia.gov.py", "Original en la Presidencia (PDF)"), ("mic.gov.py", "Original en el MIC (PDF)"), ("fta.trade.gov.tw", "Original en el Ministerio de Asuntos Económicos de Taiwán (PDF)"))
 
 
 def documentos_ace59(orden, cat=None):
@@ -336,7 +336,7 @@ def normas_bolivia():
 def kpi_uso(codigo, socio):
     """Dato del encabezado: qué parte de lo exportado al socio usó una preferencia (último año completo, DNIT)."""
     a, exp, pct = uso.resumen(codigo, 2011)
-    return f"{uso.num(pct, 0)}%", f"de lo que Paraguay exportó a {socio} en {a} usó una preferencia (USD {uso.num(exp)} millones exportados)"
+    return f"{uso.pct_uso(pct)}%", f"de lo que Paraguay exportó a {socio} en {a} usó una preferencia (USD {uso.num(exp)} millones exportados)"
 
 
 def vigencia_protocolos(carpeta, socio, desde, nota):
@@ -1069,31 +1069,33 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
                ("01/09/2026", "Categoría D al 100% (10.ª etapa). Quedan sin rebaja los productos de categoría E.", False)],
         disposiciones=[
             ("A a E", "cinco categorías de desgravación", "A: libre al entrar en vigor; B, C y D: en 4, 8 y 10 etapas anuales iguales; E: lo que decida el Comité Conjunto.", "Capítulo I, Artículo 11"),
-            ("55%", "regla de origen más flexible para Paraguay", "Si el producto no cambia de partida, los materiales no originarios pueden llegar al 55% del precio ex-fábrica en Paraguay (45% para los demás).", "Capítulo II, Artículo 5, inciso 1 a) ii)"),
-            ("500 t", "cupo de pollo entero para Paraguay", "Egipto da a Paraguay un cupo de 500 toneladas de pollo entero, fresco o congelado. La copia en español dice «con una reducción de 30% del arancel NMF» (el arancel general); la versión en inglés, «with a 30% of the MFN tariff rate».", "Anexo I.2, partidas 0207.11 y 0207.12"),
+            ("55%", "regla de origen más flexible para Paraguay", "Si el producto no cambia de partida, los materiales no originarios pueden llegar al 55% del precio ex-fábrica en Paraguay (45% para los demás). No se aplica a los productos del Anexo II.4: cada uno sigue su propio requisito, que prevalece.", "Capítulo II, Artículo 5, inciso 1 a) ii) e inciso 1 b)"),
+            ("500 t", "cupo de pollo entero para Paraguay", "Egipto da a Paraguay un cupo de 500 toneladas de pollo entero, fresco o congelado. La copia en español dice «con una reducción de 30% del arancel NMF» (el arancel general); la versión en inglés, «with a 30% of the MFN tariff rate». Según el Tratado, en caso de divergencia prevalece el inglés.", "Anexo I.2, subpartidas 0207.11 y 0207.12; Capítulo V, cláusula final"),
             ("Depósito", "Paraguay guarda el Tratado", "El Gobierno de Paraguay es el depositario: recibe las ratificaciones y comunica la entrada en vigor y los retiros.", "Capítulo V, Artículo 6")],
         productos=BUSCA.format(texto="La categoría dice en cuántas etapas se eliminó el arancel. La última, la D, terminó el 1/9/2026: hoy A, B, C y D están libres de arancel. La E depende de lo que decida el Comité Conjunto. "
                                "Lo que da Egipto usa el Sistema Armonizado de 2007; lo que da Paraguay, la NCM 2019, según la última consolidación que encontré.", ej="0903, yerba, soja, 1502"),
         script=CATEGORIAS % ("Lo que decida el Comité Conjunto", "Egipto", "Egipto"),
         ejemplo="Por ejemplo: certificado de origen, salvaguardia, Comité Conjunto, árbitros",
         grupos=["Ley paraguaya", "Tratado", "Anexos", "Listas de desgravación"],
-        descargas=[("Anexo I.1: lo que el MERCOSUR otorga a Egipto (9.810 líneas, NCM original)", "tablas/anexo_1_1_mercosur_otorga_a_egipto"),
+        descargas=[("Anexo I.1: lo que el MERCOSUR otorga a Egipto (9.810 líneas, NCM de octubre de 2009)", "tablas/anexo_1_1_mercosur_otorga_a_egipto"),
                    ("Anexo I.1 pasado a la NCM 2019 por la CCM (10.427 líneas)", "tablas/anexo_1_1_mercosur_otorga_a_egipto_ncm_2019"),
                    ("Anexo I.2: lo que Egipto otorga al MERCOSUR", "tablas/anexo_1_2_egipto_otorga_al_mercosur"),
-                   ("Anexo II.4: requisitos específicos de origen (1.132 códigos)", "tablas/anexo_2_4_requisitos_especificos_de_origen")],
+                   ("Anexo II.4: requisitos específicos de origen (1.133 códigos y los capítulos 28 y 29 completos)", "tablas/anexo_2_4_requisitos_especificos_de_origen")],
         nota_docs="Los originales en español están escaneados y se leyeron con OCR, con doble control. Cada documento dice cómo se comprobó y lleva su enlace al original. Ante cualquier duda, vale el original.",
-        nota_pdf="Los PDF originales no se publican aquí: están en el sistema del Congreso (SILpy), <a href=\"https://silpy.congreso.gov.py/web/expediente/104078\">expediente S-151155</a>.",
+        nota_pdf="Los PDF originales no se publican aquí: están en el sistema del Congreso (SILpy), <a href=\"https://silpy.congreso.gov.py/web/expediente/104078\">expediente S-151155</a>. La Ley N° 5.563 sancionada, con todos los anexos, está allí en cuatro partes: <a href=\"https://silpy.congreso.gov.py/web/descarga/resolucion-387930\">1</a>, <a href=\"https://silpy.congreso.gov.py/web/descarga/resolucion-387931\">2</a>, <a href=\"https://silpy.congreso.gov.py/web/descarga/resolucion-387932\">3</a> y <a href=\"https://silpy.congreso.gov.py/web/descarga/resolucion-387933\">4</a>.",
         fuente_pie="Congreso de Paraguay (SILpy), expediente S-151155 y Ley N° 5.563/2016; Gaceta Oficial N° 106 del 3/6/2016; Decisión CMC N° 26/10 y Acta CCM N° 03/2020 (MERCOSUR); fecha de vigencia: SICE (OEA)",
         como="<p>El texto sale de la copia en español del Tratado que el Poder Ejecutivo mandó al <b>Congreso</b> con el proyecto de ley: 723 páginas escaneadas, con todos los anexos. "
              "Se leyó con OCR tres veces y se compararon las lecturas palabra por palabra; los capítulos se compararon además con la <b>Ley N° 5.563/2016</b> de la Gaceta Oficial. "
-             "En el Anexo II.4, los 1.132 requisitos coinciden uno por uno con el texto oficial en inglés. El Tratado no tiene Anexo III.</p>"
+             "En el Anexo II.4, los 1.135 requisitos coinciden uno por uno con el texto oficial en inglés. El Tratado no tiene Anexo III.</p>"
              "<p>Las <b>listas</b> (Anexos I.1 y I.2) salen de los anexos oficiales en inglés de la <b>Decisión CMC N° 26/10</b>, porque el Tratado dice que, en caso de divergencia, prevalece el inglés. "
              "Las categorías se comprobaron con la copia en español y con la planilla que publica Brasil. En 12 líneas del Anexo I.2 la versión en inglés no trae categoría para Paraguay y la española sí: "
              "se tomó de la española y la columna <code>NOTA</code> lo dice.</p>"
-             "<p>Las <b>descripciones en español</b> de esas dos listas se leyeron con OCR. Donde quedó una duda, la columna <code>NOTA</code> da la página del original. "
-             "A la copia del expediente le faltan 141 líneas del Anexo I.1 (códigos 3808 a 3824): su descripción es la de la lista de la CCM, cuando el código sigue igual.</p>"
-             "<p>La <b>Comisión de Comercio del MERCOSUR</b> pasó el Anexo I.1 a la NCM 2019. Entre los códigos que no cambiaron, la categoría para Paraguay es distinta en dos: "
-             "0208.40.00 (C en el Tratado, B en esa lista) y 8443.31.12 (A en el Tratado, D en esa lista). El buscador muestra la de la CCM.</p>"
+             "<p>Las <b>descripciones en español</b> de las listas salen de la misma copia escaneada. Se leyeron con OCR dos veces y se compararon con la NCM de octubre de 2009, que es la que usa el Anexo I.1; las que no coincidían se miraron en la imagen. "
+             "La copia trae celdas cortadas, vacías o con texto de otro producto: se dejó lo que dice y la columna <code>NOTA</code> agrega el texto de la nomenclatura. "
+             "Le faltan además 141 líneas del Anexo I.1 (de 3808.50.21 a 3824.50.00), que tampoco están en la ley sancionada: sus códigos y categorías salen de la versión en inglés y su descripción, de la NCM de octubre de 2009.</p>"
+             "<p>La <b>Comisión de Comercio del MERCOSUR</b> pasó el Anexo I.1 a la NCM 2019. El buscador muestra la categoría de esa lista. En 168 códigos no es la única que sale del Tratado: "
+             "en dos es otra (0307.52.00: B en el Tratado, C en esa lista; 8443.31.12: A en el Tratado, D en esa lista) y los demás reúnen productos que en el Anexo I.1 tenían distintas categorías, como 0208.40.00. "
+             "En todos ellos, el buscador y la columna <code>NOTA</code> muestran las dos cosas. La planilla repite 156 filas iguales: el buscador las muestra una sola vez.</p>"
              "<p>La columna <code>CATEGORIA_PARAGUAY</code> toma, en este orden, el trato especial y diferenciado para Paraguay, la columna propia de Paraguay y la categoría común del MERCOSUR. "
              "Las fechas de la línea de tiempo para B, C y D se calcularon con el Artículo 11 a partir de la entrada en vigor.</p>"),
     dict(
