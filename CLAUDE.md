@@ -103,7 +103,7 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
 - Taiwán: textos completos. La fecha de vigencia de la Decisión 5 (05/09/2019) sale de una nota de prensa de la CNA que cita a la oficina de
   comercio de Taiwán; el MIC no publica fecha. La página lo dice.
 - ACE 18: están los textos de los 222 protocolos que tiene la ALADI y de las 9 actas. En los escaneados, las listas largas de códigos (Protocolos 1, 3, 5, 7,
-  8, 22, 31 y 36, y actas 1 y 2 del acuerdo) quedan solo en el original. No se encontraron los Protocolos 10, 15 y 29 en la ALADI ni en la lista de decretos de Brasil:
+  8, 22, 31 y 36, y actas 1 y 2 del acuerdo) quedan solo en el original. No se encontraron los Protocolos 10, 15 y 29 en la ALADI, en la Cancillería argentina ni en la lista de decretos de Brasil:
   la usuaria los busca en Concordia.
 - ACE 13: las listas de productos de 1990 y 1992 (escaneadas) quedan como enlace.
 - India: listas solo en inglés en las fuentes revisadas (MRE, BACN, MEF de Uruguay, IMPO); la SICE no se pudo revisar.
