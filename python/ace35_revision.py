@@ -28,6 +28,7 @@ SALIDA = RAIZ / "docs" / "ace35"
 FECHAS = ["FECHA_FIRMA", "FECHA_DEPOSITO", "FECHA_ENCABEZADO", "VIGENCIA_PARAGUAY", "VIGENCIA", "ENLACE_ORIGINAL", "ENLACE_FICHA"]
 BASE = ["ID", "TITULO", "SINTESIS", "GRUPO", "FECHA", "ARCHIVO_ALADI", "PAGINAS", "LECTURA", "LISTA"]
 USADAS = {"4012.20.00": "neumáticos usados", "6309.00.00": "ropa y otros artículos usados"}
+RECAUCHUTADOS = ("4012.11.00", "4012.12.00", "4012.13.00", "4012.19.00")
 PAGINAS = {"anexo_4": "20", "anexo_12_ar": "74", "anexo_12_br": "10", "anexo_12_uy": "315", "anexo_12_py": "107"}  # las del PDF de la ALADI
 TITULOS = {f"anexo_{n}": ANEXOS[n] for n in ("4", "9")}
 FIN = "[Fin de la nota. Desde aquí, el texto del documento.]\n\n"
@@ -57,8 +58,11 @@ def tablas():
     d = pd.read_csv(p, dtype=str, encoding="utf-8-sig").fillna("")
     d["OBSERVACION"] = d.NALADISA_2012.map(
         {c: f"La ALADI registra 0% («Exceptuado del programa de liberación»): son {n}, y las mercaderías usadas quedan fuera "
-            "(Acuerdo, artículo 2, literal l)" for c, n in USADAS.items()}).fillna("")
-    assert (d.OBSERVACION != "").sum() == len(USADAS)
+            "(Acuerdo, artículo 2, literal l)" for c, n in USADAS.items()} |
+        {c: "Son neumáticos recauchutados. La consulta en línea de la ALADI registra 0% («Exceptuado del programa de liberación»), sin decir "
+            "el motivo (consultado el 30/12/2026). Su planilla de 2023 trae dos líneas para este código: una con 100% y otra con 0%"
+         for c in RECAUCHUTADOS}).fillna("")
+    assert (d.OBSERVACION != "").sum() == len(USADAS) + len(RECAUCHUTADOS)
     d.to_csv(p, index=False, encoding="utf-8-sig")
     convertir(p)
 
