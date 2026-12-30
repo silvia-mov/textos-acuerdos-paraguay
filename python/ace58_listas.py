@@ -179,8 +179,8 @@ def comparar_aladi(act):
         for r in d.itertuples():
             p, o = pct[r.NALADISA_96], obs[r.NALADISA_96]
             if len(p) > 1:
-                valor = "; ".join(f"{x}% {y[0].lower() + y[1:]}" for x, y in zip(p, o))
-                filas.append([valor, "", "no"])
+                valor = "; ".join(f"{x}% " + (y[0].lower() + y[1:] if y else "(sin detalle)") for x, y in zip(p, o))
+                filas.append([valor, "", "la ALADI registra preferencia" if r.TRATAMIENTO == SUSPENDIDO else "no"])
                 continue
             sin = r.TRATAMIENTO in (EXCLUIDO, USADO, SUSPENDIDO)
             igual = p[0] == ("0" if sin else "100")

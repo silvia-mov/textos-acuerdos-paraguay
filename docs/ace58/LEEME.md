@@ -13,7 +13,7 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
 
 ## Qué hay
 
-- `catalogo.csv/.xlsx`: 53 documentos, con fecha de firma, de protocolización y de vigencia, estado, enlace al original,
+- `catalogo.csv/.xlsx`: 54 documentos, con fecha de firma, de protocolización y de vigencia, estado, enlace al original,
   fuente del texto, rectificaciones y qué se verificó en cada uno.
 - `textos/`: un TXT por documento, en UTF-8. Las listas tienen las columnas separadas por tabulaciones. **Estos TXT son
   la fuente**: los programas los leen y no los reescriben.
@@ -38,7 +38,7 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
 - `TRATAMIENTO` agrega las condiciones: cronograma terminado, varios tratamientos, programa suspendido, preferencia
   condicionada, producto excluido o bien usado.
 - `ALADI_PREFERENCIA`, `ALADI_OBSERVACION` y `ALADI_COINCIDE`: lo que registra la ALADI en su consolidado de preferencias
-  (planillas de marzo de 2023; el maíz con cupo, de su consulta en línea del 23/12/2026) y si coincide con el texto. Es
+  (planillas de marzo de 2023) y si coincide con el texto. Es
   informativo: no reemplaza el Acuerdo.
 - `PERU_SUNAT_PREFERENCIA`, `PERU_SUNAT_ARANCEL_GENERAL` y `PERU_SUNAT_COINCIDE`: lo que registra la aduana de Perú para
   Paraguay (tablas ALADLIBE, convenio 358, y NANDTASA, al 22/12/2026). El detalle está en
@@ -50,7 +50,8 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
 - Textiles (capítulos 50 a 63): 915 códigos; 202 tienen requisito de origen en el Apéndice 2 del Anexo V, 712 no lo tienen y uno
   (63090000) figura como bien usado. Para los 712 el programa está en suspenso y solo se mantiene lo que tenían en el AAP.R N° 20. Según su lista consolidada
   (Protocolo de Adecuación, 6/3/1995, archivo histórico de la ALADI), Perú no dio textiles y Paraguay dio 44 % a tres
-  (61103000, 61113000 y 61130000, solo suéteres de fibras acrílicas).
+  (61103000, 61113000 y 61130000 del arancel nacional de entonces), solo para chompas, sacos o suéteres de fibras acrílicas, de punto no
+  elástico y sin cauchutar. En 61113000 y 61130000 el consolidado de la ALADI tiene dos líneas: 100 % sin detalle y 44 % para esas prendas.
 - NCM: `TIPO` se lee siempre de NALADISA a NCM. La correspondencia es por subpartida de 6 dígitos (NALADISA 1996, SA 2002
   de Naciones Unidas, NCM de 2002, NCM actual). `COINCIDENCIA_PARCIAL` marca las divisiones parciales. Es una referencia:
   no es la nomenclatura de Perú ni tiene valor legal.
@@ -63,6 +64,8 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
   La página 143 no tiene sello: su pie quedó sin corregir en el original.
   Los códigos y cronogramas de los Apéndices I-B, II-B, IV y VIII son los de las listas en español, menos el 02062910 del IV (abajo)
   y el 01029000 del VIII, que la hoja en portugués imprime como 01029001 y 01029002 en sus dos tratamientos.
+  En el 33011200 del VIII los cronogramas están corridos una fila en la hoja en portugués: C3.g en el encabezado y B4 en
+  «petit grain», sin nada en «excepto». En español son C3.g para «petit grain» y B4 para «excepto». Cada texto queda como está impreso.
 - Apéndices VII y VIII: el texto viene del facsímil de la ALADI y sus 217 tratamientos se cotejaron uno por uno con él. No se
   cotejaron con el Excel del SICE.
 - El texto del Acuerdo y la base de la ALADI no coinciden en 180 textiles con requisito de origen en el Apéndice 2 del
