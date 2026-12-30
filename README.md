@@ -35,6 +35,7 @@ Los acuerdos del MERCOSUR con países de la ALADI y, desde diciembre de 2026, lo
 | [India](https://silvia-mov.github.io/textos-acuerdos-paraguay/india/) | MERCOSUR–India (texto de la Ley N° 3.317/2007) | `docs/india/` |
 | [EFTA](https://silvia-mov.github.io/textos-acuerdos-paraguay/efta/) | MERCOSUR–EFTA (texto en español del expediente del Senado paraguayo; sin vigencia para Paraguay) | `docs/efta/` |
 | [Unión Europea](https://silvia-mov.github.io/textos-acuerdos-paraguay/ue/) | Acuerdo Interino de Comercio MERCOSUR–UE (Ley N° 7.634/2026; texto y cronogramas en tablas) | `docs/ue/` |
+| [SGPC](https://silvia-mov.github.io/textos-acuerdos-paraguay/sgpc/) | Sistema Global de Preferencias Comerciales entre Países en Desarrollo (Ley N° 2.323/2003) y Ronda de São Paulo (sin vigencia todavía; ocho listas en tablas) | `docs/sgpc/` |
 
 Aparte, sin ser un acuerdo: [SGP](https://silvia-mov.github.io/textos-acuerdos-paraguay/sgp/) (`docs/sgp/`), las preferencias
 unilaterales que otros países le dan a Paraguay.

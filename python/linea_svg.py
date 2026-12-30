@@ -64,10 +64,11 @@ def corta(t):
         return f"Cat. {m[1]} al 100%"
     if "100%" in t:
         return "100%"
-    return " ".join(t.split()[:2])
+    return " ".join(t.split()[:2]).rstrip(":")
 
 
-def svg(linea, socio="", leyenda="Barra clara: antes de regir · barra oscura: vigente hasta hoy"):
+def svg(linea, socio="", leyenda="Barra clara: antes de regir · barra oscura: vigente hasta hoy", vigencia=True):
+    """vigencia=False: sin barra oscura, para cuando lo principal de la página todavía no rige."""
     ev = [(fecha(f), f, t, py) for f, t, py in linea]
     ev = [x for x in ev if x[0]]
     if not ev:
@@ -102,7 +103,7 @@ def svg(linea, socio="", leyenda="Barra clara: antes de regir · barra oscura: v
         arriba = -min([k for *_, k in pos if k < 0] or [0]); abajo = max([k for *_, k in pos if k > 0] or [0])
         yc = y + arriba * 15 + 10
         cls = "py" if n == "Paraguay" else "ot"
-        v = vig(lst) or comun
+        v = (vig(lst) or comun) if vigencia else None
         s.append(f'<text x="0" y="{yc + 4:.0f}" class="pa {cls}">{e("Todos" if n == "Acuerdo" else n)}</text>')
         s.append(f'<rect x="{X0}" y="{yc - 4:.0f}" width="{X1 - X0}" height="8" class="tr"/>')
         if v:

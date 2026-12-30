@@ -49,7 +49,8 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   ACE 54 y ACE 55 (México), ACE 64 (Venezuela), ACE 74 (Brasil, automotor), ACE 76 (Panamá), Palestina (sin vigencia para PY),
   SACU (Ley 4.560/2012), Singapur (Ley 7.522/2025, vigente para PY desde 01/02/2026), Taiwán (Ley 5.932/2017 + Decisiones 1 a 8 del Comité Conjunto), Egipto
   (Ley 5.563/2016 + listas Dec. CMC 26/10), Israel (Ley 3.857/2010; listas en inglés), India (Ley 3.317/2007),
-  EFTA (traducción oficial argentina; sin vigencia para PY), Unión Europea (Acuerdo Interino, Ley 7.634/2026).
+  EFTA (traducción oficial argentina; sin vigencia para PY), Unión Europea (Acuerdo Interino, Ley 7.634/2026),
+  SGPC (Ley 2.323/2003 + Ronda de São Paulo, sin vigencia; `python/sgpc_armar.py` y `python/sgpc_revision.py`).
   Aparte: `docs/sgp/` (preferencias unilaterales que recibe Paraguay; no es un acuerdo).
 - En cada carpeta: `textos/` (un .txt por documento; versión elegida = la del depositario, ALADI para los ACE),
   `catalogo.csv/.xlsx` (todos los archivos, estado y md5), `tablas/` (CSV y Excel), `LEEME.md` donde lo hay.
@@ -100,6 +101,8 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
 - Singapur: las listas ya están en tabla y la de Singapur, en español. Los documentos 3702 y 3703 del MRE (tratados/1341) siguen sin
   abrir (no urgente: comparado con la Gaceta N.º 212 no falta ninguna sección).
 - EFTA: seguir el trámite en el Senado hasta que salga la ley (al 18/12/2026 con dictámenes favorables, sin votar).
+- SGPC: seguir en el Senado el expediente S-2603152 (al 30/12/2026 con dos dictámenes favorables, sin votar). No se encontró la Decisión Ministerial que
+  acompaña al Acta Final (unctad.org bloqueado). Las listas de 1988 de los demás países están enlazadas (Naciones Unidas), sin pasar a tabla.
 - Taiwán: textos completos. La fecha de vigencia de la Decisión 5 (05/09/2019) sale de una nota de prensa de la CNA que cita a la oficina de
   comercio de Taiwán; el MIC no publica fecha. La página lo dice.
 - ACE 18: están los textos de los 222 protocolos que tiene la ALADI y de las 9 actas. En los escaneados, las listas largas de códigos (Protocolos 1, 3, 5, 7,
@@ -107,8 +110,8 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   la usuaria los busca en Concordia.
 - ACE 13: las listas de productos de 1990 y 1992 (escaneadas) quedan como enlace.
 - India: listas solo en inglés en las fuentes revisadas (MRE, BACN, MEF de Uruguay, IMPO); la SICE no se pudo revisar.
-- Índice de acuerdos: 3 filas sin idioma porque no tienen archivo (Paraguay–Chile 2024, MERCOSUR–Ecuador y MERCOSUR–CAN).
-  El acuerdo automotor Argentina–Paraguay ya tiene archivo: es el ACE 13.
+- Índice de acuerdos: Paraguay–Chile, MERCOSUR–Ecuador y MERCOSUR–CAN no son acuerdos aparte: la usuaria se refería a las renegociaciones del ACE 35
+  y a los ACE de la ALADI (59), que ya tienen página. No buscarles texto ni hacerles página.
 - Cowork hizo un barrido de novedades (ALADI, SICE, MRE, relex, BACN/Gaceta): si llega `novedades_acuerdos_2026-12.zip`,
   compararlo con lo publicado antes de cargar nada.
 

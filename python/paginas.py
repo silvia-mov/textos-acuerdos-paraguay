@@ -169,8 +169,8 @@ def documentos_ace58(orden):
 
 
 ROTULOS = (("eur-lex.europa.eu", "Diario Oficial de la UE"), ("aladi.org", "Original ALADI (PDF)"), ("sice.oas.org", "Página del SICE"), ("tlc.gov.co", "Página del Ministerio de Comercio de Colombia"),
-           ("gacetaoficial", "Gaceta Oficial"), ("gov.br", "Página de Siscomex"), ("justia.com", "Texto en Justia Paraguay"),
-           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("mre.gov.py", "Original en el MRE"), ("silpy.congreso.gov.py/web/descarga/resolucion", "Ley sancionada, en el Congreso de Paraguay (parte 1 de 4)"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"), ("decretos.presidencia.gov.py", "Original en la Presidencia (PDF)"), ("mic.gov.py", "Original en el MIC (PDF)"), ("fta.trade.gov.tw", "Original en el Ministerio de Asuntos Económicos de Taiwán (PDF)"))
+           ("gacetaoficial", "Gaceta Oficial"), ("arquivos/dwnla_129", "Planilla en Siscomex (Excel)"), ("gov.br", "Página de Siscomex"), ("treaties.un.org", "Colección de tratados de las Naciones Unidas (PDF)"), ("justia.com", "Texto en Justia Paraguay"),
+           ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("mre.gov.py", "Original en el MRE"), ("silpy.congreso.gov.py/web/descarga/resolucion", "Ley sancionada, en el Congreso de Paraguay (parte 1 de 4)"), ("silpy.congreso.gov.py/web/descarga/dictamen", "Dictamen en el Congreso de Paraguay (PDF)"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"), ("decretos.presidencia.gov.py", "Original en la Presidencia (PDF)"), ("mic.gov.py", "Original en el MIC (PDF)"), ("fta.trade.gov.tw", "Original en el Ministerio de Asuntos Económicos de Taiwán (PDF)"))
 
 
 def documentos_ace59(orden, cat=None):
@@ -218,7 +218,7 @@ def pagina(a):
     # las fechas ya están en la línea de tiempo: no se repiten en los círculos
     datos = [(v, l) for v, l in a["kpis"] if not (a.get("linea") and re.fullmatch(r"\d{1,2}/\d{1,2}/\d{4}|\d{4}", v))]
     kpis = "".join(f'<div class="kpi"><div class="v">{v}</div><div class="l">{l}</div></div>' for v, l in datos)
-    tl = linea_svg.svg(a["linea"], a.get("socio", ""), **({"leyenda": a["leyenda"]} if "leyenda" in a else {})) + linea_svg.tabla(a["linea"])
+    tl = linea_svg.svg(a["linea"], a.get("socio", ""), **({"leyenda": a["leyenda"]} if "leyenda" in a else {}), vigencia=a.get("barra_vigencia", True)) + linea_svg.tabla(a["linea"])
     disp = "".join(f'<div class="card"><div class="v">{v}</div><h3>{h}</h3><p>{p}</p><div class="src">{s}</div></div>'
                    for v, h, p, s in a["disposiciones"])
     descargas = "".join(f'<li>{t}: <a href="{f}.csv" download>CSV</a> · <a href="{f}.xlsx" download>Excel</a></li>'
@@ -279,7 +279,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace18", "ace35", "ace36", "ace54", "ace55", "ace59", "ace62", "ace64", "ace13", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina", "taiwan") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace18", "ace35", "ace36", "ace54", "ace55", "ace59", "ace62", "ace64", "ace13", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina", "taiwan", "sgpc") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -1252,6 +1252,93 @@ window.PRODUCTOS = {archivo: "preferencias.json",
              "<p>La fecha de entrada en vigor es la del <a href=\"http://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2009/Decreto/D6864.htm\">Decreto 6.864/2009 de Brasil</a>. La Ley N° 2.811/2005, del Acuerdo Marco, la cita el <a href=\"https://www.mic.gov.py/acuerdos-comerciales-de-paraguay/\">Ministerio de Industria y Comercio</a>. "
              "La firma del Protocolo Adicional está en un <a href=\"https://pib.gov.in/PressReleasePage.aspx?PRID=2310083\">comunicado del Gobierno de la India</a> y la negociación para ampliar el Acuerdo, en uno de la <a href=\"https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/comunicados/comunicado-conjunto-lanzamiento-negociaciones-para-ampliacion-del-0\">Cancillería de Uruguay</a>. No encontré el texto del Protocolo en esas fuentes.</p>"),
     dict(
+        carpeta="sgpc", sigla="Ley N° 2.323/2003", nombre="SGPC", socio="Otros participantes",
+        titulo_linea="Del Acuerdo de 1988 a la Ronda de São Paulo", titulo_disp="Disposiciones principales", barra_vigencia=False,
+        leyenda="El Acuerdo rige desde 1989 · el Protocolo de la Ronda de São Paulo todavía no rige",
+        titulo="Sistema Global de Preferencias Comerciales (SGPC) y Ronda de São Paulo: textos y listas en español",
+        descripcion="El Acuerdo sobre el Sistema Global de Preferencias Comerciales entre Países en Desarrollo, la adhesión del MERCOSUR (Ley N° 2.323/2003) "
+                    "y el Protocolo de la Ronda de São Paulo, con sus ocho listas de concesiones.",
+        h1="El <em>Sistema Global de Preferencias Comerciales</em> (SGPC), completo y en un solo lugar",
+        lead="Es un acuerdo de preferencias arancelarias entre países en desarrollo, administrado con apoyo de la UNCTAD. Paraguay participa por el MERCOSUR. "
+             "En 2010 se firmó el Protocolo de la Ronda de São Paulo, que baja 20% el arancel de miles de productos: todavía no rige, y el proyecto de ley que lo aprueba está en el Senado de Paraguay (consulta del 30/12/2026).",
+        kpis=[("20%", "margen de preferencia que fija la Ronda de São Paulo sobre el arancel de cada producto ofrecido"),
+              ("47.324", "líneas arancelarias con ese margen en las ocho listas"),
+              ("6.367", "de las 9.832 líneas de la lista del MERCOSUR tienen ese margen"),
+              ("3 de 4", "participantes que hacen falta ya ratificaron el Protocolo: India, Malasia y Cuba. El MERCOSUR cuenta como uno solo"),
+              ("128", "concesiones de la lista del MERCOSUR aprobada con la adhesión, con márgenes de 10% a 100%")],
+        linea=[("13/04/1988", "Se firma en Belgrado el Acuerdo sobre el SGPC.", False),
+               ("19/04/1989", "Entra en vigor el Acuerdo.", False),
+               ("28/11/1997", "Adhesión MERCOSUR: el Protocolo se hace en Ginebra.", False),
+               ("10/10/2001", "Argentina, Brasil, Paraguay y Uruguay firman el Protocolo de adhesión.", True),
+               ("06/11/2003", "El Congreso paraguayo sanciona la Ley N° 2.323, que aprueba la adhesión del MERCOSUR.", True),
+               ("2004", "Tercera ronda de negociaciones, lanzada en São Paulo.", False),
+               ("15/12/2010", "Acta Final y Protocolo de la Ronda de São Paulo, adoptados en Foz de Iguazú. India ratifica el Protocolo ese año.", False),
+               ("2011", "Malasia ratifica el Protocolo.", False), ("2013", "Cuba ratifica el Protocolo.", False),
+               ("2017", "Uruguay ratifica el Protocolo.", False), ("2018", "Argentina ratifica el Protocolo.", False),
+               ("23/01/2023", "Brasil deposita su ratificación del Protocolo.", False),
+               ("27/01/2026", "El Poder Ejecutivo de Paraguay envía el Protocolo al Congreso (Mensaje N° 360).", True),
+               ("08/04/2026", "La Comisión de Relaciones Exteriores del Senado aconseja aprobarlo.", True),
+               ("29/09/2026", "La Comisión de Economía del Senado aconseja aprobarlo sin modificaciones. Falta que lo vote el Senado y que pase a Diputados.", True)],
+        disposiciones=[
+            ("20%", "del arancel que rija al importar", "El margen se descuenta del arancel general que el país aplique el día de la importación. El arancel que figura en cada lista es solo indicativo.", "Protocolo de la Ronda de São Paulo, párrafo 2"),
+            ("4", "participantes para que entre en vigor", "Empieza a regir el trigésimo día desde que al menos cuatro participantes depositen su ratificación. Las concesiones se aplican solo entre los que lo hayan ratificado.", "Protocolo de la Ronda de São Paulo, párrafos 1 y 10"),
+            ("50%", "de materiales de fuera, como máximo", "Un producto es originario si los materiales de países no participantes no superan el 50% de su valor FOB y la operación final se hace en el país que exporta. Si se suman insumos de varios participantes, el contenido originario debe llegar al 60%.", "Acuerdo, Anexo II, normas 3 y 4"),
+            ("Expedición directa", "del país que exporta al que importa", "Se admite el tránsito por países no participantes si lo justifican la geografía o el transporte, y si la mercadería no se comercia ni se transforma en el camino.", "Acuerdo, Anexo II, norma 5"),
+            ("SGPC", "tiene su propio certificado de origen", "Lo emite un organismo del gobierno o una entidad acreditada por él. El formulario está en el Anexo II.", "Acuerdo, Anexo II, norma 7; Protocolo de la Ronda de São Paulo, párrafo 4"),
+            ("2 años", "para la primera revisión", "Dentro de los dos años de vigencia, los participantes revisan los resultados: pueden considerar un margen mayor, más productos y otras normas de origen.", "Protocolo de la Ronda de São Paulo, párrafo 5"),
+            ("70%", "de los productos con arancel, para sumarse", "Otro participante del SGPC puede adherirse si ofrece al menos 20% de reducción sobre el 70% de sus líneas con arancel (60% si más de la mitad de su arancel ya es cero).", "Protocolo de la Ronda de São Paulo, párrafo 7")],
+        productos=("""<h2>Qué ofrece cada participante en la Ronda de São Paulo</h2>
+<div class="tw"><table><thead><tr><th>Participante</th><th>Líneas en la lista</th><th>Con 20%</th><th>Ya sin arancel</th><th>No ofrecidas</th></tr></thead><tbody>
+<tr><td>República de Corea</td><td>6.983</td><td>6.983</td><td></td><td></td></tr>
+<tr><td>Cuba</td><td>5.452</td><td>3.571</td><td>350</td><td>1.531</td></tr>
+<tr><td>Egipto</td><td>5.451</td><td>3.378</td><td></td><td>2.073</td></tr>
+<tr><td>India</td><td>7.743</td><td>7.743</td><td></td><td></td></tr>
+<tr><td>Indonesia</td><td>8.738</td><td>4.643</td><td>2.106</td><td>1.989 sin margen escrito</td></tr>
+<tr><td>Malasia</td><td>10.396</td><td>2.473</td><td>6.274</td><td>1.649</td></tr>
+<tr><td>Marruecos</td><td>17.753</td><td>12.166</td><td></td><td>5.587</td></tr>
+<tr><td>MERCOSUR</td><td>9.832</td><td>6.367</td><td></td><td>3.465</td></tr>
+</tbody></table></div>
+<p class="note">Fuente: listas anexas al Protocolo, planillas de Siscomex (Brasil). Cada país usa su propio arancel nacional, con distinta cantidad de líneas. Una celda vacía quiere decir que la lista no usa esa categoría.</p>
+""" + BUSCA.format(texto="Salen los productos con preferencia de las ocho listas de la Ronda de São Paulo, que todavía no rige, y los de la lista del MERCOSUR aprobada con la adhesión. "
+                               "Si un producto no aparece para un país, su lista no le da preferencia o ya no paga arancel: está en la tabla de ese país. "
+                               "Los códigos son del Sistema Armonizado 2007 (Marruecos, 2002; la lista de la adhesión, 1996) y pueden no coincidir con los actuales. "
+                               "La partida y la subpartida van en español y, al final, la descripción original de cada lista.", ej="carne, 1507, 4107, soja")),
+        script="""<script>
+const PAIS = ["República de Corea", "Cuba", "Egipto", "India", "Indonesia", "Malasia", "Marruecos", "MERCOSUR (Paraguay)", "MERCOSUR (Paraguay)"];
+window.PRODUCTOS = {archivo: "preferencias.json",
+  columnas: ["Código", "Producto", "Quién da la preferencia", "Preferencia"],
+  preparar: ([rubros, filas]) => filas.map(f => [f[0], [rubros[f[1]], f[2]].filter(Boolean).join(" › "), f[3], f[4], f[5], f[6] || ""]),
+  filtro: {texto: "Mostrar solo lo que otros países le darían al MERCOSUR", prueba: r => r[2] < 7},
+  fila: r => [r[0], esc(r[1]), PAIS[r[2]],
+    `<b>${r[4]}%</b> ${r[2] === 8 ? "(lista de la adhesión)" : "(todavía no rige)"}<br><span class="chica">Arancel en la lista: ${esc(/^[\\d.]+$/.test(r[3]) ? r[3].replace(".", ",") + "%" : r[3])}${r[5] ? ". " + esc(r[5]) : ""}</span>`]};
+</script>""",
+        ejemplo="Por ejemplo: norma de origen, certificado, salvaguardia, entrada en vigor",
+        nota_busca="Busca en el Acuerdo, el Protocolo de adhesión, la ley paraguaya y los textos de la Ronda de São Paulo (no en las listas de productos).",
+        grupos=["Acuerdo y adhesión del MERCOSUR", "Ronda de São Paulo", "Trámite en el Congreso de Paraguay", "Listas de concesiones de la Ronda de São Paulo"],
+        descargas=[("Lista del MERCOSUR aprobada con la adhesión (Ley N° 2.323/2003): 128 concesiones", "tablas/mercosur_lista_vigente"),
+                   ("Ronda de São Paulo: MERCOSUR", "tablas/ronda_sao_paulo_mercosur"), ("Ronda de São Paulo: República de Corea", "tablas/ronda_sao_paulo_corea"),
+                   ("Ronda de São Paulo: Cuba", "tablas/ronda_sao_paulo_cuba"), ("Ronda de São Paulo: Egipto", "tablas/ronda_sao_paulo_egipto"),
+                   ("Ronda de São Paulo: India", "tablas/ronda_sao_paulo_india"), ("Ronda de São Paulo: Indonesia", "tablas/ronda_sao_paulo_indonesia"),
+                   ("Ronda de São Paulo: Malasia", "tablas/ronda_sao_paulo_malasia"), ("Ronda de São Paulo: Marruecos", "tablas/ronda_sao_paulo_marruecos")],
+        nota_docs="Cada documento tiene el enlace a su fuente y dice cómo se comprobó. Ante cualquier duda, vale el original.",
+        nota_pdf='Los PDF no se publican aquí: están en el <a href="https://silpy.congreso.gov.py/web/expediente/151911">expediente del Senado</a> y en la <a href="https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800c4e54&amp;clang=_en">colección de tratados de las Naciones Unidas</a>.',
+        fuente_pie="Ley N° 2.323/2003 (Justia Paraguay); leyes 17.944 y 19.450 de Uruguay (IMPO); Naciones Unidas, Treaty Series, vol. 1534; expediente S-2603152 del Congreso de Paraguay (SILpy); planillas de Siscomex (Brasil); UNCTAD",
+        como="<p>El <b>Acuerdo</b> y el <b>Protocolo de adhesión</b> salen de la <a href=\"https://paraguay.justia.com/nacionales/leyes/ley-2323-dec-3-2003/gdoc\">Ley N° 2.323/2003</a>, que trae el texto completo. "
+             "El Acuerdo se comparó palabra por palabra con la <a href=\"https://treaties.un.org/doc/Publication/UNTS/Volume%201534/volume-1534-I-26581-Other.pdf\">edición en español de las Naciones Unidas</a>, y el Protocolo de adhesión, con la "
+             "<a href=\"https://www.impo.com.uy/bases/leyes-internacional/17944-2006\">ley de Uruguay</a>.</p>"
+             "<p>La <b>lista del MERCOSUR aprobada con la adhesión</b> usa la nomenclatura de 1996. Se armó con la ley de Uruguay y se comparó con la de Paraguay: los 128 aranceles y márgenes son iguales. "
+             "No encontré en las fuentes revisadas una versión en la NCM actual, y aquí no se convierten los códigos.</p>"
+             "<p>El <b>Acta Final</b> y el <b>Protocolo de la Ronda de São Paulo</b> salen del <a href=\"https://silpy.congreso.gov.py/web/expediente/151911\">expediente del Senado</a>. Se compararon con la copia certificada que está en el mismo expediente, y el Protocolo también con la "
+             "<a href=\"https://www.impo.com.uy/bases/leyes-internacional/19450-2016\">ley de Uruguay</a>. No encontré en esas fuentes la Decisión Ministerial que acompaña al Acta; no pude abrir el sitio de documentos de la UNCTAD.</p>"
+             "<p>Las <b>ocho listas</b> salen de las <a href=\"https://www.gov.br/siscomex/pt-br/informacoes/acordos-comerciais/sgpc\">planillas que publica Brasil</a>. La del MERCOSUR se comparó con las dos copias escaneadas del expediente: "
+             "se pudo leer con el programa el margen de 8.572 de las 9.832 líneas y no se encontró ninguna diferencia. Las otras siete no tienen un segundo control. "
+             "Los códigos se escriben sin puntos, y en la lista de la India se repuso el cero inicial que la planilla había perdido. Donde la lista no escribe el margen, la celda queda vacía.</p>"
+             "<p>La partida y la subpartida en español (columna <code>RUBRO_ES</code>) salen de la NALADISA 2007 y, para Marruecos, de la de 2002. Están para ubicar el producto y no son parte de la lista. <code>ARANCEL_BASE</code> es el arancel que figura en la lista firmada, no el actual.</p>"
+             "<p>Las <b>listas de 1988</b> de los demás participantes no están en tabla: se enlaza el tomo de las Naciones Unidas que las reproduce. Pueden haber cambiado después.</p>"
+             "<p>Los años de ratificación son los que informa la <a href=\"https://gstp.unctad.org/about\">UNCTAD</a>; el Mensaje del Poder Ejecutivo pone 2012 para Cuba. "
+             "La fecha de Brasil es la de <a href=\"https://www.gov.br/siscomex/pt-br/informacoes/acordos-comerciais/sgpc\">Siscomex</a>. "
+             "La <a href=\"https://eoirs.cancilleria.gob.ar/es/node/4445\">Cancillería argentina</a> dice que el MERCOSUR es miembro del SGPC desde 2006; no encontré la fecha exacta en una fuente oficial.</p>"),
+    dict(
         carpeta="efta", sigla="AELC (EFTA)", nombre="MERCOSUR–EFTA", socio="Islandia, Liechtenstein, Noruega y Suiza",
         titulo_linea="De la firma a la entrada en vigor",
         titulo="Acuerdo de Libre Comercio MERCOSUR–EFTA: texto completo en español",
@@ -1446,7 +1533,8 @@ def portada():
                 ("palestina", "Palestina", "MERCOSUR–Palestina", "Texto completo en español y listas de concesiones, con los cupos previstos para Paraguay (firmado en 2011, sin vigencia para Paraguay).", "Texto y listas"),
                 ("egipto", "Egipto", "MERCOSUR–Egipto", "Texto del Tratado en español y las listas de desgravación con la categoría de Paraguay.", "Texto y listas"),
                 ("taiwan", "Taiwán", "Paraguay–Taiwán", "Texto, las ocho Decisiones del Comité Conjunto y el arancel de cada producto.", "Completo"),
-                ("sacu", "SACU", "MERCOSUR–Unión Aduanera de África del Sur", "Texto, 7 anexos y la preferencia de cada producto entre Paraguay y la SACU.", "Texto y preferencias")]
+                ("sacu", "SACU", "MERCOSUR–Unión Aduanera de África del Sur", "Texto, 7 anexos y la preferencia de cada producto entre Paraguay y la SACU.", "Texto y preferencias"),
+                ("sgpc", "SGPC", "Sistema Global de Preferencias Comerciales", "El acuerdo entre países en desarrollo, el Protocolo de la Ronda de São Paulo (firmado en 2010, todavía sin vigencia) y sus ocho listas.", "Texto y listas")]
     cards = "".join(f'<a class="card" href="{c}/"><div class="n">{n}</div><h3>{t}</h3><p>{d}</p><span class="est">{s}</span></a>'
                     for c, n, t, d, s in tarjetas)
     return f"""<!doctype html>
@@ -1690,7 +1778,7 @@ def main():
             a |= {k: con_cifras(a[k], c) for k in ("disposiciones", "productos", "nota_busca", "como")}
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace55", "ace64", "ace18", "ace13", "ace74", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace55", "ace64", "ace18", "ace13", "ace74", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "sgpc", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")

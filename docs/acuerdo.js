@@ -114,6 +114,7 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
 
 /* Buscador de productos: window.PRODUCTOS = {archivo, columnas: [títulos], fila: r => [celdas HTML],
    filtro (opcional): {texto, prueba: r => sí o no}, una casilla que se combina con lo escrito,
+   preparar (opcional): lo leído => las filas, si el archivo viene resumido,
    codigos (opcional): r => [todos los códigos con los que se encuentra]}; código en r[0], descripción en r[1]. */
 (function () {
   const cfg = window.PRODUCTOS, q = document.getElementById("q-prod");
@@ -128,7 +129,7 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
   }
   buscador({
     q, filtro, salida: t.closest(".tw") || t, archivo: cfg.archivo, paso: 80, espera: 150,
-    listo: d => { P = d; if (cfg.listo) cfg.listo(d); P.forEach(r => { r.busca = junta(r[1]); }); },
+    listo: d => { P = cfg.preparar ? cfg.preparar(d) : d; if (cfg.listo) cfg.listo(P); P.forEach(r => { r.busca = junta(r[1]); }); },
     buscar: v => {
       const crudo = v; v = sinPrefijo(v);
       const dig = v.replace(/\D/g, ""), conNcm = /^ncm/.test(crudo) && crudo !== v && P.some(r => r.busca.includes(" ncm ")), esCod = /^\d[\d.\s]*$/.test(v);
