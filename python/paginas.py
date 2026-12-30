@@ -1198,7 +1198,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "y la de entrada en vigor, del <a href=\"https://www2.camara.leg.br/legin/fed/decret/2025/decreto-12432-11-abril-2025-797319-acordo-pe.pdf\">Decreto N° 12.432</a>. "
              "Siscomex lo da como pendiente en los demás socios del MERCOSUR. Busqué una ley paraguaya en la web y en Justia Paraguay y no la encontré; no pude revisar el sistema del Congreso (SILpy) ni la BACN.</p>"),
     dict(
-        carpeta="india", sigla="Ley N° 3.317/2007", nombre="MERCOSUR–India", socio="India", titulo_linea="De la firma a la entrada en vigor",
+        carpeta="india", sigla="Ley N° 3.317/2007", nombre="MERCOSUR–India", socio="India", titulo_linea="Del Acuerdo Marco al Protocolo Adicional",
         uso=uso.seccion("IN", "India", 2011, texto_extra=" El Acuerdo rige desde el 1/6/2009; los datos de la DNIT empiezan en 2011."),
         titulo="Acuerdo de Comercio Preferencial MERCOSUR–India: texto completo, anexos y listas",
         descripcion="El Acuerdo de Comercio Preferencial entre el MERCOSUR y la India en español, tal como lo aprobó Paraguay por la Ley N° 3.317/2007, con sus anexos y las listas de concesiones de ambas partes.",
@@ -1209,19 +1209,25 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
               ("452", "productos en los que Paraguay da una preferencia a India (394 con 10%, 45 con 20% y 13 con 100%)"),
               ("25/01/2004", "firmado en Nueva Delhi"), ("20/09/2007", "promulgada la Ley N° 3.317, que lo aprueba en Paraguay"),
               ("01/06/2009", "entra en vigor"), kpi_uso("IN", "India")],
-        linea=[("25/01/2004", "Firma del Acuerdo en Nueva Delhi.", False),
+        linea=[("17/06/2003", "Firma en Asunción del Acuerdo Marco entre el MERCOSUR y la India, antecedente de este Acuerdo. Paraguay lo aprobó por la Ley N° 2.811/2005.", False),
+               ("25/01/2004", "Firma del Acuerdo en Nueva Delhi.", False),
                ("19/03/2005", "Se firma el Acta con los Anexos I a V (listas de concesiones, reglas de origen, salvaguardias y solución de controversias).", False),
                ("13/09/2007", "El Congreso paraguayo sanciona la ley que lo aprueba.", True),
                ("20/09/2007", "Se promulga la Ley N° 3.317 (publicada el 03/10/2007).", True),
-               ("01/06/2009", "Entra en vigor.", False)],
+               ("01/06/2009", "Entra en vigor.", False),
+               ("14/09/2026", "Firma del Primer Protocolo Adicional al Acuerdo con la India: los certificados de origen electrónicos valen igual que los de papel (Anexo III, artículo 16). Falta que las Partes completen sus trámites internos. El mismo día se anunciaron negociaciones para ampliar el Acuerdo.", False)],
         disposiciones=[
+            ("40%", "de materiales importados, como máximo", "Un producto es originario si los materiales de fuera de las Partes no superan el 40% de su valor FOB y el proceso final se hace en el país que exporta. Para los países sin litoral marítimo, como Paraguay, esos materiales se valoran hasta el primer puerto fluvial o marítimo de otra Parte.", "Anexo III, artículo 5, párrafos 1 y 2"),
             ("Primer paso", "hacia un área de libre comercio", "Las preferencias son fijas y solo para los productos de los Anexos I y II; el Acuerdo rige hasta que entre en vigor un área de libre comercio.", "Artículos 2, 3 y 31"),
             ("Todos los derechos", "sobre los que se aplica la preferencia", "La preferencia se descuenta de todos los derechos aduaneros vigentes al momento de importar.", "Artículo 5"),
             ("Depósito", "Paraguay guarda el Acuerdo por el MERCOSUR", "El Gobierno de Paraguay es el depositario por el MERCOSUR y notifica a los demás la fecha de entrada en vigor.", "Artículos 33 y 34"),
-            ("30.000 t", "cupo de aceite de soja en bruto solo para Paraguay", "India da a Paraguay un cupo anual de 30.000 toneladas de aceite de soja en bruto con un margen de preferencia del 10%. Paraguay, a su vez, ofrece cupos de 250 t de coco seco y 100 t de semillas de comino.", "Anexo II, línea 14, y Anexo I, líneas 3 y 5"),
+            ("30.000 t", "cupo de aceite de soja en bruto solo para Paraguay", "India da a Paraguay un cupo anual de 30.000 toneladas de aceite de soja en bruto con un margen de preferencia del 10%; el manual de comercio exterior de la India de 2026 presenta ese 10% como arancel dentro del cupo. "
+             "La India lo cuenta de abril a marzo y pide un contrato previo con un exportador habilitado por el Gobierno de Paraguay y el certificado de origen.",
+             "Anexo II, línea 14; <a href=\"https://content.dgft.gov.in/Website/HBP_07_2026_Chapter_02.pdf\">manual de la India, párrafo 2.92</a> y <a href=\"https://content.dgft.gov.in/Website/dgftprod/7e068bbe-3085-44d3-a3c4-0caefbdde751/Appendix%202A_new.pdf\">su Apéndice 2A</a>"),
+            ("250 y 100 t", "cupos que da Paraguay a la India", "Paraguay ofrece cupos anuales de 250 toneladas de coco seco y 100 toneladas de semillas de comino, los dos con un margen de preferencia del 20%.", "Anexo I, líneas 3 y 5"),
             ("Inglés", "el texto que prevalece", "El Acuerdo se firmó en español, portugués e inglés; en caso de duda, prevalece el inglés.", "Cierre del Acuerdo")],
         productos=BUSCA.format(texto="La preferencia es la parte del arancel que se descuenta: con 100%, no se paga arancel. Los códigos siguen la nomenclatura de 2002 y no siempre coinciden con los actuales. "
-                               "Las listas están en inglés: conviene buscar por código. Entre paréntesis va la traducción de los productos con cupo propio de Paraguay.", ej="1507, 4107, 2933, soja"),
+                               "Las listas están en inglés: se muestra la partida y la subpartida en español y, al final, la descripción original.", ej="1507, 4107, cuero, soja"),
         script="""<script>
 window.PRODUCTOS = {archivo: "preferencias.json",
   columnas: ["Código", "Producto", "Quién da la preferencia", "Preferencia"],
@@ -1234,14 +1240,17 @@ window.PRODUCTOS = {archivo: "preferencias.json",
                    ("Anexo II: lo que India otorga al MERCOSUR (450 líneas, con el cupo para Paraguay)", "tablas/anexo_2_india_otorga_al_mercosur")],
         nota_docs="Cada documento tiene el enlace a su fuente y dice cómo se comprobó. Ante cualquier duda, vale el original.",
         nota_pdf='El PDF de la ley no se publica aquí: está en la <a href="https://www.bacn.gov.py/leyes-paraguayas/3367/">Biblioteca y Archivo Central del Congreso (BACN)</a>.',
-        fuente_pie="Ley N° 3.317/2007, Biblioteca y Archivo Central del Congreso de la Nación (BACN); Ley 18.433 de Uruguay (IMPO); Ministerio de Economía y Finanzas de Uruguay; listas de Brasil (Siscomex); fecha de vigencia: SICE (OEA)",
+        fuente_pie="Ley N° 3.317/2007, Biblioteca y Archivo Central del Congreso de la Nación (BACN); Ley 18.433 de Uruguay (IMPO); Ministerio de Economía y Finanzas de Uruguay; listas de Brasil (Siscomex); fecha de vigencia: Decreto 6.864/2009 de Brasil; Ministerio de Comercio e Industria y Dirección General de Comercio Exterior de la India; Cancillería de Uruguay",
         como="<p>Se usó la <b>Ley N° 3.317/2007</b>, con la que Paraguay aprobó el Acuerdo, tomada de la página de la ley en la BACN, que la trae como texto, sin OCR.</p>"
              "<p>El PDF de la ley trae también el Acta del 19/03/2005 y los cinco anexos, escaneados. Los <b>Anexos III, IV y V</b> se tomaron del texto digital de la "
              "<a href=\"https://www.impo.com.uy/bases/leyes-internacional/18433-2008/1\">ley de Uruguay</a> (Ley 18.433), que es el mismo documento, y se compararon palabra por palabra con la lectura de la ley de Paraguay. "
-             "La única diferencia de forma es que la ley de Paraguay escribe algunos números también en letras.</p>"
-             "<p>Las listas de concesiones (<b>Anexos I y II</b>) están en inglés en todas las fuentes que revisé en español (MRE, BACN, Ministerio de Economía de Uruguay, IMPO). "
+             "La ley de Paraguay escribe algunos números también en letras. En el artículo 5, párrafo 3 i), del Anexo III dice «probarse: o» y la de Uruguay, «probarselo»: aquí va el texto de Paraguay.</p>"
+             "<p>Las listas de concesiones (<b>Anexos I y II</b>) están en inglés en todas las fuentes que revisé en español (MRE, BACN, Ministerio de Economía de Uruguay, IMPO); Brasil las publica también en portugués. "
              "Las tablas salen de las copias con texto del Ministerio de Economía y Finanzas de Uruguay. Se compararon con las listas que publica <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-india\">Brasil</a>: "
-             "los 902 códigos y sus preferencias son iguales. La columna <code>SOLO_PARAGUAY</code> marca los cupos que rigen solo para Paraguay. La fecha de entrada en vigor es la del SICE.</p>"),
+             "los 902 códigos y sus preferencias son iguales. La columna <code>SOLO_PARAGUAY</code> marca los cupos que rigen solo para Paraguay. <code>AEC_PCT</code> es el arancel externo común que figura en la lista firmada en 2005, no el actual.</p>"
+             "<p>La partida y la subpartida en español (columna <code>RUBRO_ES</code>) salen de la NCM de julio de 2004 y, en las que esa copia no trae completas, de la NALADISA 2002: las dos siguen la misma nomenclatura de 2002. Están para ubicar el producto y no son parte de la lista.</p>"
+             "<p>La fecha de entrada en vigor es la del <a href=\"http://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2009/Decreto/D6864.htm\">Decreto 6.864/2009 de Brasil</a>. La Ley N° 2.811/2005, del Acuerdo Marco, la cita el <a href=\"https://www.mic.gov.py/acuerdos-comerciales-de-paraguay/\">Ministerio de Industria y Comercio</a>. "
+             "La firma del Protocolo Adicional está en un <a href=\"https://pib.gov.in/PressReleasePage.aspx?PRID=2310083\">comunicado del Gobierno de la India</a> y la negociación para ampliar el Acuerdo, en uno de la <a href=\"https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/comunicados/comunicado-conjunto-lanzamiento-negociaciones-para-ampliacion-del-0\">Cancillería de Uruguay</a>. No encontré el texto del Protocolo en esas fuentes.</p>"),
     dict(
         carpeta="efta", sigla="AELC (EFTA)", nombre="MERCOSUR–EFTA", socio="Islandia, Liechtenstein, Noruega y Suiza",
         titulo_linea="De la firma a la entrada en vigor",
