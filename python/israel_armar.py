@@ -1,6 +1,7 @@
 """Arma docs/israel: Tratado de Libre Comercio MERCOSUR–Israel, texto en español de la Ley N° 3.857 (Paraguay)
-(datos/israel/ley3857.txt, copia en Word de la ley pasada a texto con LibreOffice), y las listas de concesiones
-(Anexos I y II del Capítulo III), que solo están en inglés.
+(datos/israel/ley3857.txt, copia en Word de la ley pasada a texto con LibreOffice; el formulario del certificado de origen y la nota
+al pie del artículo 4 del Capítulo IV se tomaron de la Gaceta Oficial N° 5 del 08/01/2010), y las listas de concesiones
+(Anexos I y II del Capítulo III), en inglés, que es la versión que prevalece.
 Uso: python python/israel_armar.py"""
 import json
 import re
@@ -64,10 +65,8 @@ def main():
     L = (DATOS / "ley3857.txt").read_text(encoding="utf-8").splitlines()
     c = cortes(L)
     ini_tratado = next(i for i, l in enumerate(L) if l.strip().startswith('“TRATADO DE LIBRE'))
-    sancion = next(l.strip() for l in L if l.strip().startswith("Aprobado el Proyecto"))
     docs = [("ley_3857", "Ley N° 3.857, que aprueba el Tratado (encabezado, artículo final y sanción)", "Ley paraguaya",
-             "\n".join(L[:ini_tratado]) + "\n\n[...texto del Tratado y sus anexos...]\n\n" + L[c["fin"]] + "\n\n" + sancion +
-             "\n\nLa copia usada no trae la fecha de promulgación."),
+             "\n".join(L[:ini_tratado]) + "\n\n[...texto del Tratado y sus anexos...]\n\n" + "\n".join(L[c["fin"]:])),
             ("indice_preambulo", "Índice y preámbulo", "Tratado", "\n".join(L[ini_tratado:c["cap_I"]]))]
     orden = [k for k in [f"cap_{r}" for r in ROM] + ["anexo_I", "anexo_II", "fin"] if k in c]
     for k, sig in zip(orden, orden[1:]):

@@ -1,4 +1,4 @@
-[Nota de esta página: no forma parte del documento. La copia de Uruguay trae además una nota al pie en el artículo 4, sobre los artículos usados: «Estas normas se establecen sin perjuicio de la legislación nacional relativa a la importación de los bienes allí mencionados». Fuente: https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2022-06/04-%20Cap%C3%ADtulo%20IV%20-%20Reglas%20de%20origen.pdf]
+[Nota de esta página: no forma parte del documento. El formulario del certificado de origen y la nota al pie del artículo 4 faltaban en la copia en Word: se tomaron de la Gaceta Oficial N° 5 del 08/01/2010, páginas 27 y 13. Fuente: https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2022-06/04-%20Cap%C3%ADtulo%20IV%20-%20Reglas%20de%20origen.pdf]
 [Fin de la nota. Desde aquí, el texto del documento.]
 
 CAPITULO IV
@@ -95,6 +95,8 @@ Los siguientes productos se considerarán como producidos u obtenidos en su tota
 (k) los productos obtenidos del lecho marino y el subsuelo que están fuera de los límites de la jurisdicción nacional se considerarán como obtenidos en su totalidad en la Parte Signataria que tenga derechos de explotación conforme a la legislación internacional;
 
 (l) los bienes producidos en cualquiera de las Partes Signatarias exclusivamente a partir de los productos especificados en los literales (a) a (g) anteriores.
+
+* Estas normas se establecen sin perjuicio de la legislación nacional relativa a la importación de los bienes allí mencionados.
 
 2. Los términos 'sus buques' y 'sus barcos factoría' del párrafo 1 (h), (i) y (j) solamente se aplicarán a barcos y barcos factoría:
 
@@ -469,6 +471,24 @@ En el caso que no se haya completado la libre circulación de bienes dentro de l
 
 ANEXO II
 Modelo de Certificado de Origen
+
+CERTIFICADO DE ORIGEN –TLC ISRAEL-MERCOSUR
+
+1. Exportador (nombre, dirección, país) | 2. No. de Certificado
+
+3. Importador (nombre, dirección completa, país) | 4.País de origen
+
+5.Puerto de embarque y detalles de transporte (Opcional) | 6. País de destino
+
+7. Observaciones | 8. Facturas comerciales
+
+9. Descripción de bienes
+
+No. de ítem arancelario | Criterios de origen | Descripción de los bienes | Peso bruto u otra medida
+
+CERTIFICACIÓN DE ORIGEN
+
+10. Declaración de: / □ El productor / □ El exportador (si no coincide con el productor) / El suscrito declara que ha leído las instrucciones para completar el presente Certificado y que el bien cumple con los requisitos de origen especificados en el acuerdo. / Fecha: / Sello y firma | 11.Certificación de la autoridad emisora: / ________________ / Nombre de la autoridad emisora / Certificamos la autenticidad del presente certificado y que fue emitido en conformidad con las disposiciones del Acuerdo / Fecha:: / Sello y firma
 
 Instrucciones para completar un Certificado de Origen Israel – MERCOSUR
 

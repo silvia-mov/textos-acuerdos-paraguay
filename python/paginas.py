@@ -1122,7 +1122,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
             ("600 t", "cupo de carne bovina para Paraguay", "Israel da a Paraguay un cupo de 600 toneladas libres de arancel en carne bovina fresca o refrigerada, con requisitos kosher.", "Anexo II del Capítulo III, líneas 02011090, 02012090 y 02013090"),
             ("Depósito", "Paraguay guarda el Tratado", "El Gobierno de Paraguay es el depositario: recibe las ratificaciones y comunica la entrada en vigor y los retiros.", "Capítulo XIII, Artículo 6")],
         productos=BUSCA.format(texto="La categoría dice en cuántas etapas se eliminó el arancel. Entre Paraguay e Israel la última, la D, terminó el 1/1/2019: hoy A, B, C y D están libres de arancel. La E tiene una condición propia. "
-                               "Lo que da Paraguay usa la NCM 2019, en español. Lo que da Israel sigue la nomenclatura de 2002 y está en inglés: ahí conviene buscar por código.", ej="0201, 1507, 2304, honey, miel"),
+                               "Lo que da Paraguay usa la NCM 2019, en español. Lo que da Israel sigue la nomenclatura de 2002: se muestra la partida y la subpartida en español y, al final, la descripción original en inglés.", ej="0201, 1507, 2304, miel, carne"),
         script=CATEGORIAS % ("Condición propia", "Israel", "Israel"),
         ejemplo="Por ejemplo: certificado de origen, kosher, salvaguardia, asistencia aduanera",
         grupos=["Ley paraguaya", "Tratado", "Anexos del Tratado", "Listas de concesiones"],
@@ -1130,19 +1130,26 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
                    ("Anexo I pasado a la NCM 2019, en español (10.270 líneas)", "tablas/anexo_I_concesiones_del_mercosur_ncm_2019"),
                    ("Anexo I: lista de concesiones del MERCOSUR (9.424 líneas, en inglés)", "tablas/anexo_I_concesiones_del_mercosur"),
                    ("Anexo II: lista de concesiones de Israel (8.000 líneas, en inglés)", "tablas/anexo_II_concesiones_de_israel")],
-        nota_docs="El texto se tomó de una copia en Word de la Ley N° 3.857, sin OCR, y se comparó con la copia en español que publica Uruguay. Ante cualquier duda, vale el original.",
-        nota_pdf='Las listas de concesiones también están en el <a href="https://sice.oas.org/Trade/MER_ISR/Index_s.asp">SICE (OEA)</a>. No encontré la Ley N° 3.857 en la Biblioteca y Archivo Central del Congreso (BACN).',
-        fuente_pie="Ley N° 3.857; listas de concesiones y fechas de vigencia: SICE (OEA)",
+        nota_docs="El texto se tomó de una copia en Word de la Ley N° 3.857, sin OCR, y se comparó con la Gaceta Oficial y con la copia en español que publica Uruguay. Ante cualquier duda, vale el original.",
+        nota_pdf='Las listas de concesiones también están en el <a href="https://sice.oas.org/Trade/MER_ISR/Index_s.asp">SICE (OEA)</a>. En el sitio de Uruguay, el <a href="https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2022-06/11.a-%20Anexo%20I%20-%20C%C3%B3digo%20de%20conducta%20para%20los%20%C3%A1rbitros%20del%20tribunal%20arbitral.pdf">código de conducta</a> y las '
+                 '<a href="https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2022-06/11.b-%20Anexo%20II%20-%20Normas%20de%20procedimiento%20para%20el%20tribunal%20arbitral.pdf">normas de procedimiento</a> de los árbitros (Capítulo XI) están en archivos aparte. '
+                 'No encontré la Ley N° 3.857 en la Biblioteca y Archivo Central del Congreso (BACN).',
+        fuente_pie="Ley N° 3.857 (Gaceta Oficial N° 5 del 08/01/2010); listas de concesiones y fechas de vigencia: SICE (OEA)",
         como="<p>Se usó una copia en Word de la <b>Ley N° 3.857</b>, con la que Paraguay aprobó el Tratado: el texto en español de los 13 capítulos y sus anexos, "
-             "pasado a texto con LibreOffice y separado por capítulos. La copia trae la sanción (15/9/2009) pero no la fecha de promulgación.</p>"
-             "<p><b>Control:</b> los 13 capítulos y el Anexo I se compararon palabra por palabra con la copia en español que publica el "
-             "<a href=\"https://www.gub.uy/ministerio-economia-finanzas/politicas-y-gestion/mercosur-israel\">Ministerio de Economía y Finanzas de Uruguay</a>. Solo difieren en detalles de forma: erratas, números escritos también en letras y el bloque de firmas.</p>"
-             "<p>Las listas de concesiones (Anexos I y II del Capítulo III) no están en la ley. Se usó la versión en inglés, la única que encontré. "
-             "Los 17.424 códigos y sus categorías son iguales en las copias que publican Uruguay y <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-israel\">Brasil</a>. El Tratado dice que, en caso de divergencia, prevalece el inglés. "
-             "La categoría y las condiciones de Paraguay en español son una lectura de esta página; vale el texto en inglés de las columnas originales.</p>"
+             "pasado a texto con LibreOffice y separado por capítulos. El formulario del certificado de origen y una nota al pie del Capítulo IV faltaban en esa copia y se tomaron de la Gaceta Oficial.</p>"
+             "<p><b>Control:</b> todo el texto se comparó palabra por palabra con la <a href=\"https://www.gacetaoficial.gov.py/index/detalle_publicacion/12809\">Gaceta Oficial N° 5 del 08/01/2010</a>, escaneada y leída dos veces con OCR; "
+             "los 13 capítulos y el Anexo I, también con la copia en español que publica el "
+             "<a href=\"https://www.gub.uy/ministerio-economia-finanzas/politicas-y-gestion/mercosur-israel\">Ministerio de Economía y Finanzas de Uruguay</a>, que difiere en detalles de forma: erratas, números escritos también en letras y el bloque de firmas.</p>"
+             "<p>Las listas de concesiones (Anexos I y II del Capítulo III) no están en la ley. Se usó la versión en inglés, porque el Tratado dice que, en caso de divergencia, prevalece. "
+             "Los 17.424 códigos y sus categorías son iguales en las copias que publican Uruguay y <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-israel\">Brasil</a>. "
+             "Brasil publica además las dos listas <a href=\"https://www.gov.br/siscomex/pt-br/arquivos-e-imagens/2021/07/AcordodeLivreComercioMercosulIsrael.pdf\">en portugués</a>: las categorías coinciden, salvo la del caviar (1604.30.00) en la lista de Israel, que en inglés es E y en portugués C. "
+             "La categoría y las condiciones de Paraguay en español son una lectura de esta página; vale el texto en inglés de las columnas originales. "
+             "La partida y la subpartida en español salen de la NCM de julio de 2004, que sigue la misma nomenclatura de 2002: están para ubicar el producto y no son parte de la lista.</p>"
              "<p>Lo que otorga el MERCOSUR se muestra en el buscador con la <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-israel\">planilla que publica Brasil</a>, pasada a la NCM 2019 y en español. "
-             "De sus 10.270 códigos, 7.806 son iguales a los del Anexo I. Esa planilla no trae las excepciones de Paraguay: se tomaron del Anexo I. "
-             "Hay 365 códigos sin preferencia, porque la planilla dice que no están incluidos en la lista del MERCOSUR.</p>"
+             "De sus 10.270 códigos, 7.806 son iguales a los del Anexo I. Delante de cada descripción se agregó la partida y la subpartida de la NCM 2019. "
+             "La planilla no trae las excepciones de Paraguay y en algunos códigos pone la categoría de la Argentina: la de Paraguay se tomó del Anexo I, y si el código cambió, por la correlación entre la NCM de 2004 y la de 2019. "
+             "En 13 códigos sigue sin indicar, porque sus códigos de origen tienen categorías distintas o una parte no está incluida.</p>"
+             "<p>Hay 365 códigos sin preferencia, porque la planilla dice que no están incluidos en la lista del MERCOSUR. En 19 de ellos, una parte del código viene de códigos que el Anexo I sí incluye: el buscador muestra los dos datos.</p>"
              "<p>Las fechas de entrada en vigor de cada país son las del SICE.</p>"),
     dict(
         carpeta="palestina", sigla="Firmado en 2011", nombre="MERCOSUR–Palestina", socio="Palestina",
