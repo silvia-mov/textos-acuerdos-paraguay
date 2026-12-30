@@ -102,7 +102,9 @@ CSF Descripción
 
 37 Maquinaria y equipo agrícola
 
-38 Equipo para la construcción, minería, excavación y mantenimiento de autopistas 39 Equipo para el manejo de materiales
+38 Equipo para la construcción, minería, excavación y mantenimiento de autopistas
+
+39 Equipo para el manejo de materiales
 
 40 Cuerdas, cables, cadenas y accesorios
 

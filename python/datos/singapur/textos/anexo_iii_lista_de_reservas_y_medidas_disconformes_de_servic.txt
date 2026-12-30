@@ -40,13 +40,9 @@ ii. incluye cualquier medida subordinada, adoptada o mantenida bajo la facultad 
 
 3. De conformidad con el Artículo 9.9 (Listas de Medidas Disconformes), el Artículo 9-A.7 (Listas de Medidas Disconformes) y el Artículo 10.8 (Listas de Medidas Disconformes), las obligaciones de este Acuerdo especificadas en el elemento Obligaciones afectadas de una entrada no se aplican a la ley, regulación u otra medida identificada en el elemento Medidas de dicha entrada.
 
-4. Para mayor certeza, el subpárrafo (c) del Artículo 9.9(1) (Listas de Medidas Disconformes), el subpárrafo (c) del Artículo 9-A.7(1) (Listas de Medidas Disconformes y el subpárrafo (c) del Artículo
+4. Para mayor certeza, el subpárrafo (c) del Artículo 9.9(1) (Listas de Medidas Disconformes), el subpárrafo (c) del Artículo 9-A.7(1) (Listas de Medidas Disconformes y el subpárrafo (c) del Artículo 10.8(1) (Listas de Medidas Disconformes) se refieren únicamente a las enmiendas de los aspectos disconformes del elemento Medidas.
 
-10.8(1) (Listas de Medidas Disconformes) se refieren únicamente a las enmiendas de los aspectos disconformes del elemento Medidas.
-
-5. Brasil podrá, a más tardar 6 (seis) meses después de la fecha de entrada en vigor del Acuerdo para Brasil, rectificar esta Lista para incluir medidas disconformes ya existentes en la fecha de la firma del Acuerdo, para su inclusión en el Acuerdo de conformidad con el subpárrafo (c) del Artículo
-
-19.1(4)(Comité Conjunto) del Capítulo 19 (Disposiciones Institucionales, Generales y Finales).
+5. Brasil podrá, a más tardar 6 (seis) meses después de la fecha de entrada en vigor del Acuerdo para Brasil, rectificar esta Lista para incluir medidas disconformes ya existentes en la fecha de la firma del Acuerdo, para su inclusión en el Acuerdo de conformidad con el subpárrafo (c) del Artículo 19.1(4)(Comité Conjunto) del Capítulo 19 (Disposiciones Institucionales, Generales y Finales).
 
 1. Sector: Todos
 
@@ -92,9 +88,7 @@ Existen restricciones al pago de royalties por el uso de patentes y marcas:
 
 a) de la sucursal en Brasil a su sede en el extranjero: los pagos están prohibidos (Ley 4131 de 1962, Artículo 14);
 
-b) de empresas con sede en Brasil a sus matrices extranjeras o a accionistas mayoritarios en el extranjero: los pagos están determinados por los límites de deducción fiscal establecidos por la Ley
-
-4.131 de 1962 (Art. 12), la Ley 8.383 de 1991 (Art. 50) y el Decreto Ley 1730 de 1979 (Art. 6), que oscilan entre el 1% y el 5% de las ventas netas de productos y servicios.
+b) de empresas con sede en Brasil a sus matrices extranjeras o a accionistas mayoritarios en el extranjero: los pagos están determinados por los límites de deducción fiscal establecidos por la Ley 4.131 de 1962 (Art. 12), la Ley 8.383 de 1991 (Art. 50) y el Decreto Ley 1730 de 1979 (Art. 6), que oscilan entre el 1% y el 5% de las ventas netas de productos y servicios.
 
 3. Sector: Todos
 
@@ -104,9 +98,7 @@ Obligaciones afectadas: Acceso a los Mercados (Artículo 10.3)
 
 Nivel de gobierno: Central
 
-Medidas: Decreto-Ley nº 5.452, "Consolidación de las Leyes del
-
-Trabajo/Consolidação das Leis do Trabalho", del 1 de Mayo de 1943,
+Medidas: Decreto-Ley nº 5.452, "Consolidación de las Leyes del Trabajo/Consolidação das Leis do Trabalho", del 1 de Mayo de 1943,
 
 Artículo 354.
 
@@ -213,9 +205,7 @@ Medidas: Ley nº 7.102, del 20 de junio de 1983, Artículos 10, 11 y 16.
 
 Descripción: Comercio de Servicios
 
-Se prohíbe a los extranjeros la propiedad y administración de empresas que impartan cursos de formación para guardias de seguridad, servicios de transporte de seguridad, servicios de vigilancia o servicios de
-
-seguridad. La profesión de guardia de seguridad sólo puede ser ejercida por brasileños.
+Se prohíbe a los extranjeros la propiedad y administración de empresas que impartan cursos de formación para guardias de seguridad, servicios de transporte de seguridad, servicios de vigilancia o servicios de seguridad. La profesión de guardia de seguridad sólo puede ser ejercida por brasileños.
 
 9. Sector: Servicios profesionales
 
@@ -282,9 +272,7 @@ Descripción: Comercio de Servicios
 
 Para la prestación de servicios de telecomunicaciones por satélite, se debe dar preferencia a los satélites brasileños cuando ofrezcan condiciones equivalentes a las de terceros. La utilización de satélites extranjeros sólo será admitida mediante la contratación de una empresa constituida en los términos de la legislación brasileña y con sede y administración en Brasil, que actúe como representante legal del operador extranjero.
 
-Habrá equivalencia cuando se cumplan simultáneamente las siguientes
-
-condiciones:
+Habrá equivalencia cuando se cumplan simultáneamente las siguientes condiciones:
 
 (a) plazos compatibles con las necesidades de la prestadora;
 
@@ -310,13 +298,9 @@ Medidas: Ley nº 9.432, del 8 de enero de 1997, Artículos 4 y 11.
 
 Descripción: Comercio de Servicios
 
-En las embarcaciones de bandera brasileña, el capitán, el jefe de máquinas y dos tercios de la tripulación deben ser de nacionalidad
+En las embarcaciones de bandera brasileña, el capitán, el jefe de máquinas y dos tercios de la tripulación deben ser de nacionalidad brasileña.
 
-brasileña.
-
-En las embarcaciones inscritas en el Registro Especial Brasileño
-
-(Registro Especial Brasileiro/REB), sólo su capitán y jefe de máquinas deben ser ciudadanos brasileños.
+En las embarcaciones inscritas en el Registro Especial Brasileño (Registro Especial Brasileiro/REB), sólo su capitán y jefe de máquinas deben ser ciudadanos brasileños.
 
 13. Sector: Servicios de transporte
 
@@ -340,9 +324,7 @@ Constitución Federal, Artículo 177, IV.
 
 Descripción: Comercio de Servicios
 
-Es necesaria la creación de una Empresa Brasileña de Navegación
-
-(EBN) para la prestación de servicios de transporte marítimo, incluidos el transporte de cargas, los servicios de remolque y los servicios auxiliares al transporte marítimo. El establecimiento de una EBN implica, inter alia, la propiedad de al menos una embarcación y recursos de capital adecuados al comercio que se va a explotar. Para enarbolar la bandera brasileña, las embarcaciones deben poseer un Registro Nacional o un Registro Nacional Especial (REB).
+Es necesaria la creación de una Empresa Brasileña de Navegación (EBN) para la prestación de servicios de transporte marítimo, incluidos el transporte de cargas, los servicios de remolque y los servicios auxiliares al transporte marítimo. El establecimiento de una EBN implica, inter alia, la propiedad de al menos una embarcación y recursos de capital adecuados al comercio que se va a explotar. Para enarbolar la bandera brasileña, las embarcaciones deben poseer un Registro Nacional o un Registro Nacional Especial (REB).
 
 Las embarcaciones extranjeras sólo podrán participar en el apoyo a la navegación cuando sean fletados por Empresas Brasileñas de Navegación.
 

@@ -60,9 +60,7 @@ Funcionamiento de los tribunales arbitrales
 
 14. Será responsabilidad exclusiva del tribunal arbitral considerar todas las cuestiones planteadas durante el procedimiento y redactar todo proyecto de decisión, y esta responsabilidad no podrá delegarse.
 
-15. Cuando surja una cuestión de procedimiento que no esté cubierta por el
-
-Capítulo 18 (Solución de Controversias) o sus Anexos, el tribunal arbitral, previa consulta a las partes en la controversia, podrá adoptar el procedimiento apropiado que sea compatible con dichas disposiciones.
+15. Cuando surja una cuestión de procedimiento que no esté cubierta por el Capítulo 18 (Solución de Controversias) o sus Anexos, el tribunal arbitral, previa consulta a las partes en la controversia, podrá adoptar el procedimiento apropiado que sea compatible con dichas disposiciones.
 
 16. Cuando el tribunal arbitral considere que es necesario modificar cualquier plazo aplicable al procedimiento o realizar cualquier otro ajuste procedimental o administrativo, informará por escrito a las partes en la controversia sobre las razones de la modificación o ajuste y sobre el plazo o ajuste necesarios. El tribunal arbitral podrá adoptar dicha modificación o ajuste previa consulta a las partes en la controversia. El tribunal arbitral no modificará los plazos del Artículo 18.9 (Composición y establecimiento del tribunal arbitral).
 
@@ -156,9 +154,7 @@ Cálculo de los plazos
 
 Otros procedimientos
 
-43. Este Anexo también es aplicable a los procedimientos establecidos en el Artículo
-
-18.14 (Implementación del laudo arbitral final), el Artículo 18.15 (Compensación y suspensión de concesiones u otras obligaciones) y el Artículo 18.16 (Revisión). Los plazos establecidos en el presente Anexo se ajustarán en línea con los plazos especiales previstos para la adopción de un laudo por el tribunal arbitral en esos otros procedimientos.
+43. Este Anexo también es aplicable a los procedimientos establecidos en el Artículo 18.14 (Implementación del laudo arbitral final), el Artículo 18.15 (Compensación y suspensión de concesiones u otras obligaciones) y el Artículo 18.16 (Revisión). Los plazos establecidos en el presente Anexo se ajustarán en línea con los plazos especiales previstos para la adopción de un laudo por el tribunal arbitral en esos otros procedimientos.
 
 Laudo arbitral final
 

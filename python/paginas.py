@@ -1344,9 +1344,9 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
               ("11/09/2025", "promulgada la Ley N° 7.522, que lo aprueba en Paraguay"),
               ("01/02/2026", "entra en vigor para Paraguay, según el MRE"),
               ("100%", "de los productos libres de arancel al entrar a Singapur, desde el primer día"),
-              ("2.627", "productos que Paraguay dejó libres de arancel al entrar en vigor"),
-              ("7.195", "productos que Paraguay libera en etapas, hasta 2030, 2034, 2036 o 2041"),
-              ("433", "productos excluidos: Paraguay no rebaja el arancel")],
+              ("2.627", "productos libres de arancel desde la entrada en vigor; 729 ya partían de un arancel base de 0%"),
+              ("7.195", "productos que Paraguay libera en etapas, hasta 2030, 2034, 2036 o 2041; 828 de ellos ya partían de un arancel base de 0%"),
+              ("433", "productos excluidos de la rebaja; 77 de ellos tenían un arancel base de 0%")],
         linea=[("07/12/2023", "Firma del Acuerdo en Río de Janeiro.", False),
                ("04/06/2025", "El Senado lo aprueba.", True),
                ("11/08/2025", "La Cámara de Diputados lo aprueba.", True),
@@ -1357,19 +1357,25 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
             ("Depósito", "Paraguay guarda el Acuerdo", "El Gobierno de la República del Paraguay actúa como depositario del Acuerdo.", "Capítulo 19"),
             ("País por país", "cómo entra en vigor", "Entra en vigor el primer día del segundo mes después de que Singapur y al menos un Estado del MERCOSUR depositen su ratificación; para los demás, el primer día del segundo mes después de su propio depósito.", "Capítulo 19"),
             ("Indicaciones geográficas", "nombres paraguayos protegidos", "La lista de Paraguay incluye, entre otros, Chipa de Coronel Bogado, Chipa Barrero, Palmito Paraguayo y Naranja de Itapúa; esa parte rige cuando estén protegidos en Paraguay.", "Anexo 15A-1"),
-            ("Categoría 0", "arancel cero desde el inicio", "Los bienes de la categoría «0» quedan libres de aranceles desde la entrada en vigor; las categorías 4, 8, 10 y 15 se desgravan en etapas anuales hasta el año indicado; la «X» queda excluida.", "Anexo 2-A")],
+            ("Categoría 0", "arancel cero desde el inicio", "Los bienes de la categoría «0» quedan libres de aranceles desde la entrada en vigor; las categorías 4, 8, 10 y 15 se desgravan en etapas anuales hasta el año indicado; la «X» queda excluida.", "Anexo 2-A"),
+            ("Contratación pública", "depende de un aviso de Paraguay", "El Capítulo 13 se aplica entre Paraguay y Singapur solo si Singapur recibe el consentimiento escrito de Paraguay dentro de los tres años posteriores a la entrada en vigor del Acuerdo.", "Apéndice 13-A-3"),
+            ("Origen", "posible regla más flexible para Paraguay", "Singapur considerará las solicitudes del MERCOSUR para que Paraguay tenga normas de origen más flexibles: hasta 5 puntos porcentuales más de materiales no originarios, con pedidos hasta 15 años después de la entrada en vigor.", "Capítulo 3, Artículo 3.4(2)"),
+            ("Prueba de origen", "certificado o declaración", "Los exportadores del MERCOSUR podrán usar la declaración de origen después de que el MERCOSUR notifique a Singapur que esa opción se aplica en su país; hasta entonces, la prueba es el certificado de origen.", "Capítulo 3, Artículo 3.16, nota 3"),
+            ("Inversiones", "artículos que no rigen para Paraguay", "En el anexo de disposiciones adicionales, no se aplican a Paraguay el trato de inversiones ni el de la nación más favorecida; expropiación directa y compensación por pérdidas no se le aplican en los sectores de servicios.", "Anexo 9-A, notas 6, 7, 9 y 10")],
         productos=BUSCA.format(texto="Qué pasa con el arancel que cobra Paraguay a los productos de Singapur. En el otro sentido no hace falta buscar: Singapur deja libres de arancel los 10.813 códigos de su lista desde la entrada en vigor. "
-                               "Los códigos son de la NCM 2018. El arancel base es el que cobraba Paraguay el 1/1/2018.", ej="8471, 3004, chocolate, 8517"),
+                               "Los códigos son de la NCM 2018. El arancel base es el que cobraba Paraguay el 1/1/2018. Debajo de cada producto, en letra chica, están la partida y la subpartida a las que pertenece.", ej="8471, 3004, chocolate, 8517"),
         script="""<script>
 const M = {4: [20,40,60,80,100], 8: [11.1,22.2,33.3,44.4,55.6,66.7,77.8,88.9,100], 10: [9.1,18.2,27.3,36.4,45.5,54.6,63.6,72.7,81.8,90.9,100],
   15: [6.3,12.5,18.8,25,31.3,37.5,43.8,50,56.3,62.5,68.8,75,81.3,87.5,93.8,100]};
 const anio = Math.max(2026, new Date().getFullYear());
-const que = c => { if (c === "0") return "<b>Libre de arancel</b> desde el 1/2/2026"; if (!M[c]) return "<b>Excluido</b>: sin rebaja";
+const que = (c, base) => { const cero = +base === 0;
+  if (c === "0") return "<b>Libre de arancel</b> desde el 1/2/2026" + (cero ? "; ya partía de 0%" : ""); if (!M[c]) return "<b>Excluido</b>: sin rebaja";
+  if (cero) return "<b>Ya parte de 0%</b>: no hay arancel que rebajar";
   const m = M[c][Math.min(anio - 2026, M[c].length - 1)];
   return m === 100 ? "<b>Libre de arancel</b>" : `<b>Rebaja de ${String(m).replace(".", ",")}%</b> en ${anio}; libre desde el 1/1/${2026 + +c}`; };
 window.PRODUCTOS = {archivo: "preferencias.json",
   columnas: ["Código", "Producto", "Arancel base de Paraguay", "Qué rebaja Paraguay"],
-  fila: r => [r[0], esc(r[1]), `${r[4].replace(".", ",")}%`, `${que(r[3])}<br><span class="chica">categoría ${r[3]}</span>`]};
+  fila: r => { const d = r[1].split(" › "), u = d.pop(); return [r[0], `<b>${esc(u)}</b>${d.length ? `<br><span class="chica">${esc(d.join(" › "))}</span>` : ""}`, `${r[4].replace(".", ",")}%`, `${que(r[3], r[4])}<br><span class="chica">categoría ${r[3]}</span>`]; }};
 </script>""",
         ejemplo="Por ejemplo: indicaciones geográficas, contratación pública, servicios, inversiones",
         grupos=["Acuerdo", "Comercio de bienes", "Listas arancelarias", "Reglas de origen", "Inversiones", "Servicios",
@@ -1384,11 +1390,11 @@ window.PRODUCTOS = {archivo: "preferencias.json",
              "<p><b>Control:</b> los 56 capítulos y anexos se compararon palabra por palabra con dos lecturas con OCR de la copia escaneada, que está en el Ministerio de Relaciones Exteriores y en la <a href=\"https://www.cancilleria.gob.ar/es/politica-exterior/acuerdos-preferenciales-y-de-libre-comercio/acuerdo-libre-comercio-mercosur-singapur\">Cancillería argentina</a>. "
              "Donde las lecturas no coincidían, se miró la imagen de la página. No se encontraron diferencias de contenido.</p>"
              "<p>Las <b>listas arancelarias</b> (Apéndices 2-A-1 y 2-A-2) salen de los PDF digitales que publica Brasil en portugués y en inglés. Las dos versiones coinciden en los 21.068 códigos, sus aranceles base y sus categorías. "
-             "Las descripciones en español del Apéndice 2-A-1 no son las del Acuerdo: salen de la lista oficial en español del acuerdo con la Unión Europea o de la NCM 2019, según el código. "
-             "La Cancillería de Uruguay publica las dos listas en español, con los mismos códigos, aranceles y categorías; en la del Apéndice 2-A-1 muchas descripciones están cortadas, por eso no se usaron. "
+             "Las descripciones en español del Apéndice 2-A-1 salen de la Nomenclatura Común del MERCOSUR de 2018, la que usa el Acuerdo: llevan la partida, la subpartida y la descripción del código. Los títulos de partida y subpartida muy largos se acortan con puntos suspensivos. "
+             "La Cancillería de Uruguay publica las dos listas en español, con los mismos códigos, aranceles y categorías. Sus descripciones del Apéndice 2-A-1 se compararon con la NCM 2018: 9.182 son iguales, 934 están cortadas y 139 tienen otra redacción. "
              "El Apéndice 2-A-2 lleva esa traducción, que no es oficial según el propio documento, junto al texto en inglés, el idioma que prevalece. En 27 códigos, un número o una medida de la traducción no coincide con el inglés: la tabla lo indica.</p>"
              "<p>Las fechas en que cada producto queda libre salen del Anexo 2-A: el año 0 va del 1/2/2026 al 31/12/2026 para Paraguay, y cada rebaja siguiente rige desde el 1 de enero.</p>"
-             "<p>El Acuerdo se firmó en inglés, español y portugués; en caso de divergencia, prevalece el inglés.</p>"
+             "<p>El Acuerdo se firmó en inglés. Los textos en español y en portugués se adoptan mediante intercambio de notas diplomáticas; todos son igualmente auténticos y, en caso de divergencia, prevalece el inglés (Capítulo 19).</p>"
              "<p>Dos documentos de la Consulta de Tratados del MRE no se pudieron abrir; comparando con la Gaceta Oficial N° 212 no falta ninguna sección.</p>"),
 ]
 

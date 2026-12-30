@@ -366,9 +366,7 @@ Calificación de los proveedores
 
 (a) publique anualmente un anuncio; y
 
-(b) si publica el anuncio por medios electrónicos, lo haga accesible de manera permanente,
-
-en el medio apropiado que figura en la Sección H (Medios de Publicación) del Apéndice del Estado Parte en el Anexo 13-A (Lista de Compromisos de Contratación Pública).
+(b) si publica el anuncio por medios electrónicos, lo haga accesible de manera permanente, en el medio apropiado que figura en la Sección H (Medios de Publicación) del Apéndice del Estado Parte en el Anexo 13-A (Lista de Compromisos de Contratación Pública).
 
 8. El anuncio mencionado en el párrafo 7 incluirá:
 
@@ -390,19 +388,13 @@ en el medio apropiado que figura en la Sección H (Medios de Publicación) del A
 
 10. Una entidad contratante permitirá que los proveedores soliciten su inclusión en una lista de uso múltiple en todo momento, e incorporará en la lista a todos los proveedores calificados, en un plazo razonablemente breve.
 
-11. Cuando un proveedor no incluido en una lista de uso múltiple presente una solicitud de participación en una contratación basada en una lista de uso múltiple junto con todos los documentos requeridos dentro del plazo establecido en el Artículo
-
-13.17(2) (Plazos), la entidad contratante examinará la solicitud. La entidad contratante no dejará de considerar al proveedor para la contratación alegando falta de tiempo para examinar la solicitud, a menos que, en casos excepcionales, debido a la complejidad de la contratación, la entidad contratante no pueda completar el examen de la solicitud dentro del plazo establecido para la presentación de las ofertas.
+11. Cuando un proveedor no incluido en una lista de uso múltiple presente una solicitud de participación en una contratación basada en una lista de uso múltiple junto con todos los documentos requeridos dentro del plazo establecido en el Artículo 13.17(2) (Plazos), la entidad contratante examinará la solicitud. La entidad contratante no dejará de considerar al proveedor para la contratación alegando falta de tiempo para examinar la solicitud, a menos que, en casos excepcionales, debido a la complejidad de la contratación, la entidad contratante no pueda completar el examen de la solicitud dentro del plazo establecido para la presentación de las ofertas.
 
 12. Una entidad contratante comprendida en la Sección B (Entidades Subcentrales) y en la Sección C (Otras Entidades) del Apéndice de un Estado Parte en el Anexo 13-A (Lista de Compromisos de Contratación Pública) podrá utilizar un anuncio por el que se invite a los proveedores a solicitar que se los incluya en una lista de uso múltiple como un anuncio de la contratación prevista, a condición de que:
 
-(a) el anuncio se publique de conformidad con el párrafo 7 e incluya la información exigida conforme al párrafo 8, toda la información exigida conforme al Artículo
+(a) el anuncio se publique de conformidad con el párrafo 7 e incluya la información exigida conforme al párrafo 8, toda la información exigida conforme al Artículo 13.13(2) (Anuncios) de que se disponga y una indicación en la que se especifique que constituye un anuncio de la contratación prevista, o que únicamente los proveedores comprendidos en la lista de uso múltiple recibirán otros anuncios de contratación cubiertos por la lista de uso múltiple; y
 
-13.13(2) (Anuncios) de que se disponga y una indicación en la que se especifique que constituye un anuncio de la contratación prevista, o que únicamente los proveedores comprendidos en la lista de uso múltiple recibirán otros anuncios de contratación cubiertos por la lista de uso múltiple; y
-
-(b) la entidad contratante proporcione con prontitud a los proveedores que hayan manifestado a la entidad contratante su interés en una contratación determinada, suficiente información para que puedan valorar su interés en la contratación, incluyendo toda la información restante enumerada en el Artículo
-
-13.13(2)(Anuncios), en la medida en que se disponga de ella.
+(b) la entidad contratante proporcione con prontitud a los proveedores que hayan manifestado a la entidad contratante su interés en una contratación determinada, suficiente información para que puedan valorar su interés en la contratación, incluyendo toda la información restante enumerada en el Artículo 13.13(2)(Anuncios), en la medida en que se disponga de ella.
 
 13. Una entidad contratante comprendida en la Sección B (Entidades Subcentrales) y en la Sección C (Otras Entidades) del Apéndice de un Estado Parte en el Anexo 13-A (Lista de Compromisos de Contratación Pública) podrá permitir que un proveedor que haya solicitado su inclusión en la lista de uso múltiple de conformidad con el párrafo 10 presente una oferta en una contratación determinada, cuando haya suficiente tiempo para que la entidad contratante examine si el proveedor reúne las condiciones de participación.
 
@@ -716,9 +708,7 @@ Modificaciones y rectificaciones de la cobertura
 
 (a) un ajuste propuesto en virtud del subpárrafo (b) del párrafo 2 es adecuado para mantener un nivel comparable de cobertura mutuamente acordada; o
 
-(b) la modificación cubre una entidad sobre la que el Estado Parte ha eliminado efectivamente su control o influencia en virtud del párrafo 3,
-
-deberá oponerse por escrito en un plazo de 45 (cuarenta y cinco) días a partir de la recepción de la notificación mencionada en el subpárrafo (a) del párrafo 2. Si no se presenta ninguna objeción en el plazo de 45 (cuarenta y cinco) días tras haber recibido la notificación, la modificación propuesta se hará efectiva.
+(b) la modificación cubre una entidad sobre la que el Estado Parte ha eliminado efectivamente su control o influencia en virtud del párrafo 3, deberá oponerse por escrito en un plazo de 45 (cuarenta y cinco) días a partir de la recepción de la notificación mencionada en el subpárrafo (a) del párrafo 2. Si no se presenta ninguna objeción en el plazo de 45 (cuarenta y cinco) días tras haber recibido la notificación, la modificación propuesta se hará efectiva.
 
 5. Los siguientes cambios en el Apéndice de un Estado Parte en el Anexo 13-A (Lista de Compromisos de Contratación Pública) se considerarán como una rectificación de naturaleza estrictamente formal, siempre que no afecten a la cobertura mutuamente acordada prevista en el presente Capítulo:
 

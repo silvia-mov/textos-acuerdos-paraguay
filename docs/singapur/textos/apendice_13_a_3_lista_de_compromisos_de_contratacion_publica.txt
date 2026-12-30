@@ -225,27 +225,29 @@ SECCIÓN E
 
 LISTA POSITIVA DE SERVICIOS
 
-SECTORES Y SUBSECTORES
-
-DEL CPC Sección B
+SECTORES Y SUBSECTORES | DEL CPC Sección B
 
 1. SERVICIOS PRESTADOS A LAS EMPRESAS
 
 B. Informática y servicios conexos
 
-a. Servicios de consultores en instalación de equipo de informática 84100 b. Servicios de análisis de sistemas 84220 c. Servicios de procesamiento de datos 843 d. Servicios de bases de datos 844
+a. Servicios de consultores en instalación de equipo de informática | 84100
+b. Servicios de análisis de sistemas | 84220
+c. Servicios de procesamiento de datos | 843
+d. Servicios de bases de datos | 844
 
 C. Servicios de investigación y desarrollo
 
-b. Servicios de investigación y desarrollo de las ciencias sociales y 852 las humanidades
+b. Servicios de investigación y desarrollo de las ciencias sociales y las humanidades | 852
 
 F. Otros servicios prestados a las empresas
 
-b. Servicios de encuestas de la opinión pública 86402 c. Servicios de consultores en administración 865 d. Servicios relacionados con los de los consultores en 866 administración
-
-h. Servicios relacionados con la minería 883+5115 n. Servicios de mantenimiento y reparación de equipos (con exclusión de las embarcaciones, las aeronaves y demás equipos de 633+8861-8866 transportes)
-
-s. Servicios prestados con ocasión de asambleas o convenciones 87909*
+b. Servicios de encuestas de la opinión pública | 86402
+c. Servicios de consultores en administración | 865
+d. Servicios relacionados con los de los consultores en administración | 866
+h. Servicios relacionados con la minería | 883+5115
+n. Servicios de mantenimiento y reparación de equipos (con exclusión de las embarcaciones, las aeronaves y demás equipos de transportes) | 633+8861-8866
+s. Servicios prestados con ocasión de asambleas o convenciones | 87909*
 
 2. SERVICIOS DE COMUNICACIÓN
 
@@ -253,21 +255,16 @@ C. Servicios de telecomunicaciones
 
 4. SERVICIOS DE DISTRIBUCIÓN
 
-B. Servicios comerciales al por mayor 622
-
-C. Servicios comerciales al por menor 631+632 6111+6113+6121
-
-D. Servicios de franquicia 8929
+B. Servicios comerciales al por mayor | 622
+C. Servicios comerciales al por menor | 631+632 6111+6113+6121
+D. Servicios de franquicia | 8929
 
 7. SERVICIOS FINANCIEROS
 
-9. SERVICIOS RELACIONADOS CON EL TURISMO
+9. SERVICIOS RELACIONADOS CON EL TURISMO Y LOS VIAJES
 
-Y LOS VIAJES
-
-A. Hoteles y restaurantes (incluyendo los servicios de 641-643 suministro de comidas desde el exterior por contrato)
-
-C. Servicios de guías de turismo 7472
+A. Hoteles y restaurantes (incluyendo los servicios de suministro de comidas desde el exterior por contrato) | 641-643
+C. Servicios de guías de turismo | 7472
 
 SECCIÓN F
 

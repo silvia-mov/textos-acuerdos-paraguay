@@ -72,9 +72,7 @@ A) PODER EJECUTIVO
 
 23. Ministerio de Desarrollo, Industria, Comercio y Servicios (Ministério do Desenvolvimento, Indústria, Comércio e Serviços);
 
-24. Ministerio de Justicia y Seguridad Pública (Ministério da Justiça e Segurança Pública) (Nota
-
-2);
+24. Ministerio de Justicia y Seguridad Pública (Ministério da Justiça e Segurança Pública) (Nota 2);
 
 25. Ministerio de Medio Ambiente y Cambio Climático (Ministério do Meio Ambiente e Mudança do Clima);
 
@@ -292,9 +290,7 @@ LISTA DE ENTIDADES:
 
 39. Policía Militar del Distrito Federal (Polícia Militar do Distrito Federal);
 
-40. Procuraduría General del Distrito Federal (Procuradoria-Geral do Distrito Federal) (Nota
-
-5.3.b.);
+40. Procuraduría General del Distrito Federal (Procuradoria-Geral do Distrito Federal) (Nota 5.3.b.);
 
 41. Secretaría de Comunicación del Distrito Federal (Secretaria de Comunicação do Distrito Federal);
 
@@ -712,9 +708,7 @@ SECCIÓN D
 
 (BIENES)
 
-A menos que se especifique lo contrario, el Capítulo 13 (Contratación Pública) cubre las contrataciones de todos los bienes por parte de las entidades listadas desde la Sección A hasta la
-
-C.
+A menos que se especifique lo contrario, el Capítulo 13 (Contratación Pública) cubre las contrataciones de todos los bienes por parte de las entidades listadas desde la Sección A hasta la C.
 
 Cuando sean adquiridos por el Ministerio de Defensa (Ministério da Defesa), el Ministerio de Justicia y Seguridad Pública (Ministério da Justiça e Segurança Pública), y las entidades relacionadas con la seguridad pública listadas en la Sección B, el Capítulo 13 (Contratación Pública), cubre generalmente sólo las contrataciones de las siguientes clasificaciones del Sistema Armonizado (SA) sujetas a las determinaciones del Gobierno de Brasil de conformidad con el Artículo 13.5(1) (Excepciones generales y de seguridad).
 
@@ -861,9 +855,7 @@ A menos que se especifique lo contrario, las siguientes notas generales se aplic
 
 3. Brasil se reserva el derecho de realizar un procedimiento de licitación restringida en la contratación de bienes y servicios de instituciones sin fines de lucro dedicadas a la asistencia social, servicios públicos o servicios sociales de interés público.
 
-4. Brasil se reserva el derecho de, además de lo dispuesto en el subpárrafo (f) del Artículo
-
-13.19(1) (Licitación restringida), realizar una licitación restringida con el mismo desarrollador del prototipo para la posterior compra del bien o servicio.
+4. Brasil se reserva el derecho de, además de lo dispuesto en el subpárrafo (f) del Artículo 13.19(1) (Licitación restringida), realizar una licitación restringida con el mismo desarrollador del prototipo para la posterior compra del bien o servicio.
 
 5. El Artículo 13.13(3) (Anuncios) sólo será aplicado por Brasil tres años después de la entrada en vigor del Acuerdo para Brasil.
 

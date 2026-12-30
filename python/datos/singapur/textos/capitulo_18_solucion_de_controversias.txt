@@ -24,9 +24,7 @@ Definiciones
 
 A los efectos del presente Capítulo:
 
-(a) "tribunal arbitral" significa un tribunal establecido de conformidad con el Artículo
-
-18.9 (Composición y establecimiento del tribunal);
+(a) "tribunal arbitral" significa un tribunal establecido de conformidad con el Artículo 18.9 (Composición y establecimiento del tribunal);
 
 (b) "parte demandante" significa una Parte que solicita el establecimiento de un tribunal arbitral de conformidad con el Artículo 18.8 (Inicio del procedimiento arbitral);
 
@@ -214,9 +212,9 @@ Implementación del laudo arbitral final
 
 ² Para mayor certeza, el laudo arbitral final no podrá añadir o disminuir los derechos y obligaciones de las Partes en virtud del presente Acuerdo.
 
-4. En caso de que alguno de los miembros del tribunal arbitral inicial deje de estar disponible, se aplicarán los procedimientos establecidos en el Artículo 18.9 (Composición y establecimiento del tribunal arbitral). El plazo para emitir la determinación sobre la duración del plazo razonable será a más tardar de 35 (treinta y cinco) días³ después de la fecha de presentación de la solicitud mencionada en el párrafo
+4. En caso de que alguno de los miembros del tribunal arbitral inicial deje de estar disponible, se aplicarán los procedimientos establecidos en el Artículo 18.9 (Composición y establecimiento del tribunal arbitral). El plazo para emitir la determinación sobre la duración del plazo razonable será a más tardar de 35 (treinta y cinco) días³ después de la fecha de presentación de la solicitud mencionada en el párrafo 3.
 
-3. 5. La parte demandada informará por escrito a la parte demandante de sus progresos en el cumplimiento del laudo arbitral final al menos 30 (treinta) días antes del vencimiento del plazo razonable.
+5. La parte demandada informará por escrito a la parte demandante de sus progresos en el cumplimiento del laudo arbitral final al menos 30 (treinta) días antes del vencimiento del plazo razonable.
 
 6. El plazo razonable podrá prorrogarse por mutuo acuerdo de las partes en la controversia.
 

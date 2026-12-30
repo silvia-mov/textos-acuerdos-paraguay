@@ -52,13 +52,9 @@ Requisitos generales
 
 A los efectos de este Acuerdo, un producto se considerará originario de una Parte si:
 
-(a) ha sido totalmente obtenido en el territorio de una Parte, de conformidad con el Artículo
+(a) ha sido totalmente obtenido en el territorio de una Parte, de conformidad con el Artículo 3.3 (Productos totalmente obtenidos);
 
-3.3 (Productos totalmente obtenidos);
-
-(b) incorpora materiales no originarios siempre que hayan sido objeto de elaboración o transformación suficiente en el territorio de una Parte, de conformidad con el Artículo
-
-3.4 (Elaboración o transformación suficiente); o
+(b) incorpora materiales no originarios siempre que hayan sido objeto de elaboración o transformación suficiente en el territorio de una Parte, de conformidad con el Artículo 3.4 (Elaboración o transformación suficiente); o
 
 (c) ha sido producido íntegramente en el territorio de una o ambas Partes, exclusivamente a partir de materiales originarios.
 
@@ -118,7 +114,9 @@ Elaboración o transformación suficiente
 
 a) la solicitud deberá tener un plazo de implementación claro;
 
-b) la solicitud se presentará hasta 15 (quince) años después de la entrada en vigor del presente Acuerdo; y c) la solicitud se limitará a 5 (cinco) puntos porcentuales adicionales en la regla de valor máximo de materiales no originarios, cuando sea aplicable.
+b) la solicitud se presentará hasta 15 (quince) años después de la entrada en vigor del presente Acuerdo; y
+
+c) la solicitud se limitará a 5 (cinco) puntos porcentuales adicionales en la regla de valor máximo de materiales no originarios, cuando sea aplicable.
 
 3. Sin perjuicio de lo dispuesto en el párrafo 1, las operaciones definidas en el Artículo 3.5 (Elaboración o transformación insuficiente) se considerarán insuficientes para obtener el carácter originario.
 
@@ -292,9 +290,7 @@ Prueba de origen
 
 2. Se considerará prueba de origen a cualquiera de las siguientes:
 
-(a) una declaración de origen de un exportador o productor, de conformidad con el Artículo
-
-3.17 (Declaración de origen)²,³; o
+(a) una declaración de origen de un exportador o productor, de conformidad con el Artículo 3.17 (Declaración de origen)²,³; o
 
 (b) un certificado de origen emitido por un organismo emisor de conformidad con el Artículo 3.18 (Procedimiento de emisión de un certificado de origen).
 
@@ -374,9 +370,7 @@ ARTÍCULO 3.21
 
 Documentos de apoyo
 
-Los documentos mencionados en el Artículo 3.17 (3) (Declaración de origen) y en el Artículo
-
-3.18 (5) (Procedimiento de emisión del certificado de origen), en papel o en formato electrónico, utilizados a efectos de demostrar que los productos abarcados por una prueba de origen pueden considerarse productos originarios de una Parte y cumplir los demás requisitos de este Capítulo, podrán consistir inter alia en lo siguiente:
+Los documentos mencionados en el Artículo 3.17 (3) (Declaración de origen) y en el Artículo 3.18 (5) (Procedimiento de emisión del certificado de origen), en papel o en formato electrónico, utilizados a efectos de demostrar que los productos abarcados por una prueba de origen pueden considerarse productos originarios de una Parte y cumplir los demás requisitos de este Capítulo, podrán consistir inter alia en lo siguiente:
 
 (a) pruebas directas de los procesos llevados a cabo por el exportador o proveedor para obtener los bienes en cuestión, contenidas, por ejemplo, en sus cuentas o en su contabilidad interna;
 

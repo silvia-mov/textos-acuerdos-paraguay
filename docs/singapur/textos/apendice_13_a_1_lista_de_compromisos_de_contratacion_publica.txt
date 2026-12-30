@@ -166,9 +166,7 @@ B) ORGANISMOS DESCENTRALIZADOS
 
 43. Servicio Meteorológico Nacional
 
-44. Administración Nacional de Medicamentos, Alimentos y Tecnología Médica
-
-(ANMAT).
+44. Administración Nacional de Medicamentos, Alimentos y Tecnología Médica (ANMAT).
 
 C) INSTITUCIONES DE LA SEGURIDAD SOCIAL
 
@@ -218,9 +216,7 @@ NOTAS A LA SECCIÓN A (LISTA DE ENTIDADES DE ARGENTINA)
 
 - 3002.15.10: interferón beta; peginterferón alfa-2-a.
 
-- 3002.15.20: basiliximab (DCI); bevacizumab (DCI); daclizumab (DCI); etanercept (DCI); gemtuzumab ozogamicina (DCI); oprelvekina (DCI); rituximab
-
-(DCI); trastuzumab (DCI).
+- 3002.15.20: basiliximab (DCI); bevacizumab (DCI); daclizumab (DCI); etanercept (DCI); gemtuzumab ozogamicina (DCI); oprelvekina (DCI); rituximab (DCI); trastuzumab (DCI).
 
 - 3002.20: vacunas para medicina humana;
 
