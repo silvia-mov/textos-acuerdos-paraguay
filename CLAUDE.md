@@ -76,6 +76,21 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   bajó por cellar de la Oficina de Publicaciones), Concordia (Itamaraty). Lo bloqueado lo baja Cowork en la PC de
   Silvia o ella a mano; nunca intentar saltear la protección.
 
+## Dudas sobre códigos NALADISA o NCM de otro año
+
+- Consultar el repositorio público `silvia-mov/nomenclaturas-y-correlaciones-del-mercosur` (**solo lectura**, rama main).
+  Leer primero su `datos/LEEME.md`: explica las columnas, los controles y los casos dudosos.
+- Qué archivo usar:
+  - NALADISA (1983, 1993, 1996, 2002, 2007, 2012, 2017, 2022) a la NCM de noviembre 2026: `datos/naladisa/naladisa_a_ncm_2026.csv`
+  - Un código entre dos versiones de NALADISA: `datos/naladisa/naladisa_pasos.csv`
+  - NCM y NALADISA del mismo año (2012, 2017, 2022): `datos/naladisa/puente_ncm_naladisa.csv`
+  - Textos de cada versión de NALADISA: `datos/naladisa/naladisa_codigos.csv`
+  - NCM (2002 a 2026) a la NCM de noviembre 2026: `datos/mapeo_2002_2026.csv`
+- Fijarse primero en qué nomenclatura y año está escrito el acuerdo. Leer los códigos como texto, para no perder el cero inicial.
+- Si `n_destinos` es mayor que 1 (también en el mapeo de la NCM), la correspondencia es parcial: comparar la descripción y
+  mostrarle las opciones a la usuaria, sin elegir una sola.
+- Si `confirmado_otra_ruta` dice «no» o hay una nota de dudoso, avisarle. No inventar correspondencias. Las tablas no tienen valor legal.
+
 ## Pendientes conocidos (al 25/12/2026)
 
 - **Consulta a la ALADI (sgaladi@aladi.org)**: ya se compararon los ACE 35, 36, 58, 59, 62 y 72. El correo está listo, con 7
