@@ -1,0 +1,144 @@
+NALADISA96,PRODUCTO,LINEA,PREFERENCIA_PCT,ARCHIVO,FILA
+02011000,,cupo,95,PARBENEF01-10.xls,231
+02011000,,fuera del cupo,25,PARBENEF01-10.xls,232
+02011000,,cronograma,,PARBENEF01-10.xls,233
+02012000,,cronograma,,PARBENEF01-10.xls,243
+02012000,,cupo,95,PARBENEF01-10.xls,244
+02012000,,fuera del cupo,25,PARBENEF01-10.xls,245
+02013000,,cronograma,,PARBENEF01-10.xls,258
+02013000,,cupo,95,PARBENEF01-10.xls,259
+02013000,,fuera del cupo,25,PARBENEF01-10.xls,260
+02021000,,cronograma,,PARBENEF01-10.xls,276
+02021000,,cupo,100,PARBENEF01-10.xls,277
+02021000,,fuera del cupo,10,PARBENEF01-10.xls,278
+02022000,,cronograma,,PARBENEF01-10.xls,289
+02022000,,cupo,95,PARBENEF01-10.xls,290
+02022000,,fuera del cupo,25,PARBENEF01-10.xls,291
+02023000,,cronograma,,PARBENEF01-10.xls,303
+02023000,,cupo,95,PARBENEF01-10.xls,304
+02023000,,fuera del cupo,25,PARBENEF01-10.xls,305
+02061000,,cronograma,,PARBENEF01-10.xls,486
+02061000,,cupo,35,PARBENEF01-10.xls,487
+02061000,,fuera del cupo,10,PARBENEF01-10.xls,488
+02062100,,cronograma,,PARBENEF01-10.xls,506
+02062100,,cupo,35,PARBENEF01-10.xls,507
+02062100,,fuera del cupo,25,PARBENEF01-10.xls,508
+02062200,,cronograma,,PARBENEF01-10.xls,519
+02062200,,cupo,35,PARBENEF01-10.xls,520
+02062200,,fuera del cupo,25,PARBENEF01-10.xls,521
+02062910,,cronograma,,PARBENEF01-10.xls,532
+02062910,,cupo,35,PARBENEF01-10.xls,533
+02062910,,fuera del cupo,25,PARBENEF01-10.xls,534
+02062990,,cronograma,,PARBENEF01-10.xls,545
+02062990,,cupo,35,PARBENEF01-10.xls,546
+02062990,,fuera del cupo,25,PARBENEF01-10.xls,547
+02071420,Hígados,cronograma,,PARBENEF01-10.xls,674
+02071420,Excepto hígados,cronograma,,PARBENEF01-10.xls,675
+02072720,Hígados,cronograma,,PARBENEF01-10.xls,733
+02072720,Excepto hígados,cronograma,,PARBENEF01-10.xls,734
+02102000,Deshidratada,cupo,80,PARBENEF01-10.xls,919
+02102000,Excepto deshidratada,cupo,35,PARBENEF01-10.xls,920
+02102000,Deshidratada,fuera del cupo,10,PARBENEF01-10.xls,921
+02102000,Deshidratada,cronograma,,PARBENEF01-10.xls,922
+02102000,Excepto deshidratada,fuera del cupo,10,PARBENEF01-10.xls,923
+02102000,Excepto deshidratada,cronograma,,PARBENEF01-10.xls,924
+04011000,,cronograma,,PARBENEF01-10.xls,1724
+04011000,,cupo,,PARBENEF01-10.xls,1725
+04011000,,fuera del cupo,,PARBENEF01-10.xls,1726
+04012000,,cronograma,,PARBENEF01-10.xls,1738
+04012000,,cupo,,PARBENEF01-10.xls,1739
+04012000,,fuera del cupo,,PARBENEF01-10.xls,1740
+04013010,,cronograma,,PARBENEF01-10.xls,1752
+04013010,,cupo,,PARBENEF01-10.xls,1753
+04013010,,fuera del cupo,,PARBENEF01-10.xls,1754
+04013020,,cronograma,,PARBENEF01-10.xls,1766
+04013020,,cupo,,PARBENEF01-10.xls,1767
+04013020,,fuera del cupo,,PARBENEF01-10.xls,1768
+04021000,,cronograma,,PARBENEF01-10.xls,1781
+04021000,,cupo,,PARBENEF01-10.xls,1782
+04021000,,fuera del cupo,,PARBENEF01-10.xls,1783
+04022110,,cronograma,,PARBENEF01-10.xls,1796
+04022110,,cupo,,PARBENEF01-10.xls,1797
+04022110,,fuera del cupo,,PARBENEF01-10.xls,1798
+04022120,,cronograma,,PARBENEF01-10.xls,1809
+04022120,,cupo,,PARBENEF01-10.xls,1810
+04022120,,fuera del cupo,,PARBENEF01-10.xls,1811
+04022910,,cronograma,,PARBENEF01-10.xls,1823
+04022910,,cupo,,PARBENEF01-10.xls,1824
+04022910,,fuera del cupo,,PARBENEF01-10.xls,1825
+04022920,,cronograma,,PARBENEF01-10.xls,1836
+04022920,,cupo,,PARBENEF01-10.xls,1837
+04022920,,fuera del cupo,,PARBENEF01-10.xls,1838
+04029110,,cronograma,,PARBENEF01-10.xls,1850
+04029110,,cupo,,PARBENEF01-10.xls,1851
+04029110,,fuera del cupo,,PARBENEF01-10.xls,1852
+04029120,,cronograma,,PARBENEF01-10.xls,1865
+04029120,,cupo,,PARBENEF01-10.xls,1866
+04029120,,fuera del cupo,,PARBENEF01-10.xls,1867
+04029910,,cronograma,,PARBENEF01-10.xls,1878
+04029910,,cupo,,PARBENEF01-10.xls,1879
+04029910,,fuera del cupo,,PARBENEF01-10.xls,1880
+04029920,,cronograma,,PARBENEF01-10.xls,1893
+04029920,,cupo,,PARBENEF01-10.xls,1894
+04029920,,fuera del cupo,,PARBENEF01-10.xls,1895
+04031010,,cronograma,,PARBENEF01-10.xls,1905
+04031010,,cupo,35,PARBENEF01-10.xls,1906
+04031090,,cronograma,,PARBENEF01-10.xls,1917
+04031090,,cupo,35,PARBENEF01-10.xls,1918
+04039010,,cronograma,,PARBENEF01-10.xls,1927
+04039010,,cupo,35,PARBENEF01-10.xls,1928
+04039090,,cronograma,,PARBENEF01-10.xls,1939
+04039090,,cupo,35,PARBENEF01-10.xls,1940
+04041010,,cronograma,,PARBENEF01-10.xls,1949
+04041010,,cupo,,PARBENEF01-10.xls,1950
+04041010,,fuera del cupo,,PARBENEF01-10.xls,1951
+04041020,,cronograma,,PARBENEF01-10.xls,1960
+04041020,,cupo,,PARBENEF01-10.xls,1961
+04041020,,fuera del cupo,,PARBENEF01-10.xls,1962
+04049010,,cronograma,,PARBENEF01-10.xls,1970
+04049010,,cupo,,PARBENEF01-10.xls,1971
+04049010,,fuera del cupo,,PARBENEF01-10.xls,1972
+04049020,,cronograma,,PARBENEF01-10.xls,1983
+04049020,,cupo,,PARBENEF01-10.xls,1984
+04049020,,fuera del cupo,,PARBENEF01-10.xls,1985
+04051000,,cronograma,,PARBENEF01-10.xls,1995
+04051000,,cupo,,PARBENEF01-10.xls,1996
+04051000,,fuera del cupo,,PARBENEF01-10.xls,1997
+04052000,,cronograma,,PARBENEF01-10.xls,2007
+04052000,,cupo,40,PARBENEF01-10.xls,2008
+04059010,,cronograma,,PARBENEF01-10.xls,2016
+04059010,,cupo,,PARBENEF01-10.xls,2017
+04059010,,fuera del cupo,,PARBENEF01-10.xls,2018
+04059090,,cronograma,,PARBENEF01-10.xls,2027
+04059090,,cupo,,PARBENEF01-10.xls,2028
+04059090,,fuera del cupo,,PARBENEF01-10.xls,2029
+04061010,,cronograma,100,PARBENEF01-10.xls,2039
+04061010,,cupo,,PARBENEF01-10.xls,2040
+04061090,,cronograma,100,PARBENEF01-10.xls,2048
+04061090,,cupo,,PARBENEF01-10.xls,2049
+04062000,,cronograma,,PARBENEF01-10.xls,2057
+04062000,,cupo,,PARBENEF01-10.xls,2058
+04062000,,fuera del cupo,,PARBENEF01-10.xls,2059
+04063000,,cronograma,,PARBENEF01-10.xls,2071
+04063000,,cupo,,PARBENEF01-10.xls,2072
+04063000,,fuera del cupo,,PARBENEF01-10.xls,2073
+04064000,,cronograma,100,PARBENEF01-10.xls,2081
+04064000,,cupo,,PARBENEF01-10.xls,2082
+04069000,,cronograma,,PARBENEF01-10.xls,2091
+04069000,,cupo,,PARBENEF01-10.xls,2092
+04069000,,fuera del cupo,,PARBENEF01-10.xls,2093
+15159099,Sebos,cronograma,80,PARBENEF11-20.xls,2956
+15159099,Excepto sebos,cronograma,0,PARBENEF11-20.xls,2957
+15180000,"Aceite de soya y cacahuate o maní en bruto, mezclado con otros aceites.",cronograma,100,PARBENEF11-20.xls,3152
+15180000,Aceite de girasol mezclado con otros aceites,cronograma,90,PARBENEF11-20.xls,3153
+15180000,"Aceite de tung en bruto, mezclado con otros aceites",cronograma,80,PARBENEF11-20.xls,3154
+15180000,De algodón estandolizados; De soya estandolizados,cronograma,80,PARBENEF11-20.xls,3155
+15180000,"Excepto aceite de soya en bruto mezclado con otros aceites, excepto aceite de cacahuete o maní en bruto mezclado con otros aceites, excepto aceite de girasol mezclado con otros aceites, excepto aceite de tung en bruto mezclado con otros aceites, excepto de algodón estandolizados y de soya estandolizados",cronograma,40,PARBENEF11-20.xls,3156
+16010000,,cupo,,PARBENEF11-20.xls,3298
+16010000,,cronograma,100,PARBENEF11-20.xls,3299
+16021000,,cupo,,PARBENEF11-20.xls,3315
+16021000,,cronograma,100,PARBENEF11-20.xls,3316
+16025000,Lenguas,cupo,,PARBENEF11-20.xls,3401
+16025000,Excepto lenguas,cupo,,PARBENEF11-20.xls,3402
+16025000,Lenguas,cronograma,100,PARBENEF11-20.xls,3403
+16025000,Excepto lenguas,cronograma,100,PARBENEF11-20.xls,3404

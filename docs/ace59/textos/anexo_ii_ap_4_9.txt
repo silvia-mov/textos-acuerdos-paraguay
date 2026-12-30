@@ -574,4 +574,4 @@ NALADISA 96	Descripción NALADISA 96	Observaciones	Cronogramas	Notas
 96082000	Rotuladores y marcadores con punta de fieltro u otra punta porosa	Los demás	C9	
 96138000	Los demás encendedores y mecheros		A12	El Programa de Liberación comercial se aplica hasta el 31/12/2011. A partir de 01/01/2012 se otorga una preferencia fija del 69%
 96159000	Los demás	Pinzas para cabello	B5.h	
-96159000	Los demás	Los demás	A 12
+96159000	Los demás	Los demás	A 12	

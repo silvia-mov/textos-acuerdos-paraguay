@@ -4,7 +4,7 @@
 ANEXO II-Programa de Liberación Comercial
 Apéndice 1
 Notas Explicativas: Ver al final de este Apendice
-	Descripción NALADISA 96	Preferencias otorgadas por la República del Ecuador
+Código NALADISA 96	Descripción NALADISA 96	Preferencias otorgadas por la República del Ecuador
 		A la República Argentina		A la República Federativa del Brasil		A la República del Paraguay		A la República Oriental del Uruguay
 		Cronograma	Nota Explicativa	Cronograma	Nota Explicativa	Cronograma	Nota Explicativa	Cronograma	Nota Explicativa
 01011100	Reproductores de raza pura	D12		D13		D14		D16	

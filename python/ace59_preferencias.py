@@ -37,12 +37,12 @@ def fecha(t):
 def leer_nota(n):
     """Devuelve (tipo, preferencia sin cupo o fuera del cupo, dentro del cupo, cupo en toneladas, desde, hasta)."""
     if re.match(r"CUPO", n):
-        ton = re.search(r"CUPO ([\d,.]+)", n, re.I).group(1)
+        ton = re.search(r"CUPO ([\d,.]+)", n, re.I).group(1).replace(",", ".")
         dentro = pct(r"dentro del cupo[^%]*? (?:es|de)(?: del?)? ?(\d+) ?%", n)
         dentro = pct(r"con una preferencia fija de ?(\d+) ?%", n.split("Fuera")[0]) if dentro is None else dentro
         fuera = pct(r"Fuera de[l ]*cupo.*?(\d+) ?%", n)
         tipo = ("cupo: fija fuera del cupo; dentro sigue el Programa" if "preferencia inicial" in n
-                else "cupo: fija dentro y fuera (Artículo 24)")
+                else "cupo: fija dentro y fuera" + (" (Artículo 24)" if "Artículo 24" in n else ""))
         return tipo, fuera, dentro, ton, "", ""
     m2 = re.search(r"a partir de[l ]*(\d+/\d+/\d{4}),? se otorga una preferencia fija del? ?(\d+) ?%", n, re.I)
     m3 = re.search(r"continuará otorgando (\d+) ?% de preferencia fija a partir de[l ]*(\d+/\d+/\d{4})", n, re.I)
@@ -98,27 +98,48 @@ def grupos_de_cupo(con):
     return grupo
 
 
-def aplica(r):
-    """El consolidado trae un solo porcentaje por código: ¿es el de esta fila?"""
-    if r.ALADI_2023_PCT == "":
-        return "sin dato"
-    if not r.VARIOS:
-        return "sí"
-    return "sí" if r.ALADI_2023_PCT in (r.PREFERENCIA_FIJA_PCT, r.PREFERENCIA_DENTRO_CUPO_PCT) else "no, corresponde a otra variante del código"
+def leer_aladi():
+    """El consolidado trae varias líneas para algunos códigos (cupo, fuera del cupo, variantes): {(código, producto): {línea: %}}."""
+    out = {}
+    for r in pd.read_csv(DATOS / "aladi_ecuador_varias_lineas.csv", dtype=str).fillna("").itertuples():
+        out.setdefault((r.NALADISA96, r.PRODUCTO), {})[r.LINEA] = r.PREFERENCIA_PCT
+    return out
 
 
-def comprobar(r):
-    if r.ALADI_2023_PCT == "":
-        return "la ALADI deja vacío el campo de preferencia" if r.PREFERENCIA_FIJA_PCT == "0" else "la ALADI deja vacío el campo; vale la nota"
-    if r.ALADI_APLICA_A_ESTA_FILA.startswith("no"):
-        return "el porcentaje de la ALADI es de otra variante del código (ver PRODUCTO); para esta fila vale la nota"
-    if r.ALADI_2023_PCT == r.PREFERENCIA_FIJA_PCT:
-        return "coincide con la ALADI"
-    if "sigue el Programa" in r.TIPO:
-        return "la ALADI muestra 100%: dentro del cupo, el Programa llegó al final (PREFERENCIA_INICIAL_DENTRO_CUPO_PCT es la del comienzo)"
-    if r.CUPO_TONELADAS:
-        return "la ALADI muestra la preferencia dentro del cupo"
-    return "no coincide"
+def comprobar(r, varias):
+    """Devuelve (preferencia según la ALADI para esa fila, fuera del cupo, comprobación)."""
+    x = varias.get((r.NALADISA96, r.PRODUCTO))
+    dentro, fuera = r.PREFERENCIA_DENTRO_CUPO_PCT, r.PREFERENCIA_FIJA_PCT
+    if x is None:
+        v = r.ALADI_2023_PCT
+        assert v in ("", fuera), r
+        return v, "", "coincide con la ALADI" if v else "la ALADI deja vacío el campo; vale la nota"
+    if not r.CUPO_TONELADAS:
+        v = x["cronograma"]
+        assert v in ("", fuera), r
+        return v, "", "coincide con la ALADI, en la línea de este producto" if v else "la ALADI deja vacío el campo; vale la nota"
+    c, f, g = x["cupo"], x.get("fuera del cupo"), x["cronograma"]
+    if c:
+        assert c == dentro and f in (None, fuera), r
+        return c, f or "", ("coincide con la ALADI dentro y fuera del cupo" if f else "coincide con la ALADI dentro del cupo; la ALADI no trae una línea para fuera del cupo")
+    if g and "sigue el Programa" in r.TIPO:
+        return g, "", "la ALADI muestra 100%: dentro del cupo, el Programa llegó al final (PREFERENCIA_INICIAL_DENTRO_CUPO_PCT es la del comienzo)"
+    if g:
+        return "", "", f"la ALADI deja vacío el campo en la línea del cupo y muestra {g}% en otra línea, sin condición; vale la nota"
+    return "", "", "la ALADI deja vacío el campo dentro y fuera del cupo; vale la nota"
+
+
+def aclaracion(r):
+    """Lo que conviene saber de la fila y no está en su nota."""
+    if r.NALADISA96 in ADUANA_CUPO:
+        return (f"la aduana de Ecuador muestra 100% para Paraguay en {ADUANA_CUPO[r.NALADISA96]} (consultado el 30/12/2026); el Acuerdo dice "
+                f"{r.PREFERENCIA_DENTRO_CUPO_PCT}% dentro del cupo y {r.PREFERENCIA_FIJA_PCT}% fuera")
+    if r.NALADISA96 == "02102000":
+        return "el Acuerdo pone 5 toneladas en cada una de las dos filas de este código y no aclara si es un solo cupo o son dos: no sumarlas"
+    if r.NALADISA96 in ("40122000", "63090000"):
+        return ("el artículo 11 del Acuerdo excluye del Programa de Liberación Comercial a las mercancías usadas; la ALADI y la aduana de Ecuador "
+                f"muestran {r.PREFERENCIA_FIJA_PCT}% para este código (consultado el 30/12/2026)")
+    return ""
 
 
 # consulta del arancel de la aduana de Ecuador (https://mesadeservicios.aduana.gob.ec/arancel/), 25/12/2026
@@ -126,6 +147,10 @@ ADUANA_EC = {
     "05030000": "la aduana de Ecuador aplica 100% a Paraguay en el ítem 0511.99.90.00, donde la ALADI ubica este código (consultado el 25/12/2026)",
     "05100049": "la aduana de Ecuador aplica 100% a Paraguay para este código, en el ítem 0510.00.10.00 (consultado el 25/12/2026)",
 }
+
+
+ADUANA_CUPO = {"02012000": "0201.20.00.00", "02013000": "0201.30.00.10 y 0201.30.00.90", "02022000": "0202.20.00.00",
+               "02023000": "0202.30.00.10 y 0202.30.00.90", "04031010": "0403.20.00.00"}     # la misma consulta, 30/12/2026
 
 
 def condiciones(d):
@@ -152,16 +177,17 @@ def main():
     d = lista()
     con = d[~d.TIPO.isin(["", "historica"])].copy()
     con["CON_CUPO"] = (con.CUPO_TONELADAS != "").map({True: "sí", False: "no"})
-    con["VARIOS"] = con.NALADISA96.duplicated(keep=False) | con.NALADISA96.isin(d[d.duplicated("NALADISA96")].NALADISA96)
     con[["CUPO_GRUPO", "CUPO_CODIGOS"]] = grupos_de_cupo(con)
-    con["ALADI_APLICA_A_ESTA_FILA"] = con.apply(aplica, axis=1)
-    con["COMPROBACION"] = con.apply(comprobar, axis=1)
+    varias = leer_aladi()
+    con[["ALADI_2023_PCT", "ALADI_2023_FUERA_DEL_CUPO_PCT", "COMPROBACION"]] = [comprobar(r, varias) for r in con.itertuples()]
+    con["ACLARACION"] = [aclaracion(r) for r in con.itertuples()]
     inicial = con.TIPO.str.contains("sigue el Programa")
     con["PREFERENCIA_INICIAL_DENTRO_CUPO_PCT"] = con.PREFERENCIA_DENTRO_CUPO_PCT.where(inicial, "")
     con["PREFERENCIA_FIJA_DENTRO_CUPO_PCT"] = con.PREFERENCIA_DENTRO_CUPO_PCT.where(~inicial, "")
     guardar(con[["NALADISA96", "SA6_APROX", "DESCRIPCION", "PRODUCTO", "CRONOGRAMA", "TIPO", "PREFERENCIA_FIJA_PCT", "DESDE",
                  "CON_CUPO", "CUPO_TONELADAS", "CUPO_GRUPO", "CUPO_CODIGOS", "PREFERENCIA_FIJA_DENTRO_CUPO_PCT",
-                 "PREFERENCIA_INICIAL_DENTRO_CUPO_PCT", "NOTA", "ALADI_2023_PCT", "ALADI_APLICA_A_ESTA_FILA", "COMPROBACION"]],
+                 "PREFERENCIA_INICIAL_DENTRO_CUPO_PCT", "NOTA", "ALADI_2023_PCT", "ALADI_2023_FUERA_DEL_CUPO_PCT",
+                 "COMPROBACION", "ACLARACION"]],
             "ecuador_a_paraguay_preferencias_congeladas")
     his = d[d.TIPO == "historica"].rename(columns={"PREFERENCIA_FIJA_PCT": "PREFERENCIA_HASTA_ESA_FECHA_PCT", "DESDE": "PROGRAMA_DESDE"})
     guardar(his[["NALADISA96", "SA6_APROX", "DESCRIPCION", "PRODUCTO", "CRONOGRAMA", "PREFERENCIA_HASTA_ESA_FECHA_PCT", "HASTA",

@@ -22,14 +22,18 @@ PDF no se publican aquí) y de las planillas y páginas del SICE (OEA).
 
 Las arma `python/ace59_preferencias.py`. La preferencia es la rebaja sobre el arancel, no el arancel que se paga.
 
-- `tablas/ecuador_a_paraguay_preferencias_congeladas`: 728 filas y 719 códigos con preferencia fija según su nota. Un
+- `tablas/ecuador_a_paraguay_preferencias_congeladas`: 728 filas y 719 códigos con alguna preferencia fija según su nota (7 códigos
+  siguen el Programa dentro del cupo). Un
   código se repite cuando la nota distingue productos. `PREFERENCIA_FIJA_PCT` es la preferencia sin cupo o fuera del
   cupo. La de adentro va en `PREFERENCIA_FIJA_DENTRO_CUPO_PCT` si no cambia, o en `PREFERENCIA_INICIAL_DENTRO_CUPO_PCT`
   si es la del comienzo y después sigue el Programa. `CUPO_TONELADAS` es la cantidad anual que comparten todos los
   códigos de un mismo `CUPO_GRUPO`: no se suma. En 02102000, la nota no aclara si las dos variantes comparten el cupo;
   figuran como dos grupos. `ALADI_2023_PCT` es el valor del consolidado de preferencias de la ALADI
-  (planillas de 2023); vacío no significa 0%. Es un solo valor por código: `ALADI_APLICA_A_ESTA_FILA` dice
-  si corresponde a la variante de esa fila.
+  (planillas de 2023) para el producto de esa fila, dentro del cupo si lo hay; `ALADI_2023_FUERA_DEL_CUPO_PCT`, el de
+  afuera. Vacío no significa 0%. Cuando el consolidado trae varias líneas para un código, se leyeron todas
+  (`python/datos/ace59/aladi_ecuador_varias_lineas.csv`). `COMPROBACION` dice en qué coinciden y `ACLARACION` avisa de
+  las diferencias con la aduana de Ecuador (cinco códigos, consultados el 30/12/2026), del cupo de 02102000 y de los
+  productos usados.
 - `tablas/ecuador_a_paraguay_preferencias_historicas`: 543 filas y 541 códigos que tuvieron una preferencia fija hasta
   una fecha y después siguieron el Programa de Liberación Comercial. En el consolidado de la ALADI figuran con 100%.
 - `tablas/ecuador_a_paraguay_condiciones_especiales`: 17 códigos del Apéndice 1. 15 llevan la nota (1): el Programa no
@@ -64,5 +68,6 @@ Las arma `python/franja_precios.py` con dos fuentes oficiales, consultadas el 26
 
 ## Vigencia
 
-Para Paraguay, la relación con Colombia se rige hoy por el ACE 72 (vigente para Paraguay desde 2019). El Protocolo 4
+Para Paraguay, la relación con Colombia se rige hoy por el ACE 72 (vigente para Paraguay desde 2019). El Decreto
+N° 3959/2020 mantiene también el ACE 59 con Colombia hasta que se cumplan los artículos 39 y 43 del ACE 72. El Protocolo 4
 (textiles entre Ecuador y Paraguay) no entró en vigor, según la ALADI (consultado el 23/12/2026).

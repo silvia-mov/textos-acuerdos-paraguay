@@ -1,7 +1,8 @@
 """Arma docs/ace59: ACE 59 (MERCOSUR–Colombia, Ecuador y Venezuela), textos de la ALADI.
 Se pasaron a texto el Acuerdo, sus anexos y todas las listas en las que participa Paraguay; las listas bilaterales entre
 otros países quedan en el catálogo como «no transcripta». Al final aplica la revisión (ace59_revision.py).
-Uso: python python/ace59_armar.py <carpeta_con_los_PDF> <carpeta_ocr>"""
+Uso: python python/ace59_armar.py <carpeta_con_los_PDF> <carpeta_ocr> python/ace59_excluir.txt
+(el tercer archivo tiene el patrón de los PDF que no se pasan a texto)"""
 import re
 import sys
 from pathlib import Path

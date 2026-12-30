@@ -31,6 +31,8 @@ SINTESIS = {
     "protocolo_4": "Elimina, en las notas de los capítulos 61, 62 y 63 de las listas entre Ecuador y Paraguay (Apéndices 3.7 y 4.8), "
                    "la disposición que dice que esos productos no se desgravan.",
     "protocolo_5": "Cambia listas y notas del Programa de Liberación Comercial y requisitos de origen entre varios pares de países.",
+    "protocolo_6": "Prorroga o restablece, desde el 1° de enero de 2007 hasta el 30 de setiembre de 2008, requisitos específicos de origen transitorios "
+                   "(bienes de capital, automotor, textil y preformas PET) entre Argentina o Brasil y Colombia, Ecuador y Venezuela, según el sector.",
     "protocolo_9": "Prevé cambiar el nombre del Acuerdo para nombrar a Venezuela como otra Parte Contratante, separada de Colombia y Ecuador."}
 ORIGINAL = "https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/{idioma}/ace59/{archivo}"
 GUIA = "https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-can-ace-59-brasil-equador"
@@ -53,6 +55,13 @@ def codigos_por_lista(cat):
         cod = sorted({c.replace(".", "") for c in re.findall(r"^(\d{4}(?:\.?\d\d){0,2})\t", texto, re.M)})
         out.append({"id": r.ID, "titulo": r.TITULO, "codigos": " ".join(cod)})
     todos = max((x["codigos"] for x in out), key=len)
+    partidas = sorted({c[:4] for c in todos.split()})
+    for x in out:            # renglones con un rango, una partida con punto o capítulos: «50.01-50.03», «52.07», «CAPÍTULO 61-63»
+        texto = separar((SALIDA / "textos" / f"{x['id']}.txt").read_text(encoding="utf-8"))
+        mas = {p for a, b, c, d in re.findall(r"^(\d\d)\.?(\d\d)(?: ?- ?(\d\d)\.?(\d\d))?(?: \([^\t]*)?\t", texto, re.M)
+               for p in partidas if a + b <= p <= (c + d or a + b)}
+        mas |= {p for a, b in re.findall(r"^CAPÍTULO (\d\d)-(\d\d)\t", texto, re.M) for p in partidas if a <= p[:2] <= b}
+        x["codigos"] = " ".join(sorted(set(x["codigos"].split()) | mas))
     for x in out:
         if x["codigos"] == todos:
             x["codigos"] = "todos"
