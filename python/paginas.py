@@ -339,8 +339,11 @@ def tabla_aram():
     filas = "".join(f'<tr><td>{e(r.PAIS)}</td><td><b>{int(r.PRODUCTOS):,}</b></td>'.replace(",", ".") + f'<td>{r.CON_OBSERVACION}</td><td>{r.CON_CUPO if r.CON_CUPO != "0" else "Ninguno"}</td>'
                     "<td>" + ", ".join(f'<a href="../{c}/">{n}</a>' for n, c in OTROS_ACUERDOS[r.PAIS]) + "</td></tr>" for r in d.itertuples())
     return ("""<h2>Cuántos productos libera cada país</h2>
-<div class="tw"><table><thead><tr><th>País</th><th>Productos sin arancel para Paraguay</th><th>De esos, con una condición</th><th>De esos, con cupo</th><th>Otro acuerdo con Paraguay</th></tr></thead><tbody>""" + filas + """</tbody></table></div>
-<p class="note">Fuente: consolidado de preferencias de la ALADI (2023). Son códigos de la NALADISA: un código puede abarcar más de un producto. La condición dice qué parte del código está incluida, qué queda afuera o qué cupo tiene. Hay además acuerdos regionales que alcanzan a los 12 países, como la <a href="../arpar4/">Preferencia Arancelaria Regional</a>.
+<div class="tw"><table><thead><tr><th>País</th><th>Productos sin arancel para Paraguay</th><th>De esos, con alguna condición</th><th>De esos, con cupo</th><th>Otro acuerdo con Paraguay</th></tr></thead><tbody>""" + filas + """</tbody></table></div>
+<p class="note"><b>Bolivia: la ALADI publica dos datos distintos.</b> El artículo 2 del <a href="../ace36/">ACE 36</a> (1996) deja sin efecto las preferencias negociadas antes en acuerdos parciales o regionales; el consolidado de 2023 sigue mostrando los 41 productos de Bolivia en este Acuerdo.
+Los acuerdos posteriores tratan esta lista de distinta forma: el <a href="../ace35/">ACE 35</a> (Chile, artículo 50) la mantiene; el <a href="../ace59/">ACE 59</a> (Ecuador y Venezuela) y el <a href="../ace72/">ACE 72</a> (Colombia), en su artículo 3, dejan aplicar las preferencias que ya regían al firmarse, si son más favorables.</p>
+<p class="note"><b>Cupos de Uruguay:</b> van del 1 de enero al 31 de diciembre, el saldo no se acumula y cuenta la fecha de embarque (Octavo Protocolo, artículo 2).</p>
+<p class="note">Fuente: consolidado de preferencias de la ALADI (2023) y listas firmadas por cada país. Son códigos de la NALADISA: un código puede abarcar más de un producto. La condición dice qué parte del código está incluida, qué queda afuera o qué cupo tiene; sale del consolidado o de la lista que firmó cada país. Hay además acuerdos regionales que alcanzan a los 12 países, como la <a href="../arpar4/">Preferencia Arancelaria Regional</a>.
 Descargar: <a href="tablas/resumen_por_pais.csv" download>CSV</a> · <a href="tablas/resumen_por_pais.xlsx" download>Excel</a>.</p>
 """)
 
@@ -1476,20 +1479,21 @@ window.PRODUCTOS = {archivo: "preferencias.json",
             ("Total", "la eliminación de aranceles", "Cada país elimina, en forma total e inmediata, los gravámenes aduaneros y las demás restricciones para los productos de su lista. Las tasas y los impuestos internos siguen el artículo 46 del Tratado de Montevideo 1980.", "Acuerdo, artículos 2 y 3"),
             ("Una lista", "por cada país", "Un producto puede estar libre en un país y no en otro. Algunos tienen condiciones especiales: un cupo por año, una descripción más corta que la del código o una excepción.", "Acuerdo, artículo 5 y Anexo I"),
             ("Origen", "con reglas propias del Acuerdo", "Son originarios los productos hechos con materiales de los países miembros, los que cambian de posición arancelaria al elaborarse en Paraguay y los de las listas de los apéndices 1 y 2.", "Anexo II, artículos primero a quinto"),
+            ("120 días", "si el producto no viene directo de Paraguay", "En ese caso, Bolivia, Colombia, Ecuador, México, Perú y Venezuela pueden plantear requisitos específicos de origen, que se resuelven dentro de los 120 días de presentada la propuesta. Si vence el plazo sin resolverse, el país puede suspender la importación de ese producto.", "Nota (*) de las listas de esos países, 1983 (solo en el original)"),
             ("50%", "de materiales importados en montaje o ensamble", "En esos casos, los materiales de fuera de los países miembros no pueden pasar del 50% del valor FOB del producto.", "Anexo II, artículo cuarto"),
             ("Un año", "para las salvaguardias", "Un país puede aplicar una salvaguardia si las importaciones causan un perjuicio grave, pero no en el primer año de la concesión, y tiene que dejar un cupo libre de esa medida. No se puede por razones de balanza de pagos.", "Acuerdo, artículo 7"),
             ("Eficacia", "frente a otros acuerdos", "Si un país negocia el mismo producto con otros, tiene que preservar la preferencia de Paraguay o dar una compensación adecuada.", "Acuerdo, artículo 4"),
             ("Ampliar", "o retirar productos", "Las listas se pueden ampliar en cualquier momento, con un protocolo entre Paraguay y el país que la amplía. Para retirar un producto hace falta una compensación.", "Acuerdo, artículo 8; Segundo Protocolo, artículo 1"),
             ("Mientras", "Paraguay siga en su categoría", "El Acuerdo dura mientras Paraguay conserve su carácter de país de menor desarrollo económico relativo.", "Acuerdo, artículo 10")],
-        productos=tabla_aram() + BUSCA.format(texto="Muestra qué países liberan cada producto y con qué condición. Los códigos son de la NALADISA 1996, salvo los de México (1993) y Panamá (2007): "
-                               "pueden no coincidir con los actuales, así que conviene buscar también por nombre.", ej="yerba mate, carne, cuero, calzado"),
+        productos=tabla_aram() + BUSCA.format(texto="Muestra qué países liberan cada producto y con qué condición. Primero va el dato del consolidado de la ALADI (2023) y después, donde dice más o algo distinto, el de la lista que firmó el país. Los códigos son de la NALADISA 1996, salvo los de México (1993) y Panamá (2007): "
+                               "pueden no coincidir con los actuales, así que conviene buscar también por nombre. Aparecen también 51 códigos de la lista de Brasil de 1993 que no figuran en el consolidado: cada uno lo aclara.", ej="yerba mate, carne, cuero, calzado"),
         script="""<script>
 const PAIS = ["Argentina", "Bolivia", "Brasil", "Chile", "Colombia", "Cuba", "Ecuador", "México", "Panamá", "Perú", "Uruguay", "Venezuela"], VER = ["1996", "1993", "2007"];
 let CUAL;
 window.PRODUCTOS = {archivo: "preferencias.json",
   columnas: ["NALADISA", "Producto", "Sin arancel para Paraguay en"],
   preparar: ([rubros, cond, filas]) => filas.map(f => { const n = [rubros[f[2]], f[3]].filter(Boolean).join(" › ");
-    return [f[0], n + " " + f[4].map(x => cond[x[1]] || "").join(" "), f[4].map(x => [x[0], cond[x[1]] || ""]), VER[f[1]], n]; }),
+    return [f[0], n + " " + f[4].map(x => (cond[x[1]] || "") + " " + (cond[x[2]] || "")).join(" "), f[4].map(x => [x[0], cond[x[1]] || "", cond[x[2]] || "", x[3]]), VER[f[1]], n]; }),
   filtro: {texto: "Mostrar solo los productos que libera este país:", prueba: r => r[2].some(x => x[0] === +CUAL.value)},
   listo: () => { const f = document.getElementById("f-prod");
     CUAL = document.createElement("select"); CUAL.id = "p-prod"; CUAL.style.cssText = "margin-left:8px;padding:4px 8px;font:inherit;max-width:100%"; CUAL.setAttribute("aria-label", "País que libera el producto");
@@ -1497,24 +1501,34 @@ window.PRODUCTOS = {archivo: "preferencias.json",
     CUAL.addEventListener("change", () => { f.checked = true; f.dispatchEvent(new Event("change")); });
     f.parentNode.after(CUAL); },
   fila: r => [`${r[0]}<br><span class="chica">${r[3]}</span>`, esc(r[4]),
-    `<div style="min-width:15rem">${r[2].map(x => `<b>${PAIS[x[0]]}</b>${x[1] ? `: <span class="chica">${esc(x[1])}</span>` : ""}`).join("<br>")}</div>`]};
+    `<div style="min-width:15rem">${r[2].map(x => `<div><b>${PAIS[x[0]]}</b>${x[3] ? `: <span class="chica">está en la lista firmada de 1993 (página ${x[3]}); no figura en el consolidado de 2023</span>` : x[1] ? `: <span class="chica">${esc(x[1])}</span>` : ""}${firmada(x[2], x[3])}</div>`).join("")}</div>`]};
+// Lo que dice la lista firmada: una condición por renglón. Si es muy larga, se abre aparte.
+function firmada(t, sola) {
+  if (!t) return "";
+  const l = t.split(" | ").map(x => `<div class="det">${esc(x)}</div>`).join(""), n = sola ? "Condición" : "Lista firmada";
+  return t.length > 500 ? `<details><summary>${n} (texto largo)</summary>${l}</details>` : `<div class="det"><b>${n}:</b></div>${l}`;
+}
 </script>""",
         ejemplo="Por ejemplo: salvaguardia, materiales originarios, cupo, palmitos",
         nota_busca="Busca en el Acuerdo, los protocolos y las actas (no en las listas de productos actuales).",
         grupos=["Acuerdo y cambios de texto", "Ampliación de las listas", "Paso de las listas a la NALADISA", "Listas y puesta en vigor"],
         descargas=[("Productos que libera cada uno de los 12 países (2.166 líneas)", "tablas/productos_12_paises"),
+                   ("Lista de Brasil de 1993: 51 códigos que no figuran en el consolidado de 2023", "tablas/brasil_lista_1993_fuera_del_consolidado"),
                    ("Cantidad de productos por país", "tablas/resumen_por_pais"),
                    ("Normas con las que cada país puso en vigor cada documento", "tablas/puesta_en_vigor"),
                    ("Lista de México con los códigos de su tarifa de 2022 (168 fracciones)", "tablas/mexico_lista_tarifa_2022")],
         nota_docs="Los marcados «OCR» estaban escaneados: su texto se comparó con la imagen de cada página. Ante cualquier duda, vale el original de la ALADI.",
         nota_pdf="Los PDF originales no se publican aquí: están en la ALADI (AR.AM/3).",
+        rotulos=(("aam.aladi.org", "Página de la ALADI"), ("OpenDocument", "Ficha de la ALADI")),
         fuente_pie="ALADI (textos oficiales del AR.AM N° 3 y consolidado de preferencias de 2023); IMPO, Uruguay (texto de control); Diario Oficial de la Federación de México (26/08/2022)",
         como="<p>Los <b>textos</b> salen de la ALADI, que es la depositaria. Casi todos están escaneados: se leyeron con OCR y se compararon con la imagen de cada página. El de 1983 se comparó además con el texto digital de <a href=\"https://www.impo.com.uy/bases/decretos-internacional/365-1983\">IMPO (Uruguay)</a>. Quedaron las erratas del original.</p>"
              "<p>Las <b>listas de productos</b> salen del <a href=\"https://aam.aladi.org/accesoamercados/consolidado-de-preferencias-otorgadas-y-recibidas/\">consolidado de preferencias</a> de la ALADI (2023). Están en la NALADISA 1996, salvo las de México (1993) y Panamá (2007), y no se convierten a la nomenclatura actual. "
-             "En las observaciones se separaron palabras que venían pegadas; el resto quedó como está en la fuente. La columna <code>RUBRO</code> es la partida y la subpartida: está para ubicar el producto.</p>"
-             "<p>Como control, los códigos se compararon con las listas que cada país firmó entre 1993 y 1999 y con la de Panamá de 2012. México y Panamá coinciden en todos. En los demás países una parte de los códigos cambió al pasar a la NALADISA 1996. Para Venezuela no encontré un protocolo de adecuación en la ALADI.</p>"
-             "<p>En <b>Brasil</b> hay una diferencia entre las dos fuentes de la ALADI: algunos productos de la lista de 1993 no figuran en el consolidado de 2023 para este Acuerdo. Por ejemplo, raíces de mandioca (0714.10.00), batatas (0714.20.00), almidones solubles (3505.10.91) y parte del calzado de deporte (6402.19.00 y 6403.19.90). "
-             "No encontré en la ALADI un documento que lo explique. En el <a href=\"../ace18/\">ACE 18</a> el consolidado les da 100% de preferencia.</p>"
+             "En las descripciones y las observaciones se separaron palabras que venían pegadas y, donde a una descripción le faltaban letras, se tomó el texto de la NALADISA del mismo año; el resto quedó como está en la fuente. La columna <code>RUBRO</code> es la partida y la subpartida: está para ubicar el producto.</p>"
+             "<p>La planilla de la ALADI trae una sola observación por código, y las listas que firmaron los países pueden traer varias. La columna <code>LISTA_FIRMADA</code> tiene el texto de la lista firmada en los 416 renglones donde dice más o algo distinto; se leyó mirando la imagen del original. "
+             "El signo <code>|</code> separa las condiciones. Si el código cambió al pasar a la NALADISA 1996, delante va el código de 1993.</p>"
+             "<p>Como control, los códigos se compararon con las listas que cada país firmó entre 1993 y 1999 y con la de Panamá de 2012. México y Panamá coinciden en todos. En los demás países una parte de los códigos cambió al pasar a la NALADISA 1996. Para Venezuela no encontré un protocolo de adecuación en la ALADI: sus condiciones son las del consolidado.</p>"
+             "<p>En <b>Brasil</b> las dos fuentes de la ALADI no coinciden: 51 códigos de la <a href=\"http://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/Regionales/es/03/AR_AM_003_Protocolo_Adecuacion_Brasil.pdf\">lista firmada en 1993</a> no figuran en el consolidado de 2023 para este Acuerdo. Son, por ejemplo, raíces de mandioca (0714.10.00), batatas (0714.20.00), arroz pulido (1006.30.30), almidones solubles (3505.10.91), maderas de las partidas 4403, 4407, 4409, 4411 y 4412 y parte del calzado de deporte (6402.19.00 y 6403.19.90). "
+             "No encontré en la ALADI un documento que lo explique. Están en el buscador, con esa aclaración, y en las descargas; no se cuentan en los 1.378.</p>"
              "<p>Las listas de 1983 a 1987, en la nomenclatura de esa época, están solo en los originales. México publicó en su <a href=\"https://sidof.segob.gob.mx/notas/5662640\">Diario Oficial del 26/08/2022</a> la suya con los códigos de su tarifa: está en las descargas.</p>"
              "<p>La <b>puesta en vigor</b> en cada país se copió de las fichas de la ALADI, sin corregirlas.</p>"),
     dict(
