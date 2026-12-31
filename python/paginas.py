@@ -1791,7 +1791,7 @@ def portada():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Textos de los acuerdos comerciales de Paraguay</title>
-<meta name="description" content="Los acuerdos comerciales de Paraguay en la ALADI (ACE 72, 35, 58, 36, 59, 62, 54, 55, 64, 13, 74, 76 y 18), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
+<meta name="description" content="Los 26 acuerdos comerciales de Paraguay (ALADI, MERCOSUR con la Unión Europea, Singapur, Israel, Egipto, India y otros socios, Paraguay–Taiwán), ordenados, sin duplicados y buscables: texto completo, protocolos, preferencias y régimen de origen.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="{URL}">
 <meta property="og:type" content="website">
@@ -1811,7 +1811,7 @@ def portada():
   <div class="wrap">
     <div class="marca"><span><b>Textos de los acuerdos comerciales de Paraguay</b><br><small>Ordenados, sin duplicados y buscables</small></span></div>
     <h1>Los acuerdos comerciales de Paraguay, <em>completos y en un solo lugar</em></h1>
-    <p class="lead">Cada acuerdo con su texto, sus anexos y protocolos, tomados de la ALADI y pasados a texto, con buscadores y lo que tiene de especial para Paraguay.</p>
+    <p class="lead">Los 26 acuerdos comerciales de Paraguay y las preferencias del SGP: cada uno con su texto, sus anexos, protocolos y listas, tomados de la fuente oficial (ALADI, Gaceta Oficial y otras) y pasados a texto, con buscadores y lo que tiene de especial para Paraguay.</p>
   </div>
 </header>
 <main class="wrap">
