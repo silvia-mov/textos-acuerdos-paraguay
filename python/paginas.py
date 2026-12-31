@@ -1328,13 +1328,13 @@ window.PRODUCTOS = {archivo: "preferencias.json",
               ("20%", "la preferencia más frecuente en la lista de Paraguay")],
         linea=[("30/04/1983", "Firma del Acuerdo, que mantiene hasta fin de año las concesiones de la época de la ALALC.", False),
                ("12/09/1983", "Paraguay lo incorpora con el Decreto N° 357, según la ALADI.", True),
-               ("01/07/1984", "Entra en vigor el Acuerdo, por tiempo indefinido (artículo 26).", True),
+               ("01/07/1984", "Entra en vigor el Acuerdo, por tiempo indefinido, según su artículo 26. El índice de la ALADI pone 01/01/1984.", True),
                ("03/03/1986", "Segundo Protocolo: nuevas reglas, que reemplazan a las de 1983.", False),
                ("23/12/1988", "Tercer Protocolo: cambia las preferencias de algunos productos.", False),
                ("31/05/1993", "Protocolo de Adecuación: el Acuerdo pasa a la nomenclatura NALADISA, con sus dos listas y el régimen de origen.", False),
                ("22/06/1995", "Primera prórroga de las preferencias, de un total de diez.", False),
                ("11/12/2001", "Décimo Protocolo: las preferencias siguen desde el 01/01/2002 hasta que rija un acuerdo entre el MERCOSUR y México.", False),
-               ("17/01/2020", "Notas diplomáticas: también valen los certificados de origen con el sello en imagen.", False),
+               ("17/01/2020", "Notas diplomáticas: también valen los certificados de origen con el sello en imagen. El índice de la ALADI pone 07/01/2020, la fecha del acuerdo entre los dos países.", False),
                ("26/08/2022", "México publica las preferencias con los códigos de su tarifa de 2022.", False)],
         disposiciones=[
             ("Reducción porcentual", "sobre el arancel de cada país", "La preferencia es un descuento sobre el arancel que se cobra a terceros países. Con 100% no se paga arancel; con 20%, un arancel de 10% baja a 8%.", "Artículo 2"),
@@ -1366,17 +1366,20 @@ window.PRODUCTOS = {archivo: "preferencias.json",
         fuente_pie="ALADI (textos oficiales del AAP.R N° 38 y planilla de preferencias de 2023); Diario Oficial de la Federación de México (26/08/2022 y 03/06/2021)",
         como="<p>Los <b>textos</b> salen de la ALADI, que es la depositaria. Casi todos están escaneados: se leyeron con OCR y se compararon con la imagen de cada página. Solo se unieron las palabras cortadas al final del renglón.</p>"
              "<p>Las <b>dos listas del Acuerdo</b> salen de la <a href=\"https://aam.aladi.org/accesoamercados/consolidado-de-preferencias-otorgadas-y-recibidas/\">planilla de preferencias de la ALADI</a> (2023) y se compararon con las listas firmadas en 1993, que tienen 579 páginas escaneadas. "
-             "De las 4.661 preferencias, 4.480 coinciden con al menos una de dos lecturas hechas con programa; las otras 181 se revisaron a ojo contra la imagen. Quedan estas observaciones:</p>"
-             "<ul><li>Las listas firmadas usan una edición anterior de la NALADISA, con más aperturas, y la planilla agrupa unos 200 renglones de la lista de México, sobre todo de madera (4403, 4404, 4407 y 4408). Ante una diferencia, vale el texto firmado.</li>"
-             "<li><b>0403.90.10</b> (alimentación infantil), <b>4902.10.00</b> y <b>4902.90.00</b> (impresos publicitarios), lo que da México: están en la planilla con 100% y no se encontraron en ese lugar de la lista firmada.</li>"
-             "<li><b>8419.50.00</b> (de placas), lo que da México: la planilla dice 78%; en la lista escaneada el número está gastado y parece 73%.</li></ul>"
+             "Los renglones se buscaron en esas páginas con lecturas hechas con programa y, donde no coincidían, mirando la imagen. Quedan estas observaciones; ante una diferencia, vale el texto firmado:</p>"
+             "<ul><li><b>Observaciones recortadas.</b> En 120 renglones (104 de la lista de México y 16 de la de Paraguay) la planilla trae solo una parte de la observación, casi siempre el primer producto, y en otros 31 no trae la aclaración (en 24 es solo «los demás»). El texto completo, leído de la lista firmada, está en la columna <code>LISTA_FIRMADA</code> y es el que muestra el buscador. "
+             "En la lista de Paraguay, por ejemplo, los renglones de 30% de 9018.31.00, 9018.32.00 y 9018.39.00 son solo para odontología, y el de 9504.20.00, solo para partes y piezas de billares eléctricos.</li>"
+             "<li><b>Aceites sin la aclaración.</b> En 19 renglones de la lista de México (partidas 1507 a 1515: soja, maní, oliva, palma, algodón, coco, ricino, tung y oiticica), la planilla describe el aceite, casi siempre «mezclado con otros aceites», y la lista firmada no lleva ninguna observación. En 1515.90.91, el de copaiba figura firmado sin «mezclado con otros aceites».</li>"
+             "<li><b>Renglones que no se encontraron en la lista firmada.</b> Son 28 de la lista de México, marcados en la columna y en el buscador. En estos la preferencia es distinta de la de los otros renglones del código: <b>4902.10.00</b> y <b>4902.90.00</b> (impresos publicitarios, 100%) y <b>9025.11.00</b> y <b>9025.19.00</b> (pirómetros, 80%).</li>"
+             "<li><b>Edición de la NALADISA.</b> Las listas firmadas usan una anterior, con más aperturas, y la planilla agrupa unos 200 renglones de la lista de México, sobre todo de madera (4403, 4404, 4407, 4408, 4409, 4411 y 4412).</li>"
+             "<li><b>8419.50.00</b>, lo que da México: la planilla dice 78% para los intercambiadores de placas y para los tubulares. En la lista escaneada, el de placas se lee 73%; en el de tubulares la segunda cifra está gastada y puede ser 73% o 78%.</li></ul>"
              "<p>Hay renglones con <b>0%</b>: figuran así en la lista firmada y se dejaron. México tiene preferencia en 1.950 de los 2.005 códigos de su lista, y Paraguay en 847 de los 950 de la suya. La "
              "<a href=\"http://www2.aladi.org/SitioALADI/documentos/FichasDescriptivasAcuerdos/FD_AAP.R_38_M%C3%A9xico_Paraguay.pdf\">ficha de la ALADI</a> (13/02/2026) cuenta 1.951 y 847.</p>"
-             "<p>En las observaciones se unieron las palabras cortadas y se separaron las pegadas de la planilla; puede quedar alguna. La columna <code>RUBRO</code> es la partida y la subpartida de la NALADISA (de 1993 para las listas del Acuerdo y de 2022 para la de México): está para ubicar el producto y no es parte de las listas.</p>"
+             "<p>En las observaciones se unieron las palabras cortadas y se separaron las pegadas de la planilla; puede quedar alguna. La columna <code>RUBRO</code> reúne los títulos de la NALADISA que están por encima del código (de 1993 para las listas del Acuerdo y de 2022 para la de México), sin los que solo dicen «los demás»: está para ubicar el producto y no es parte de las listas.</p>"
              "<p>La <b>tabla de 2022</b> es la del <a href=\"https://sidof.segob.gob.mx/notas/5662644\">Diario Oficial de la Federación del 26/08/2022</a>. No se encontró en ese diario una tabla posterior para este Acuerdo. "
              "En 35 renglones que siguen en el siguiente, la observación se juntó en uno solo.</p>"
              "<p>Los apéndices 1 y 2 del régimen de origen (productos originarios por ser producidos y requisitos específicos) y las listas de 1983, 1986 y 1988 están solo en el original. "
-             "Los decretos de Paraguay son los que informa la ALADI; para el Sexto, el Octavo y el Décimo Protocolo dice que no tiene información.</p>"),
+             "Los decretos de Paraguay son los que informa la ALADI; para el Protocolo de Adecuación de 1993, el Tercer Protocolo de 1988 y los Protocolos Adicionales Primero, Sexto, Octavo y Décimo dice que no tiene información, y para el Primer Protocolo de 1983 y el Acta de Rectificación de 1995 el dato está vacío.</p>"),
     dict(
         carpeta="arpar4", sigla="ALADI/AR.PAR/4", nombre="AR.PAR N° 4", socio="los 13 países de la ALADI",
         titulo_linea="Del Acuerdo de 1984 a la entrada de Panamá", titulo_disp="Disposiciones principales",
