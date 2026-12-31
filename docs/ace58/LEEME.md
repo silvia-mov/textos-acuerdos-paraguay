@@ -52,9 +52,13 @@ Donde el SICE y la ALADI no coinciden se conserva la ALADI (por ejemplo, Artícu
   (Protocolo de Adecuación, 6/3/1995, archivo histórico de la ALADI), Perú no dio textiles y Paraguay dio 44 % a tres
   (61103000, 61113000 y 61130000 del arancel nacional de entonces), solo para chompas, sacos o suéteres de fibras acrílicas, de punto no
   elástico y sin cauchutar. En 61113000 y 61130000 el consolidado de la ALADI tiene dos líneas: 100 % sin detalle y 44 % para esas prendas.
-- NCM: `TIPO` se lee siempre de NALADISA a NCM. La correspondencia es por subpartida de 6 dígitos (NALADISA 1996, SA 2002
-  de Naciones Unidas, NCM de 2002, NCM actual). `COINCIDENCIA_PARCIAL` marca las divisiones parciales. Es una referencia:
-  no es la nomenclatura de Perú ni tiene valor legal.
+- NCM: `TIPO` se lee siempre de NALADISA a NCM. La correspondencia es por código de 8 dígitos y sale de
+  `datos/naladisa/naladisa_a_ncm_2026.csv` de
+  [nomenclaturas-y-correlaciones-del-mercosur](https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur).
+  `COINCIDENCIA_PARCIAL` dice «sí» cuando un código va a varios o viene de varios: el trato puede cambiar según el producto.
+  `NCM_A_CONFIRMAR` y `NALADISA_96_A_CONFIRMAR` tienen los pasos que salen de una sola ruta o que son solo posibles. Los seis
+  códigos de la partida 85.24 de la NCM no tienen antecedente en esa tabla. Es una referencia: no es la nomenclatura de Perú
+  ni tiene valor legal.
 
 ## Pendiente o sin conciliar
 

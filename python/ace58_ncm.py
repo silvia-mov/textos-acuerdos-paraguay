@@ -1,11 +1,10 @@
 """ACE 58: correspondencia entre la NALADISA 1996 del Acuerdo y la NCM actual (referencia analítica, no legal).
 
-Pasos: NALADISA 96 -> subpartida SA 1996 (6 dígitos) -> SA 2002 -> NCM de enero de 2002 -> NCM más reciente.
-- SA 1996-2002: tabla de correlación de la División de Estadística de Naciones Unidas (python/datos/ace58/
-  sa2002_sa1996_onu.csv, de unstats.un.org/unsd/trade/conversions). Marca con «ex» las coincidencias parciales;
-  también son parciales los códigos de la NCM que después se dividieron o cambiaron de forma compleja.
-- NCM 2002-actual: datos/mapeo_2002_2026.csv de github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur
-Los dos últimos dígitos de la NALADISA no se pueden seguir: la correspondencia es por subpartida de 6 dígitos.
+Fuente: datos/naladisa/naladisa_a_ncm_2026.csv de github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur, que sigue
+cada código de 8 dígitos por las tablas de la ALADI (1996 a 2022) y el puente de 2022 con la NCM.
+Se conservan todos los destinos. Quedan marcados «a confirmar» los que salen de una sola ruta (confirmado_otra_ruta = no) y los
+que ese repositorio llama «posible». Los seis códigos de la partida 85.24 de la NCM (módulos de pantalla plana, creados en 2022)
+no tienen antecedente en esa tabla: quedan sin correspondencia.
 
 Uso: python python/ace58_ncm.py <repo_nomenclaturas>
 """
@@ -16,7 +15,6 @@ import pandas as pd
 
 from ace58_listas import TABLAS, guardar
 
-ONU = Path(__file__).resolve().parent / "datos" / "ace58" / "sa2002_sa1996_onu.csv"
 LADOS = {"PERU_A_PARAGUAY": "PERU", "PARAGUAY_A_PERU": "PARAGUAY"}
 
 
@@ -24,21 +22,16 @@ def main(repo):
     datos = Path(repo) / "datos"
     version = pd.read_csv(datos / "versiones.csv", dtype=str).version.iloc[-1]
     ncm = pd.read_csv(datos / "listas" / f"{version.lower()}.csv", dtype=str).fillna("")
-    m = pd.read_csv(datos / "mapeo_2002_2026.csv", dtype=str).fillna("")
-    assert set(m.version_final) - {""} == {version}, "el mapeo no llega a la última versión"
-    m = m[(m.valido_desde == "NCM_2002_1") & (m.codigo_final != "")]
-    sa = pd.read_csv(ONU, dtype=str, encoding="utf-8-sig").fillna("")
-    sa.columns = ["sa02", "parcial", "sa96", "relacion"]
+    n = pd.read_csv(datos / "naladisa" / "naladisa_a_ncm_2026.csv", dtype=str).fillna("")
+    n = n[(n.version_naladisa == "1996") & (n.codigo_ncm != "")].rename(columns={"codigo_naladisa": "NALADISA_96", "codigo_ncm": "codigo_final"})
+    assert set(n.version_ncm) == {version}, "la tabla no llega a la última versión"
     p = pd.read_csv(TABLAS / "preferencias_paraguay_peru.csv", dtype=str, encoding="utf-8-sig").fillna("")
-    p["sa96"] = p.NALADISA_96.str[:6]
-    pares = (p[["NALADISA_96", "sa96"]].merge(sa, on="sa96")
-             .merge(m.assign(sa02=m.codigo.str[:6])[["sa02", "codigo_final", "tipo_cambio"]], on="sa02")
-             .assign(parcial=lambda x: x.parcial.where(~x.tipo_cambio.isin(["se divide", "complejo"]), "sí"))
-             [["NALADISA_96", "codigo_final", "parcial"]].sort_values("parcial")
-             .drop_duplicates(["NALADISA_96", "codigo_final"]))
-    pares = pares[pares.codigo_final.isin(set(ncm.ncm))]
-    pn, pc = (set(pares.loc[pares.parcial != "", k]) for k in ("NALADISA_96", "codigo_final"))
+    n["dudoso"] = (n.confirmado_otra_ruta == "no") | (n.vinculo == "posible")
+    pares = p[["NALADISA_96"]].merge(n, on="NALADISA_96")
+    assert pares.codigo_final.isin(set(ncm.ncm)).all() and not pares.duplicated(["NALADISA_96", "codigo_final"]).any()
     gn, gc = pares.groupby("NALADISA_96").codigo_final.agg(list), pares.groupby("codigo_final").NALADISA_96.agg(list)
+    dudas = pares[pares.dudoso]
+    dn, dc = dudas.groupby("NALADISA_96").codigo_final.agg(sorted), dudas.groupby("codigo_final").NALADISA_96.agg(sorted)
 
     def tipo(a, vecinos, vuelta, origen):
         if a not in vecinos.index:
@@ -49,9 +42,10 @@ def main(repo):
 
     c = p[["NALADISA_96", "DESCRIPCION"]].copy()
     c["TIPO"] = [tipo(a, gn, gc, True) for a in c.NALADISA_96]
-    c["COINCIDENCIA_PARCIAL"] = ["sí" if a in pn else "" for a in c.NALADISA_96]
+    c["COINCIDENCIA_PARCIAL"] = ["sí" if len(gn.get(a, [])) > 1 else "" for a in c.NALADISA_96]
     c["CANTIDAD_NCM"] = [len(gn.get(a, [])) for a in c.NALADISA_96]
     c["CODIGOS_NCM"] = [" ".join(sorted(gn.get(a, []))) for a in c.NALADISA_96]
+    c["NCM_A_CONFIRMAR"] = [" ".join(dn.get(a, [])) for a in c.NALADISA_96]
     c["VERSION_NCM"] = version
     guardar(c, "correlacion_naladisa96_ncm")
 
@@ -60,7 +54,8 @@ def main(repo):
     for r in ncm.itertuples():
         nal = sorted(gc.get(r.ncm, []))
         f = {"NCM": r.ncm, "DESCRIPCION_NCM": r.descripcion.lstrip("- "), "TIPO": tipo(r.ncm, gc, gn, False),
-             "COINCIDENCIA_PARCIAL": "sí" if r.ncm in pc else "", "CANTIDAD_NALADISA_96": len(nal), "CODIGOS_NALADISA_96": " ".join(nal)}
+             "COINCIDENCIA_PARCIAL": "sí" if len(nal) > 1 or any(len(gn[a]) > 1 for a in nal) else "",
+             "CANTIDAD_NALADISA_96": len(nal), "CODIGOS_NALADISA_96": " ".join(nal), "NALADISA_96_A_CONFIRMAR": " ".join(dc.get(r.ncm, []))}
         for lado, pre in LADOS.items():
             t = q.loc[nal, f"{pre}_TRATAMIENTO"].value_counts() if nal else pd.Series(dtype=int)
             f[f"{lado}_TRATAMIENTO"] = "Sin correspondencia encontrada" if t.empty else t.index[0] if len(t) == 1 else "Tratamiento mixto"
