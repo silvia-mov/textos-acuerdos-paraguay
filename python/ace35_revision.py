@@ -6,7 +6,7 @@
   avisos.csv        advertencias de esta página: salen en la lista, la búsqueda y arriba del .txt, separadas del texto
 
 También copia a docs/ace35/tablas las normas de Paraguay, la vigencia de los protocolos y la Lista de Adecuación de
-Paraguay (Anexo 12, 305 productos, controlada con las 107 hojas escaneadas de la ALADI), arma las dos tablas del
+Paraguay (Anexo 12, 306 productos, controlada con las 107 hojas escaneadas de la ALADI), arma las dos tablas del
 Anexo 10 (ace35_anexo10.py) y anota en la tabla
 NALADISA 2012 los dos códigos de mercaderías usadas que la ALADI registra fuera del Programa de Liberación.
 Lo llama ace35_armar.py al final; también se puede correr solo, sobre lo ya publicado:

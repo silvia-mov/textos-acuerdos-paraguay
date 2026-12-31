@@ -33,8 +33,8 @@ Textos y tablas del Acuerdo de Complementación Económica N° 35, armados con `
   Para los Decretos 3.293/2020 y 1.869/2019 las fichas de la ALADI ponen otro mes; se siguió a la Gaceta Oficial.
 - `chile_a_paraguay_margenes_iniciales_1996` (243 productos) y `paraguay_a_chile_margenes_iniciales_1996`: Anexo 10, del texto de la ALADI.
   La segunda trae 96 productos donde la observación nombra a Paraguay y 82 de la lista del MERCOSUR sin nombrar país (columna ALCANCE).
-- `paraguay_lista_adecuacion_anexo12`: Lista de Adecuación de Paraguay (305 productos, arancel para Chile 1996–2006), controlada con
-  las 107 hojas escaneadas de la ALADI. El texto del Anexo 12 es la copia del SICE, que difiere en algunos códigos.
+- `paraguay_lista_adecuacion_anexo12`: Lista de Adecuación de Paraguay (306 productos, arancel para Chile 1996–2006), controlada con
+  las 107 hojas escaneadas de la ALADI. El texto del Anexo 12 es la copia del SICE, que no trae el 0207.41.20 y difiere en algunos códigos.
 - `naladisa_2012_preferencias_chile`: planilla de Siscomex (Brasil) con 100% en sus 6.811 códigos. La columna OBSERVACION marca los
   dos de mercaderías usadas, que la ALADI registra con 0% (Acuerdo, artículo 2, literal l), y los cuatro de neumáticos
   recauchutados, con 0% en su consulta en línea (30/12/2026) y con 100% y 0% a la vez en su planilla de 2023.
