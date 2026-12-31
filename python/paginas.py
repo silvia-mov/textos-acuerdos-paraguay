@@ -279,7 +279,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace18", "ace35", "ace36", "ace54", "ace55", "ace59", "ace62", "ace64", "ace13", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina", "taiwan", "sgpc", "aapr38") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace18", "ace35", "ace36", "ace54", "ace55", "ace59", "ace62", "ace64", "ace13", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina", "taiwan", "sgpc", "aapr38", "arpar4") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -312,6 +312,22 @@ BUSCA = """<h2>Buscá un producto</h2>
 <p class="chica">{texto}</p>
 <input type="search" id="q-prod" placeholder="Escribí un código o un nombre, por ejemplo: {ej}" aria-label="Buscar un producto">
 <div class="tw"><table id="t-prod"></table></div>"""
+
+def tabla_par():
+    """AR.PAR N° 4: qué recibe y qué da Paraguay con cada país, y las páginas de los otros acuerdos."""
+    d = pd.read_csv(DOCS / "arpar4" / "tablas" / "porcentajes_paraguay.csv", dtype=str, encoding="utf-8-sig").fillna("")
+    otros = {"Argentina": [("ACE 18", "ace18"), ("ACE 13", "ace13")], "Bolivia": [("ACE 36", "ace36")], "Brasil": [("ACE 18", "ace18"), ("ACE 74", "ace74")], "Chile": [("ACE 35", "ace35")],
+             "Colombia": [("ACE 72", "ace72")], "Cuba": [("ACE 62", "ace62")], "Ecuador": [("ACE 59", "ace59")], "México": [("AAP.R N° 38", "aapr38")], "Panamá": [("ACE 76", "ace76")],
+             "Perú": [("ACE 58", "ace58")], "Uruguay": [("ACE 18", "ace18")], "Venezuela": [("ACE 64", "ace64"), ("ACE 59", "ace59")]}
+    assert set(otros) == set(d.PAIS)
+    filas = "".join(f'<tr><td>{e(r.PAIS)}</td><td><b>{r.PARAGUAY_RECIBE_PCT}%</b></td><td>{r.PARAGUAY_OTORGA_PCT}%{" (ver la nota)" if r.NOTA_DE_LA_ALADI else ""}</td><td>{int(r.PRODUCTOS_QUE_EXCEPTUA):,}</td>'.replace(",", ".") +
+                    "<td>" + ", ".join(f'<a href="../{c}/">{n}</a>' for n, c in otros[r.PAIS]) + "</td></tr>" for r in d.itertuples())
+    return ("""<h2>Qué recibe y qué da Paraguay, país por país</h2>
+<div class="tw"><table><thead><tr><th>País</th><th>Rebaja que da a Paraguay</th><th>Rebaja que recibe de Paraguay</th><th>Productos que exceptúa</th><th>Otro acuerdo con Paraguay</th></tr></thead><tbody>""" + filas + """</tbody></table></div>
+<p class="note">Fuente: consolidado de preferencias (2023) y planilla de excepciones de la ALADI. Paraguay exceptúa 1.912 productos, los mismos para todos los países. Perú: el 15% es el porcentaje del Primer Protocolo (1987); la ALADI no tiene información de que ese país haya puesto en vigor el de 1990, y la planilla de Paraguay lleva la nota «preferencia no aplicable a Perú».
+Descargar: <a href="tablas/porcentajes_paraguay.csv" download>CSV</a> · <a href="tablas/porcentajes_paraguay.xlsx" download>Excel</a>.</p>
+""")
+
 
 def normas_paraguay(carpeta, nota):
     d = pd.read_csv(Path(__file__).resolve().parent / "datos" / f"{carpeta}_normas_paraguay.csv", dtype=str).fillna("")
@@ -915,7 +931,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NCM 2017", "Produc
              "Las preferencias entre Panamá y Paraguay vienen de dos acuerdos regionales de la ALADI, que también están aquí.",
         kpis=[("06/12/2024", "firmado en Montevideo"), ("28/01/2026", "entra en vigor para todas las Partes"),
               ("155", "productos de Paraguay que Panamá libera por completo (acuerdo regional AR.AM N° 3)"),
-              ("34%", "rebaja del arancel que Panamá da a Paraguay en los demás productos, salvo una lista de 960 (acuerdo regional AR.PAR N° 4)")],
+              ("34%", "rebaja del arancel que Panamá da a Paraguay en los demás productos, salvo una lista de 960 (acuerdo regional <a href=\"../arpar4/\">AR.PAR N° 4</a>)")],
         linea=[("02/02/2012", "Panamá adhiere a los acuerdos regionales AR.AM N° 3 y AR.PAR N° 4 de la ALADI.", False),
                ("23/10/2012", "Rige entre Panamá y Paraguay el AR.AM N° 3: arancel cero en Panamá para 155 productos (Paraguay: Decreto N° 9.942).", True),
                ("03/12/2012", "Rige entre Panamá y Paraguay la Preferencia Arancelaria Regional, AR.PAR N° 4 (Paraguay: Decreto N° 9.943).", True),
@@ -1327,6 +1343,72 @@ window.PRODUCTOS = {archivo: "preferencias.json",
              "<p>Los apéndices 1 y 2 del régimen de origen (productos originarios por ser producidos y requisitos específicos) y las listas de 1983, 1986 y 1988 están solo en el original. "
              "Los decretos de Paraguay son los que informa la ALADI; para el Sexto, el Octavo y el Décimo Protocolo dice que no tiene información.</p>"),
     dict(
+        carpeta="arpar4", sigla="ALADI/AR.PAR/4", nombre="AR.PAR N° 4", socio="los 13 países de la ALADI",
+        titulo_linea="Del Acuerdo de 1984 a la entrada de Panamá", titulo_disp="Disposiciones principales",
+        titulo="AR.PAR N° 4, Preferencia Arancelaria Regional de la ALADI: textos y listas de excepciones",
+        descripcion="El Acuerdo Regional N° 4 de la ALADI (Preferencia Arancelaria Regional): textos en español, porcentajes que Paraguay recibe y da, "
+                    "y los productos que exceptúa cada uno de los 13 países.",
+        h1="La <em>Preferencia Arancelaria Regional</em> de la ALADI: el AR.PAR N° 4 en un solo lugar",
+        lead="Es un acuerdo entre los 13 países de la ALADI: cada uno rebaja a los demás un porcentaje del arancel que cobra al resto del mundo. Alcanza a todos los productos, menos los que cada país puso en su lista de excepciones. "
+             "Rige desde 1984 y los porcentajes actuales son de 1990. Si otro acuerdo de la ALADI ya da una preferencia igual o mayor para el producto, se usa la de ese acuerdo.",
+        kpis=[("48%", "de rebaja en el arancel para Paraguay en Argentina, Brasil y México"),
+              ("34%", "en Chile, Colombia, Cuba, Panamá, Uruguay y Venezuela"),
+              ("24%", "en Bolivia y Ecuador"),
+              ("15%", "en Perú, que según la ALADI aplica el porcentaje de 1987")],
+        linea=[("27/04/1984", "Firma del Acuerdo en Montevideo, con 11 países y porcentajes de 2% a 10%.", False),
+               ("01/07/1984", "Entra en vigor el Acuerdo.", False),
+               ("08/10/1984", "Paraguay lo incorpora con el Decreto N° 6.356, según la ALADI.", True),
+               ("12/03/1987", "Primer Protocolo: los porcentajes suben y Bolivia y Paraguay reciben uno mayor (11% a 22%).", False),
+               ("29/05/1987", "Paraguay incorpora con el Decreto N° 22.269 el Primer Protocolo.", True),
+               ("20/06/1990", "Segundo Protocolo: los porcentajes que siguen hoy. Para Bolivia y Paraguay, 24% a 48%.", False),
+               ("01/08/1990", "Empieza a regir el Segundo Protocolo, para cada país desde que lo pone en vigor.", False),
+               ("21/11/1991", "Paraguay incorpora con el Decreto N° 11.626 el Segundo Protocolo.", True),
+               ("26/07/1999", "Cuba entra con el Tercer Protocolo.", False),
+               ("21/06/2004", "Paraguay incorpora con el Decreto N° 2.696 la entrada de Cuba.", True),
+               ("02/02/2012", "Panamá adhiere al Acuerdo.", False),
+               ("03/12/2012", "Rige la preferencia entre Panamá y Paraguay (Decreto N° 9.943).", True)],
+        disposiciones=[
+            ("Rebaja", "sobre el arancel de cada país", "Es un porcentaje que se descuenta del arancel que se cobra a terceros países. Con 48%, un arancel de 10% baja a 5,2%. El país puede cambiar su arancel, pero tiene que mantener la proporción.", "Acuerdo, artículos 1 y 6"),
+            ("Más alto", "para Bolivia y Paraguay", "Por ser de menor desarrollo económico relativo y no tener litoral, reciben 24%, 34% o 48%, según la categoría del país que importa. Para los demás países, el porcentaje va de 8% a 40%.", "Segundo Protocolo, artículo 2 (nuevo artículo 5)"),
+            ("Listas", "de excepciones, con un máximo por país", "Cada país puede dejar productos afuera: hasta 1.920 los de menor desarrollo, 960 los de desarrollo intermedio y 480 los restantes.", "Segundo Protocolo, artículo 2 (nuevo artículo 8)"),
+            ("1%", "de las exportaciones: la excepción no se aplica", "La lista de un país no se aplica a los productos de Paraguay que en algún año del trienio anterior llegaron al 1% de sus exportaciones regionales (2% con Uruguay), sin contar petróleo y derivados.", "Segundo Protocolo, artículo 2 (nuevo artículo 8)"),
+            ("La mayor", "entre dos preferencias", "Si el producto también está negociado en otro acuerdo de la ALADI, la preferencia regional se aplica cuando es mayor que la de ese acuerdo.", "Acuerdo, artículo 4"),
+            ("Origen", "según el régimen general de la ALADI", "La rebaja es solo para productos originarios de los países miembros, según el Régimen General de Origen de la Asociación.", "Segundo Protocolo, artículo 2 (nuevo artículo 11)"),
+            ("Entre los que cumplen", "se da la preferencia", "Cada país se compromete a dar la preferencia solo a los que pusieron en vigor el Segundo Protocolo en toda su extensión.", "Segundo Protocolo, artículo 5"),
+            ("Límites", "a las restricciones no arancelarias", "No se aplican a los productos con preferencia, salvo las del artículo 50 del Tratado de Montevideo 1980, las salvaguardias y los monopolios y compras del Estado.", "Segundo Protocolo, artículo 2 (nuevo artículo 7)")],
+        productos=tabla_par() + BUSCA.format(texto="Muestra qué país da la rebaja a Paraguay en cada producto y qué país lo dejó en su lista de excepciones. "
+                               "Los códigos son de la NALADI/NCCA, una nomenclatura anterior al Sistema Armonizado: no coinciden con los actuales, así que conviene buscar por nombre. "
+                               "La rebaja de Paraguay va de 8% a 24%, según el país; «sin rebaja» quiere decir que Paraguay lo puso en su lista. Aunque un producto esté exceptuado, la excepción no vale para los de comercio significativo de Paraguay (la regla del 1%).", ej="carne, soja, cuero, almidón"),
+        script="""<script>
+const PAIS = ["Argentina", "Brasil", "México", "Chile", "Colombia", "Cuba", "Panamá", "Uruguay", "Venezuela", "Bolivia", "Ecuador", "Perú"], PCT = [48, 48, 48, 34, 34, 34, 34, 34, 34, 24, 24, 15];
+window.PRODUCTOS = {archivo: "preferencias.json",
+  columnas: ["NALADI/NCCA", "Producto", "Rebajan el arancel a Paraguay", "Lo dejaron afuera", "Rebaja de Paraguay a los demás"],
+  preparar: ([rubros, filas]) => filas.map(f => [f[0], [rubros[f[1]], f[2]].filter(Boolean).join(" › "), f[3]]),
+  filtro: {texto: "Mostrar solo los productos que ninguno de los otros 12 países dejó afuera", prueba: r => r[2].every(i => i === 12)},
+  fila: r => { const dan = [48, 34, 24, 15].map(p => [p, PAIS.filter((x, i) => PCT[i] === p && !r[2].includes(i))]).filter(g => g[1].length);
+    return [r[0], esc(r[1]), `<div style="min-width:15rem">${dan.map(g => `<b>${g[0]}%</b> ${g[1].join(", ")}`).join("<br>")}</div>`, PAIS.filter((x, i) => r[2].includes(i)).join(", ") || "Ninguno",
+      r[2].includes(12) ? "Sin rebaja" : "8% a 24%"]; }};
+</script>""",
+        ejemplo="Por ejemplo: comercio significativo, mediterráneos, salvaguardia, origen",
+        nota_busca="Busca en el Acuerdo, los protocolos y la norma de México (no en las listas de productos).",
+        grupos=["Acuerdo y protocolos", "Listas de excepciones", "Porcentajes y puesta en vigor", "Aplicación en México"],
+        descargas=[("Productos exceptuados por cada uno de los 13 países (6.436 códigos)", "tablas/excepciones_13_paises"),
+                   ("Porcentaje que Paraguay recibe y da, por país", "tablas/porcentajes_paraguay"),
+                   ("Normas con las que cada país puso en vigor el Acuerdo y sus protocolos", "tablas/puesta_en_vigor"),
+                   ("Productos que México exceptúa, con los códigos de su tarifa de 2022 (1.521 fracciones)", "tablas/mexico_excepciones_tarifa_2022")],
+        nota_docs="Los marcados «OCR» estaban escaneados: su texto se comparó con la imagen de cada página. Ante cualquier duda, vale el original de la ALADI.",
+        nota_pdf="Los PDF originales no se publican aquí: están en la ALADI (AR.PAR/4).",
+        fuente_pie="ALADI (textos oficiales del AR.PAR N° 4, planilla de excepciones y consolidado de preferencias de 2023); Senavex, Bolivia (texto de control); Diario Oficial de la Federación de México (26/08/2022)",
+        como="<p>Los <b>textos</b> salen de la ALADI, que es la depositaria. Los de 1984 a 1999 están escaneados: se leyeron con OCR y se compararon con la imagen de cada página. Los de 1984, 1987 y 1990 se compararon además, palabra por palabra, con el texto digital que publica "
+             "<a href=\"https://senavex.gob.bo/wp-content/uploads/2020/04/ar_par_n_4_acuerdo_regional.pdf\">Senavex (Bolivia)</a>; donde había una diferencia quedó lo que dice el original de la ALADI, con sus erratas («mangitudes» en el artículo 5 de 1984).</p>"
+             "<p>La <b>lista de excepciones</b> sale de la <a href=\"http://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/Regionales/ES/04/web/Lista.xlsx\">planilla de la Secretaría General</a> con los 13 países. Se comparó con el "
+             "<a href=\"https://aam.aladi.org/accesoamercados/consolidado-de-preferencias-otorgadas-y-recibidas/\">consolidado de preferencias</a> (2023), que marca los productos excluidos: no hay diferencias en los códigos que están en los dos. "
+             "El consolidado no trae los 67 códigos de los capítulos 98 y 99. Los 960 productos de Cuba y los 960 de Panamá se compararon también con las listas de sus protocolos.</p>"
+             "<p>La columna <code>RUBRO</code> es la partida y la subpartida de la NALADI: está para ubicar el producto. No se convierten los códigos a la nomenclatura actual.</p>"
+             "<p>Los <b>porcentajes</b> por país son los del consolidado de la ALADI y coinciden con el Segundo Protocolo, salvo el de Perú, que es el de 1987. México publica 48% para Paraguay en su <a href=\"https://sidof.segob.gob.mx/notas/5662643\">Diario Oficial del 26/08/2022</a>, y ahí también dice que Perú no puso en vigor el Segundo Protocolo.</p>"
+             "<p>La <b>puesta en vigor</b> en cada país se copió de las fichas de la ALADI, sin corregirlas. Entre Paraguay y Panamá la fecha es la de la ficha de la adhesión.</p>"
+             "<p>El Segundo Protocolo encarga a la Secretaría General comunicar cada año los productos de comercio significativo. No encontré esa comunicación en las páginas de la ALADI revisadas.</p>"),
+    dict(
         carpeta="sgpc", sigla="Ley N° 2.323/2003", nombre="SGPC", socio="Otros participantes",
         titulo_linea="Del Acuerdo de 1988 a la Ronda de São Paulo", titulo_disp="Disposiciones principales", barra_vigencia=False,
         leyenda="El Acuerdo rige desde 1989 · el Protocolo de la Ronda de São Paulo todavía no rige",
@@ -1610,6 +1692,7 @@ def portada():
                 ("taiwan", "Taiwán", "Paraguay–Taiwán", "Texto, las ocho Decisiones del Comité Conjunto y el arancel de cada producto.", "Completo"),
                 ("sacu", "SACU", "MERCOSUR–Unión Aduanera de África del Sur", "Texto, 7 anexos y la preferencia de cada producto entre Paraguay y la SACU.", "Texto y preferencias"),
                 ("aapr38", "AAP.R N° 38", "Paraguay–México", "Texto, régimen de origen, prórrogas y la preferencia de cada producto entre Paraguay y México.", "Texto y preferencias"),
+                ("arpar4", "AR.PAR N° 4", "Preferencia Arancelaria Regional", "Los 13 países de la ALADI: textos, porcentajes que Paraguay recibe y da, y los productos que cada país dejó afuera.", "Texto y excepciones"),
                 ("sgpc", "SGPC", "Sistema Global de Preferencias Comerciales", "El acuerdo entre países en desarrollo, el Protocolo de la Ronda de São Paulo (firmado en 2010, todavía sin vigencia) y sus ocho listas.", "Texto y listas")]
     cards = "".join(f'<a class="card" href="{c}/"><div class="n">{n}</div><h3>{t}</h3><p>{d}</p><span class="est">{s}</span></a>'
                     for c, n, t, d, s in tarjetas)
@@ -1854,7 +1937,7 @@ def main():
             a |= {k: con_cifras(a[k], c) for k in ("disposiciones", "productos", "nota_busca", "como")}
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace55", "ace64", "ace18", "ace13", "ace74", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "aapr38", "sgpc", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace55", "ace64", "ace18", "ace13", "ace74", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "aapr38", "arpar4", "sgpc", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")

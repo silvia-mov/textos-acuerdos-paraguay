@@ -52,6 +52,7 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   EFTA (traducción oficial argentina; sin vigencia para PY), Unión Europea (Acuerdo Interino, Ley 7.634/2026),
   SGPC (Ley 2.323/2003 + Ronda de São Paulo, sin vigencia; `python/sgpc_armar.py` y `python/sgpc_revision.py`),
   AAP.R N° 38 (México–Paraguay, `python/aapr38_revision.py`; las preferencias no están en el ACE 54).
+  AR.PAR N° 4 (Preferencia Arancelaria Regional, `python/arpar4_revision.py`; códigos NALADI/NCCA, sin convertir; Perú figura con 15% en la ALADI).
   Aparte: `docs/sgp/` (preferencias unilaterales que recibe Paraguay; no es un acuerdo).
 - En cada carpeta: `textos/` (un .txt por documento; versión elegida = la del depositario, ALADI para los ACE),
   `catalogo.csv/.xlsx` (todos los archivos, estado y md5), `tablas/` (CSV y Excel), `LEEME.md` donde lo hay.
