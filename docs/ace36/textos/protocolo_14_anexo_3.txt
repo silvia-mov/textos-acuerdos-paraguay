@@ -10,29 +10,35 @@ de origen definitivos del Acuerdo de Complementación Económica N° 36, en los 
 
 Cuando sean importados por Argentina:
 
-NALADISA DESCRIPCIÓN REQUISITO ESPECÍFICO DEFINITIVO
-6203.42.00 De algodón N° Elaborados a partir de tejidos,
-6204.62.00 De algodón 21 internos y externos, producidos en
-territorios de los países signatarios
-6403.59.00 Los demás N° Cumplirán con el requisito de
-6403.91.00 Que cubran el tobillo 24 contenido de valor agregado en los
-6403.99.00 Los demás países signatarios del sesenta por
-ciento (60%)
+NALADISA    DESCRIPCIÓN
+            REQUISITO ESPECÍFICO DEFINITIVO
+
+6203.42.00  De algodón
+6204.62.00  De algodón
+            N° 21  Elaborados a partir de tejidos, internos y externos, producidos en territorios de los países signatarios
+
+6403.59.00  Los demás
+6403.91.00  Que cubran el tobillo
+6403.99.00  Los demás
+            N° 24  Cumplirán con el requisito de contenido de valor agregado en los países signatarios del sesenta por ciento (60%)
 
 Cuando sean importados por Paraguay:
 
-NALADISA DESCRIPCIÓN REQUISITO ESPECÍFICO DEFINITIVO
-6106.10.00 De algodón N° Elaborados a partir de hilados
-6110.20.00 De algodón 20 producidos en el territorio de los
-6115.19.10 De lana o de pelo fino países signatarios
+NALADISA    DESCRIPCIÓN
+            REQUISITO ESPECÍFICO DEFINITIVO
+
+6106.10.00  De algodón
+6110.20.00  De algodón
+6115.19.10  De lana o de pelo fino
+            N° 20  Elaborados a partir de hilados producidos en el territorio de los países signatarios
 
 Cuando sean importados por Uruguay:
 
-NALADISA DESCRIPCIÓN REQUISITO ESPECÍFICO DEFINITIVO
-6203.42.00 De algodón N° Elaborados a partir de tejidos,
-21 internos y externos, producidos en
-territorios de los países signatarios
-6403.59.00 Los demás N° Cumplirán con el requisito de
-24 contenido de valor agregado en los
-países signatarios del sesenta por
-ciento (60%)
+NALADISA    DESCRIPCIÓN
+            REQUISITO ESPECÍFICO DEFINITIVO
+
+6203.42.00  De algodón
+            N° 21  Elaborados a partir de tejidos, internos y externos, producidos en territorios de los países signatarios
+
+6403.59.00  Los demás
+            N° 24  Cumplirán con el requisito de contenido de valor agregado en los países signatarios del sesenta por ciento (60%)

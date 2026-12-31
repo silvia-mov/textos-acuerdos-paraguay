@@ -17,7 +17,7 @@ anexo_8_br,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con
 anexo_8_py,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un control aparte de códigos y números; lo dudoso se comprobó con la imagen"
 anexo_8_uy,escaneado; texto comprobado,"escaneado: leído dos veces con OCR, con un control aparte de códigos y números; lo dudoso se comprobó con la imagen"
 guia_brasil_ficha_tecnica,texto del documento,copiado del documento
-guia_brasil_siscomex,texto del documento,copiado del documento
+guia_brasil_siscomex,texto del documento,"copiado del documento; el cuadro final se ordenó por fila según la página de Siscomex (consultada el 31/12/2026)"
 anexo_10,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 anexo_11,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 anexo_9,escaneado; texto comprobado,"escaneado: se usa la copia digital del SENAVEX (Bolivia), sin los párrafos que agregaron los Protocolos 5 y 13, comparada con dos lecturas del original de la ALADI"
@@ -28,7 +28,7 @@ protocolo_01_acta_rectificacion_1,escaneado; texto comprobado,escaneado: leído 
 protocolo_02,escaneado; texto comprobado,"escaneado: se usa la copia digital del Ministerio de Economía de Uruguay, comparada con dos lecturas del original de la ALADI y corregida donde no coincidía"
 protocolo_03,escaneado; texto comprobado,escaneado: leído dos veces con OCR y comprobado con la imagen de cada página
 protocolo_04,texto del PDF,texto leído del PDF
-protocolo_04_acta_rectificacion_1,texto del PDF,texto leído del PDF
+protocolo_04_acta_rectificacion_1,texto del PDF; una página escaneada,"el acta se leyó del PDF; la página corregida está escaneada: se leyó con OCR y se comprobó con la imagen y con el texto del Protocolo"
 protocolo_05,texto del PDF,texto leído del PDF
 protocolo_06,texto del PDF,texto leído del PDF
 protocolo_07,texto del PDF,texto leído del PDF
@@ -36,16 +36,16 @@ protocolo_08,texto del PDF,texto leído del PDF
 protocolo_09,texto del PDF,texto leído del PDF
 protocolo_10,texto del PDF,texto leído del PDF
 protocolo_11,texto del PDF,texto leído del PDF
-protocolo_11_acta_rectificacion_1,texto del PDF,texto leído del PDF
+protocolo_11_acta_rectificacion_1,texto del PDF; una página escaneada,"el acta se leyó del PDF; la página corregida está escaneada: se leyó con OCR y se comprobó con la imagen y con el texto del Protocolo"
 protocolo_12,texto del PDF,texto leído del PDF
 protocolo_13,texto del PDF,texto leído del PDF
 protocolo_14,texto del PDF,texto leído del PDF
 protocolo_14_anexo_1,texto del PDF,texto leído del PDF
 protocolo_14_anexo_2,texto del PDF,texto leído del PDF
-protocolo_14_anexo_3,texto del PDF,texto leído del PDF
+protocolo_14_anexo_3,texto del PDF,"texto leído del PDF; el cuadro se ordenó por grupo de productos y se comprobó con la imagen"
 protocolo_15,texto del PDF,texto leído del PDF
 protocolo_16,texto del PDF,texto leído del PDF
-protocolo_16_acta_rectificacion_1,texto del PDF,texto leído del PDF
+protocolo_16_acta_rectificacion_1,texto del PDF; una página escaneada,"el acta se leyó del PDF; la página corregida está escaneada: se leyó con OCR y se comprobó con la imagen y con el texto del Protocolo"
 protocolo_17,texto del PDF,texto leído del PDF
 protocolo_18,texto del PDF,texto leído del PDF
 protocolo_19,texto del PDF,texto leído del PDF

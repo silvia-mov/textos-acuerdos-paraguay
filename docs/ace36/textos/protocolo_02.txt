@@ -625,8 +625,8 @@ G.   Los cables ópticos deberán utilizar fibras ópticas que atiendan el requi
 13   - Exclusivamente fibras ópticas (ítem 9001.10.00).
 A.   Procesamiento físico-químico que resulte en la obtención de la preforma.
 
-     Estiramiento de la fibra.
-B.
+B.   Estiramiento de la fibra.
+
 C.   Test.
 
 D.   Embalaje.

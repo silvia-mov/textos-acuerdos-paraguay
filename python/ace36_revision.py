@@ -3,6 +3,7 @@
   textos/<id>.txt   textos que reemplazan una lectura con OCR o que completan páginas escaneadas
   revision.csv      de dónde sale cada texto y cómo se comprobó (columnas LECTURA y REVISION)
   fechas.csv        síntesis, firma, depósito, encabezado, vigencia y enlaces, según las fichas de la ALADI (24/12/2026)
+  paginas.csv       páginas de cada PDF original (pdfinfo)
   avisos.csv        advertencias de esta página: salen en la lista, la búsqueda y arriba del .txt, separadas del texto
 
 También copia a docs/ace36/tablas las normas de Paraguay, las de Bolivia y la vigencia de los protocolos.
@@ -49,6 +50,8 @@ def revisar():
     rev, fechas, avisos = (leer(n) for n in ("revision.csv", "fechas.csv", "avisos.csv"))
     cat = pd.read_csv(SALIDA / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")[BASE]
     assert set(cat.ID) == set(fechas.index) == set(rev.index)
+    paginas = leer("paginas.csv").PAGINAS
+    cat["PAGINAS"] = cat.ID.map(paginas)
     cat["SINTESIS"] = cat.ID.map(fechas.SINTESIS)
     cat["LECTURA"] = cat.ID.map(rev.LECTURA)
     cat["FECHA"] = cat.ID.map(fechas.FECHA_FIRMA).map(iso)
@@ -65,7 +68,7 @@ def revisar():
     docs, textos = json.loads((SALIDA / "indice.json").read_text(encoding="utf-8")), []
     for d in docs:
         r = filas.loc[d["id"]]
-        d |= {"sintesis": r.SINTESIS, "fecha": r.FECHA, "lectura": r.LECTURA}
+        d |= {"sintesis": r.SINTESIS, "fecha": r.FECHA, "lectura": r.LECTURA, "paginas": int(r.PAGINAS)}
         d |= {c.lower(): r[c] for c in FECHAS + ["REVISION", "AVISO"]}
         p = SALIDA / "textos" / f"{d['id']}.txt"
         t = separar(p.read_text(encoding="utf-8"))
