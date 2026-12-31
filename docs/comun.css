@@ -78,7 +78,10 @@ summary { cursor:pointer; font-weight:600; }
 .disp .src { font-size:12.5px; color:var(--text2); margin-top:4px; }
 @media (max-width:560px) { .disp .card { grid-template-columns:1fr; } .disp .v { grid-row:auto; font-size:24px; margin-bottom:4px; } }
 footer { margin-top:48px; padding:26px 0 48px; border-top:1px solid var(--line); font-size:14px; color:var(--text2); }
-@media print { .noprint { display:none !important; } }
+@media print { .noprint { display:none !important; }
+  /* se imprime siempre en claro, aunque la página esté en modo oscuro */
+  :root, :root:not([data-theme="light"]), :root[data-theme="dark"] { color-scheme:light; --bg:#ffffff; --panel:#ffffff; --text:#3a3536; --text2:#615a5b; --line:#e8dfe0; --accent:#a4546b; --link:#a4546b;
+    --s1:#3c6e71; --s2:#d8a7b1; --s3:#284b63; --s4:#d8a7b1; --hero1:#f6f1f1; --hero2:#efe7e8; --code:#efe7e8; --pink:#284b63; } }
 .migas { font-size:14px; margin:0 0 12px; }
 .migas a { color:var(--text); }
 .acuerdos { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:12px; margin-top:12px; }

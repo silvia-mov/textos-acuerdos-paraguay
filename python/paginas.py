@@ -365,9 +365,9 @@ def normas_bolivia():
 
 
 def kpi_uso(codigo, socio):
-    """Dato del encabezado: qué parte de lo exportado al socio usó una preferencia (último año completo, DNIT)."""
+    """Dato del encabezado: qué parte de lo exportado al socio salió declarado con un acuerdo (último año completo, DNIT)."""
     a, exp, pct = uso.resumen(codigo, 2011)
-    return f"{uso.pct_uso(pct)}%", f"de lo que Paraguay exportó a {socio} en {a} usó una preferencia (USD {uso.num(exp)} millones exportados)"
+    return f"{uso.pct_uso(pct)}%", f"de lo que Paraguay exportó a {socio} en {a} salió declarado con un acuerdo comercial (USD {uso.num(exp)} millones exportados)"
 
 
 def vigencia_protocolos(carpeta, socio, desde, nota):
@@ -392,7 +392,7 @@ def bilaterales(clave, socio, carpeta, nota="No forman parte del acuerdo, pero l
     d = pd.read_csv(Path(__file__).resolve().parent / "datos" / f"{clave}_bilaterales_mre.csv", dtype=str).fillna("")
     nombre = f"acuerdos_bilaterales_paraguay_{clave.split('_')[1]}"
     (DOCS / carpeta / "tablas").mkdir(exist_ok=True)
-    d.to_csv(DOCS / carpeta / "tablas" / f"{nombre}.csv", index=False, encoding="utf-8-sig")
+    d.drop(columns="N_MRE").to_csv(DOCS / carpeta / "tablas" / f"{nombre}.csv", index=False, encoding="utf-8-sig")   # N_MRE es el orden en la consulta y cambia
     convertir(DOCS / carpeta / "tablas" / f"{nombre}.csv")
     filas = "".join(f'<tr><td>{e(r.FECHA)}</td><td>{e(r.ACUERDO)}</td><td class="chica">{e(r.TEMA)}</td></tr>' for r in d.itertuples())
     return (f'<h2>Otros acuerdos bilaterales de Paraguay con {socio} ligados al comercio</h2>\n'
@@ -471,7 +471,7 @@ ACUERDOS = [
              "<p><b>Vigencia:</b> es la de la <a href=\"https://www2.aladi.org/nsfaladi/textacdos.nsf/0f226c9002f6aebf03257491004226fe/40195bdb96bbb527032577420060ee26?OpenDocument\">ficha de la ALADI</a> de cada protocolo. Muchas fichas antiguas no la informan, y el índice lo dice. No encontré los protocolos N° 10, 15 y 29 en la ALADI ni en la <a href=\"https://tratados.cancilleria.gob.ar/busqueda.php\">Biblioteca Digital de Tratados de Argentina</a>.</p>"
              "<p><b>Decreto N° 1.271:</b> está en la <a href=\"https://www.mic.gov.py/wp-content/uploads/2025/06/DECRETO1271_compressed-1_compressed.pdf\">página del Ministerio de Industria y Comercio</a>.</p>"),
     dict(
-        carpeta="ace35", uso=uso.seccion("CL", "Chile", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011."), sigla="ALADI/AAP.CE/35", nombre="MERCOSUR–Chile", socio="Chile",
+        carpeta="ace35", uso=uso.seccion("CL", "Chile", 2011, texto_extra=" La serie empieza en 2011."), sigla="ALADI/AAP.CE/35", nombre="MERCOSUR–Chile", socio="Chile",
         titulo="ACE 35 MERCOSUR–Chile: texto completo, protocolos y régimen de origen para Paraguay",
         descripcion="El ACE 35 (MERCOSUR–Chile) ordenado y buscable: texto del Acuerdo, 15 anexos, 69 protocolos adicionales, "
                     "el régimen de origen de 2025 y la lista especial de origen para las exportaciones de Paraguay a Chile.",
@@ -530,7 +530,7 @@ window.PRODUCTOS = {archivo: "origen.json", columnas: ["Código", "Producto", "L
              "<p>De la página del ACE 35 en <b>Siscomex</b> (Brasil) son la ficha técnica y el manual del régimen de origen (en portugués), la Decisión N° 02/2024 de la Comisión Administradora del Acuerdo de Libre Comercio Brasil–Chile y la planilla de preferencias en NALADISA 2012, que pone 100% en sus 6.811 códigos. La consulta en línea de la ALADI (30/12/2026) registra 100% en todos menos seis, que figuran con 0% y la nota «Exceptuado del programa de liberación»: los dos de mercaderías usadas (4012.20.00 y 6309.00.00) y los cuatro de neumáticos recauchutados (4012.11.00, 4012.12.00, 4012.13.00 y 4012.19.00). Para estos cuatro, la ALADI no dice el motivo, y su planilla de 2023 trae a la vez 100% y 0%.</p>"
              "<p>De los Protocolos 21, 31, 39, 52 y 53 está la versión rectificada, que es la que publica la ALADI. Aparte, la ALADI tiene actas de rectificación que solo corrigen la versión en portugués de los Protocolos 1, 46 y 52: no cambian el texto en español y no están en esta lista.</p>"),
     dict(
-        carpeta="ace58", aranceles=aranceles.seccion("peru", "Perú", "ace58", DOCS, "El arancel general de Perú promedia 2,3%. Dos de cada tres productos entran libres para todos y el más alto es 11%: lo pagan casi todas las prendas, el calzado y los demás artículos textiles de los capítulos 61 a 64, y una parte de los hilados y tejidos. Entre Perú y Paraguay, los textiles sin requisito de origen tienen el programa en suspenso (ver «Qué dice el Acuerdo»). El arancel aplicado es de 2025 y usa los códigos del Sistema Armonizado de 2022; el techo consolidado usa los de 2017. En algunos códigos el alcance cambió entre las dos ediciones, así que las dos cifras pueden no ser de los mismos productos.", tarjetas_peru), despues_uso=bilaterales("ace58_peru", "Perú", "ace58") + "\n<h2>Cuánto tardó el libre comercio con Perú</h2>\n" + dw("qr1AB", "Desgravación del acuerdo con Perú", 520), uso=uso.seccion("PE", "Perú", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011."), sigla="ALADI/AAP.CE/58", nombre="MERCOSUR–Perú", socio="Perú",
+        carpeta="ace58", aranceles=aranceles.seccion("peru", "Perú", "ace58", DOCS, "El arancel general de Perú promedia 2,3%. Dos de cada tres productos entran libres para todos y el más alto es 11%: lo pagan casi todas las prendas, el calzado y los demás artículos textiles de los capítulos 61 a 64, y una parte de los hilados y tejidos. Entre Perú y Paraguay, los textiles sin requisito de origen tienen el programa en suspenso (ver «Qué dice el Acuerdo»). El arancel aplicado es de 2025 y usa los códigos del Sistema Armonizado de 2022; el techo consolidado usa los de 2017. En algunos códigos el alcance cambió entre las dos ediciones, así que las dos cifras pueden no ser de los mismos productos.", tarjetas_peru), despues_uso=bilaterales("ace58_peru", "Perú", "ace58") + "\n<h2>Cuánto tardó el libre comercio con Perú</h2>\n" + dw("qr1AB", "Desgravación del acuerdo con Perú", 520), uso=uso.seccion("PE", "Perú", 2011, texto_extra=" La serie empieza en 2011."), sigla="ALADI/AAP.CE/58", nombre="MERCOSUR–Perú", socio="Perú",
         titulo="ACE 58 MERCOSUR–Perú: texto completo y preferencias producto por producto para Paraguay",
         descripcion="El ACE 58 (MERCOSUR–Perú) ordenado y buscable: texto del Acuerdo, 10 anexos, 6 protocolos y un buscador "
                     "con el cronograma de desgravación de cada producto entre Paraguay y Perú.",
@@ -616,7 +616,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
              "<p>La NCM se calculó en tres pasos: NALADISA 1996 a SA 2002 con la tabla de Naciones Unidas, SA 2002 a la NCM de 2002 y de ahí a la de noviembre de 2026 con las <a href=\"https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur\">correlaciones de la NCM</a>. Si a un código le llegan productos con tratamientos distintos, dice «Tratamiento mixto».</p>"
              "<p>Paraguay incorporó el Acuerdo con el <a href=\"textos/paraguay_decreto_7110_2006.txt\">Decreto 7.110 del 06/02/2006</a> y el Protocolo Adicional N° 1 con el <a href=\"textos/paraguay_decreto_7111_2006.txt\">Decreto 7.111 del mismo día</a>. Los originales están escaneados en el <a href=\"https://decretos.presidencia.gov.py/\">portal de decretos de la Presidencia</a> (el portal muestra el 7.111 como si fuera de 2018). Se transcribieron mirando la imagen. El Decreto 10.842 de 2007, del Protocolo 4, no lo encontré en ese portal.</p>"),
     dict(
-        carpeta="ace36", aranceles=aranceles.seccion("bolivia", "Bolivia", "ace36", DOCS, "El arancel general de Bolivia promedia 11,6%. El 61% de los productos paga 10% o más, y el más alto es 40%: lo pagan todas las prendas y los muebles, y la mayor parte del calzado y de los demás artículos textiles. Con el ACE 36, casi todo lo originario de Paraguay entra con 0%. Desde 2024 Bolivia es Estado Parte del MERCOSUR y tiene hasta 2028 para adoptar el Arancel Externo Común."), despues_uso=VIG36, uso=uso.seccion("BO", "Bolivia", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011."), sigla="ALADI/AAP.CE/36", nombre="MERCOSUR–Bolivia", socio="Bolivia",
+        carpeta="ace36", aranceles=aranceles.seccion("bolivia", "Bolivia", "ace36", DOCS, "El arancel general de Bolivia promedia 11,6%. El 61% de los productos paga 10% o más, y el más alto es 40%: lo pagan todas las prendas y los muebles, y la mayor parte del calzado y de los demás artículos textiles. Con el ACE 36, casi todo lo originario de Paraguay entra con 0%. Desde 2024 Bolivia es Estado Parte del MERCOSUR y tiene hasta 2028 para adoptar el Arancel Externo Común."), despues_uso=VIG36, uso=uso.seccion("BO", "Bolivia", 2011, texto_extra=" La serie empieza en 2011."), sigla="ALADI/AAP.CE/36", nombre="MERCOSUR–Bolivia", socio="Bolivia",
         titulo="ACE 36 MERCOSUR–Bolivia: texto completo, anexos y protocolos",
         descripcion="El ACE 36 (MERCOSUR–Bolivia) ordenado y buscable: texto del Acuerdo, 11 anexos, el Protocolo de "
                     "Integración Física y 34 protocolos adicionales, con fecha y síntesis de cada uno.",
@@ -704,7 +704,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
              "<p>La franja de precios es un sistema de la Comunidad Andina que suma un derecho o hace una rebaja al arancel de algunos productos agropecuarios según su precio de referencia, que cambia cada quincena. Los productos salen de la <a href=\"https://mesadeservicios.aduana.gob.ec/arancel/\">consulta de arancel de la aduana de Ecuador</a> y los valores, de las <a href=\"https://www.comunidadandina.org/franja-de-precios/\">circulares de la Comunidad Andina</a> (consultadas el 26/12/2026); la tabla trae el enlace a cada una. El arancel total es el general y no descuenta las preferencias de este Acuerdo. Hay datos de todas las quincenas desde agosto de 2012, menos la segunda de julio de 2020 (circular 608), que no se encontró en el sitio. En 182 circulares la tabla está escaneada: los valores se leyeron de la imagen, con doble control, y la columna LECTURA lo indica. En las circulares 579 (primera quincena de mayo de 2019, los 13 productos), 581 (trigo, primera de junio de 2019) y 667 (aceites de soya y de palma), el comunicado y la resolución del mismo PDF traen precios distintos; la tabla usa los del comunicado.</p>"),
     dict(
         carpeta="ace62", sigla="ALADI/AAP.CE/62", nombre="MERCOSUR–Cuba", socio="Cuba", titulo_linea="De la firma a las preferencias completas",
-        uso=uso.seccion("CU", "Cuba", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011. Son montos chicos: un solo envío puede cambiar mucho el porcentaje de un año a otro."),
+        uso=uso.seccion("CU", "Cuba", 2011, texto_extra=" La serie empieza en 2011. Son montos chicos: un solo envío puede cambiar mucho el porcentaje de un año a otro."),
         titulo="ACE 62 MERCOSUR–Cuba: texto completo, anexos y preferencias de Paraguay",
         descripcion="El ACE 62 (MERCOSUR–Cuba) ordenado y buscable: texto del Acuerdo, ocho anexos, cinco actas de rectificación y la preferencia de cada producto entre Paraguay y Cuba.",
         h1="El acuerdo del MERCOSUR con <em>Cuba</em>, completo y en un solo lugar",
@@ -978,7 +978,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 2007", "P
              "<p>Los porcentajes de la Preferencia Arancelaria Regional son los del <a href=\"http://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/Regionales/es/04/AR_PAR_004_002.pdf\">Segundo Protocolo Adicional del AR.PAR N° 4</a>, leídos en la imagen de la página 2. La rebaja se calcula sobre el arancel general.</p>"),
     dict(
         carpeta="sacu", sigla="Ley N° 4.560/2012", nombre="MERCOSUR–SACU", socio="la SACU", titulo_linea="De la firma a la vigencia",
-        uso=uso.seccion("ZA", "Sudáfrica", 2011, texto_extra=" Los datos de la DNIT empiezan en 2011. Botsuana, Lesoto, Namibia y Esuatini no figuran en estos datos."),
+        uso=uso.seccion("ZA", "Sudáfrica", 2011, texto_extra=" La serie empieza en 2011. Botsuana, Lesoto, Namibia y Esuatini no figuran en estos datos."),
         titulo="Acuerdo MERCOSUR–SACU: texto completo y anexos en español",
         descripcion="El Acuerdo Preferencial de Comercio entre el MERCOSUR y la Unión Aduanera de África del Sur (Sudáfrica, "
                     "Botsuana, Lesoto, Namibia y Esuatini), con sus 7 anexos, tal como lo aprobó Paraguay por la Ley N° 4.560/2012.",
@@ -1141,7 +1141,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "Las fechas de la línea de tiempo para B, C y D se calcularon con el Artículo 11 a partir de la entrada en vigor.</p>"),
     dict(
         carpeta="israel", sigla="Ley N° 3.857", nombre="MERCOSUR–Israel", socio="Israel",
-        uso=uso.seccion("IL", "Israel", 2011, texto_extra=" El Tratado rige para Paraguay desde el 24/3/2010; los datos de la DNIT empiezan en 2011."),
+        uso=uso.seccion("IL", "Israel", 2011, texto_extra=" El Tratado rige para Paraguay desde el 24/3/2010; la serie empieza en 2011."),
         titulo="Tratado de Libre Comercio MERCOSUR–Israel: texto completo y listas",
         descripcion="El Tratado de Libre Comercio entre el MERCOSUR e Israel en español, tal como lo aprobó Paraguay por la Ley N° 3.857, "
                     "con las listas de concesiones de ambas partes y los cupos y condiciones propios de Paraguay.",
@@ -1247,7 +1247,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "<a href=\"https://silpy.congreso.gov.py/web/descarga/ley-138934\">Ley N° 6.021</a>. No encontré allí el Tratado de Libre Comercio. No pude revisar la BACN ni la lista de tratados de la Cancillería.</p>"),
     dict(
         carpeta="india", sigla="Ley N° 3.317/2007", nombre="MERCOSUR–India", socio="India", titulo_linea="Del Acuerdo Marco al Protocolo Adicional",
-        uso=uso.seccion("IN", "India", 2011, texto_extra=" El Acuerdo rige desde el 1/6/2009; los datos de la DNIT empiezan en 2011."),
+        uso=uso.seccion("IN", "India", 2011, texto_extra=" El Acuerdo rige desde el 1/6/2009; la serie empieza en 2011."),
         titulo="Acuerdo de Comercio Preferencial MERCOSUR–India: texto completo, anexos y listas",
         descripcion="El Acuerdo de Comercio Preferencial entre el MERCOSUR y la India en español, tal como lo aprobó Paraguay por la Ley N° 3.317/2007, con sus anexos y las listas de concesiones de ambas partes.",
         h1="El acuerdo del MERCOSUR con la <em>India</em>, completo y en un solo lugar",
@@ -1824,7 +1824,6 @@ def portada():
 <h2>Cuánto vale de verdad cada acuerdo</h2>
 <p>Una preferencia solo le da ventaja a Paraguay si el socio cobra arancel a los demás países, y llega de a poco, según el cronograma de cada acuerdo.</p>
 {dw("6bAo8", "Ventaja real del acuerdo por socio", 420, 'Datos: <a href="tablas/ventaja_real_por_socio.csv" download>CSV</a> · <a href="tablas/ventaja_real_por_socio.xlsx" download>Excel</a>. La tabla cuenta envíos que el gráfico no incluye; la diferencia es de hasta 1 punto.')}
-{dw("qr1AB", "Desgravación del acuerdo con Perú", 520, 'Datos: <a href="tablas/desgravacion_peru.csv" download>CSV</a> · <a href="tablas/desgravacion_peru.xlsx" download>Excel</a>.')}
 <p class="note">Más gráficos en <a href="https://silvia-mov.github.io/graficos/">El comercio exterior de Paraguay en gráficos</a>.</p>
 <h2>Cómo se arma cada acuerdo</h2>
 <div class="card"><p>Se reúnen los archivos oficiales de la <b>ALADI</b> (el depositario de los acuerdos), se quitan las copias repetidas y se pasan a texto: con <code>pdftotext</code> los que tienen texto y con OCR (<code>tesseract</code>) los escaneados. Las listas de productos se leen como tablas cuando hace falta para Paraguay. Los PDF originales no se publican aquí; cada página indica la fuente.</p>
@@ -1856,7 +1855,7 @@ def kpi_ace72():
 def uso_ace72():
     p = DOCS / "ace72" / "index.html"
     h = p.read_text(encoding="utf-8")
-    i = h.index("<h2>Cuánto usa Paraguay el acuerdo")
+    i = h.index("<h2>Cuánto de lo que Paraguay vende")
     j = h.index("</p>", h.index('<p class="note">', i)) + 4
     nuevo = (uso.seccion("CO", "Colombia", 2019, 
                          texto_extra=" El acuerdo rige entre Paraguay y Colombia desde el 29/01/2019; el cambio de 2019 se compara con 2018, "
@@ -1870,8 +1869,8 @@ def grafico_cupo(d, g, cupo, titulo, unidad_cupo):
     x = d[d.CONTINGENTE == g].set_index("AÑO")
     anios = list(x.index)
     con = x.CON_ACE72_T
-    sin = x.SIN_ACUERDO_T + x.OTRO_O_SIN_DATO_T
-    bruto = max(max(cupo(a) for a in anios), (con + sin).max()) * 1.12
+    sin, sd = x.SIN_ACUERDO_T, x.OTRO_O_SIN_DATO_T
+    bruto = max(max(cupo(a) for a in anios), (con + sin + sd).max()) * 1.12
     paso = next(p for p in (1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000) if bruto / p <= 4)
     tope = paso * -(-bruto // paso)
     W, H, iz, ab, ar = 440, 220, 44, 24, 16
@@ -1884,13 +1883,14 @@ def grafico_cupo(d, g, cupo, titulo, unidad_cupo):
     for i, a in enumerate(anios):
         x0 = iz + i * ancho + ancho * 0.22
         w = ancho * 0.56
-        c, s = float(con[a]), float(sin[a])
+        c, s, o = float(con[a]), float(sin[a]), float(sd[a])
+        if o:
+            partes.append(f'<rect x="{x0:.1f}" y="{y(c + s + o):.1f}" width="{w:.1f}" height="{y(c + s) - y(c + s + o):.1f}" fill="var(--text2)" rx="2"><title>{a}: {uso.num(o, 0)} t sin el dato del acuerdo</title></rect>')
         if s:
-            nd = f" (de ellas, {uso.num(x.OTRO_O_SIN_DATO_T[a], 0)} t sin el dato)" if x.OTRO_O_SIN_DATO_T[a] else ""
-            partes.append(f'<rect x="{x0:.1f}" y="{y(c + s):.1f}" width="{w:.1f}" height="{y(c) - y(c + s):.1f}" fill="var(--s4)" rx="2"><title>{a}: {uso.num(s, 0)} t sin acuerdo{nd}</title></rect>')
+            partes.append(f'<rect x="{x0:.1f}" y="{y(c + s):.1f}" width="{w:.1f}" height="{y(c) - y(c + s):.1f}" fill="var(--s4)" rx="2"><title>{a}: {uso.num(s, 0)} t sin acuerdo</title></rect>')
         if c:
             partes.append(f'<rect x="{x0:.1f}" y="{y(c):.1f}" width="{w:.1f}" height="{y(0) - y(c):.1f}" fill="var(--s3)" rx="2"><title>{a}: {uso.num(c, 0)} t con el ACE 72</title></rect>')
-        tot = c + s
+        tot = c + s + o
         if tot or max(cupo(b) for b in anios) / tope > 0.1:      # el 0 no se escribe si taparía la línea del cupo
             partes.append(f'<text x="{x0 + w / 2:.1f}" y="{y(tot) - 5:.1f}" text-anchor="middle" font-size="12.5" font-weight="{700 if tot else 400}" fill="var({"--text" if tot else "--text2"})">{uso.num(tot, 0)}</text>')
         partes.append(f'<text x="{x0 + w / 2:.1f}" y="{H - 8}" text-anchor="middle" font-size="12" fill="var(--text2)">{str(a)[2:] if W < 500 else a}{"*" if a == uso.PARCIAL else ""}</text>')
@@ -1909,14 +1909,14 @@ def contingentes_ace72():
     t = lambda x: uso.num(x, 0)
     def tot(g):
         x = d[d.CONTINGENTE == g]
-        return float(x.CON_ACE72_T.sum()), float((x.SIN_ACUERDO_T + x.OTRO_O_SIN_DATO_T).sum())
-    cc, cs = tot(G[0]); pc, ps = tot(G[2])
+        return float(x.CON_ACE72_T.sum()), float(x.SIN_ACUERDO_T.sum()), float(x.OTRO_O_SIN_DATO_T.sum())
+    cc, cs, cd = tot(G[0]); ct = cc + cs + cd; pt = sum(tot(G[2]))
     tarjetas = [
-        (f"{uso.num(100 * cc / (cc + cs), 0)}%", "Carne bovina deshuesada, despojos, carne salada y tripas",
-         f"Vendió {t(cc + cs)} t a Colombia entre 2019 y 2026, de ellas {t(cc)} t con el acuerdo.",
+        (f"{uso.num(100 * cc / ct, 0)}%", "Carne bovina deshuesada, despojos, carne salada y tripas",
+         f"Vendió {t(ct)} t a Colombia entre 2019 y 2026: {t(cc)} t declaradas con el acuerdo, {t(cs)} t sin acuerdo y {t(cd)} t sin ese dato.",
          "Cupo de 3.299 t, con 2% más por año (unas 3.789 t en 2026), compartido con todo el MERCOSUR. Fuera del cupo, preferencia fija: 25% para la carne y los despojos; 14,3% para las tripas y estómagos (partida 0504)."),
         ("100%", "Preparaciones y conservas de carne",
-         f"Vendió {t(pc + ps)} t entre 2022 y 2026, todas con el acuerdo y por encima del cupo de cada año.",
+         f"Vendió {t(pt)} t entre 2022 y 2026, todas declaradas con el acuerdo. Cada año fue más que el cupo.",
          "Cupo de 4.538 kg por año, solo para Paraguay. Lo que pasa del cupo entra con 70% de preferencia fija."),
         ("—", "Cortes finos de carne bovina",
          "No tienen código propio en la NCM: se cuentan con la carne deshuesada.",
@@ -1929,16 +1929,16 @@ def contingentes_ace72():
     cupo_carne = lambda a: 3299 * 1.02 ** (a - 2019)
     graf1 = grafico_cupo(d, G[0], cupo_carne, "Carne bovina, despojos y tripas vendidos a Colombia (toneladas)", "unas 3.800 t")
     graf2 = grafico_cupo(d, G[2], lambda a: 4.538, "Conservas de carne vendidas a Colombia (toneladas)", "4,5 t")
-    ley = ('<div class="ley"><span><i style="background:var(--s3)"></i>Con el ACE 72</span><span><i style="background:var(--s4)"></i>Sin acuerdo</span>'
+    ley = ('<div class="ley"><span><i style="background:var(--s3)"></i>Con el ACE 72</span><span><i style="background:var(--s4)"></i>Sin acuerdo</span><span><i style="background:var(--text2)"></i>Sin el dato</span>'
            '<span><i style="background:none;border-top:2px dashed var(--text);border-radius:0;height:0;width:18px;vertical-align:3px"></i>Cupo</span></div>')
     html_ = ('<h2>Los contingentes: el cupo y lo que vendió Paraguay</h2>\n'
              '<p>Colombia da a Paraguay rebaja total para una cantidad fija por año (Paraguay no da contingentes a Colombia). '
-             f'Lo vendido de carne quedó cada año por debajo del cupo de todo el MERCOSUR, y el {uso.num(100 * cs / (cc + cs), 0)}% salió sin declarar el acuerdo. '
-             'Las conservas de carne se vendieron con el acuerdo y pasaron el cupo.</p>\n'
+             f'Lo vendido de carne quedó cada año por debajo del cupo de todo el MERCOSUR, y el {uso.num(100 * cs / ct, 0)}% salió sin declarar ningún acuerdo. '
+             'Las conservas de carne salieron declaradas con el acuerdo, en cantidades mayores que el cupo. Estos datos no muestran cuánto del cupo se usó al llegar a Colombia.</p>\n'
              f'<div class="disp dos">{cards}</div>\n'
              f'<div class="card">{ley}<div class="grafs">{graf1}{graf2}</div>'
              '<p class="note">* Enero a noviembre. Toneladas netas de los despachos de exportación definitivos de la DNIT con destino a Colombia, '
-             'según el acuerdo que declaró el exportador (en 2025, 28 t de despojos figuran sin el dato). Solo datos de Paraguay: la DNIT no muestra cuánto del cupo asignó Colombia '
+             'según el acuerdo que declaró el exportador (en 2025, 28 t de despojos figuran sin ese dato). Solo datos de Paraguay: la DNIT no muestra cuánto del cupo asignó Colombia '
              'a cada despacho ni lo que usaron los otros países del MERCOSUR. Carne: NCM 0201.30, 0202.30, 0206.10, 0206.21, 0206.22, 0206.29, 0210.20 '
              'y 0504.00 (la partida 0504 incluye tripas de otras especies). Conservas: 1602.10, 1602.49, 1602.50 y 1602.90. Leche en polvo: 0402. '
              'Leche maternizada: 1901.10. Cupos: Anexo II, Apéndice 3.3 (el de carne, calculado con el 2% anual). Datos: '
@@ -1946,7 +1946,7 @@ def contingentes_ace72():
     p = DOCS / "ace72" / "index.html"
     h = p.read_text(encoding="utf-8")
     i = h.index("<h2>Los contingentes")
-    j = h.index("<h2>Cuánto usa Paraguay el acuerdo")
+    j = h.index("<h2>Cuánto de lo que Paraguay vende")
     p.write_text(h[:i] + html_ + h[j:], encoding="utf-8")
 
 

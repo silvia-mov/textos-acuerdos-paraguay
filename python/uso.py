@@ -1,4 +1,4 @@
-"""Tabla de uso del acuerdo para cada página: exportaciones de Paraguay al socio y cuánto usó una preferencia, con la
+"""Tabla de uso del acuerdo para cada página: exportaciones de Paraguay al socio y cuánto salió declarado con un acuerdo, con la
 variación respecto del año anterior. Datos: exportaciones_por_pais.csv del repositorio comercio-exterior-paraguay-acuerdos
 (despachos definitivos de la DNIT, FOB, 2011 en adelante; el último año es parcial)."""
 from pathlib import Path
@@ -54,7 +54,7 @@ def tabla(codigo, socio, desde, hasta=9999):
         filas.append(f"<tr><td>{a}{'*' if a == PARCIAL else ''}</td><td>{num(exp)}</td><td>{flecha(ve, '%')}</td>"
                      f"<td>{num(con)}</td><td>{pct_uso(pct)}%</td><td>{flecha(vp, 'pts.', 0 < pct < 0.5 or (vp is not None and 0 < pct - vp < 0.5))}</td></tr>")
     return (f'<div class="tw"><table class="num"><thead><tr><th>Año</th><th>Exportado a {socio}<br>(mill. USD)</th><th>Cambio</th>'
-            f'<th>Con preferencia<br>(mill. USD)</th><th>% con preferencia</th><th>Cambio</th></tr></thead><tbody>'
+            f'<th>Con acuerdo<br>(mill. USD)</th><th>% con acuerdo</th><th>Cambio</th></tr></thead><tbody>'
             + "".join(filas) + "</tbody></table></div>")
 
 
@@ -66,15 +66,15 @@ def resumen(codigo, desde):
 
 
 NOTA = ("Solo mercadería de origen paraguayo: no cuenta lo que se reexporta. Cambio: frente al año anterior. * Enero a noviembre: no se compara con el año anterior, que está completo. FOB, despachos definitivos de la DNIT; "
-        "▲ sube, ▼ baja; el cambio del porcentaje se mide en puntos. «Con preferencia»: exportaciones que usaron algún acuerdo "
-        "comercial con ese socio. Datos y método: <a href=\"https://silvia-mov.github.io/comercio-exterior-paraguay-acuerdos/\">"
-        "Comercio exterior de Paraguay y acuerdos comerciales</a>. Una parte de lo que no usa el acuerdo puede no tener rebaja o no "
+        "▲ sube, ▼ baja; el cambio del porcentaje se mide en puntos. «Con acuerdo»: exportaciones en las que se declaró en Paraguay algún acuerdo "
+        "comercial con ese socio; no muestra el arancel que se cobró al llegar. Datos y método: <a href=\"https://silvia-mov.github.io/comercio-exterior-paraguay-acuerdos/\">"
+        "Comercio exterior de Paraguay y acuerdos comerciales</a>. Una parte de lo que sale sin acuerdo puede no tener rebaja o no "
         "cumplir las reglas de origen.")
 
 
 def seccion(codigo, socio, desde, titulo=None, hasta=9999, texto_extra=""):
     ult, exp, pct = resumen(codigo, desde) if hasta == 9999 else (None, None, None)
-    t = titulo or f"Cuánto usa Paraguay el acuerdo para venderle a {socio}"
+    t = titulo or f"Cuánto de lo que Paraguay vende a {socio} sale con un acuerdo"
     intro = (f"<p>En {ult}, Paraguay exportó a {socio} USD {num(exp)} millones de mercadería de origen paraguayo, según los despachos de la DNIT, y el "
-             f"<b>{pct_uso(pct)}%</b> usó una preferencia.{texto_extra}</p>") if ult else f"<p>{texto_extra}</p>"
+             f"<b>{pct_uso(pct)}%</b> salió declarado con un acuerdo comercial.{texto_extra}</p>") if ult else f"<p>{texto_extra}</p>"
     return f"<h2>{t}</h2>\n{intro}\n{tabla(codigo, socio, desde, hasta)}"

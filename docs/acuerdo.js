@@ -8,7 +8,7 @@ const junta = s => sinT(s).replace(/\s+/g, " ").trim();
 
 /* Lo común a los dos buscadores: carga con aviso y reintento, total anunciado (role=status) y botón «Ver más».
    buscar(texto) devuelve la lista de resultados; pintar(resultados visibles) los muestra. */
-function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada, errorCarga, espera, filtro, extra}) {
+function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada, errorCarga, espera, filtro, extra, revisar}) {
   const aviso = document.createElement("div"), pie = document.createElement("div");
   aviso.className = pie.className = "chica";
   aviso.setAttribute("role", "status");
@@ -36,6 +36,8 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
     const solo = filtro && filtro.checked;
     if (!v && !solo) return;
     if (v && v.length < 3) { aviso.textContent = "Escribí al menos 3 letras o números."; return; }
+    const mal = v && revisar && revisar(v);
+    if (mal) { aviso.textContent = mal; return; }
     if (extra) extra(v, mas);
     if (estado === "cargando") { aviso.textContent = "Cargando… la búsqueda aparece sola cuando termine."; return; }
     if (estado === "error") { aviso.textContent = errorCarga; boton("Reintentar", cargar); return; }
@@ -115,6 +117,7 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
 /* Buscador de productos: window.PRODUCTOS = {archivo, columnas: [títulos], fila: r => [celdas HTML],
    filtro (opcional): {texto, prueba: r => sí o no}, una casilla que se combina con lo escrito,
    preparar (opcional): lo leído => las filas, si el archivo viene resumido,
+   digitos (opcional): {de, a, aviso}, largo que acepta un código,
    codigos (opcional): r => [todos los códigos con los que se encuentra]}; código en r[0], descripción en r[1]. */
 (function () {
   const cfg = window.PRODUCTOS, q = document.getElementById("q-prod");
@@ -140,6 +143,7 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
         res.map(r => "<tr>" + cfg.fila(r).map((c, i) => `<td${i === 0 ? ' class="cod"' : ""}>${c}</td>`).join("") + "</tr>").join("") + "</tbody></table>";
     },
     total: n => n === 1 ? "1 resultado." : `${fmt(n)} resultados.`,
+    revisar: v => { const n = v.replace(/\D/g, "").length; return cfg.digitos && /^\d[\d.\s]*$/.test(v) && (n < cfg.digitos.de || n > cfg.digitos.a) ? cfg.digitos.aviso : ""; },
     nada: () => "No hay productos con esa búsqueda.",
     errorCarga: "No se pudieron cargar los productos. Puede ser un problema de conexión."
   });

@@ -54,8 +54,10 @@ def seccion(pais, socio, carpeta, docs, contexto="", textos=None):
         b[["product_code", "value"]].rename(columns={"product_code": "SA_6_DIGITOS", "value": "CONSOLIDADO_OMC"}), on="SA_6_DIGITOS", how="outer")
     out["CONSOLIDADO_OMC"] = out.CONSOLIDADO_OMC.round(2)
     out["NMF_APLICADO"] = out.NMF_APLICADO.round(2)
+    # cada columna dice en qué edición del Sistema Armonizado están sus códigos
+    ed_a, ed_b = ("_y_".join("SA_20" + x[2:] for x in sorted(t.classification_version.unique())) for t in (a, b))
     (docs / carpeta / "tablas").mkdir(exist_ok=True)
-    out.sort_values("SA_6_DIGITOS").to_csv(docs / carpeta / "tablas" / f"aranceles_{pais}_omc.csv", index=False, encoding="utf-8-sig")
+    out.sort_values("SA_6_DIGITOS").rename(columns={"NMF_APLICADO": f"NMF_APLICADO_{anio}_{ed_a}", "CONSOLIDADO_OMC": f"CONSOLIDADO_OMC_{ed_b}"}).to_csv(docs / carpeta / "tablas" / f"aranceles_{pais}_omc.csv", index=False, encoding="utf-8-sig")
     tarjetas = [
         (f"{num(v.mean())}%", f"Arancel general (NMF) promedio en {anio}", f"Promedio simple de {num(n, 0)} subpartidas. Con el acuerdo, Paraguay entra con 0% en casi todo."),
         (f"{num(100 * libres / n, 0)}%", "Productos que entran libres para todos", f"{num(libres, 0)} subpartidas con arancel 0. En el resto, la rebaja del acuerdo reduce lo que se paga."),
@@ -107,7 +109,7 @@ def competidores(pais, socio):
     d["N"] = [nombre_es(t, socio) for t in d.duty_scheme_name]
     d = d.sort_values("simple_average")
     filas = "".join(f'<tr><td>{e(r.N)}</td><td>{num(r.simple_average, 2)}%</td></tr>' for r in d.itertuples())
-    return (f'<h3>Quién más entra a {socio} con preferencia</h3>\n<p class="chica">Acuerdos de {socio} notificados a la OMC y el arancel '
-            'promedio que pagan esos socios. La lista es la que trae esa base y no está completa: faltan, por ejemplo, los acuerdos del '
-            f'MERCOSUR{FALTAN.get(pais, "")}.</p>\n<div class="tw"><table class="num"><thead><tr><th>Socio</th><th>Arancel promedio que paga</th></tr></thead><tbody>'
+    return (f'<h3>Quién más entra a {socio} con preferencia</h3>\n<p class="chica">Acuerdos de {socio} notificados a la OMC y el promedio '
+            'simple de sus aranceles preferenciales: cuenta igual cada producto y no mide lo que se pagó. La lista es la que trae esa base y no está completa: faltan, por ejemplo, los acuerdos del '
+            f'MERCOSUR{FALTAN.get(pais, "")}.</p>\n<div class="tw"><table class="num"><thead><tr><th>Socio</th><th>Arancel preferencial, promedio simple</th></tr></thead><tbody>'
             + filas + '</tbody></table></div><p class="note">Fuente: OMC, Tariff &amp; Trade Data, indicadores de aranceles preferenciales (2026).</p>')
