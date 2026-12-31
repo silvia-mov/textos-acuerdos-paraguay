@@ -71,11 +71,16 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
     const v = sinPrefijo(escrito), cod = v.replace(/\D/g, "");
     if (!/^\d[\d.\s]*$/.test(v) || cod.length < 4 || cod.length > 8) return;
     const dibujar = () => {
-      const todos = L[0].todos, esta = c => (" " + (c === "todos" ? todos : c)).includes(" " + cod) ||
-        c.split(" ").some(x => x.length >= 4 && x.length < cod.length && cod.startsWith(x));
-      const r = L.slice(1).filter(x => esta(x.codigos));
-      el.innerHTML = r.length ? `<p>El código ${esc(v)} está en estas listas de productos, que se abren aparte:</p><ul>` +
-        r.map(x => `<li><a href="textos/${x.id}.txt">${esc(x.titulo)}</a></li>`).join("") + "</ul>"
+      // El código figura tal cual (o es el comienzo de otros), o la lista solo trae una partida más corta que lo abarca.
+      const todos = L[0].todos, lista = x => x.codigos === "todos" ? todos : x.codigos, esta = x => (" " + lista(x)).includes(" " + cod);
+      const mayor = x => lista(x).split(" ").filter(c => c.length >= 4 && c.length < cod.length && cod.startsWith(c)).sort((a, b) => b.length - a.length)[0];
+      const punto = c => c.length > 4 ? c.slice(0, 4) + "." + c.slice(4).replace(/(..)(?=.)/g, "$1.") : c.slice(0, 2) + "." + c.slice(2);
+      const li = (x, n) => `<li><a href="textos/${x.id}.txt">${esc(x.titulo)}</a>${n}</li>`;
+      const r = L.slice(1).filter(esta), p = L.slice(1).filter(x => !esta(x) && mayor(x));
+      el.innerHTML = r.length || p.length ? (r.length ? `<p>El código ${esc(v)} está en estas listas de productos, que se abren aparte:</p><ul>` +
+        r.map(x => li(x, "")).join("") + "</ul>" : `<p>El código ${esc(v)} no figura tal cual en las ${L.length - 1} listas de productos pasadas a texto.</p>`) +
+        (p.length ? `<p>${r.length ? "En estas otras no está el código, sino" : "En estas está"} una partida o subpartida más amplia, que empieza igual:</p><ul>` +
+        p.map(x => li(x, ` (${punto(mayor(x))})`)).join("") + "</ul>" : "")
         : `<p>El código ${esc(v)} no aparece en las ${L.length - 1} listas de productos pasadas a texto.</p>`;
     };
     if (L) return dibujar();

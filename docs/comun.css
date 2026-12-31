@@ -38,7 +38,7 @@ th { font-size:13px; color:var(--text2); font-weight:600; }
 tbody tr:hover td { background: color-mix(in srgb, var(--s4) 16%, transparent); }
 code, .cod { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:13.5px; }
 .cat { display:inline-block; min-width:24px; text-align:center; font-weight:700; border-radius:6px; padding:0 6px; }
-.det { font-size:13px; color:var(--text2); margin-top:4px; }
+.det { font-size:13px; color:var(--text2); margin-top:4px; overflow-wrap:anywhere; }
 details { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:10px 14px; margin:8px 0; }
 summary { cursor:pointer; font-weight:600; }
 .docs { list-style:none; padding:0; margin:6px 0; }
