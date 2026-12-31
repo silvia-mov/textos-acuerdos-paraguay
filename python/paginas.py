@@ -1041,21 +1041,24 @@ window.PRODUCTOS = {archivo: "preferencias.json",
                ("15/01/2022", "Rige la Decisión N° 7: arancel cero en Taiwán para 11 productos, entre ellos carne de cerdo y extractos de yerba mate.", False),
                ("05/07/2025", "Rige la Decisión N° 8: 19 productos más en Taiwán, entre ellos miel, harina de trigo, alcohol etílico y prendas.", False)],
         disposiciones=[
-            ("0%", "arancel de Taiwán para casi toda su lista", "Las excepciones son la miel natural, que baja a 30%, 25% y 20% en tres años, y las galletas de arroz, con 10%. El azúcar tiene arancel cero hasta completar el cupo.", "Anexo I y Decisiones N° 3, 4, 7 y 8"),
+            ("0%", "arancel de Taiwán para casi toda su lista", "Las excepciones son la miel natural, que baja a 30%, 25% y 20% (según el arancel de Taiwán, paga 20% desde el 01/01/2026), y las galletas de arroz, con 10%. El azúcar tiene arancel cero hasta completar el cupo.", "Anexo I y Decisiones N° 3, 4, 7 y 8"),
             ("NMF", "arancel de Paraguay en la lista original", "Para los 19 productos de su lista, Paraguay mantiene el arancel que aplica a todos los miembros de la OMC. Los beneficios se dan en el marco de su Lista de Excepciones del MERCOSUR, mientras siga vigente.", "Acuerdo, Artículo 6 y nota al pie 1"),
             ("14", "productos con arancel fijado por Paraguay", "Las Decisiones suman los fideos de arroz, con 2%, y 13 productos industriales de Taiwán: bolsos, tejidos, acero, motores, monitores, relojes y lámparas, entre otros.", "Decisiones N° 5 y 6"),
             ("Origen", "enteramente paraguayo", "La carne, la leche en polvo, la miel, la yerba mate de la Decisión N° 4 y el sésamo tienen la rebaja solo si son enteramente obtenidos en Paraguay.", "Anexo I, Nota 1; Anexo II, Artículo 3(a); Decisiones N° 4, 7 y 8"),
+            ("50%", "como máximo, de materiales de otros países", "Los demás productos son originarios si los materiales de otros países no pasan del 50% del valor FOB, o si son de una partida distinta de la del producto. El certificado de origen vale 12 meses y no hace falta para envíos de hasta USD 5.000.", "Anexo II, Artículos 6 y 11"),
+            ("Pollo", "rebaja a negociar", "Cuando Paraguay cumpla los requisitos sanitarios de Taiwán para la carne y las menudencias de pollo, las Partes negociarán qué productos tendrán rebaja y en qué etapas. Está en las versiones en inglés y en chino, no en la Ley ni en la copia firmada en español. En caso de diferencia prevalece el inglés.", "Anexo I, Nota 4 de la versión en inglés"),
             ("Cada año", "se revisan las listas", "El Comité Conjunto debe actualizar el Anexo I a los 6 meses de la entrada en vigor y, después, como máximo cada 12 meses.", "Acuerdo, Artículos 6 y 23")],
-        productos=BUSCA.format(texto="Todos los productos del Acuerdo y de sus Decisiones, con el arancel que fija el texto. Los códigos son los de cada país: Taiwán (su arancel de 2017 y, en la Decisión N° 8, el de 2022) y Paraguay.",
-                               ej="0201, yerba mate, azúcar, fideo"),
+        productos=BUSCA.format(texto="Todos los productos del Acuerdo y de sus Decisiones, con el arancel que fija el texto. Los códigos son los de cada país: Taiwán (su arancel de 2017 y, en la Decisión N° 8, el de 2022) y Paraguay. Los 19 productos de la lista de Paraguay se encuentran también por la NCM de 2025 que da el MIC.",
+                               ej="0201, yerba mate, miel, 3402.42.00"),
         script="""<script>
 window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Producto", "Quién cobra el arancel", "Arancel", "De dónde sale"],
-  fila: r => [r[0], esc(r[1]), r[2] ? "Paraguay" : "Taiwán", esc(r[3]), esc(r[4])]};
+  fila: r => [r[0], esc(r[1]), r[2] ? "Paraguay" : "Taiwán", esc(r[3]), esc(r[4])],
+  codigos: r => [r[0], ...r[5]]};
 </script>""",
         ejemplo="Por ejemplo: certificado de origen, carne, cooperación, Comité Conjunto",
         nota_busca="Busca en el Acuerdo, sus anexos y las ocho Decisiones.",
         grupos=["Acuerdo", "Ley paraguaya", "Anexo I: listas de productos", "Reglas de origen", "Decisiones del Comité Conjunto"],
-        descargas=[("Todos los productos del Acuerdo y de las Decisiones (154 líneas), con el arancel del texto, la regla de origen, la vigencia y el arancel de 2025 según el MIC", "tablas/productos_del_acuerdo")],
+        descargas=[("Todos los productos del Acuerdo y de las Decisiones (154 líneas), con el arancel del texto, la regla de origen, la vigencia y, según el MIC, la NCM y el arancel de 2025", "tablas/productos_del_acuerdo")],
         nota_docs="La Ley y las Decisiones están escaneadas. Cada texto se comparó con dos lecturas con OCR y las dudas se resolvieron con la imagen de la página. Ante cualquier duda, vale el original.",
         nota_pdf='Los PDF no se publican aquí. La Ley está en el <a href="https://www.mic.gov.py/acuerdo-taiwan-py/">Ministerio de Industria y Comercio (MIC)</a> y en la <a href="https://www.bacn.gov.py/leyes-paraguayas/9829/">Biblioteca y Archivo Central del Congreso (BACN)</a>; '
                  'las Decisiones, en el <a href="https://fta.trade.gov.tw/fta_paraguay.aspx">Ministerio de Asuntos Económicos de Taiwán</a>.',
@@ -1066,7 +1069,10 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "En ese sitio no encontré una Decisión N° 9 hasta diciembre de 2026.</p>"
              "<p>Las <b>fechas de vigencia</b> son las de las listas del MIC para <a href=\"https://www.mic.gov.py/lista-de-productos-de-la-republica-de-china-taiwan/\">Taiwán</a> y para "
              "<a href=\"https://www.mic.gov.py/lista-de-productos-de-la-republica-de-py/\">Paraguay</a>, que también dan el arancel de 2025. Para la Decisión N° 5 (fideos de arroz), el MIC dice que está vigente, sin fecha. La fecha sale de una nota de la agencia de noticias CNA, <a href=\"https://www.eyeontaiwan.com/preferential-tariffs-between-taiwan-paraguay-to-take-effect\">reproducida acá</a>: cita a la oficina de comercio de Taiwán (BOFT) y dice que las rebajas de los 14 rubros de Taiwán, fideos de arroz incluidos, empezaron el 05/09/2019. "
-             "Donde la lista del MIC no coincide con el texto firmado, la tabla lo dice en la columna OBSERVACION.</p>"),
+             "Donde la lista del MIC no coincide con el texto firmado, la tabla lo dice en la columna <code>OBSERVACION</code>.</p>"
+             "<p>La <b>entrada en vigor</b> (28/02/2018) figura en las listas del MIC y en la <a href=\"https://fta.trade.gov.tw/fta_paraguay.aspx\">oficina de comercio de Taiwán</a>. El <a href=\"https://www.mic.gov.py/acuerdo-taiwan-py/\">resumen del MIC</a> dice «Vigente desde 2017».</p>"
+             "<p>Para la <b>miel</b>, la Decisión N° 8 fija tres años sin decir en qué fecha cambia cada uno. El <a href=\"https://www.president.gov.tw/File/Doc/662565f2-0a80-4323-b68f-f5329713dbfa\">arancel de Taiwán</a> publicado el 04/06/2025 pone 30% desde que entró en vigor la Decisión, 25% desde el 01/01/2025 y 20% desde el 01/01/2026. La lista del MIC da 30% para 2025.</p>"
+             "<p>El Acuerdo dice que, si las versiones no coinciden, prevalece la <a href=\"https://fta.trade.gov.tw/documents/paraguay-se2-2-f1.pdf\">versión en inglés</a>. Por eso la tabla agrega la descripción en inglés de 17 productos de madera y calzado del Anexo I en los que el español dice otra cosa.</p>"),
     dict(
         carpeta="egipto", sigla="Ley N° 5.563/2016", nombre="MERCOSUR–Egipto", socio="Egipto",
         uso=uso.seccion("EG", "Egipto", 2017, texto_extra=" El Tratado rige desde el 1/9/2017; antes no había preferencias con Egipto."),
