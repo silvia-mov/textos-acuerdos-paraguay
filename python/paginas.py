@@ -1520,7 +1520,7 @@ window.PRODUCTOS = {archivo: "preferencias.json",
                ("15/12/2010", "Acta Final y Protocolo de la Ronda de São Paulo, adoptados en Foz de Iguazú. India ratifica el Protocolo ese año.", False),
                ("2011", "Malasia ratifica el Protocolo.", False), ("2013", "Cuba ratifica el Protocolo.", False),
                ("2017", "Uruguay ratifica el Protocolo.", False), ("2018", "Argentina ratifica el Protocolo.", False),
-               ("23/01/2023", "Brasil deposita su ratificación del Protocolo.", False),
+               ("23/01/2023", "Brasil deposita su ratificación del Protocolo, según Siscomex. La UNCTAD pone 2022.", False),
                ("27/01/2026", "El Poder Ejecutivo de Paraguay envía el Protocolo al Congreso (Mensaje N° 360).", True),
                ("08/04/2026", "La Comisión de Relaciones Exteriores del Senado aconseja aprobarlo.", True),
                ("29/09/2026", "La Comisión de Economía del Senado aconseja aprobarlo sin modificaciones. Falta que lo vote el Senado y que pase a Diputados.", True)],
@@ -1533,7 +1533,7 @@ window.PRODUCTOS = {archivo: "preferencias.json",
             ("2 años", "para la primera revisión", "Dentro de los dos años de vigencia, los participantes revisan los resultados: pueden considerar un margen mayor, más productos y otras normas de origen.", "Protocolo de la Ronda de São Paulo, párrafo 5"),
             ("70%", "de los productos con arancel, para sumarse", "Otro participante del SGPC puede adherirse si ofrece al menos 20% de reducción sobre el 70% de sus líneas con arancel (60% si más de la mitad de su arancel ya es cero).", "Protocolo de la Ronda de São Paulo, párrafo 7")],
         productos=("""<h2>Qué ofrece cada participante en la Ronda de São Paulo</h2>
-<div class="tw"><table><thead><tr><th>Participante</th><th>Líneas en la lista</th><th>Con 20%</th><th>Ya sin arancel</th><th>No ofrecidas</th></tr></thead><tbody>
+<div class="tw"><table><thead><tr><th>Participante</th><th>Líneas en la lista</th><th>Con 20%</th><th>Ya sin arancel</th><th>No ofrecidas o sin margen</th></tr></thead><tbody>
 <tr><td>República de Corea</td><td>6.983</td><td>6.983</td><td></td><td></td></tr>
 <tr><td>Cuba</td><td>5.452</td><td>3.571</td><td>350</td><td>1.531</td></tr>
 <tr><td>Egipto</td><td>5.451</td><td>3.378</td><td></td><td>2.073</td></tr>
@@ -1543,10 +1543,10 @@ window.PRODUCTOS = {archivo: "preferencias.json",
 <tr><td>Marruecos</td><td>17.753</td><td>12.166</td><td></td><td>5.587</td></tr>
 <tr><td>MERCOSUR</td><td>9.832</td><td>6.367</td><td></td><td>3.465</td></tr>
 </tbody></table></div>
-<p class="note">Fuente: listas anexas al Protocolo, planillas de Siscomex (Brasil). Cada país usa su propio arancel nacional, con distinta cantidad de líneas. Una celda vacía quiere decir que la lista no usa esa categoría.</p>
+<p class="note">Fuente: listas anexas al Protocolo, planillas de Siscomex (Brasil). Cada país usa su propio arancel nacional, con distinta cantidad de líneas. Una celda vacía quiere decir que la lista no usa esa categoría. En 1.989 líneas de Indonesia la planilla deja el margen en blanco y no dice si están ofrecidas; en 10 de ellas (partidas 8706 y 8707) el arancel es «(*)», sin explicación. La planilla de Malasia trae además un renglón con arancel 0, sin código ni producto, que no se cuenta aquí.</p>
 """ + BUSCA.format(texto="Salen los productos con preferencia de las ocho listas de la Ronda de São Paulo, que todavía no rige, y los de la lista del MERCOSUR aprobada con la adhesión. "
                                "Si un producto no aparece para un país, su lista no le da preferencia o ya no paga arancel: está en la tabla de ese país. "
-                               "Los códigos son del Sistema Armonizado 2007 (Marruecos, 2002; la lista de la adhesión, 1996) y pueden no coincidir con los actuales. "
+                               "Los códigos son del Sistema Armonizado 2007 (Marruecos, 2002; la lista de la adhesión, 1996; la planilla de Malasia dice «HS version 2009») y pueden no coincidir con los actuales. "
                                "La partida y la subpartida van en español y, al final, la descripción original de cada lista.", ej="carne, 1507, 4107, soja")),
         script="""<script>
 const PAIS = ["República de Corea", "Cuba", "Egipto", "India", "Indonesia", "Malasia", "Marruecos", "MERCOSUR (Paraguay)", "MERCOSUR (Paraguay)"];
@@ -1572,16 +1572,18 @@ window.PRODUCTOS = {archivo: "preferencias.json",
              "El Acuerdo se comparó palabra por palabra con la <a href=\"https://treaties.un.org/doc/Publication/UNTS/Volume%201534/volume-1534-I-26581-Other.pdf\">edición en español de las Naciones Unidas</a>, y el Protocolo de adhesión, con la "
              "<a href=\"https://www.impo.com.uy/bases/leyes-internacional/17944-2006\">ley de Uruguay</a>.</p>"
              "<p>La <b>lista del MERCOSUR aprobada con la adhesión</b> usa la nomenclatura de 1996. Se armó con la ley de Uruguay y se comparó con la de Paraguay: los 128 aranceles y márgenes son iguales. "
+             "Brasil publicó la misma lista pasada a la nomenclatura de 2002 en el <a href=\"https://www.gov.br/mdic/pt-br/arquivos/decreto5106a_04.pdf\">Decreto N° 5.106/2004</a>: 80 de los 98 códigos son iguales y los otros 18 cambiaron, con el mismo arancel y margen. "
              "No encontré en las fuentes revisadas una versión en la NCM actual, y aquí no se convierten los códigos.</p>"
              "<p>El <b>Acta Final</b> y el <b>Protocolo de la Ronda de São Paulo</b> salen del <a href=\"https://silpy.congreso.gov.py/web/expediente/151911\">expediente del Senado</a>. Se compararon con la copia certificada que está en el mismo expediente, y el Protocolo también con la "
-             "<a href=\"https://www.impo.com.uy/bases/leyes-internacional/19450-2016\">ley de Uruguay</a>. No encontré en esas fuentes la Decisión Ministerial que acompaña al Acta; no pude abrir el sitio de documentos de la UNCTAD.</p>"
-             "<p>Las <b>ocho listas</b> salen de las <a href=\"https://www.gov.br/siscomex/pt-br/informacoes/acordos-comerciais/sgpc\">planillas que publica Brasil</a>. La del MERCOSUR se comparó con las dos copias escaneadas del expediente: "
-             "se pudo leer con el programa el margen de 8.572 de las 9.832 líneas y no se encontró ninguna diferencia. Las otras siete no tienen un segundo control. "
+             "<a href=\"https://www.impo.com.uy/bases/leyes-internacional/19450-2016\">ley de Uruguay</a>. No encontré en esas fuentes la Decisión Ministerial que acompaña al Acta; los documentos de la UNCTAD piden usuario.</p>"
+             "<p>Las <b>ocho listas</b> salen de las <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/sgpc\">planillas que publica Brasil</a>. La del MERCOSUR se comparó con la copia certificada del expediente: "
+             "coinciden el margen de las 9.832 líneas y el arancel de las 6.367 que tienen 20%. Lo que el programa no leyó bien se miró en la imagen. "
+             "Las planillas de Egipto y de Marruecos traen una segunda hoja (la de Marruecos, solo con las líneas que tienen 20%), que coincide. Las otras cinco listas no tienen un segundo control. "
              "Los códigos se escriben sin puntos, y en la lista de la India se repuso el cero inicial que la planilla había perdido. Donde la lista no escribe el margen, la celda queda vacía.</p>"
-             "<p>La partida y la subpartida en español (columna <code>RUBRO_ES</code>) salen de la NALADISA 2007 y, para Marruecos, de la de 2002. Están para ubicar el producto y no son parte de la lista. <code>ARANCEL_BASE</code> es el arancel que figura en la lista firmada, no el actual.</p>"
+             "<p>La partida y la subpartida en español (columna <code>RUBRO_ES</code>) salen de la NALADISA 2007 y, para Marruecos, de la de 2002. Están para ubicar el producto y no son parte de la lista. Quedan vacías en 19 líneas del capítulo 98 (India, Malasia y Cuba), que la NALADISA 2007 no tiene. <code>ARANCEL_BASE</code> es el arancel que figura en la lista firmada, no el actual.</p>"
              "<p>Las <b>listas de 1988</b> de los demás participantes no están en tabla: se enlaza el tomo de las Naciones Unidas que las reproduce. Pueden haber cambiado después.</p>"
-             "<p>Los años de ratificación son los que informa la <a href=\"https://gstp.unctad.org/about\">UNCTAD</a>; el Mensaje del Poder Ejecutivo pone 2012 para Cuba. "
-             "La fecha de Brasil es la de <a href=\"https://www.gov.br/siscomex/pt-br/informacoes/acordos-comerciais/sgpc\">Siscomex</a>. "
+             "<p>Los años de ratificación son los que informa la <a href=\"https://gstp.unctad.org/about\">UNCTAD</a>; el Mensaje N° 360 del Poder Ejecutivo pone 2012 para Cuba y dice que Argentina y Uruguay terminaron sus trámites internos en diciembre de 2016 y noviembre de 2017. "
+             "Para Brasil, la UNCTAD pone 2022 y el depósito del 23/01/2023 es el dato de <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/sgpc\">Siscomex</a>. "
              "La <a href=\"https://eoirs.cancilleria.gob.ar/es/node/4445\">Cancillería argentina</a> dice que el MERCOSUR es miembro del SGPC desde 2006; no encontré la fecha exacta en una fuente oficial.</p>"),
     dict(
         carpeta="efta", sigla="AELC (EFTA)", nombre="MERCOSUR–EFTA", socio="Islandia, Liechtenstein, Noruega y Suiza",
