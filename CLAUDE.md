@@ -50,7 +50,8 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   SACU (Ley 4.560/2012), Singapur (Ley 7.522/2025, vigente para PY desde 01/02/2026), Taiwán (Ley 5.932/2017 + Decisiones 1 a 8 del Comité Conjunto), Egipto
   (Ley 5.563/2016 + listas Dec. CMC 26/10), Israel (Ley 3.857/2010; listas en inglés), India (Ley 3.317/2007),
   EFTA (traducción oficial argentina; sin vigencia para PY), Unión Europea (Acuerdo Interino, Ley 7.634/2026),
-  SGPC (Ley 2.323/2003 + Ronda de São Paulo, sin vigencia; `python/sgpc_armar.py` y `python/sgpc_revision.py`).
+  SGPC (Ley 2.323/2003 + Ronda de São Paulo, sin vigencia; `python/sgpc_armar.py` y `python/sgpc_revision.py`),
+  AAP.R N° 38 (México–Paraguay, `python/aapr38_revision.py`; las preferencias no están en el ACE 54).
   Aparte: `docs/sgp/` (preferencias unilaterales que recibe Paraguay; no es un acuerdo).
 - En cada carpeta: `textos/` (un .txt por documento; versión elegida = la del depositario, ALADI para los ACE),
   `catalogo.csv/.xlsx` (todos los archivos, estado y md5), `tablas/` (CSV y Excel), `LEEME.md` donde lo hay.
@@ -101,6 +102,7 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
 - Singapur: las listas ya están en tabla y la de Singapur, en español. Los documentos 3702 y 3703 del MRE (tratados/1341) siguen sin
   abrir (no urgente: comparado con la Gaceta N.º 212 no falta ninguna sección).
 - EFTA: seguir el trámite en el Senado hasta que salga la ley (al 18/12/2026 con dictámenes favorables, sin votar).
+- AAP.R N° 38: los apéndices 1 y 2 del régimen de origen y las listas de 1983, 1986 y 1988 (escaneados) quedan como enlace. En www2.aladi.org usar http, no https.
 - SGPC: seguir en el Senado el expediente S-2603152 (al 30/12/2026 con dos dictámenes favorables, sin votar). No se encontró la Decisión Ministerial que
   acompaña al Acta Final (unctad.org bloqueado). Las listas de 1988 de los demás países están enlazadas (Naciones Unidas), sin pasar a tabla.
 - Taiwán: textos completos. La fecha de vigencia de la Decisión 5 (05/09/2019) sale de una nota de prensa de la CNA que cita a la oficina de

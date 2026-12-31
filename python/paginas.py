@@ -169,7 +169,7 @@ def documentos_ace58(orden):
 
 
 ROTULOS = (("eur-lex.europa.eu", "Diario Oficial de la UE"), ("aladi.org", "Original ALADI (PDF)"), ("sice.oas.org", "Página del SICE"), ("tlc.gov.co", "Página del Ministerio de Comercio de Colombia"),
-           ("gacetaoficial", "Gaceta Oficial"), ("arquivos/dwnla_129", "Planilla en Siscomex (Excel)"), ("gov.br", "Página de Siscomex"), ("treaties.un.org", "Colección de tratados de las Naciones Unidas (PDF)"), ("justia.com", "Texto en Justia Paraguay"),
+           ("gacetaoficial", "Gaceta Oficial"), ("arquivos/dwnla_129", "Planilla en Siscomex (Excel)"), ("gov.br", "Página de Siscomex"), ("segob.gob.mx", "Diario Oficial de la Federación de México"), ("treaties.un.org", "Colección de tratados de las Naciones Unidas (PDF)"), ("justia.com", "Texto en Justia Paraguay"),
            ("impo.com.uy", "Publicación en Uruguay (IMPO)"), ("gub.uy", "Ministerio de Economía de Uruguay (PDF)"), ("mre.gov.py", "Original en el MRE"), ("silpy.congreso.gov.py/web/descarga/resolucion", "Ley sancionada, en el Congreso de Paraguay (parte 1 de 4)"), ("silpy.congreso.gov.py/web/descarga/dictamen", "Dictamen en el Congreso de Paraguay (PDF)"), ("silpy.congreso.gov.py", "Proyecto de ley en el Congreso de Paraguay"), ("bacn.gov.py", "Página de la BACN"), ("decretos.presidencia.gov.py", "Original en la Presidencia (PDF)"), ("mic.gov.py", "Original en el MIC (PDF)"), ("fta.trade.gov.tw", "Original en el Ministerio de Asuntos Económicos de Taiwán (PDF)"))
 
 
@@ -279,7 +279,7 @@ def pagina(a):
 
 <h2>Los documentos</h2>
 <p class="chica">{a.get("nota_docs", "Cada protocolo lleva su fecha y lo que dispone su primer artículo. Los marcados «OCR» estaban escaneados: su texto puede tener errores de lectura; ante cualquier duda, vale el original de la ALADI.")}</p>
-{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace18", "ace35", "ace36", "ace54", "ace55", "ace59", "ace62", "ace64", "ace13", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina", "taiwan", "sgpc") else lista_documentos(carpeta, a["grupos"])}
+{documentos_ace58(a["grupos"]) if carpeta == "ace58" else documentos_ace59(a["grupos"], pd.read_csv(DOCS / carpeta / "catalogo.csv", dtype=str, encoding="utf-8-sig").fillna("")) if carpeta in ("ace18", "ace35", "ace36", "ace54", "ace55", "ace59", "ace62", "ace64", "ace13", "ace74", "ace76", "sacu", "india", "israel", "egipto", "efta", "ue", "singapur", "palestina", "taiwan", "sgpc", "aapr38") else lista_documentos(carpeta, a["grupos"])}
 
 <h2>Cómo se armó</h2>
 <div class="card">{a["como"]}
@@ -728,9 +728,9 @@ window.PRODUCTOS = {archivo: "preferencias.json",
         descripcion="El ACE 54 (MERCOSUR–México), acuerdo marco firmado en 2002 y vigente desde el 05/01/2006: texto completo, acta de rectificación y fechas.",
         h1="El acuerdo marco del MERCOSUR con <em>México</em>, completo y en un solo lugar",
         lead="El ACE 54 tiene ocho artículos: fija el objetivo de crear un Área de Libre Comercio y las reglas para negociarla. No tiene listas de productos ni baja aranceles por sí solo. "
-             "Las preferencias entre México y Paraguay están en otro acuerdo, el AAP.R N° 38 de la ALADI.",
+             "Las preferencias entre México y Paraguay están en otro acuerdo, el <a href=\"../aapr38/\">AAP.R N° 38</a> de la ALADI.",
         kpis=[("05/07/2002", "firmado en Buenos Aires"), ("05/01/2006", "entra en vigor"),
-              ("8", "artículos, sin listas de productos"), ("AAP.R N° 38", "el acuerdo que tiene las preferencias entre México y Paraguay (no está en esta página)")],
+              ("8", "artículos, sin listas de productos"), ("AAP.R N° 38", "el acuerdo que tiene las preferencias entre México y Paraguay (tiene <a href=\"../aapr38/\">su propia página</a>)")],
         linea=[("05/07/2002", "Se firma el ACE 54 en Buenos Aires.", False),
                ("20/03/2003", "Acta de Rectificación de la ALADI: quita de los artículos 2 y 7 la mención de los Anexos I a V.", False),
                ("05/12/2005", "Paraguay comunica a la ALADI que lo incorporó (Nota N° 215, Decreto N° 6.643).", True),
@@ -1256,6 +1256,70 @@ window.PRODUCTOS = {archivo: "preferencias.json",
              "<p>La fecha de entrada en vigor es la del <a href=\"http://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2009/Decreto/D6864.htm\">Decreto 6.864/2009 de Brasil</a>. La Ley N° 2.811/2005, del Acuerdo Marco, la cita el <a href=\"https://www.mic.gov.py/acuerdos-comerciales-de-paraguay/\">Ministerio de Industria y Comercio</a>. "
              "La firma del Protocolo Adicional está en un <a href=\"https://pib.gov.in/PressReleasePage.aspx?PRID=2310083\">comunicado del Gobierno de la India</a> y la negociación para ampliar el Acuerdo, en uno de la <a href=\"https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/comunicados/comunicado-conjunto-lanzamiento-negociaciones-para-ampliacion-del-0\">Cancillería de Uruguay</a>. No encontré el texto del Protocolo en esas fuentes.</p>"),
     dict(
+        carpeta="aapr38", sigla="ALADI/AAP.R/38", nombre="AAP.R N° 38", socio="México",
+        titulo_linea="Del Acuerdo de 1983 a la tabla mexicana de 2022", titulo_disp="Disposiciones principales",
+        titulo="AAP.R N° 38 Paraguay–México: texto del acuerdo y preferencias de cada producto",
+        descripcion="El Acuerdo de Alcance Parcial de Renegociación N° 38 de la ALADI entre México y Paraguay: texto, régimen de origen, prórrogas "
+                    "y la preferencia de cada producto en los dos sentidos.",
+        h1="Las preferencias entre <em>México</em> y Paraguay: el AAP.R N° 38 en un solo lugar",
+        lead="Es el acuerdo de la ALADI que tiene las preferencias arancelarias entre los dos países, sobre una lista de productos. Las preferencias rigen «hasta la entrada en vigor de un acuerdo entre MERCOSUR y México» (Décimo Protocolo Adicional). "
+             "El <a href=\"../ace54/\">ACE 54</a>, entre el MERCOSUR y México, es un acuerdo marco sin listas de productos.",
+        kpis=[("1.880", "fracciones de la tarifa mexicana con preferencia para Paraguay (tabla de México de 2022)"),
+              ("1.157", "de ellas tienen 100% de preferencia en todos sus renglones (a veces, solo para el producto que dice la observación)"),
+              ("847", "códigos en los que Paraguay da una preferencia a México (NALADISA 1993)"),
+              ("20%", "la preferencia más frecuente en la lista de Paraguay")],
+        linea=[("30/04/1983", "Firma del Acuerdo, que mantiene hasta fin de año las concesiones de la época de la ALALC.", False),
+               ("12/09/1983", "Paraguay lo incorpora con el Decreto N° 357, según la ALADI.", True),
+               ("01/07/1984", "Entra en vigor el Acuerdo, por tiempo indefinido (artículo 26).", True),
+               ("03/03/1986", "Segundo Protocolo: nuevas reglas, que reemplazan a las de 1983.", False),
+               ("23/12/1988", "Tercer Protocolo: cambia las preferencias de algunos productos.", False),
+               ("31/05/1993", "Protocolo de Adecuación: el Acuerdo pasa a la nomenclatura NALADISA, con sus dos listas y el régimen de origen.", False),
+               ("22/06/1995", "Primera prórroga de las preferencias, de un total de diez.", False),
+               ("11/12/2001", "Décimo Protocolo: las preferencias siguen desde el 01/01/2002 hasta que rija un acuerdo entre el MERCOSUR y México.", False),
+               ("17/01/2020", "Notas diplomáticas: también valen los certificados de origen con el sello en imagen.", False),
+               ("26/08/2022", "México publica las preferencias con los códigos de su tarifa de 2022.", False)],
+        disposiciones=[
+            ("Reducción porcentual", "sobre el arancel de cada país", "La preferencia es un descuento sobre el arancel que se cobra a terceros países. Con 100% no se paga arancel; con 20%, un arancel de 10% baja a 8%.", "Artículo 2"),
+            ("Se mantiene", "aunque cambie el arancel", "Los dos países se comprometen a conservar la preferencia acordada, cualquiera sea el arancel que apliquen a terceros.", "Artículos 5 y 6"),
+            ("50%", "de materiales de fuera, como máximo, en los ensamblajes", "Es la regla para ensambles y montajes, sobre el valor FOB. También es originario lo hecho solo con materiales de los dos países y lo que cambia de posición arancelaria. Si el producto tiene un requisito específico, vale ese.", "Anexo III, artículos primero y segundo"),
+            ("Origen", "certificado con sello en tinta o en imagen", "Declara el productor o el exportador y certifica un organismo oficial o una entidad gremial habilitada. Desde 2020 valen la firma autógrafa y la facsímil.", "Anexo III, artículos octavo a décimo; notas del 17/01/2020"),
+            ("Dudas", "sobre el certificado: la importación no se detiene", "El país importador avisa al exportador y puede pedir más datos y tomar medidas para garantizar el interés fiscal.", "Anexo III, artículo decimotercero"),
+            ("72 horas", "para avisar de una salvaguardia", "Se puede aplicar si las importaciones causan perjuicio grave a una actividad productiva importante. Dura un año y se puede prorrogar dos veces, por un año cada una. Hay que negociar un cupo que conserve la preferencia.", "Artículos 8 a 17"),
+            ("Solo las de la lista", "restricciones a la importación", "Los países no pueden agregar restricciones no arancelarias a estos productos ni intensificar las declaradas.", "Artículo 4"),
+            ("90 días", "de aviso para denunciar el Acuerdo", "Los tratamientos de los productos negociados siguen un año más desde el depósito de la denuncia, salvo que acuerden otro plazo.", "Artículo 28")],
+        productos=BUSCA.format(texto="La preferencia es la parte del arancel que se descuenta: con 100%, no se paga arancel. Hay tres listas: la que México publicó en 2022 con los códigos de su tarifa, y las dos del Acuerdo (lo que da México y lo que da Paraguay) en NALADISA 1993. "
+                               "Los códigos de una lista no siempre coinciden con los de otra ni con los actuales de Paraguay. Un mismo código puede tener varios renglones: hay que leer la observación, que dice qué producto es.", ej="carne, 1507, 4107, muebles"),
+        script="""<script>
+const LISTA = ["México a Paraguay<br><span class='chica'>tarifa mexicana de 2022</span>", "México a Paraguay<br><span class='chica'>lista del Acuerdo, NALADISA 1993</span>", "Paraguay a México<br><span class='chica'>lista del Acuerdo, NALADISA 1993</span>"];
+window.PRODUCTOS = {archivo: "preferencias.json",
+  columnas: ["Código", "Producto", "Quién da la preferencia", "Preferencia"],
+  preparar: ([rubros, filas]) => filas.map(f => [f[0], [rubros[f[1]], f[2]].filter(Boolean).join(" › ") + (f[3] ? "\\n" + f[3] : ""), f[4], f[5]]),
+  filtro: {texto: "Mostrar solo lo que México le da a Paraguay", prueba: r => r[2] < 2},
+  fila: r => { const [p, o] = r[1].split("\\n"); return [r[0], esc(p) + (o ? `<div class="det">Observación: ${esc(o)}</div>` : ""), LISTA[r[2]], r[3] === "0" ? "0%<br><span class='chica'>sin preferencia</span>" : `<b>${esc(r[3])}%</b>`]; }};
+</script>""",
+        ejemplo="Por ejemplo: norma de origen, salvaguardia, prorrogar, gravámenes",
+        nota_busca="Busca en el Acuerdo, el régimen de origen, los protocolos y las normas de México (no en las listas de productos).",
+        grupos=["Acuerdo vigente: Protocolo de Adecuación de 1993", "Origen", "Prórrogas y notas posteriores", "Normas de México", "Antecedentes (1983 a 1988)"],
+        descargas=[("México a Paraguay, con los códigos de la tarifa mexicana de 2022 (2.504 renglones)", "tablas/mexico_a_paraguay_tarifa_2022"),
+                   ("México a Paraguay, lista del Acuerdo en NALADISA 1993 (3.125 renglones)", "tablas/mexico_a_paraguay_naladisa_1993"),
+                   ("Paraguay a México, lista del Acuerdo en NALADISA 1993 (1.536 renglones)", "tablas/paraguay_a_mexico_naladisa_1993")],
+        nota_docs="Los marcados «OCR» estaban escaneados: su texto se comparó con la imagen de cada página. Ante cualquier duda, vale el original de la ALADI.",
+        nota_pdf="Los PDF originales no se publican aquí: están en la ALADI (AAP.R/38).",
+        fuente_pie="ALADI (textos oficiales del AAP.R N° 38 y planilla de preferencias de 2023); Diario Oficial de la Federación de México (26/08/2022 y 03/06/2021)",
+        como="<p>Los <b>textos</b> salen de la ALADI, que es la depositaria. Casi todos están escaneados: se leyeron con OCR y se compararon con la imagen de cada página. Solo se unieron las palabras cortadas al final del renglón.</p>"
+             "<p>Las <b>dos listas del Acuerdo</b> salen de la <a href=\"https://aam.aladi.org/accesoamercados/consolidado-de-preferencias-otorgadas-y-recibidas/\">planilla de preferencias de la ALADI</a> (2023) y se compararon con las listas firmadas en 1993, que tienen 579 páginas escaneadas. "
+             "De las 4.661 preferencias, 4.480 coinciden con al menos una de dos lecturas hechas con programa; las otras 181 se revisaron a ojo contra la imagen. Quedan estas observaciones:</p>"
+             "<ul><li>Las listas firmadas usan una edición anterior de la NALADISA, con más aperturas, y la planilla agrupa unos 200 renglones de la lista de México, sobre todo de madera (4403, 4404, 4407 y 4408). Ante una diferencia, vale el texto firmado.</li>"
+             "<li><b>0403.90.10</b> (alimentación infantil), <b>4902.10.00</b> y <b>4902.90.00</b> (impresos publicitarios), lo que da México: están en la planilla con 100% y no se encontraron en ese lugar de la lista firmada.</li>"
+             "<li><b>8419.50.00</b> (de placas), lo que da México: la planilla dice 78%; en la lista escaneada el número está gastado y parece 73%.</li></ul>"
+             "<p>Hay renglones con <b>0%</b>: figuran así en la lista firmada y se dejaron. México tiene preferencia en 1.950 de los 2.005 códigos de su lista, y Paraguay en 847 de los 950 de la suya. La "
+             "<a href=\"http://www2.aladi.org/SitioALADI/documentos/FichasDescriptivasAcuerdos/FD_AAP.R_38_M%C3%A9xico_Paraguay.pdf\">ficha de la ALADI</a> (13/02/2026) cuenta 1.951 y 847.</p>"
+             "<p>En las observaciones se unieron las palabras cortadas y se separaron las pegadas de la planilla; puede quedar alguna. La columna <code>RUBRO</code> es la partida y la subpartida de la NALADISA (de 1993 para las listas del Acuerdo y de 2022 para la de México): está para ubicar el producto y no es parte de las listas.</p>"
+             "<p>La <b>tabla de 2022</b> es la del <a href=\"https://sidof.segob.gob.mx/notas/5662644\">Diario Oficial de la Federación del 26/08/2022</a>. No se encontró en ese diario una tabla posterior para este Acuerdo. "
+             "En 35 renglones que siguen en el siguiente, la observación se juntó en uno solo.</p>"
+             "<p>Los apéndices 1 y 2 del régimen de origen (productos originarios por ser producidos y requisitos específicos) y las listas de 1983, 1986 y 1988 están solo en el original. "
+             "Los decretos de Paraguay son los que informa la ALADI; para el Sexto, el Octavo y el Décimo Protocolo dice que no tiene información.</p>"),
+    dict(
         carpeta="sgpc", sigla="Ley N° 2.323/2003", nombre="SGPC", socio="Otros participantes",
         titulo_linea="Del Acuerdo de 1988 a la Ronda de São Paulo", titulo_disp="Disposiciones principales", barra_vigencia=False,
         leyenda="El Acuerdo rige desde 1989 · el Protocolo de la Ronda de São Paulo todavía no rige",
@@ -1538,6 +1602,7 @@ def portada():
                 ("egipto", "Egipto", "MERCOSUR–Egipto", "Texto del Tratado en español y las listas de desgravación con la categoría de Paraguay.", "Texto y listas"),
                 ("taiwan", "Taiwán", "Paraguay–Taiwán", "Texto, las ocho Decisiones del Comité Conjunto y el arancel de cada producto.", "Completo"),
                 ("sacu", "SACU", "MERCOSUR–Unión Aduanera de África del Sur", "Texto, 7 anexos y la preferencia de cada producto entre Paraguay y la SACU.", "Texto y preferencias"),
+                ("aapr38", "AAP.R N° 38", "Paraguay–México", "Texto, régimen de origen, prórrogas y la preferencia de cada producto entre Paraguay y México.", "Texto y preferencias"),
                 ("sgpc", "SGPC", "Sistema Global de Preferencias Comerciales", "El acuerdo entre países en desarrollo, el Protocolo de la Ronda de São Paulo (firmado en 2010, todavía sin vigencia) y sus ocho listas.", "Texto y listas")]
     cards = "".join(f'<a class="card" href="{c}/"><div class="n">{n}</div><h3>{t}</h3><p>{d}</p><span class="est">{s}</span></a>'
                     for c, n, t, d, s in tarjetas)
@@ -1782,7 +1847,7 @@ def main():
             a |= {k: con_cifras(a[k], c) for k in ("disposiciones", "productos", "nota_busca", "como")}
         (DOCS / a["carpeta"] / "index.html").write_text(pagina(a), encoding="utf-8")
     (DOCS / "index.html").write_text(portada(), encoding="utf-8")
-    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace55", "ace64", "ace18", "ace13", "ace74", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "sgpc", "sgp"]]
+    urls = [URL] + [f"{URL}{c}/" for c in ["ace72", "ace35", "ace58", "ace36", "ace59", "ace62", "ace54", "ace55", "ace64", "ace18", "ace13", "ace74", "ace76", "sacu", "taiwan", "egipto", "israel", "palestina", "india", "efta", "ue", "singapur", "aapr38", "sgpc", "sgp"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n", encoding="utf-8")
