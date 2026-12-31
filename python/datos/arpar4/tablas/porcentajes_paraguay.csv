@@ -1,13 +1,13 @@
-﻿PAIS,PARAGUAY_RECIBE_PCT,PARAGUAY_OTORGA_PCT,PRODUCTOS_QUE_EXCEPTUA,NOTA_DE_LA_ALADI
-Argentina,48,8,480,
-Bolivia,24,24,1911,
-Brasil,48,8,305,
-Chile,34,12,821,
-Colombia,34,12,957,
-Cuba,34,12,960,
-Ecuador,24,20,1920,
-México,48,8,480,
-Panamá,34,12,960,
-Perú,15,12,1195,"La planilla de Paraguay dice: ""Preferencia no aplicable a Perú"""
-Uruguay,34,12,960,
-Venezuela,34,12,816,
+﻿PAIS,PARAGUAY_RECIBE_PCT,PARAGUAY_OTORGA_PCT,PRODUCTOS_QUE_EXCEPTUA,PRODUCTOS_QUE_EXCEPTUA_SEGUN_FICHA_2026,APLICACION_SEGUN_FICHA_2026,NOTA_DE_LA_ALADI
+Argentina,48,8,480,480,"Si es mayor que la de otro acuerdo de la ALADI (AR.PAR N° 4, artículo 4)",
+Bolivia,24,24,1911,1911,"No se aplica (ACE 36, artículo 2)",
+Brasil,48,8,305,305,"Si es mayor que la de otro acuerdo de la ALADI (AR.PAR N° 4, artículo 4)",
+Chile,34,12,821,821,"No se aplica (ACE 35, artículo 50)",
+Colombia,34,12,957,959,Solo si es mayor que la del ACE 59 o del ACE 72 (artículo 3 de cada uno),
+Cuba,34,12,960,960,"Si es mayor que la de otro acuerdo de la ALADI (AR.PAR N° 4, artículo 4)",
+Ecuador,24,20,1920,1920,Solo si es mayor que la del ACE 59 (artículo 3),
+México,48,8,480,480,"Si es mayor que la de otro acuerdo de la ALADI (AR.PAR N° 4, artículo 4)",
+Panamá,34,12,960,960,"Si es mayor que la de otro acuerdo de la ALADI (AR.PAR N° 4, artículo 4)",
+Perú,15,12,1195,1200,No se aplica (Perú no incorporó el Segundo Protocolo),"La planilla de Paraguay dice: ""Preferencia no aplicable a Perú"""
+Uruguay,34,12,960,960,"Si es mayor que la de otro acuerdo de la ALADI (AR.PAR N° 4, artículo 4)",
+Venezuela,34,12,816,816,Solo si es mayor que la del ACE 59 (artículo 3),
