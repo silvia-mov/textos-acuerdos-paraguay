@@ -718,7 +718,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
              "<p>La franja de precios es un sistema de la Comunidad Andina que suma un derecho o hace una rebaja al arancel de algunos productos agropecuarios según su precio de referencia, que cambia cada quincena. Los productos salen de la <a href=\"https://mesadeservicios.aduana.gob.ec/arancel/\">consulta de arancel de la aduana de Ecuador</a> y los valores, de las <a href=\"https://www.comunidadandina.org/franja-de-precios/\">circulares de la Comunidad Andina</a> (consultadas el 26/12/2026); la tabla trae el enlace a cada una. El arancel total es el general y no descuenta las preferencias de este Acuerdo. Hay datos de todas las quincenas desde agosto de 2012, menos la segunda de julio de 2020 (circular 608), que no se encontró en el sitio. En 182 circulares la tabla está escaneada: los valores se leyeron de la imagen, con doble control, y la columna LECTURA lo indica. En las circulares 579 (primera quincena de mayo de 2019, los 13 productos), 581 (trigo, primera de junio de 2019) y 667 (aceites de soya y de palma), el comunicado y la resolución del mismo PDF traen precios distintos; la tabla usa los del comunicado.</p>"),
     dict(
         carpeta="ace62", sigla="ALADI/AAP.CE/62", nombre="MERCOSUR–Cuba", socio="Cuba", titulo_linea="De la firma a las preferencias completas",
-        uso=uso.seccion("CU", "Cuba", 2011, texto_extra=" La serie empieza en 2011. Son montos chicos: un solo envío puede cambiar mucho el porcentaje de un año a otro."),
+        uso=uso.seccion("CU", "Cuba", 2011, texto_extra=" La serie empieza en 2011. Un solo envío puede cambiar mucho el porcentaje de un año a otro."),
         titulo="ACE 62 MERCOSUR–Cuba: texto completo, anexos y preferencias de Paraguay",
         descripcion="El ACE 62 (MERCOSUR–Cuba) ordenado y buscable: texto del Acuerdo, ocho anexos, cinco actas de rectificación y la preferencia de cada producto entre Paraguay y Cuba.",
         h1="El acuerdo del MERCOSUR con <em>Cuba</em>, completo y en un solo lugar",
@@ -733,12 +733,12 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["NALADISA 1996", "P
                ("24/02/2009", "Entra en vigor entre Paraguay y Cuba (Decreto N° 1.570/2009).", True),
                ("01/01/2011", "Terminan los cronogramas del Anexo III: las preferencias con cronograma 1 quedan en el 100%.", False)],
         disposiciones=[
-            ("60%", "de insumos de otros países, como máximo", "Si el proceso no cambia de partida, los materiales de terceros países pueden llegar al 60% del valor FOB del producto. Para los demás países el tope es 50%.", "Anexo IV, artículo 4, inciso d)"),
+            ("60%", "de insumos de otros países, como máximo", "Vale para Paraguay cuando el proceso no cambia de partida: los materiales de terceros países (valor CIF) pueden llegar al 60% del valor FOB del producto. Para los demás países el tope es 50%. No se aplica a los vehículos, chasis y carrocerías de las partidas 8701 a 8707, que deben cumplir un mínimo de contenido regional calculado sobre el valor ex fábrica. Si las Partes acuerdan un requisito específico para un producto, rige ese requisito.", "Anexo IV, artículo 4, incisos d), f) y g)"),
             ("Puerto fluvial", "también sirve para calcular el origen", "Para Paraguay, el valor CIF de los insumos se puede medir en un puerto marítimo o fluvial de cualquiera de las Partes Signatarias.", "Anexo IV, artículo 5"),
             ("50%", "para el ensamblaje o montaje, desde 2011", "Paraguay y Cuba tuvieron un tope más alto al principio: 60% hasta 2008 y 55% en 2009 y 2010. Argentina, Brasil y Uruguay tuvieron 50% desde el inicio.", "Anexo IV, artículo 4, inciso e)"),
             ("67", "productos de la lista de Cuba sin preferencia para Paraguay", "Están marcados con la letra «E»: por ejemplo, azúcar de caña, café tostado, mostaza, helados y cigarrillos.", "Anexo II y Anexo III, inciso k)")],
         productos=BUSCA.format(texto="La preferencia es la parte del arancel que se descuenta: con 100%, no se paga arancel. Se muestra el nivel final, que rige desde 2011 como máximo, y debajo el cronograma. "
-                               "Los códigos son de la NALADISA 2002, la nomenclatura del Acuerdo, y no siempre coinciden con la NCM actual. Muchas descripciones son cortas, como «Los demás»: conviene buscar por código.", ej="carne, 0201, soja, tabaco, papel"),
+                               "Los códigos son de la NALADISA 2002, la nomenclatura del Acuerdo, y no siempre coinciden con la NCM actual. Muchas descripciones son cortas, como «Los demás»: conviene buscar por código. Si las dos listas nombran distinto el mismo código, se muestran los dos textos.", ej="carne, 0201, soja, tabaco, papel"),
         script="""<script>
 const lado = (c, f, o) => {
   if (!c) return '<span class="chica">No está en la lista</span>';
@@ -749,7 +749,7 @@ const lado = (c, f, o) => {
 };
 window.PRODUCTOS = {archivo: "preferencias.json",
   columnas: ["Código", "Producto", "Cuba da a Paraguay", "Paraguay da a Cuba"],
-  fila: r => [r[0], esc(r[1]), lado(r[2], r[3], r[4]), lado(r[5], r[6], r[7])]};
+  fila: r => { const [c, p] = r[1].split(" // "); return [r[0], p ? `${esc(c)}<br><span class="chica">(lista de Cuba)</span><br>${esc(p)}<br><span class="chica">(lista de Paraguay)</span>` : esc(c), lado(r[2], r[3], r[4]), lado(r[5], r[6], r[7])]; }};
 </script>""",
         ejemplo="Por ejemplo: salvaguardia, certificado de origen, Comisión Administradora, denuncia",
         grupos=["Acuerdo", "Anexos", "Actas de Rectificación", "Norma de Paraguay"],
@@ -760,8 +760,8 @@ window.PRODUCTOS = {archivo: "preferencias.json",
                    ("Anexo II: lo que Cuba otorga a cada país del MERCOSUR (2.720 productos)", "tablas/anexo_ii_cuba_otorga_al_mercosur"),
                    ("Anexo III: los 70 cronogramas, con la preferencia de cada año", "tablas/cronogramas_anexo_iii")],
         como='<p>El texto es el del <b>Acuerdo Rectificado</b> que publica la <a href="https://www2.aladi.org/nsfaladi/textacdos.nsf/4d5c18e55622e1040325749000756112/f85abd0d9bde5004032578af005a1727?OpenDocument">ALADI</a>, '
-             "su depositaria. Los PDF ya traen el texto: no hizo falta OCR. Las actas se copiaron de su ficha en la ALADI.</p>"
-             "<p>Las tablas salen de leer los cuadros de los Anexos I y II con un programa. La columna de preferencia final se calculó con los cronogramas del Anexo III.</p>"
+             "su depositaria. Los PDF ya traen el texto: no hizo falta OCR. Las actas se copiaron de su ficha en la ALADI. El <b>Decreto N° 1.570/2009</b> está escaneado en el <a href=\"https://decretos.presidencia.gov.py/\">portal de decretos de la Presidencia</a>: se transcribió mirando la imagen y se comparó con dos lecturas con OCR.</p>"
+             "<p>Las tablas salen de leer los cuadros de los Anexos I y II con un programa. La columna de preferencia final se calculó con los cronogramas del Anexo III. En 40 de los 868 productos que están en las dos listas, Cuba y Paraguay describen distinto el mismo código: la tabla conserva los dos textos y dice de qué lista es cada uno. En el Anexo I, la columna ACLARACION señala los cinco ítems de juguetes que comparten un cupo de Argentina, corregido por el Acta de Rectificación N° 1.</p>"
              "<p><b>Control:</b> la cantidad de productos con preferencia coincide con la <a href=\"https://www2.aladi.org/SitioALADI/documentos/FichasDescriptivasAcuerdos/FD_AAP.CE_62_Argentina_Brasil_Cuba_Paraguay_Uruguay.pdf\">ficha descriptiva</a> "
              "de la ALADI para los cuatro países, en los dos sentidos. La preferencia de Paraguay y Cuba se comparó además, producto por producto, con el consolidado de preferencias de la ALADI (2023). Hay dos diferencias:</p>"
              "<ul><li><b>4818.30.00</b> (manteles y servilletas), lo que da Paraguay: el Anexo I dice solo «2», sin la letra del cronograma. Todos los cronogramas 2 terminan en 90%, pero la ALADI registra 2%. Aquí queda sin definir.</li>"
