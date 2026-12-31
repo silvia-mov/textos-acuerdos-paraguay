@@ -39,7 +39,7 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
 - Excel: encabezados DCE6E7, resaltado F2DDE1, títulos 3C6E71.
 - Textos de introducción (`.lead`) y títulos al **ancho completo** del contenido (sin `max-width` propio; pedido 23/12).
 - Línea de tiempo horizontal a escala real, una fila por país, y tabla plegable con todas las fechas.
-- Gráficos en Datawrapper (`docs/datawrapper_ids.json`, `python/graficos_datawrapper.py`). En la nube la clave la pone
+- Gráficos en Datawrapper (`docs/datawrapper_ids.json`, `python/graficos_datawrapper.py`; uno por acuerdo: `python/graficos_acuerdos.py --subir <acuerdo>` y después `paginas.py`). En la nube la clave la pone
   el proxy; revisar con `GET https://api.datawrapper.de/v3/charts/<id>/export/png`. Nunca pedir ni pegar claves.
 
 ## Qué hay y cómo se arma

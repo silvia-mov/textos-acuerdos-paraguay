@@ -269,7 +269,7 @@ def pagina(a):
 {a.get("uso", "")}
 {f'<p class="note">{uso.NOTA}</p>' if a.get("uso") else ""}
 {a.get("despues_uso", "")}
-{a.get("aranceles", "")}
+{grafico(a["carpeta"])}{a.get("aranceles", "")}
 {a.get("productos", "")}
 {titulos}
 <h2>Buscá en el texto</h2>
@@ -425,11 +425,23 @@ ARANCELES_CHILE_BASE = """<h2>El arancel de Chile para los demás países</h2>
 ARANCELES_CHILE = ARANCELES_CHILE_BASE + "\n" + aranceles.competidores("chile", "Chile")
 
 
-def dw(cid, titulo, alto=480, nota=""):
+GRAFICOS = json.loads((Path(__file__).resolve().parent / "datos" / "graficos_acuerdos.json").read_text(encoding="utf-8"))
+
+
+def grafico(carpeta):
+    """Gráfico de la página, si el acuerdo tiene uno (los arma python/graficos_acuerdos.py)."""
+    g = GRAFICOS.get(carpeta)
+    if not g:
+        return ""
+    datos = f'Datos: <a href="tablas/grafico_{carpeta}.csv" download>CSV</a> · <a href="tablas/grafico_{carpeta}.xlsx" download>Excel</a>.'
+    return f"<h2>{g['seccion']}</h2>\n" + dw(g["id"], html.escape(g["titulo"]), g["alto"], datos, g["alternativo"]) + "\n"
+
+
+def dw(cid, titulo, alto=480, nota="", alternativo="Gráfico interactivo"):
     """Gráfico de Datawrapper: interactivo, con alto automático y modo oscuro sincronizado (tema.js)."""
     pie = f'<p class="note">{nota}</p>' if nota else ""
     return (f'<div class="card"><iframe class="dw-embed" data-dw="https://datawrapper.dwcdn.net/{cid}/" title="{titulo} (gráfico interactivo)" '
-            f'aria-label="Gráfico interactivo" src="https://datawrapper.dwcdn.net/{cid}/" scrolling="no" frameborder="0" '
+            f'aria-label="{html.escape(alternativo)}" src="https://datawrapper.dwcdn.net/{cid}/" scrolling="no" frameborder="0" '
             f'style="width:0;min-width:100% !important;border:none;" height="{alto}" loading="lazy"></iframe>{pie}</div>')
 
 
@@ -1858,6 +1870,14 @@ def kpi_ace72():
     p.write_text(h, encoding="utf-8")
 
 
+def grafico_ace72():
+    p = DOCS / "ace72" / "index.html"
+    h = p.read_text(encoding="utf-8")
+    h = re.sub(r"<!-- grafico -->.*?<!-- /grafico -->\n\n", "", h, flags=re.S)
+    i = h.index("<h2>Disposiciones especiales para Paraguay")
+    p.write_text(h[:i] + "<!-- grafico -->\n" + grafico("ace72") + "<!-- /grafico -->\n\n" + h[i:], encoding="utf-8")
+
+
 def uso_ace72():
     p = DOCS / "ace72" / "index.html"
     h = p.read_text(encoding="utf-8")
@@ -2024,6 +2044,7 @@ def main():
     kpi_ace72()
     linea_ace72()
     uso_ace72()
+    grafico_ace72()
     bilaterales_ace72()
     aranceles_ace72()
     contingentes_ace72()

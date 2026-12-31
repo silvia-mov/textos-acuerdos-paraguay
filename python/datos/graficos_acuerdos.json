@@ -1,0 +1,128 @@
+{
+ "aapr38": {
+  "id": "7PUVY",
+  "seccion": "Cuánta preferencia se dan México y Paraguay",
+  "titulo": "México le da 100% a Paraguay en 63% de los productos de su lista; Paraguay a México, en 12% de la suya",
+  "alternativo": "México le da 100% a Paraguay en 63% de los productos de su lista; Paraguay a México, en 12% de la suya. % de los productos de cada lista según su preferencia (3.125 productos en la de México y 1.536 en la de Paraguay).",
+  "alto": 330
+ },
+ "ace35": {
+  "id": "YcPGX",
+  "seccion": "Cuánto tardó el libre comercio con Chile",
+  "titulo": "Con Chile, el calendario general llegó a 100% en 2004; el trigo y la harina de trigo fueron los últimos, en 2015",
+  "alternativo": "Con Chile, el calendario general llegó a 100% en 2004; el trigo y la harina de trigo fueron los últimos, en 2015. Preferencia (% de rebaja del arancel) por año, según el grupo de productos.",
+  "alto": 440
+ },
+ "ace36": {
+  "id": "TBB24",
+  "seccion": "Cuánto tardó el libre comercio con Bolivia",
+  "titulo": "Con Bolivia, casi todo llegó a 100% en 2006; los productos del Anexo 6 fueron los últimos, en 2014",
+  "alternativo": "Con Bolivia, casi todo llegó a 100% en 2006; los productos del Anexo 6 fueron los últimos, en 2014. Preferencia (% de rebaja del arancel) por año, según el grupo de productos.",
+  "alto": 440
+ },
+ "ace59": {
+  "id": "rRlTX",
+  "seccion": "Cuánto tardó el libre comercio con Ecuador y Venezuela",
+  "titulo": "Con Ecuador y Venezuela, el gran salto a 100% fue entre 2013 y 2018; Ecuador le abrió a Paraguay 89% de los productos",
+  "alternativo": "Con Ecuador y Venezuela, el gran salto a 100% fue entre 2013 y 2018; Ecuador le abrió a Paraguay 89% de los productos. % de los 6.524 productos de cada lista (NALADISA 1996) con 100% de preferencia cada año, según los cronogramas del Acuerdo.",
+  "alto": 440
+ },
+ "ace62": {
+  "id": "EoNEq",
+  "seccion": "Cuánta preferencia se dan Cuba y Paraguay",
+  "titulo": "Cuba le da 100% a Paraguay en 80% de los productos de su lista; Paraguay a Cuba, en 90% de la suya",
+  "alternativo": "Cuba le da 100% a Paraguay en 80% de los productos de su lista; Paraguay a Cuba, en 90% de la suya. % de los productos de cada lista según su preferencia final (2.720 en la de Cuba y 1.241 en la de Paraguay).",
+  "alto": 330
+ },
+ "ace72": {
+  "id": "A3VvR",
+  "seccion": "Cuánta preferencia se dan Colombia y Paraguay",
+  "titulo": "Con Colombia, más de nueve de cada diez productos tienen 100% de preferencia en los dos sentidos",
+  "alternativo": "Con Colombia, más de nueve de cada diez productos tienen 100% de preferencia en los dos sentidos. % de los 6.524 productos (NALADISA 1996) según la preferencia que tienen hoy: 96,5% con 100% al entrar a Colombia y 96,3% al entrar a Paraguay.",
+  "alto": 330
+ },
+ "ace74": {
+  "id": "Ivd6F",
+  "seccion": "Cuánto tardó la apertura del sector automotor",
+  "titulo": "En el sector automotor, Brasil abrió todo en 2020; Paraguay abrió 72% de los productos y completó en 2023",
+  "alternativo": "En el sector automotor, Brasil abrió todo en 2020; Paraguay abrió 72% de los productos y completó en 2023. % de los 734 productos automotores del ACE 74 con 100% de preferencia cada año.",
+  "alto": 440
+ },
+ "aram3": {
+  "id": "GoaAv",
+  "seccion": "Cuántos productos abre cada país",
+  "titulo": "Brasil tiene la lista más larga para Paraguay: 1.378 productos, más que los otros once países juntos",
+  "alternativo": "Brasil tiene la lista más larga para Paraguay: 1.378 productos, más que los otros once países juntos. Cantidad de productos en la lista de cada país. Es una preferencia en un solo sentido: Paraguay no da nada a cambio.",
+  "alto": 440
+ },
+ "arpar4": {
+  "id": "ACByN",
+  "seccion": "Cuánto recibe y cuánto da Paraguay",
+  "titulo": "En la Preferencia Arancelaria Regional, Paraguay recibe más de lo que da con todos los países menos Bolivia",
+  "alternativo": "En la Preferencia Arancelaria Regional, Paraguay recibe más de lo que da con todos los países menos Bolivia. Rebaja del arancel en %, por país, para los productos que cada país no exceptúa.",
+  "alto": 470
+ },
+ "efta": {
+  "id": "GimCf",
+  "seccion": "Cuánto tardaría la apertura del MERCOSUR",
+  "titulo": "Con la EFTA, el MERCOSUR abriría 26% de los productos el primer día y 93% al cabo de 15 años",
+  "alternativo": "Con la EFTA, el MERCOSUR abriría 26% de los productos el primer día y 93% al cabo de 15 años. % de los 10.504 productos de la lista del MERCOSUR libres de arancel, según los años desde que el Tratado entra en vigor en cada país (año 0).",
+  "alto": 440
+ },
+ "egipto": {
+  "id": "vFUor",
+  "seccion": "Cuánto tardó el libre comercio con Egipto",
+  "titulo": "Con Egipto, casi todo quedó libre en 2026: 97% de los productos que entran a Egipto y 99% de los que entran a Paraguay",
+  "alternativo": "Con Egipto, casi todo quedó libre en 2026: 97% de los productos que entran a Egipto y 99% de los que entran a Paraguay. % de los productos de cada lista con 100% de preferencia al 31 de diciembre de cada año (5.452 en la lista de Egipto y 9.810 en la del MERCOSUR).",
+  "alto": 440
+ },
+ "india": {
+  "id": "5VD34",
+  "seccion": "Cuánta preferencia se dan India y el MERCOSUR",
+  "titulo": "India da sobre todo 20% de rebaja (75% de su lista) y el MERCOSUR, 10% (87% de la suya)",
+  "alternativo": "India da sobre todo 20% de rebaja (75% de su lista) y el MERCOSUR, 10% (87% de la suya). % de los productos de cada lista según su preferencia (450 productos en la de India y 452 en la del MERCOSUR).",
+  "alto": 330
+ },
+ "israel": {
+  "id": "12cgD",
+  "seccion": "Cuánto tardó el libre comercio con Israel",
+  "titulo": "Israel le abrió a Paraguay 84% de los productos el primer día; Paraguay abrió 25% y completó su calendario en 2019",
+  "alternativo": "Israel le abrió a Paraguay 84% de los productos el primer día; Paraguay abrió 25% y completó su calendario en 2019. % de los productos de cada lista con 100% de preferencia cada año (8.000 en la lista de Israel y 9.424 en la del MERCOSUR).",
+  "alto": 440
+ },
+ "sacu": {
+  "id": "66us4",
+  "seccion": "Cuánta preferencia se dan la SACU y Paraguay",
+  "titulo": "La SACU le da 100% a Paraguay en 44% de los productos de su lista; Paraguay a la SACU, en 73% de la suya",
+  "alternativo": "La SACU le da 100% a Paraguay en 44% de los productos de su lista; Paraguay a la SACU, en 73% de la suya. % de los productos de cada lista según su preferencia (1.064 productos en la de la SACU y 1.052 en la del MERCOSUR).",
+  "alto": 330
+ },
+ "sgpc": {
+  "id": "XsAig",
+  "seccion": "Cuánta preferencia da el MERCOSUR en el SGPC",
+  "titulo": "En el SGPC, el MERCOSUR da rebajas de 10% a 100%; la más común es de 30%",
+  "alternativo": "En el SGPC, el MERCOSUR da rebajas de 10% a 100%; la más común es de 30%. Cantidad de productos de la lista vigente del MERCOSUR según su preferencia (128 productos en total).",
+  "alto": 440
+ },
+ "singapur": {
+  "id": "iCq9o",
+  "seccion": "Cuánto tarda la apertura con Singapur",
+  "titulo": "Singapur abrió todo el primer día; Paraguay abre 26% de los productos en 2026 y llega a 96% en 2041",
+  "alternativo": "Singapur abrió todo el primer día; Paraguay abre 26% de los productos en 2026 y llega a 96% en 2041. % de los productos de cada lista libres de arancel cada año, según el calendario del Tratado (10.813 en la lista de Singapur y 10.255 en la del MERCOSUR).",
+  "alto": 440
+ },
+ "taiwan": {
+  "id": "ILN5o",
+  "seccion": "Cómo creció la lista de productos",
+  "titulo": "Con Taiwán, la lista creció con cada decisión: Taiwán ya incluyó 121 productos y Paraguay, 32",
+  "alternativo": "Con Taiwán, la lista creció con cada decisión: Taiwán ya incluyó 121 productos y Paraguay, 32. Cantidad acumulada de productos incluidos en el acuerdo, por año.",
+  "alto": 440
+ },
+ "ue": {
+  "id": "hVIVq",
+  "seccion": "Cuánto tarda la apertura con la Unión Europea",
+  "titulo": "La Unión Europea abre 54% de sus productos desde el primer año; el MERCOSUR empieza con 11% y llega a 91% en 2041",
+  "alternativo": "La Unión Europea abre 54% de sus productos desde el primer año; el MERCOSUR empieza con 11% y llega a 91% en 2041. % de los productos de cada cronograma libres de arancel cada año, según el calendario del Acuerdo (9.376 líneas de la Unión Europea y 10.030 del MERCOSUR).",
+  "alto": 440
+ }
+}
