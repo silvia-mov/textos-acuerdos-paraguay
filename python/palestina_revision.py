@@ -1,10 +1,12 @@
 """Arma docs/palestina: Tratado de Libre Comercio MERCOSUR–Palestina, traducción al español que publica el Ministerio de Economía
 y Finanzas de Uruguay (PDF escaneado, leído dos veces con OCR y revisado sobre la imagen), y las listas de concesiones en inglés que
 publica Siscomex (Brasil). Los datos están en python/datos/palestina (ver revision_comun.py).
-Las condiciones de cada producto se escriben igual que en el tratado con Israel: se usan las mismas funciones.
+Las condiciones de cada producto se escriben igual que en el tratado con Israel: se usan las mismas funciones. También la partida y la
+subpartida en español (datos/israel/partidas_es_sa2002.csv, completada con
+datos/palestina/partidas_es_sa2002.csv): las dos listas tienen los mismos códigos que las de Israel.
 Uso: python python/palestina_revision.py"""
 from csv_a_excel import convertir
-from israel_revision import categoria, condicion
+from israel_revision import categoria, condicion, rubro
 from revision_comun import RAIZ, aplicar, guardar_preferencias, leer
 
 TABLAS = RAIZ / "docs" / "palestina" / "tablas"
@@ -13,12 +15,15 @@ TABLAS = RAIZ / "docs" / "palestina" / "tablas"
 def revisar():
     aplicar("palestina")
     filas = []
+    partidas = {r.CODIGO: r.DESCRIPCION for pais in ("israel", "palestina") for r in leer(RAIZ / "python" / "datos" / pais / "partidas_es_sa2002.csv").itertuples()}
     for da_paraguay, nombre in ((0, "anexo_II_concesiones_de_palestina"), (1, "anexo_I_concesiones_del_mercosur")):
         d = leer(TABLAS / f"{nombre}.csv")
         d["CATEGORIA_PARAGUAY"] = d.TARIFF_REDUCTION_CATEGORY.map(categoria)
         assert set(d.CATEGORIA_PARAGUAY) <= set("ABCDE")
         # el Tratado no rige para Paraguay: los aumentos de cupo van en presente
         d["CONDICION_PARAGUAY_ES"] = [condicion(s, r).replace("que subió", "que sube") for s, r in zip(d.SPECIFIED_CONDITIONS, d.REMARKS)]
+        d["RUBRO_ES"] = [rubro(partidas, c) for c in d.CUSTOMS_HEADING]
+        assert d.RUBRO_ES.ne("").all()
         d.to_csv(TABLAS / f"{nombre}.csv", index=False, encoding="utf-8-sig")
         convertir(TABLAS / f"{nombre}.csv")
         print(nombre, d.CATEGORIA_PARAGUAY.value_counts().to_dict(), d.CONDICION_PARAGUAY_ES.ne("").sum())
@@ -28,8 +33,8 @@ def revisar():
             d[propia].to_csv(p, index=False, encoding="utf-8-sig")
             convertir(p)
             print("propias de Paraguay:", propia.sum())
-        filas += [[f"{c[:4]}.{c[4:6]}.{c[6:]}", x, da_paraguay, k, o]
-                  for c, x, k, o in zip(d.CUSTOMS_HEADING, d.DESCRIPTION, d.CATEGORIA_PARAGUAY, d.CONDICION_PARAGUAY_ES)]
+        filas += [[f"{c[:4]}.{c[4:6]}.{c[6:]}", f"{es} › {x}", da_paraguay, k, o]
+                  for c, es, x, k, o in zip(d.CUSTOMS_HEADING, d.RUBRO_ES, d.DESCRIPTION, d.CATEGORIA_PARAGUAY, d.CONDICION_PARAGUAY_ES)]
     guardar_preferencias("palestina", filas)
 
 

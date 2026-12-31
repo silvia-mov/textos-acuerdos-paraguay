@@ -1,0 +1,377 @@
+﻿CODIGO,DESCRIPCION,FUENTE
+010290,Los demás,NALADISA 2002
+01039,Los demás,NALADISA 2002
+010391,De peso inferior a 50 kg,NALADISA 2002
+010392,De peso superior o igual a 50 kg,NALADISA 2002
+01059,Los demás,NALADISA 2002
+010592,Gallos y gallinas de peso inferior o igual a 2.000 g,NALADISA 2002
+010593,Gallos y gallinas de peso superior a 2.000 g,NALADISA 2002
+010599,Los demás,NALADISA 2002
+0203,"Carne de animales de la especie porcina, fresca, refrigerada o congelada",NALADISA 2002
+02031,Fresca o refrigerada,NALADISA 2002
+020311,En canales o medias canales,NALADISA 2002
+020312,"Piernas, paletas, y sus trozos, sin deshuesar",NALADISA 2002
+020319,Las demás,NALADISA 2002
+02032,Congelada,NALADISA 2002
+020321,En canales o medias canales,NALADISA 2002
+020322,"Piernas, paletas, y sus trozos, sin deshuesar",NALADISA 2002
+020329,Las demás,NALADISA 2002
+020410,"Canales o medias canales de cordero, frescas o refrigeradas",NALADISA 2002
+02042,"Las demás carnes de animales de la especie ovina, frescas o refrigeradas",NALADISA 2002
+020421,En canales o medias canales,NALADISA 2002
+020422,Los demás cortes (trozos) sin deshuesar,NALADISA 2002
+020423,Deshuesadas,NALADISA 2002
+020443,Deshuesadas,NALADISA 2002
+020450,Carne de animales de la especie caprina,NALADISA 2002
+0205,"Carne de animales de las especies caballar, asnal o mular, fresca, refrigerada o congelada",NALADISA 2002
+020500,"Carne de animales de las especies caballar, asnal o mular, fresca, refrigerada o congelada",NALADISA 2002
+020630,"De la especie porcina, frescos o refrigerados",NALADISA 2002
+02064,"De la especie porcina, congelados",NALADISA 2002
+020641,Hígados,NALADISA 2002
+020649,Los demás,NALADISA 2002
+020680,"Los demás, frescos o refrigerados",NALADISA 2002
+0207,"Carne y despojos comestibles, de aves de la partida 01.05, frescos, refrigerados o congelados",NALADISA 2002
+02071,De gallo o gallina,NALADISA 2002
+020711,"Sin trocear, frescos o refrigerados",NALADISA 2002
+020712,"Sin trocear, congelados",NALADISA 2002
+020713,"Trozos y despojos, frescos o refrigerados",NALADISA 2002
+020714,"Trozos y despojos, congelados",NALADISA 2002
+02072,De pavo (gallipavo),NALADISA 2002
+020724,"Sin trocear, frescos o refrigerados",NALADISA 2002
+020725,"Sin trocear, congelados",NALADISA 2002
+020726,"Trozos y despojos, frescos o refrigerados",NALADISA 2002
+020727,"Trozos y despojos, congelados",NALADISA 2002
+02073,"De pato, ganso o pintada",NALADISA 2002
+020732,"Sin trocear, frescos o refrigerados",NALADISA 2002
+020733,"Sin trocear, congelados",NALADISA 2002
+020734,"Hígados grasos, frescos o refrigerados",NALADISA 2002
+020735,"Los demás, frescos o refrigerados",NALADISA 2002
+020736,"Los demás, congelados",NALADISA 2002
+0208,"Las demás carnes y despojos comestibles, frescos, refrigerados o congelados",NALADISA 2002
+020810,De conejo o liebre,NALADISA 2002
+020820,Ancas (patas) de rana,NALADISA 2002
+020830,De primates,NALADISA 2002
+020840,"De ballenas, delfines y marsopas (mamíferos del orden Cetáceos); de manatíes y dugones o dugongos (mamíferos del orden Sirenios)",NALADISA 2002
+020850,De reptiles (incluidas las serpientes y tortugas de mar),NALADISA 2002
+020890,Los demás,NALADISA 2002
+02101,Carne de la especie porcina,NALADISA 2002
+021011,"Jamones, paletas, y sus trozos, sin deshuesar",NALADISA 2002
+021012,Tocino entreverado de panza (panceta) y sus trozos,NALADISA 2002
+021019,Las demás,NALADISA 2002
+021091,De primates,NALADISA 2002
+021092,"De ballenas, delfines y marsopas (mamíferos del orden Cetáceos); de manatíes y dugones o dugongos (mamíferos del orden Sirenios)",NALADISA 2002
+021093,De reptiles (incluidas las serpientes y tortugas de mar),NALADISA 2002
+03021,"Salmónidos, excepto los hígados, huevas y lechas",NALADISA 2002
+030211,"Truchas (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache y Oncorhynchus chrysogaster)",NALADISA 2002
+030212,"Salmones del Pacífico (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou y Oncorhynchus rhodurus), salmones del Atlántico (Salmo salar) y salmones del Danubio (Hucho hucho)",NALADISA 2002
+030219,Los demás,NALADISA 2002
+03022,"Pescados planos (Pleuronéctidos, Bótidos, Cynoglósidos, Soleidos, Escoftálmidos y Citáridos), excepto los hígados, huevas y lechas",NALADISA 2002
+030221,"Halibut (fletán) (Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis)",NALADISA 2002
+030222,Sollas (Pleuronectes platessa),NALADISA 2002
+030223,Lenguados (Solea spp.),NALADISA 2002
+030229,Los demás,NALADISA 2002
+030240,"Arenques (Clupea harengus, Clupea pallasii), excepto los hígados, huevas y lechas",NALADISA 2002
+030250,"Bacalaos (Gadus morhua, Gadus ogac, Gadus macrocephalus), excepto los hígados, huevas y lechas",NALADISA 2002
+030261,"Sardinas (Sardina pilchardus, Sardinops spp.), sardinelas (Sardinella spp.) y espadines (Sprattus sprattus)",NALADISA 2002
+030262,Eglefinos (Melanogrammus aeglefinus),NALADISA 2002
+030263,Carboneros (Pollachius virens),NALADISA 2002
+030264,"Caballas (Scomber scombrus, Scomber australasicus, Scomber japonicus)",NALADISA 2002
+030265,Escualos,NALADISA 2002
+030266,Anguilas (Anguilla spp.),NALADISA 2002
+030321,"Truchas (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache y Oncorhynchus chrysogaster)",NALADISA 2002
+03033,"Pescados planos (Pleuronéctidos, Bótidos, Cynoglósidos, Soleidos, Escoftálmidos y Citáridos), excepto los hígados, huevas y lechas",NALADISA 2002
+030331,"Halibut (fletán) (Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis)",NALADISA 2002
+030332,Sollas (Pleuronectes platessa),NALADISA 2002
+030333,Lenguados (Solea spp.),NALADISA 2002
+030339,Los demás,NALADISA 2002
+030377,"Róbalos (Dicentrarchus labrax, Dicentrarchus punctatus)",NALADISA 2002
+030510,"Harina, polvo y «pellets» de pescado, aptos para la alimentación humana",NALADISA 2002
+03054,"Pescado ahumado, incluidos los filetes",NALADISA 2002
+030541,"Salmones del Pacífico (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou y Oncorhynchus rhodurus), salmones del Atlántico (Salmo salar) y salmones del Danubio (Hucho hucho)",NALADISA 2002
+030542,"Arenques (Clupea harengus, Clupea pallasii)",NALADISA 2002
+030549,Los demás,NALADISA 2002
+030623,"Camarones, langostinos y demás Decápodos natantia",NALADISA 2002
+030741,"Vivos, frescos o refrigerados",NALADISA 2002
+03075,Pulpos (Octopus spp.),NALADISA 2002
+030751,"Vivos, frescos o refrigerados",NALADISA 2002
+030759,Los demás,NALADISA 2002
+04022,"En polvo, gránulos o demás formas sólidas, con un contenido de materias grasas superior al 1,5 % en peso",NALADISA 2002
+040221,Sin adición de azúcar ni otro edulcorante,NALADISA 2002
+040229,Las demás,NALADISA 2002
+040490,Los demás,NALADISA 2002
+040520,Pastas lácteas para untar,NALADISA 2002
+040590,Las demás,NALADISA 2002
+040640,Queso de pasta azul,NALADISA 2002
+0408,"Huevos de ave sin cáscara (cascarón) y yemas de huevo, frescos, secos, cocidos en agua o vapor, moldeados, congelados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante",NALADISA 2002
+04081,Yemas de huevo,NALADISA 2002
+040811,Secas,NALADISA 2002
+040819,Las demás,NALADISA 2002
+04089,Los demás,NALADISA 2002
+040891,Secos,NALADISA 2002
+040899,Los demás,NALADISA 2002
+060220,"Árboles, arbustos y matas, de frutas o de otros frutos comestibles, incluso injertados",NALADISA 2002
+060230,"Rododendros y azaleas, incluso injertados",NALADISA 2002
+060240,"Rosales, incluso injertados",NALADISA 2002
+060390,Los demás,NALADISA 2002
+060410,Musgos y líquenes,NALADISA 2002
+0701,Papas (patatas) frescas o refrigeradas,NALADISA 2002
+070110,Para siembra,NALADISA 2002
+070190,Las demás,NALADISA 2002
+0702,Tomates frescos o refrigerados,NALADISA 2002
+070200,Tomates frescos o refrigerados,NALADISA 2002
+0703,"Cebollas, chalotes, ajos, puerros y demás hortalizas (incluso «silvestres») aliáceas, frescos o refrigerados",NALADISA 2002
+070310,Cebollas y chalotes,NALADISA 2002
+070320,Ajos,NALADISA 2002
+070390,Puerros y demás hortalizas (incluso «silvestres») aliáceas,NALADISA 2002
+0704,"Coles, incluidos los repollos, coliflores, coles rizadas, colinabos y productos comestibles similares del género Brassica, frescos o refrigerados",NALADISA 2002
+070410,Coliflores y brécoles («broccoli»),NALADISA 2002
+070420,Coles (repollitos) de Bruselas,NALADISA 2002
+070490,Los demás,NALADISA 2002
+07051,Lechugas,NALADISA 2002
+070511,Repolladas,NALADISA 2002
+070519,Las demás,NALADISA 2002
+070529,Las demás,NALADISA 2002
+0706,"Zanahorias, nabos, remolachas para ensalada, salsifíes, apionabos, rábanos y raíces comestibles similares, frescos o refrigerados",NALADISA 2002
+070610,Zanahorias y nabos,NALADISA 2002
+070690,Los demás,NALADISA 2002
+0707,"Pepinos y pepinillos, frescos o refrigerados",NALADISA 2002
+070700,"Pepinos y pepinillos, frescos o refrigerados",NALADISA 2002
+0708,"Hortalizas (incluso «silvestres») de vaina, aunque estén desvainadas, frescas o refrigeradas",NALADISA 2002
+070810,"Arvejas (chícharos, guisantes) (Pisum sativum)",NALADISA 2002
+070820,"Porotos (frijoles, fréjoles, alubias, judías) (Vigna spp., Phaseolus spp.)",NALADISA 2002
+070890,Las demás,NALADISA 2002
+070910,Alcachofas (alcauciles),NALADISA 2002
+070920,Espárragos,NALADISA 2002
+070930,Berenjenas,NALADISA 2002
+070940,"Apio, excepto el apionabo",NALADISA 2002
+07095,Hongos y trufas,NALADISA 2002
+070951,Hongos del género Agaricus,NALADISA 2002
+070952,Trufas,NALADISA 2002
+070959,Los demás,NALADISA 2002
+070960,Frutos de los géneros Capsicum o Pimenta,NALADISA 2002
+070970,Espinacas (incluida la de Nueva Zelanda) y armuelles,NALADISA 2002
+0710,"Hortalizas (incluso «silvestres»), aunque estén cocidas en agua o vapor, congeladas",NALADISA 2002
+071010,Papas (patatas),NALADISA 2002
+07102,"Hortalizas (incluso «silvestres») de vaina, incluso desvainadas",NALADISA 2002
+071021,"Arvejas (chícharos, guisantes) (Pisum sativum)",NALADISA 2002
+071022,"Porotos (frijoles, fréjoles, alubias, judías) (Vigna spp., Phaseolus spp.)",NALADISA 2002
+071029,Las demás,NALADISA 2002
+071030,Espinacas (incluida la de Nueva Zelanda) y armuelles,NALADISA 2002
+071040,Maíz dulce,NALADISA 2002
+071080,Las demás hortalizas (incluso «silvestres»),NALADISA 2002
+071090,Mezclas de hortalizas (incluso «silvestres»),NALADISA 2002
+0711,"Hortalizas (incluso «silvestres») conservadas provisionalmente (por ejemplo: con gas sulfuroso o con agua salada, sulfurosa o adicionada de otras sustancias para asegurar dicha conservación), pero todavía impropias para consumo inmediato",NALADISA 2002
+071120,Aceitunas,NALADISA 2002
+071130,Alcaparras,NALADISA 2002
+071140,Pepinos y pepinillos,NALADISA 2002
+07115,Hongos y trufas,NALADISA 2002
+071151,Hongos del género Agaricus,NALADISA 2002
+071159,Los demás,NALADISA 2002
+071190,Las demás hortalizas (incluso «silvestres»); mezclas de hortalizas (incluso «silvestres»),NALADISA 2002
+071220,Cebollas,NALADISA 2002
+071232,Orejas de Judas (Auricularia spp.),NALADISA 2002
+071233,Hongos gelatinosos (Tremella spp.),NALADISA 2002
+071420,"Batatas (camotes, boniatos)",NALADISA 2002
+071490,Los demás,NALADISA 2002
+080119,Los demás,NALADISA 2002
+08021,Almendras,NALADISA 2002
+080211,Con cáscara,NALADISA 2002
+080212,Sin cáscara,NALADISA 2002
+080221,Con cáscara,NALADISA 2002
+08023,Nueces de nogal,NALADISA 2002
+080231,Con cáscara,NALADISA 2002
+080232,Sin cáscara,NALADISA 2002
+080240,Castañas (Castanea spp.),NALADISA 2002
+080290,Los demás,NALADISA 2002
+080410,Dátiles,NALADISA 2002
+080420,Higos,NALADISA 2002
+080440,Paltas (aguacates),NALADISA 2002
+080540,Toronjas o pomelos,NALADISA 2002
+080590,Los demás,NALADISA 2002
+0806,"Uvas, frescas o secas, incluidas las pasas",NALADISA 2002
+080610,Frescas,NALADISA 2002
+080620,"Secas, incluidas las pasas",NALADISA 2002
+080719,Los demás,NALADISA 2002
+080820,Peras y membrillos,NALADISA 2002
+0809,"Damascos (chabacanos, albaricoques), cerezas, duraznos (melocotones) (incluidos los griñones y nectarinas), ciruelas y endrinas, frescos",NALADISA 2002
+080910,"Damascos (chabacanos, albaricoques)",NALADISA 2002
+080920,Cerezas,NALADISA 2002
+080930,"Duraznos (melocotones), incluidos los griñones y nectarinas",NALADISA 2002
+080940,Ciruelas y endrinas,NALADISA 2002
+0810,"Las demás frutas u otros frutos, frescos",NALADISA 2002
+081010,Frutillas (fresas),NALADISA 2002
+081020,"Frambuesas, zarzamoras, moras y moras-frambuesa",NALADISA 2002
+081030,"Grosellas, incluido el casis",NALADISA 2002
+081040,"Arándanos rojos, mirtilos y demás frutos del género Vaccinium",NALADISA 2002
+081050,Kiwis,NALADISA 2002
+081060,Duriones,NALADISA 2002
+081090,Los demás,NALADISA 2002
+081110,Frutillas (fresas),NALADISA 2002
+081190,Los demás,NALADISA 2002
+0812,"Frutas y otros frutos, conservados provisionalmente (por ejemplo: con gas sulfuroso o con agua salada, sulfurosa o adicionada de otras sustancias para dicha conservación), pero todavía impropios para consumo inmediato",NALADISA 2002
+081210,Cerezas,NALADISA 2002
+081290,Los demás,NALADISA 2002
+0813,"Frutas y otros frutos, secos, excepto los de las partidas 08.01 a 08.06; mezclas de frutas u otros frutos, secos, o de frutos de cáscara de este Capítulo",NALADISA 2002
+081310,"Damascos (chabacanos, albaricoques)",NALADISA 2002
+081320,Ciruelas,NALADISA 2002
+081330,Manzanas,NALADISA 2002
+081340,Las demás frutas u otros frutos,NALADISA 2002
+081350,"Mezclas de frutas u otros frutos, secos, o de frutos de cáscara de este Capítulo",NALADISA 2002
+0814,"Cortezas de agrios (cítricos), melones o sandías, frescas, congeladas, secas o presentadas en agua salada, sulfurosa o adicionada de otras sustancias para su conservación provisional",NALADISA 2002
+081400,"Cortezas de agrios (cítricos), melones o sandías, frescas, congeladas, secas o presentadas en agua salada, sulfurosa o adicionada de otras sustancias para su conservación provisional",NALADISA 2002
+090412,Triturada o pulverizada,NALADISA 2002
+090420,"Frutos de los géneros Capsicum o Pimenta, secos, triturados o pulverizados",NALADISA 2002
+0905,Vainilla,NALADISA 2002
+090500,Vainilla,NALADISA 2002
+0907,"Clavo (frutos, clavillos y pedúnculos)",NALADISA 2002
+090700,"Clavo (frutos, clavillos y pedúnculos)",NALADISA 2002
+0908,"Nuez moscada, macis, amomos y cardamomos",NALADISA 2002
+090810,Nuez moscada,NALADISA 2002
+090820,Macis,NALADISA 2002
+090830,Amomos y cardamomos,NALADISA 2002
+0909,"Semillas de anís, badiana, hinojo, cilantro, comino o alcaravea; bayas de enebro",NALADISA 2002
+090910,Semillas de anís o de badiana,NALADISA 2002
+090920,Semillas de cilantro,NALADISA 2002
+090930,Semillas de comino,NALADISA 2002
+090940,Semillas de alcaravea,NALADISA 2002
+090950,Semillas de hinojo; bayas de enebro,NALADISA 2002
+091010,Jengibre,NALADISA 2002
+091030,Cúrcuma,NALADISA 2002
+091040,Tomillo; hojas de laurel,NALADISA 2002
+091050,«Curry»,NALADISA 2002
+091091,Mezclas previstas en la Nota 1 b) de este Capítulo,NALADISA 2002
+100820,Mijo,NALADISA 2002
+100830,Alpiste,NALADISA 2002
+110210,Harina de centeno,NALADISA 2002
+110412,De avena,NALADISA 2002
+110422,De avena,NALADISA 2002
+110520,"Copos, gránulos y «pellets»",NALADISA 2002
+1106,"Harina, sémola y polvo de las hortalizas (incluso «silvestres») de la partida 07.13, de sagú o de las raíces o tubérculos de la partida 07.14 o de los productos del Capítulo 8",NALADISA 2002
+110610,De las hortalizas (incluso «silvestres») de la partida 07.13,NALADISA 2002
+110620,De sagú o de las raíces o tubérculos de la partida 07.14,NALADISA 2002
+110630,De los productos del Capítulo 8,NALADISA 2002
+110811,Almidón de trigo,NALADISA 2002
+110812,Almidón de maíz,NALADISA 2002
+110813,Fécula de papa (patata),NALADISA 2002
+110819,Los demás almidones y féculas,NALADISA 2002
+110820,Inulina,NALADISA 2002
+1202,"Maníes (cacahuates, cacahuetes) sin tostar ni cocer de otro modo, incluso sin cáscara o quebrantados",NALADISA 2002
+120210,Con cáscara,NALADISA 2002
+120220,"Sin cáscara, incluso quebrantados",NALADISA 2002
+120760,Semilla de cártamo,NALADISA 2002
+12079,Los demás,NALADISA 2002
+120791,Semilla de amapola (adormidera),NALADISA 2002
+120799,Los demás,NALADISA 2002
+120991,Semillas de hortalizas (incluso «silvestres»),NALADISA 2002
+121230,"Huesos (carozos) y almendras de damasco (chabacano, albaricoque), de durazno (melocotón) (incluidos los griñones y nectarinas) o de ciruela",NALADISA 2002
+121291,Remolacha azucarera,NALADISA 2002
+1301,"Goma laca; gomas, resinas, gomorresinas y oleorresinas (por ejemplo: bálsamos), naturales",NALADISA 2002
+130110,Goma laca,NALADISA 2002
+130120,Goma arábiga,NALADISA 2002
+130190,Los demás,NALADISA 2002
+130231,Agar-agar,NALADISA 2002
+130232,"Mucílagos y espesativos de la algarroba o de su semilla o de las semillas de guar, incluso modificados",NALADISA 2002
+1501,"Grasa de cerdo (incluida la manteca de cerdo) y grasa de ave, excepto las de las partidas 02.09 ó 15.03",NALADISA 2002
+1509,"Aceite de oliva y sus fracciones, incluso refinado, pero sin modificar químicamente",NALADISA 2002
+150910,Virgen,NALADISA 2002
+150990,Los demás,NALADISA 2002
+1510,"Los demás aceites y sus fracciones obtenidos exclusivamente de aceituna, incluso refinados, pero sin modificar químicamente, y mezclas de estos aceites o fracciones con los aceites o fracciones de la partida 15.09",NALADISA 2002
+151000,"Los demás aceites y sus fracciones obtenidos exclusivamente de aceituna, incluso refinados, pero sin modificar químicamente, y mezclas de estos aceites o fracciones con los aceites o fracciones de la partida 15.09",NALADISA 2002
+15149,Los demás,NALADISA 2002
+151491,Aceites en bruto,NALADISA 2002
+151499,Los demás,NALADISA 2002
+1517,"Margarina; mezclas o preparaciones alimenticias de grasas o aceites, animales o vegetales, o de fracciones de diferentes grasas o aceites, de este Capítulo, excepto las grasas y aceites alimenticios y sus fracciones, de la partida 15.16",NALADISA 2002
+151710,"Margarina, excepto la margarina líquida",NALADISA 2002
+151790,Las demás,NALADISA 2002
+1601,"Embutidos y productos similares de carne, despojos o sangre; preparaciones alimenticias a base de estos productos",NALADISA 2002
+160100,"Embutidos y productos similares de carne, despojos o sangre; preparaciones alimenticias a base de estos productos",NALADISA 2002
+160210,Preparaciones homogeneizadas,NALADISA 2002
+160220,De hígado de cualquier animal,NALADISA 2002
+16023,De aves de la partida 01.05,NALADISA 2002
+160231,De pavo (gallipavo),NALADISA 2002
+160232,De gallo o gallina,NALADISA 2002
+160239,Las demás,NALADISA 2002
+16024,De la especie porcina,NALADISA 2002
+160241,Jamones y trozos de jamón,NALADISA 2002
+160242,Paletas y trozos de paleta,NALADISA 2002
+160249,"Las demás, incluidas las mezclas",NALADISA 2002
+160290,"Las demás, incluidas las preparaciones de sangre de cualquier animal",NALADISA 2002
+170410,"Chicles y demás gomas de mascar, incluso recubiertos de azúcar",NALADISA 2002
+190430,Trigo bulgur,NALADISA 2002
+190490,Los demás,NALADISA 2002
+190510,Pan crujiente llamado «Knäckebrot»,NALADISA 2002
+2001,"Hortalizas (incluso «silvestres»), frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados en vinagre o en ácido acético",NALADISA 2002
+200110,Pepinos y pepinillos,NALADISA 2002
+200190,Los demás,NALADISA 2002
+2002,Tomates preparados o conservados (excepto en vinagre o en ácido acético),NALADISA 2002
+200210,Tomates enteros o en trozos,NALADISA 2002
+200290,Los demás,NALADISA 2002
+2003,"Hongos y trufas, preparados o conservados (excepto en vinagre o en ácido acético)",NALADISA 2002
+200310,Hongos del género Agaricus,NALADISA 2002
+200320,Trufas,NALADISA 2002
+200390,Los demás,NALADISA 2002
+2004,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), congeladas, excepto los productos de la partida 20.06",NALADISA 2002
+200410,Papas (patatas),NALADISA 2002
+200490,Las demás hortalizas y las mezclas de hortalizas,NALADISA 2002
+200510,Hortalizas homogeneizadas,NALADISA 2002
+200520,Papas (patatas),NALADISA 2002
+200540,"Arvejas (chícharos, guisantes) (Pisum sativum)",NALADISA 2002
+200559,Los demás,NALADISA 2002
+200560,Espárragos,NALADISA 2002
+200570,Aceitunas,NALADISA 2002
+200580,Maíz dulce (Zea mays var. saccharata),NALADISA 2002
+2006,"Hortalizas (incluso «silvestres»), frutas u otros frutos o sus cortezas y demás partes de plantas, confitados con azúcar (almibarados, glaseados o escarchados)",NALADISA 2002
+200710,Preparaciones homogeneizadas,NALADISA 2002
+200791,De agrios (cítricos),NALADISA 2002
+200820,Piñas (ananás),NALADISA 2002
+200850,"Damascos (chabacanos, albaricoques)",NALADISA 2002
+200880,Frutillas (fresas),NALADISA 2002
+200892,Mezclas,NALADISA 2002
+200912,"Sin congelar, de valor Brix inferior o igual a 20",NALADISA 2002
+200921,De valor Brix inferior o igual a 20,NALADISA 2002
+200931,De valor Brix inferior o igual a 20,NALADISA 2002
+200950,Jugo de tomate,NALADISA 2002
+20096,Jugo de uva (incluido el mosto),NALADISA 2002
+200961,De valor Brix inferior o igual a 30,NALADISA 2002
+200969,Los demás,NALADISA 2002
+200971,De valor Brix inferior o igual a 20,NALADISA 2002
+200990,Mezclas de jugos,NALADISA 2002
+210230,Polvos de levantar preparados,NALADISA 2002
+210320,«Ketchup» y demás salsas de tomate,NALADISA 2002
+210330,Harina de mostaza y mostaza preparada,NALADISA 2002
+210410,"Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados",NALADISA 2002
+2105,"Helados, incluso con cacao",NALADISA 2002
+210500,"Helados, incluso con cacao",NALADISA 2002
+210610,Concentrados de proteínas y sustancias proteicas texturadas,NALADISA 2002
+2204,"Vino de uvas frescas, incluso encabezado; mosto de uva, excepto el de la partida 20.09",NALADISA 2002
+220410,Vino espumoso,NALADISA 2002
+22042,Los demás vinos; mosto de uva en el que la fermentación se ha impedido o cortado añadiendo alcohol,NALADISA 2002
+220421,En recipientes con capacidad inferior o igual a 2 l,NALADISA 2002
+220429,Los demás,NALADISA 2002
+220430,Los demás mostos de uva,NALADISA 2002
+2205,Vermut y demás vinos de uvas frescas preparados con plantas o sustancias aromáticas,NALADISA 2002
+220510,En recipientes con capacidad inferior o igual a 2 l,NALADISA 2002
+220590,Los demás,NALADISA 2002
+2206,"Las demás bebidas fermentadas (por ejemplo: sidra, perada, aguamiel); mezclas de bebidas fermentadas y mezclas de bebidas fermentadas y bebidas no alcohólicas, no expresadas ni comprendidas en otra parte",NALADISA 2002
+220820,Aguardiente de vino o de orujo de uvas,NALADISA 2002
+220830,Whisky,NALADISA 2002
+220850,«Gin» y ginebra,NALADISA 2002
+220860,Vodka,NALADISA 2002
+2209,Vinagre y sucedáneos del vinagre obtenidos a partir del ácido acético,NALADISA 2002
+230641,Con bajo contenido de ácido erúcico,NALADISA 2002
+230670,De germen de maíz,NALADISA 2002
+230690,Los demás,NALADISA 2002
+2716,Energía eléctrica (partida discrecional),NALADISA 2002
+271600,Energía eléctrica (partida discrecional),NALADISA 2002
+290723,"4,4'-Isopropilidendifenol (bisfenol A, difenilolpropano) y sus sales",NALADISA 2002
+3502,"Albúminas (incluidos los concentrados de varias proteínas del lactosuero, con un contenido de proteínas del lactosuero superior al 80 % en peso, calculado sobre materia seca), albuminatos y demás derivados de las albúminas",NALADISA 2002
+35021,Ovoalbúmina,NALADISA 2002
+350211,Seca,NALADISA 2002
+350219,Las demás,NALADISA 2002
+350220,"Lactoalbúmina, incluidos los concentrados de dos o más proteínas del lactosuero",NALADISA 2002
+350290,Los demás,NALADISA 2002
+610130,De fibras sintéticas o artificiales,NALADISA 2002
+610230,De fibras sintéticas o artificiales,NALADISA 2002
+760820,De aleaciones de aluminio,NALADISA 2002
+847330,Partes y accesorios de máquinas de la partida 84.71,NALADISA 2002
+87049,"Los demás, con motor de émbolo (pistón), de encendido por chispa",NALADISA 2002

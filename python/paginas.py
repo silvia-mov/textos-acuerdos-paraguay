@@ -1165,11 +1165,13 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
                     "y los cupos y condiciones previstos solo para Paraguay.",
         h1="El tratado del MERCOSUR con <em>Palestina</em>, completo y en un solo lugar",
         lead="El texto del Tratado de Libre Comercio, en la traducción al español que publica Uruguay, y las listas de concesiones de ambas partes. "
-             "Rige entre Brasil y Palestina. Para Paraguay todavía no: no encontré una ley que lo apruebe (búsqueda del 24/12/2026).",
+             "Rige entre Brasil y Palestina. Para Paraguay todavía no: no encontré una ley que lo apruebe (búsqueda del 30/12/2026 en el sistema del Congreso).",
         kpis=[("20/12/2011", "firmado en Montevideo"), ("Pendiente", "la entrada en vigor para Paraguay"),
               ("20", "líneas en las que Palestina prevé para Paraguay un cupo o una condición propia (carne bovina, aceites, tortas de soja y girasol, miel, entre otras)")],
-        linea=[("16/12/2010", "Firma del Acuerdo Marco de Comercio y Cooperación Económica.", False),
+        linea=[("16/12/2010", "Firma en Foz de Iguazú del Acuerdo Marco de Comercio y Cooperación Económica, antecedente del Tratado.", False),
                ("20/12/2011", "Firma del Tratado en Montevideo.", False),
+               ("06/12/2017", "El Congreso paraguayo sanciona la ley que aprueba el Acuerdo Marco de 2010.", True),
+               ("05/01/2018", "Se promulga la Ley N° 6.021 (publicada el 16/01/2018), que aprueba el Acuerdo Marco, no el Tratado de Libre Comercio.", True),
                ("30/04/2024", "Palestina deposita su ratificación en Paraguay, el depositario.", False),
                ("03/07/2024", "Brasil deposita su ratificación en Paraguay.", False),
                ("09/08/2024", "Entra en vigor entre Brasil y Palestina.", False),
@@ -1178,10 +1180,12 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
             ("País por país", "cómo entra en vigor", "Rige entre dos países 30 días después de que el depositario informe que recibió sus ratificaciones, si una es la de Palestina. Para los demás, 30 días después de avisar que recibió la suya.", "Capítulo XIII, Artículo 5"),
             ("Depósito", "Paraguay guarda el Tratado", "El Gobierno de Paraguay es el depositario: recibe las ratificaciones y comunica la entrada en vigor y los retiros.", "Capítulo XIII, Artículo 6"),
             ("60%", "regla de origen más flexible para Paraguay", "Si el producto no cambia de partida, los materiales no originarios pueden llegar al 60% del precio ex-fábrica en Paraguay (50% para los demás).", "Capítulo IV, Artículo 5, párrafo 1 b)"),
+            ("10%", "tolerancia en el cambio de partida", "Solo en el comercio de Paraguay y de Uruguay con Palestina se admite hasta 10% de materiales que no cambian de partida (no en textiles, capítulos 50 a 63).", "Capítulo IV, Artículo 5, párrafos 2 y 3"),
+            ("Sin litoral", "cómo se valoran los materiales importados", "Para los países sin costa, como Paraguay, el valor CIF de los materiales de otros países se toma en el primer puerto marítimo o fluvial de otra Parte Signataria por el que entraron.", "Capítulo IV, Artículo 1"),
             ("600 t", "cupo de carne bovina para Paraguay", "Palestina prevé para Paraguay un cupo de 600 toneladas libres de arancel en carne bovina. La lista le pone requisitos kosher.", "Anexo II del Capítulo III, líneas 02011090, 02012090 y 02013090"),
             ("Inglés", "el texto que prevalece", "El Tratado se firmó en inglés. Si hay dudas con las traducciones al árabe, español o portugués, prevalece el inglés.", "Capítulo XIII, Artículo 9")],
         productos=BUSCA.format(texto="Lo que prevé el Tratado para cada producto cuando rija para Paraguay. La categoría dice en cuántas etapas se elimina el arancel: la primera, al entrar en vigor, y las demás, cada 1 de enero. La E tiene una condición propia. "
-                               "Las listas siguen la nomenclatura de 2002 y están en inglés: conviene buscar por código.", ej="0201, 1507, 2304, honey, soya"),
+                               "Las listas siguen la nomenclatura de 2002 y están en inglés: se muestra la partida y la subpartida en español y, al final, la descripción original.", ej="0201, 1507, 2304, miel, soja"),
         script=(CATEGORIAS % ("Condición propia", "Palestina", "Palestina")).replace("Se eliminó", "Se elimina"),
         ejemplo="Por ejemplo: certificado de origen, salvaguardia, ratificación, arbitraje",
         grupos=["Tratado", "Listas de concesiones"],
@@ -1190,17 +1194,20 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
                    ("Anexo II: lista de concesiones de Palestina (8.000 líneas, en inglés)", "tablas/anexo_II_concesiones_de_palestina")],
         nota_docs="Los PDF son escaneados: el texto se leyó dos veces con OCR y las diferencias se resolvieron mirando la imagen. Las erratas del original se dejaron como están. Ante cualquier duda, vale el original.",
         nota_pdf='El texto en inglés y las planillas de las listas están en <a href="https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-palestina">Siscomex (Brasil)</a>.',
-        fuente_pie="Ministerio de Economía y Finanzas de Uruguay (texto en español); Siscomex, Brasil (listas en inglés); fechas: Cancillería de Brasil y Decreto N° 12.432/2025",
+        fuente_pie="Ministerio de Economía y Finanzas de Uruguay (texto en español); Siscomex, Brasil (listas en inglés); fechas: Cancillería de Brasil y Decreto N° 12.432/2025; Ley N° 6.021: Congreso de Paraguay (SILpy)",
         como="<p>El texto es la traducción del inglés, hecha en Buenos Aires en febrero de 2012, que publica el "
              "<a href=\"https://www.gub.uy/ministerio-economia-finanzas/politicas-y-gestion/convenios/tlc-mercosur-palestina\">Ministerio de Economía y Finanzas de Uruguay</a>. "
              "Una nota de los traductores quedó dentro del texto: el Capítulo III dice «no se encuentra en la versión en portugués».</p>"
              "<p><b>Control:</b> las 112 páginas escaneadas se leyeron dos veces con OCR. Donde las lecturas no coincidían se miró la imagen, y la numeración, los plazos y los porcentajes se compararon, capítulo por capítulo, con el original en inglés que publica Brasil.</p>"
              "<p>Las <b>listas de concesiones</b> (Anexos I y II del Capítulo III) solo las encontré en inglés, en las <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-palestina\">planillas de Siscomex</a>. "
              "La categoría y las condiciones de Paraguay en español son una lectura de esta página; vale el texto en inglés de las columnas originales. "
-             "La lista de Palestina es igual, código por código, a la de Israel en su tratado con el MERCOSUR.</p>"
+             "La lista de Palestina es igual, código por código, a la de Israel en su tratado con el MERCOSUR. "
+             "La partida y la subpartida en español (columna <code>RUBRO_ES</code>) salen de la NCM de julio de 2004 y, en las que esa copia no trae, de la NALADISA 2002: las dos siguen la misma nomenclatura de 2002. Están para ubicar el producto y no son parte de la lista.</p>"
              "<p><b>Vigencia:</b> las fechas de los depósitos son de la <a href=\"https://agenciagov.ebc.com.br/noticias/202407/entrada-em-vigor-entre-brasil-e-palestina-do-acordo-de-livre-comercio-mercosul-palestina\">Cancillería de Brasil</a>, "
              "y la de entrada en vigor, del <a href=\"https://www2.camara.leg.br/legin/fed/decret/2025/decreto-12432-11-abril-2025-797319-acordo-pe.pdf\">Decreto N° 12.432</a>. "
-             "Siscomex lo da como pendiente en los demás socios del MERCOSUR. Busqué una ley paraguaya en la web y en Justia Paraguay y no la encontré; no pude revisar el sistema del Congreso (SILpy) ni la BACN.</p>"),
+             "<a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-palestina\">Siscomex</a> pone otra fecha, 11/04/2025, que es la del decreto, y lo da como pendiente en los demás socios del MERCOSUR.</p>"
+             "<p><b>En Paraguay:</b> en el sistema del Congreso (SILpy), el único proyecto de ley sobre Palestina que encontré el 30/12/2026 es el del <a href=\"https://silpy.congreso.gov.py/web/expediente/4956\">Acuerdo Marco de 2010</a>, que terminó en la "
+             "<a href=\"https://silpy.congreso.gov.py/web/descarga/ley-138934\">Ley N° 6.021</a>. No encontré allí el Tratado de Libre Comercio. No pude revisar la BACN ni la lista de tratados de la Cancillería.</p>"),
     dict(
         carpeta="india", sigla="Ley N° 3.317/2007", nombre="MERCOSUR–India", socio="India", titulo_linea="Del Acuerdo Marco al Protocolo Adicional",
         uso=uso.seccion("IN", "India", 2011, texto_extra=" El Acuerdo rige desde el 1/6/2009; los datos de la DNIT empiezan en 2011."),
