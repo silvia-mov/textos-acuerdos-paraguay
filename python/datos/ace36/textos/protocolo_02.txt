@@ -36,23 +36,20 @@ ANEXO
 
 
 
-NALADISA                DESCRIPCION                                REQUISITO
+NALADISA | DESCRIPCIÓN | REQUISITO
 
-85.17      Aparatos eléctricos de telefonía o Deben cumplir con el requisito de
-           telegrafía con hilos, incluidos los aparatos origen previsto en el Artículo 3º,
-           de telecomunicación por             corriente inciso 6) y el siguiente proceso
-           portadora.                                    productivo: montaje como mínimo
-                                                         del 80% de las placas de circuito
-           Excepto las siguientes mercaderías:           impreso, por producto; montaje y
-                                                         soldadura de todos los componentes
-           Del ítem 8517.40.00:                          en la placa de circuito impreso; de
-                                                         las partes eléctricas y mecánicas
-           - Aparatos de facsímil.                       totalmente desagregadas a nivel
-           - Equipamientos terminales o repetidores básico          de    componentes      e
-           sobre líneas de fibras ópticas, con integración de las placas de circuito
-           capacidad de transmisión superior a 140 impreso y en las partes eléctricas y
-           Mbits/s.                                      mecánicas en la formación del
-           - Multiplexadores por división de tiempo, producto final.
+85.17 | Aparatos eléctricos de telefonía o telegrafía con hilos, incluidos los aparatos de telecomunicación por corriente portadora. | Deben cumplir con el requisito de origen previsto en el Artículo 3º, inciso 6) y el siguiente proceso productivo: montaje como mínimo del 80% de las placas de circuito impreso, por producto; montaje y soldadura de todos los componentes en la placa de circuito impreso; de las partes eléctricas y mecánicas totalmente desagregadas a nivel básico de componentes e integración de las placas de circuito impreso y en las partes eléctricas y mecánicas en la formación del producto final.
+
+           Excepto las siguientes mercaderías:
+
+           Del ítem 8517.40.00:
+
+           - Aparatos de facsímil.
+           - Equipamientos terminales o repetidores
+           sobre líneas de fibras ópticas, con
+           capacidad de transmisión superior a 140
+           Mbits/s.
+           - Multiplexadores por división de tiempo,
            numéricos (“digitales”), síncronos con
            velocidad de transmisión superior o igual
            a 155 Mbits/s.
@@ -60,26 +57,21 @@ NALADISA                DESCRIPCION                                REQUISITO
            Del ítem 8517.81.00:
 
            - Aparatos de control y mando de redes
-           (TMN - Telecomunication Management
+           (TMN - Telecommunication Management
            Network)
 
-85.25      Aparatos emisores de radiotelefonía, Idem.
-           radiotelegrafía, de radiodifusión o de
-           televisión, incluso con un aparato
-           receptor o un aparato de grabación o de
-           reproducción de sonido, incorporados;
-           cámaras de televisión.
+85.25 | Aparatos emisores de radiotelefonía, radiotelegrafía, de radiodifusión o de televisión, incluso con un aparato receptor o un aparato de grabación o de reproducción de sonido, incorporados; cámaras de televisión. | Idem.
 
            Excepto las siguientes mercaderías:
 
-           Del ítem 8525.20.00
+           Del ítem 8525.20.00:
 
            - De telecomunicaciones por satélite:
 
            -- Para estación principal terrena fija, sin
            conjunto antena reflector.
 
-           -- Para estaciones VSAT (Very Small
+           -- Para estaciones VSAT (“Very Small
            Aperture Terminal”), sin conjunto antena
            reflector.
                - De telefonía celular:
@@ -91,15 +83,11 @@ NALADISA                DESCRIPCION                                REQUISITO
                - Del tipo modulador-demodulador (“radio-
                modem”).
 
-8527.90.00     Exclusivamente receptores personales de Idem.
-               radiomensajes de frecuencia inferior a
-               150 Mhz.
+8527.90.00 | Exclusivamente receptores personales de radiomensajes de frecuencia inferior a 150 MHz. | Idem.
 
-8529.90.00     Exclusivamente de aparatos de las Idem.
-               subpartidas 8525.10 u 8525.20, excepto
-               gabinetes y bastidores.
+8529.90.00 | Exclusivamente de aparatos de las subpartidas 8525.10 u 8525.20, excepto gabinetes y bastidores. | Idem.
 
-8543.80.00     Excepto las siguientes mercaderías:         Idem.
+8543.80.00 | Excepto las siguientes mercaderías: | Idem.
 
                - Amplificadores de radiofrecuencia:
 
@@ -119,15 +107,15 @@ NALADISA                DESCRIPCION                                REQUISITO
  01 – Básico
 
 
-  NALADISA                                      DESCRIPCION
+  NALADISA                                      DESCRIPCIÓN
 
  8470.50.00     Exclusivamente electrónicas.
  8471.20.00     Exclusivamente las siguientes mercaderías:
 
-                - De peso superior a 10 kg. o que funcionen solamente con fuente externa de
+                - De peso superior a 10 kg o que funcionen solamente con fuente externa de
                 energía.
 
-                - De peso inferior a 2,5 kg. con teclado alfanumérico de por lo menos 70
+                - De peso inferior a 2,5 kg con teclado alfanumérico de por lo menos 70
                 teclas y con una pantalla (“display”) de área superior a 140 cm2 e inferior a
                 560 cm2, capaces de funcionar sin fuente externa de energía.
 
@@ -190,7 +178,7 @@ NALADISA                DESCRIPCION                                REQUISITO
              fluorescente, con velocidad de hasta 4,5 m/s y paso de 1,4 mm.
 
 8471.93.00   Excepto las siguientes mercaderías:
-             - Unidades de disco magnéticos.
+             - Unidades de discos magnéticos.
 
              - Unidades de discos para lectura o grabaciones de datos por medios ópticos.
 
@@ -244,8 +232,8 @@ NALADISA                DESCRIPCION                                REQUISITO
 8473.40.00   Excepto las siguientes mercaderías:
 
              - Circuitos impresos con componentes eléctricos o electrónicos montados.
-             - De distribuidores (dispensadores) automáticos de billetes de banco, inclui-
-             dos los que puedan efectuar otras operaciones bancarias.
+             - De distribuidores (dispensadores) automáticos de billetes de banco, incluidos
+             los que puedan efectuar otras operaciones bancarias.
 
              - De máquinas del tipo de las usadas en cajas de banco, con dispositivo para
              autenticar.
@@ -258,7 +246,7 @@ NALADISA                DESCRIPCION                                REQUISITO
 
 8537.10.00   Exclusivamente controladores numéricos computarizados (CNC).
 
-8540.30.00   Exclusivamente tubos catódicos de unidades de salida por vídeo (“monitores”)
+8540.30.00   Exclusivamente tubos catódicos de unidades de salida por video (“monitores”)
              de la subpartida 8471.92, monocromáticos, con diagonal de pantalla superior
              o igual a 35,56 cm (14 pulgadas).
 
@@ -294,8 +282,7 @@ NALADISA                DESCRIPCION                                REQUISITO
 
              - Reguladores de voltaje electrónicos.
 
-             - Controladores electrónicos del tipo de los utilizados en vehículos automó-
-             viles.
+             - Controladores electrónicos del tipo de los utilizados en vehículos automóviles.
 
              - Los demás instrumentos y aparatos para la regulación o el control de
              magnitudes no eléctricas.
@@ -330,20 +317,20 @@ C.   Integración de las placas de circuito impreso y de las partes eléctricas 
      en un mismo cuerpo o gabinete de unidades de discos magnéticos, ópticos y
      fuente de alimentación.
 
-02   - Microcomputadoras portátiles de peso inferior o igual a 10 kg., capaces de
+02   - Microcomputadoras portátiles de peso inferior o igual a 10 kg, capaces de
      funcionar sin fuente de energía externa (ítem 8471.20.00), excepto las
      siguientes mercaderías:
 
      -- De peso inferior a 750 g, sin teclado incorporado, con reconocimiento de
      escritura, entrada de datos y de comandos a través de una pantalla (“display”)
-     de área inferior a 280 cm2 (PDA “Personal Digital Assistent”).
+     de área inferior a 280 cm2 (PDA “Personal Digital Assistant”).
 
      -- De peso inferior a 350 g, con teclado alfanumérico de por lo menos 70
      teclas y con una pantalla (“display”) de área inferior a 140 cm2 (“Palmtop”).
 
 A.   Montaje y soldadura de todos los componentes en las placas de circuito
      impreso que implementan las funciones de procesamiento y memoria, las
-     controladoras de periféricos para teclado, vídeo y unidades de disco
+     controladoras de periféricos para teclado, vídeo y unidades de discos
      magnéticos duros y las interfases de comunicación en serie y paralela
      acumulativamente.
 
@@ -363,7 +350,7 @@ C.   Integración de las placas de circuito impreso y de las partes eléctricas 
 
      - Visor (“display”) (ítem 8473.30.00), para microcomputadoras portátiles.
 
-     La inclusión en un mismo cuerpo o gabinete de unidades de disco
+     La inclusión en un mismo cuerpo o gabinete de unidades de discos
      magnéticos, ópticos y fuente de alimentación no desnaturaliza el
      cumplimiento del Régimen de Origen definido.
 
@@ -376,17 +363,17 @@ C.   Integración de las placas de circuito impreso y de las partes eléctricas 
 A.   Montaje y soldadura de todos los componentes en las placas de circuito
      impreso que implementan las funciones de procesamiento y memoria y las
      siguientes interfases: en serie, paralela, de unidades de discos magnéticos,
-     de teclado y de vídeo acumulativamente.
+     de teclado y de video acumulativamente.
 
-     Cuando las unidades centrales de procedimiento incorporen al mismo cuerpo
+     Cuando las unidades centrales de procesamiento incorporen al mismo cuerpo
      o gabinete placas de circuito impreso que implementen las funciones de red
      local o emulación de terminal estas placas también deberán tener un montaje
      y soldadura de todos los componentes en las placas de circuito impreso.
 
-     En las unidades digitales de procesamiento del tipo “discless” destinadas a
+     En las unidades digitales de procesamiento del tipo “diskless” destinadas a
      interconexión en redes locales, el montaje de la placa que implementa la
      interfase de red local podrá sustituir el montaje de las placas que
-     implementan las interfases en series, paralela y de unidades de discos
+     implementan las interfases en serie, paralela y de unidades de discos
      magnéticos.
 
 B.   Montaje de las partes eléctricas y mecánicas, totalmente desagregadas a
@@ -552,8 +539,8 @@ E.   Montaje y soldadura de los componentes semiconductores (memoria) en el
                 montados.
      8541.40.20 Todas las mercaderías.
      8541.50.00 Exclusivamente montados.
-     8542.11.00 Montados, excepto microprocesadores, microcontroladores, co-
-                procesadores y circuitos del tipo “chipset”.
+     8542.11.00 Montados, excepto microprocesadores, microcontroladores,
+                coprocesadores y circuitos del tipo “chipset”.
      8542.19.00 Exclusivamente montados.
 
 A.   Montaje de la pastilla semiconductora no encapsulada.
@@ -568,7 +555,7 @@ E.   Los circuitos integrados bipolares con tecnología superior a 5 micrones
      (micra) y los diodos de potencia deberán también realizar el procesamiento
      físico-químico de la pastilla semiconductora.
 
-F.   Los circuitos integrados monolíticos proyectados en uno de las Partes
+F.   Los circuitos integrados monolíticos proyectados en una de las Partes
      Signatarias están exentos de realizar las etapas “A” y “B” anteriores.
 10   - Componentes a película espesa o a película fina (ítem 8542.20.00).
 
@@ -582,8 +569,8 @@ D.   Para la producción de circuitos integrados híbridos están exentos de ate
      los ítem “A”, “B” y “C” los componentes semiconductores utilizados como
      insumos en la producción de los mismos.
 
-11   - Células fotovoltaicas (ítem 8541.40.10), en módulos o paneles, exclusiva-
-     mente las siguientes mercaderías:
+11   - Células fotovoltaicas (ítem 8541.40.10), en módulos o paneles, exclusivamente
+     las siguientes mercaderías:
 
      -- Fotodiodos.
      -- Células solares.
@@ -600,7 +587,7 @@ D.   Marcación (identificación).
 12   - Cables ópticos de los siguientes ítem:
 
      8544.70.00 Excepto los que poseen revestimiento externo de acero aptos
-                para instalación submarina (cabo submarino).
+                para instalación submarina (cable submarino).
      9001.10.00 Exclusivamente cables.
 
 A.   Pintura de fibras.

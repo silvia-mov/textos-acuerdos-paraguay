@@ -518,7 +518,7 @@ A. Montaje y soldadura de todos los componentes en las placas de circuito impres
 
 Cuando las unidades centrales de procesamiento incorporen al mismo cuerpo o gabinete placas de circuito impreso que implementen las funciones de red local o emulación de terminal estas placas también deberán tener un montaje y soldadura de todos los componentes en las placas de circuito impreso.
 
-En las unidades digitales de procesamiento del tipo "discless" destinadas a interconexión en redes locales, el montaje de la placa que implementa la interfase de red local podrá sustituir el montaje de las placas que implementan las interfases en serie, paralela y de unidades de discos magnéticos.
+En las unidades digitales de procesamiento del tipo "diskless" destinadas a interconexión en redes locales, el montaje de la placa que implementa la interfase de red local podrá sustituir el montaje de las placas que implementan las interfases en serie, paralela y de unidades de discos magnéticos.
 
 B. Montaje de las partes eléctricas y mecánicas, totalmente desagregadas a nivel básico de componentes.
 
