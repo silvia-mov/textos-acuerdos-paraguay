@@ -1,3 +1,6 @@
+[Nota de esta página: no forma parte del documento. Al PDF de la ALADI le faltan las páginas 2 a 4: no se ven las firmas de Paraguay, Uruguay y Bolivia ni la portada del Anexo I. Se corrigieron erratas evidentes del original. Fuente: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace36/ACE_036_003.pdf]
+[Fin de la nota. Desde aquí, el texto del documento.]
+
 ALADI/AAP.CE/36.3
 28 de enero de 1999
 
@@ -17,7 +20,7 @@ Artículo 3°.- El presente Protocolo entrará en vigencia en la fecha de su sus
 
 La Secretaría General de la Asociación será depositaria del presente Protocolo, del cual enviará copias debidamente autenticadas a los Gobiernos signatarios.
 
-EN FE DE LO CUAL, los respectivos Plenipotenciarios. suscriben el presente Protocolo en la ciudad de Montevideo, a los veintiún días del mes enero de mil novecientos noventa y nueve en un original en los idiomas español y portugués, siendo ambos textos igualmente válidos.
+EN FE DE LO CUAL, los respectivos Plenipotenciarios suscriben el presente Protocolo en la ciudad de Montevideo, a los veintiún días del mes enero de mil novecientos noventa y nueve en un original en los idiomas español y portugués, siendo ambos textos igualmente válidos.
 
 Por el Gobierno de la República Argentina: Carlos Onis Vigil
 
@@ -25,12 +28,12 @@ Por el Gobierno de la República Federativa del Brasil: José Artur Denot Medeir
 
 INCLUSION DE PREFERENCIAS OTORGADAS POR MERCOSUR - ANEXO 7 -
 
-NALADI/SA | DESCRIPCION | REGIMEN DEL ACUERDO: Pref. Porc.
+NALADI/SA | DESCRIPCION | REGIMEN DEL ACUERDO: Pref. Porc. | OBSERVACION
 2709 | ACEITES CRUDOS DE PETROLEO O DE MINERALES BITUMINOSOS.
 2709.00.00 | ACEITES CRUDOS DE PETROLEO O DE MINERALES BITUMINOSOS. | 100
 2710 | ACEITES DE PETROLEO O DE MINERALES BITUMINOSOS, EXCEPTO LOS ACEITES CRUDOS; PREPARACIONES NO EXPRESADAS NI COMPRENDIDAS EN OTRA PARTE, CON UN CONTENIDO DE ACEITES DE PETROLEO O DE MINERALES BITUMINOSOS, EN PESO, SUPERIOR O IGUAL AL 70 %, Y EN LAS QUE ESTOS ACEITES CONSTITUYAN EL ELEMENTO BASE.
 2710.00.1 | Aceites livianos (ligeros) y preparaciones livianas (ligeras):
-2710.00.11 | Eteres de petróleo (nafta solvente, bencina de extracción) | 100
+2710.00.11 | Éteres de petróleo (nafta solvente, bencina de extracción) | 100
 2710.00.14 | Demás gasolinas para motores de émbolo (pistón) | 100
 2710.00.30 | Gasóleo ("gasoil") | 100
 2710.00.5 | Aceites lubricantes y preparaciones tipo aceite lubricante:
