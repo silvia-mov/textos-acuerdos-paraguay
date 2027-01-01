@@ -3460,7 +3460,7 @@
 30021037,Seroalbúmina humana,4,4,4,4,4,,
 30021038,Anticuerpos humanos con especificidad para antígenos transmembrana,0,0,0,0,0,,
 30021039,"Las demás fracciones de la sangre, productos inmunológicos modificados",2,2,2,2,E,,
-Ex 30021039,Adalimumab,2,0,2,2,4,,
+Ex 30021039,Adalimumab,2,0,2,2,4,,"El tipo básico de Brasil dice 0 en el Diario Oficial y en la versión en portugués; en la Ley N° 7.634 (Gaceta Oficial, parte 3, página 1908) esa casilla está vacía."
 30022011,"Vacuna contra la gripe, excepto en dosis",2,2,2,2,4,,
 30022012,"Vacuna contra la poliomielitis, excepto en dosis",2,2,2,2,4,,
 30022013,"Vacuna contra la hepatitis B, excepto en dosis",2,2,2,2,4,,

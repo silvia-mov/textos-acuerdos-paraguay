@@ -1720,7 +1720,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "y se compararon palabra por palabra con la versión firmada (documentos EU/MERCOSUR/ITA/es). Las notas al pie van al final de cada documento.</p>"
              "<p>Los códigos, los aranceles de partida y las categorías de los <b>cronogramas</b> se compararon además con la versión en portugués que publica Brasil en <b>Siscomex</b>. "
              "Hay dos diferencias, señaladas en la última columna de la tabla del MERCOSUR: en 0102.29.11 el español pone 42 como arancel de partida de Brasil y Paraguay, y el portugués, 2; "
-             "y el código 0102.39.11 está impreso con dos cifras de más en el español.</p>"
+             "y el código 0102.39.11 está impreso con dos cifras de más en el español. Para el adalimumab (Ex 3002.10.39), el arancel de partida de Brasil es 0 en las dos versiones, pero esa casilla está vacía en la Ley N° 7.634; el de Paraguay es 2 en todas.</p>"
              "<p>En el cronograma del MERCOSUR, cada país tiene su propio tipo básico (el arancel desde el que se desgrava) y una categoría común. "
              "Las fechas de firma y de aplicación provisional son las de la Resolución GMC N° 03/26.</p>"
              "<p>Los <b>códigos de 2026</b> salen de las planillas que publica Brasil para <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/acordo-mercosul-ue/preferencias-tarifarias-na-exportacao-nc\">exportar</a> "
