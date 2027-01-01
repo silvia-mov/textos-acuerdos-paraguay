@@ -9,8 +9,8 @@
 01029019,Other,A,,,A,,Animales vivos de la especie bovina
 01029090,Other,A,,,A,,Animales vivos de la especie bovina
 01031000,Pure-bred breeding animals,A,,,A,,Animales vivos de la especie porcina › Reproductores de raza pura
-01039100,Weighing less than 50 kg,A,,,A,,Animales vivos de la especie porcina
-01039200,Weighing 50 kg or more,A,,,A,,Animales vivos de la especie porcina
+01039100,Weighing less than 50 kg,A,,,A,,Animales vivos de la especie porcina › De peso inferior a 50 kg
+01039200,Weighing 50 kg or more,A,,,A,,Animales vivos de la especie porcina › De peso superior o igual a 50 kg
 01041011,Pregnant or lactating:,A,,,A,,Animales vivos de las especies ovina o caprina › De la especie ovina
 01041019,Other,A,,,A,,Animales vivos de las especies ovina o caprina › De la especie ovina
 01041090,Other,A,,,A,,Animales vivos de las especies ovina o caprina › De la especie ovina
@@ -20,8 +20,8 @@
 01051190,Other,A,,,A,,"Gallos, gallinas, patos, gansos, pavos (gallipavos) y pintadas, de las especies domésticas, vivos › De peso inferior o igual a 185 g › Gallos y gallinas"
 01051200,Turkeys,A,,,A,,"Gallos, gallinas, patos, gansos, pavos (gallipavos) y pintadas, de las especies domésticas, vivos › De peso inferior o igual a 185 g › Pavos (gallipavos)"
 01051900,Other,A,,,A,,"Gallos, gallinas, patos, gansos, pavos (gallipavos) y pintadas, de las especies domésticas, vivos › De peso inferior o igual a 185 g"
-01059200,"Fowls of the species Gallus domesticus, weighing not more than 2,000 g",C,,,C,,"Gallos, gallinas, patos, gansos, pavos (gallipavos) y pintadas, de las especies domésticas, vivos"
-01059300,"Fowls of the species Gallus domesticus, weighing more than 2,000 g",C,,,C,,"Gallos, gallinas, patos, gansos, pavos (gallipavos) y pintadas, de las especies domésticas, vivos"
+01059200,"Fowls of the species Gallus domesticus, weighing not more than 2,000 g",C,,,C,,"Gallos, gallinas, patos, gansos, pavos (gallipavos) y pintadas, de las especies domésticas, vivos › Gallos y gallinas de peso inferior o igual a 2.000 g"
+01059300,"Fowls of the species Gallus domesticus, weighing more than 2,000 g",C,,,C,,"Gallos, gallinas, patos, gansos, pavos (gallipavos) y pintadas, de las especies domésticas, vivos › Gallos y gallinas de peso superior a 2.000 g"
 01059900,Other,C,,,C,,"Gallos, gallinas, patos, gansos, pavos (gallipavos) y pintadas, de las especies domésticas, vivos"
 01061100,Primates,B,,,B,,Los demás animales vivos › Mamíferos › Primates
 01061200,"Whales, dolphins and porpoises (mammals of the order Cetacea); manatees and dugongs (mammals of the order Sirenia)",B,,,B,,"Los demás animales vivos › Mamíferos › Ballenas, delfines y marsopas (mamíferos del orden Cetáceos); manatíes y dugones o dugongos (mamíferos del orden Sirenios)"
@@ -42,63 +42,63 @@
 02022020,Hindquarters,C,,,C,,"Carne de animales de la especie bovina, congelada › Los demás cortes (trozos) sin deshuesar"
 02022090,Other,C,,,C,,"Carne de animales de la especie bovina, congelada › Los demás cortes (trozos) sin deshuesar"
 02023000,Boneless,B,,,B,,"Carne de animales de la especie bovina, congelada › Deshuesada"
-02031100,Carcasses and half-carcasses,C,,,C,,
-02031200,"Hams, shoulders and cuts thereof, with bone in",C,,,C,,
-02031900,Other,C,,,C,,
-02032100,Carcasses and half-carcasses,B,,,B,,
-02032200,"Hams, shoulders and cuts thereof, with bone in",B,,,B,,
-02032900,Other,B,,,B,,
-02041000,"Carcasses and half-carcasses of lamb, fresh or chilled",C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada"
-02042100,Carcasses and half-carcasses,C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada"
-02042200,Other cuts with bone in,C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada"
-02042300,Boneless,C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada"
+02031100,Carcasses and half-carcasses,C,,,C,,"Carne de animales de la especie porcina, fresca, refrigerada o congelada › Fresca o refrigerada › En canales o medias canales"
+02031200,"Hams, shoulders and cuts thereof, with bone in",C,,,C,,"Carne de animales de la especie porcina, fresca, refrigerada o congelada › Fresca o refrigerada › Piernas, paletas, y sus trozos, sin deshuesar"
+02031900,Other,C,,,C,,"Carne de animales de la especie porcina, fresca, refrigerada o congelada › Fresca o refrigerada"
+02032100,Carcasses and half-carcasses,B,,,B,,"Carne de animales de la especie porcina, fresca, refrigerada o congelada › Congelada › En canales o medias canales"
+02032200,"Hams, shoulders and cuts thereof, with bone in",B,,,B,,"Carne de animales de la especie porcina, fresca, refrigerada o congelada › Congelada › Piernas, paletas, y sus trozos, sin deshuesar"
+02032900,Other,B,,,B,,"Carne de animales de la especie porcina, fresca, refrigerada o congelada › Congelada"
+02041000,"Carcasses and half-carcasses of lamb, fresh or chilled",C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada › Canales o medias canales de cordero, frescas o refrigeradas"
+02042100,Carcasses and half-carcasses,C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada › Las demás carnes de animales de la especie ovina, frescas o refrigeradas › En canales o medias canales"
+02042200,Other cuts with bone in,C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada › Las demás carnes de animales de la especie ovina, frescas o refrigeradas › Los demás cortes (trozos) sin deshuesar"
+02042300,Boneless,C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada › Las demás carnes de animales de la especie ovina, frescas o refrigeradas › Deshuesadas"
 02043000,"Carcasses and half-carcasses of lamb, frozen",C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada › Canales o medias canales de cordero, congeladas"
 02044100,Carcasses and half-carcasses,C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada › Las demás carnes de animales de la especie ovina, congeladas › En canales o medias canales"
 02044200,Other cuts with bone in,C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada › Las demás carnes de animales de la especie ovina, congeladas › Los demás cortes (trozos) sin deshuesar"
-02044300,Boneless,C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada › Las demás carnes de animales de la especie ovina, congeladas"
-02045000,Meat of goats,C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada"
-02050000,"Meat of horses, asses, mules or hinnies, fresh, chilled or frozen",C,,,C,,
+02044300,Boneless,C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada › Las demás carnes de animales de la especie ovina, congeladas › Deshuesadas"
+02045000,Meat of goats,C,,,C,,"Carne de animales de las especies ovina o caprina, fresca, refrigerada o congelada › Carne de animales de la especie caprina"
+02050000,"Meat of horses, asses, mules or hinnies, fresh, chilled or frozen",C,,,C,,"Carne de animales de las especies caballar, asnal o mular, fresca, refrigerada o congelada"
 02061000,"Of bovine animals, fresh or chilled",B,,,B,,"Despojos comestibles de animales de las especies bovina, porcina, ovina, caprina, caballar, asnal o mular, frescos, refrigerados o congelados › De la especie bovina, frescos o refrigerados"
 02062100,Tongues,B,,,B,,"Despojos comestibles de animales de las especies bovina, porcina, ovina, caprina, caballar, asnal o mular, frescos, refrigerados o congelados › De la especie bovina, congelados › Lenguas"
 02062200,Livers,B,,,B,,"Despojos comestibles de animales de las especies bovina, porcina, ovina, caprina, caballar, asnal o mular, frescos, refrigerados o congelados › De la especie bovina, congelados › Hígados"
 02062910,Tails,B,,,B,,"Despojos comestibles de animales de las especies bovina, porcina, ovina, caprina, caballar, asnal o mular, frescos, refrigerados o congelados › De la especie bovina, congelados"
 02062990,Other,B,,,B,,"Despojos comestibles de animales de las especies bovina, porcina, ovina, caprina, caballar, asnal o mular, frescos, refrigerados o congelados › De la especie bovina, congelados"
-02063000,"Of swine, fresh or chilled",C,,,C,,"Despojos comestibles de animales de las especies bovina, porcina, ovina, caprina, caballar, asnal o mular, frescos, refrigerados o congelados"
-02064100,Livers,C,,,C,,"Despojos comestibles de animales de las especies bovina, porcina, ovina, caprina, caballar, asnal o mular, frescos, refrigerados o congelados"
-02064900,Other,C,,,C,,"Despojos comestibles de animales de las especies bovina, porcina, ovina, caprina, caballar, asnal o mular, frescos, refrigerados o congelados"
-02068000,"Other, fresh or chilled",C,,,C,,"Despojos comestibles de animales de las especies bovina, porcina, ovina, caprina, caballar, asnal o mular, frescos, refrigerados o congelados"
+02063000,"Of swine, fresh or chilled",C,,,C,,"Despojos comestibles de animales de las especies bovina, porcina, ovina, caprina, caballar, asnal o mular, frescos, refrigerados o congelados › De la especie porcina, frescos o refrigerados"
+02064100,Livers,C,,,C,,"Despojos comestibles de animales de las especies bovina, porcina, ovina, caprina, caballar, asnal o mular, frescos, refrigerados o congelados › De la especie porcina, congelados › Hígados"
+02064900,Other,C,,,C,,"Despojos comestibles de animales de las especies bovina, porcina, ovina, caprina, caballar, asnal o mular, frescos, refrigerados o congelados › De la especie porcina, congelados"
+02068000,"Other, fresh or chilled",C,,,C,,"Despojos comestibles de animales de las especies bovina, porcina, ovina, caprina, caballar, asnal o mular, frescos, refrigerados o congelados › Los demás, frescos o refrigerados"
 02069000,"Other, frozen",D,,,D,,"Despojos comestibles de animales de las especies bovina, porcina, ovina, caprina, caballar, asnal o mular, frescos, refrigerados o congelados › Los demás, congelados"
-02071100,"Not cut in pieces, fresh or chilled",D,,,D,,
-02071200,"Not cut in pieces, frozen",D,,,D,,
-02071300,"Cuts and offal, fresh or chilled",D,,,D,,
-02071400,"Cuts and offal, frozen",D,,,D,,
-02072400,"Not cut in pieces, fresh or chilled",D,,,D,,
-02072500,"Not cut in pieces, frozen",D,,,D,,
-02072600,"Cuts and offal, fresh or chilled",D,,,D,,
-02072700,"Cuts and offal, frozen",D,,,D,,
-02073200,"Not cut in pieces, fresh or chilled",D,,,D,,
-02073300,"Not cut in pieces, frozen",D,,,D,,
-02073400,"Fatty livers, fresh or chilled",D,,,D,,
-02073500,"Other, fresh or chilled",D,,,D,,
-02073600,"Other, frozen",D,,,D,,
-02081000,Of rabbit or hare,C,,,C,,
-02082000,Frogs’ legs,C,,,C,,
-02083000,Of primates,C,,,C,,
-02084000,"Of whales, dolphins and porpoises (mammals of the order Cetacea); of manatees and dugongs (mammals of the order Sirenia)",C,,,C,,
-02085000,Of reptiles (including snakes and turtles),C,,,C,,
-02089000,Other,C,,,C,,
+02071100,"Not cut in pieces, fresh or chilled",D,,,D,,"Carne y despojos comestibles, de aves de la partida 01.05, frescos, refrigerados o congelados › De gallo o gallina › Sin trocear, frescos o refrigerados"
+02071200,"Not cut in pieces, frozen",D,,,D,,"Carne y despojos comestibles, de aves de la partida 01.05, frescos, refrigerados o congelados › De gallo o gallina › Sin trocear, congelados"
+02071300,"Cuts and offal, fresh or chilled",D,,,D,,"Carne y despojos comestibles, de aves de la partida 01.05, frescos, refrigerados o congelados › De gallo o gallina › Trozos y despojos, frescos o refrigerados"
+02071400,"Cuts and offal, frozen",D,,,D,,"Carne y despojos comestibles, de aves de la partida 01.05, frescos, refrigerados o congelados › De gallo o gallina › Trozos y despojos, congelados"
+02072400,"Not cut in pieces, fresh or chilled",D,,,D,,"Carne y despojos comestibles, de aves de la partida 01.05, frescos, refrigerados o congelados › De pavo (gallipavo) › Sin trocear, frescos o refrigerados"
+02072500,"Not cut in pieces, frozen",D,,,D,,"Carne y despojos comestibles, de aves de la partida 01.05, frescos, refrigerados o congelados › De pavo (gallipavo) › Sin trocear, congelados"
+02072600,"Cuts and offal, fresh or chilled",D,,,D,,"Carne y despojos comestibles, de aves de la partida 01.05, frescos, refrigerados o congelados › De pavo (gallipavo) › Trozos y despojos, frescos o refrigerados"
+02072700,"Cuts and offal, frozen",D,,,D,,"Carne y despojos comestibles, de aves de la partida 01.05, frescos, refrigerados o congelados › De pavo (gallipavo) › Trozos y despojos, congelados"
+02073200,"Not cut in pieces, fresh or chilled",D,,,D,,"Carne y despojos comestibles, de aves de la partida 01.05, frescos, refrigerados o congelados › De pato, ganso o pintada › Sin trocear, frescos o refrigerados"
+02073300,"Not cut in pieces, frozen",D,,,D,,"Carne y despojos comestibles, de aves de la partida 01.05, frescos, refrigerados o congelados › De pato, ganso o pintada › Sin trocear, congelados"
+02073400,"Fatty livers, fresh or chilled",D,,,D,,"Carne y despojos comestibles, de aves de la partida 01.05, frescos, refrigerados o congelados › De pato, ganso o pintada › Hígados grasos, frescos o refrigerados"
+02073500,"Other, fresh or chilled",D,,,D,,"Carne y despojos comestibles, de aves de la partida 01.05, frescos, refrigerados o congelados › De pato, ganso o pintada › Los demás, frescos o refrigerados"
+02073600,"Other, frozen",D,,,D,,"Carne y despojos comestibles, de aves de la partida 01.05, frescos, refrigerados o congelados › De pato, ganso o pintada › Los demás, congelados"
+02081000,Of rabbit or hare,C,,,C,,"Las demás carnes y despojos comestibles, frescos, refrigerados o congelados › De conejo o liebre"
+02082000,Frogs’ legs,C,,,C,,"Las demás carnes y despojos comestibles, frescos, refrigerados o congelados › Ancas (patas) de rana"
+02083000,Of primates,C,,,C,,"Las demás carnes y despojos comestibles, frescos, refrigerados o congelados › De primates"
+02084000,"Of whales, dolphins and porpoises (mammals of the order Cetacea); of manatees and dugongs (mammals of the order Sirenia)",C,,,C,,"Las demás carnes y despojos comestibles, frescos, refrigerados o congelados › De ballenas, delfines y marsopas (mamíferos del orden Cetáceos); de manatíes y dugones o dugongos (mamíferos del orden Sirenios)"
+02085000,Of reptiles (including snakes and turtles),C,,,C,,"Las demás carnes y despojos comestibles, frescos, refrigerados o congelados › De reptiles (incluidas las serpientes y tortugas de mar)"
+02089000,Other,C,,,C,,"Las demás carnes y despojos comestibles, frescos, refrigerados o congelados"
 02090011,"Fresh, chilled or frozen",B,,,B,,"Tocino sin partes magras y grasa de cerdo o de ave sin fundir ni extraer de otro modo, frescos, refrigerados, congelados, salados o en salmuera, secos o ahumados"
 02090019,Other,B,,,B,,"Tocino sin partes magras y grasa de cerdo o de ave sin fundir ni extraer de otro modo, frescos, refrigerados, congelados, salados o en salmuera, secos o ahumados"
 02090021,"Fresh, chilled or frozen",B,,,B,,"Tocino sin partes magras y grasa de cerdo o de ave sin fundir ni extraer de otro modo, frescos, refrigerados, congelados, salados o en salmuera, secos o ahumados"
 02090029,Other,B,,,B,,"Tocino sin partes magras y grasa de cerdo o de ave sin fundir ni extraer de otro modo, frescos, refrigerados, congelados, salados o en salmuera, secos o ahumados"
 02090090,Other,B,,,B,,"Tocino sin partes magras y grasa de cerdo o de ave sin fundir ni extraer de otro modo, frescos, refrigerados, congelados, salados o en salmuera, secos o ahumados"
-02101100,"Hams, shoulders and cuts thereof, with bone in",C,,,C,,"Carne y despojos comestibles, salados o en salmuera, secos o ahumados; harina y polvo comestibles, de carne o de despojos"
-02101200,Bellies (streaky) and cuts thereof,C,,,C,,"Carne y despojos comestibles, salados o en salmuera, secos o ahumados; harina y polvo comestibles, de carne o de despojos"
-02101900,Other,C,,,C,,"Carne y despojos comestibles, salados o en salmuera, secos o ahumados; harina y polvo comestibles, de carne o de despojos"
+02101100,"Hams, shoulders and cuts thereof, with bone in",C,,,C,,"Carne y despojos comestibles, salados o en salmuera, secos o ahumados; harina y polvo comestibles, de carne o de despojos › Carne de la especie porcina › Jamones, paletas, y sus trozos, sin deshuesar"
+02101200,Bellies (streaky) and cuts thereof,C,,,C,,"Carne y despojos comestibles, salados o en salmuera, secos o ahumados; harina y polvo comestibles, de carne o de despojos › Carne de la especie porcina › Tocino entreverado de panza (panceta) y sus trozos"
+02101900,Other,C,,,C,,"Carne y despojos comestibles, salados o en salmuera, secos o ahumados; harina y polvo comestibles, de carne o de despojos › Carne de la especie porcina"
 02102000,Meat of bovine animals,C,,,C,,"Carne y despojos comestibles, salados o en salmuera, secos o ahumados; harina y polvo comestibles, de carne o de despojos › Carne de la especie bovina"
-02109100,Of primates,C,,,C,,"Carne y despojos comestibles, salados o en salmuera, secos o ahumados; harina y polvo comestibles, de carne o de despojos › Los demás, incluidos la harina y polvo comestibles, de carne o de despojos"
-02109200,"Of whales, dolphins and porpoises (mammals of the order Cetacea); of manatees and dugongs (mammals of the order Sirenia)",C,,,C,,"Carne y despojos comestibles, salados o en salmuera, secos o ahumados; harina y polvo comestibles, de carne o de despojos › Los demás, incluidos la harina y polvo comestibles, de carne o de despojos"
-02109300,Of reptiles (including snakes and turtles),C,,,C,,"Carne y despojos comestibles, salados o en salmuera, secos o ahumados; harina y polvo comestibles, de carne o de despojos › Los demás, incluidos la harina y polvo comestibles, de carne o de despojos"
+02109100,Of primates,C,,,C,,"Carne y despojos comestibles, salados o en salmuera, secos o ahumados; harina y polvo comestibles, de carne o de despojos › Los demás, incluidos la harina y polvo comestibles, de carne o de despojos › De primates"
+02109200,"Of whales, dolphins and porpoises (mammals of the order Cetacea); of manatees and dugongs (mammals of the order Sirenia)",C,,,C,,"Carne y despojos comestibles, salados o en salmuera, secos o ahumados; harina y polvo comestibles, de carne o de despojos › Los demás, incluidos la harina y polvo comestibles, de carne o de despojos › De ballenas, delfines y marsopas (mamíferos del orden Cetáceos); de manatíes y dugones o dugongos (mamíferos del orden Sirenios)"
+02109300,Of reptiles (including snakes and turtles),C,,,C,,"Carne y despojos comestibles, salados o en salmuera, secos o ahumados; harina y polvo comestibles, de carne o de despojos › Los demás, incluidos la harina y polvo comestibles, de carne o de despojos › De reptiles (incluidas las serpientes y tortugas de mar)"
 02109900,Other,C,,,C,,"Carne y despojos comestibles, salados o en salmuera, secos o ahumados; harina y polvo comestibles, de carne o de despojos › Los demás, incluidos la harina y polvo comestibles, de carne o de despojos"
 03011010,Aruwana (Osteoglossum bicirrhosum),C,,,C,,Peces vivos › Peces ornamentales
 03011090,Other,C,,,C,,Peces vivos › Peces ornamentales
@@ -110,13 +110,13 @@
 03019390,Other,C,,,C,,Peces vivos › Los demás peces vivos › Carpas
 03019910,by breeding,A,,,A,,Peces vivos › Los demás peces vivos
 03019990,Other,C,,,C,,Peces vivos › Los demás peces vivos
-03021100,"Trout (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache and Oncorhynchus chrysogaster)",C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04"
-03021200,"Pacific salmon (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou and Oncorhynchus rhodurus), Atlantic salmon (Salmo salar) and Danube salmon (Hucho hucho)",C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04"
-03021900,Other,C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04"
-03022100,"Halibut (Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis)",C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04"
-03022200,Plaice (Pleuronectes platessa),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04"
-03022300,Sole (Solea spp.),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04"
-03022900,Other,C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04"
+03021100,"Trout (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache and Oncorhynchus chrysogaster)",C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Salmónidos, excepto los hígados, huevas y lechas › Truchas (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache y Oncorhynchus chrysogaster)"
+03021200,"Pacific salmon (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou and Oncorhynchus rhodurus), Atlantic salmon (Salmo salar) and Danube salmon (Hucho hucho)",C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Salmónidos, excepto los hígados, huevas y lechas › Salmones del Pacífico (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou y Oncorhynchus rhodurus), salmones del…"
+03021900,Other,C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Salmónidos, excepto los hígados, huevas y lechas"
+03022100,"Halibut (Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis)",C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Pescados planos (Pleuronéctidos, Bótidos, Cynoglósidos, Soleidos, Escoftálmidos y Citáridos), excepto los hígados, huevas y lechas › Halibut (fletán) (Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis)"
+03022200,Plaice (Pleuronectes platessa),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Pescados planos (Pleuronéctidos, Bótidos, Cynoglósidos, Soleidos, Escoftálmidos y Citáridos), excepto los hígados, huevas y lechas › Sollas (Pleuronectes platessa)"
+03022300,Sole (Solea spp.),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Pescados planos (Pleuronéctidos, Bótidos, Cynoglósidos, Soleidos, Escoftálmidos y Citáridos), excepto los hígados, huevas y lechas › Lenguados (Solea spp.)"
+03022900,Other,C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Pescados planos (Pleuronéctidos, Bótidos, Cynoglósidos, Soleidos, Escoftálmidos y Citáridos), excepto los hígados, huevas y lechas"
 03023100,Albacore or longfinned tunas (Thunnus alalunga),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Atunes (del género Thunnus), listados o bonitos de vientre rayado (Euthynnus [Katsuwonus] pelamis), excepto los hígados, huevas y lechas › Albacoras o atunes blancos (Thunnus alalunga)"
 03023200,Yellowfin tunas (Thunnus albacares),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Atunes (del género Thunnus), listados o bonitos de vientre rayado (Euthynnus [Katsuwonus] pelamis), excepto los hígados, huevas y lechas › Atunes de aleta amarilla (rabiles) (Thunnus albacares)"
 03023300,Skipjack or stripe-bellied bonito,C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Atunes (del género Thunnus), listados o bonitos de vientre rayado (Euthynnus [Katsuwonus] pelamis), excepto los hígados, huevas y lechas › Listados o bonitos de vientre rayado"
@@ -124,14 +124,14 @@
 03023500,Bluefin tunas (Thunnus thynnus),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Atunes (del género Thunnus), listados o bonitos de vientre rayado (Euthynnus [Katsuwonus] pelamis), excepto los hígados, huevas y lechas › Atunes comunes o de aleta azul (Thunnus thynnus)"
 03023600,Southern bluefin tunas (Thunnus maccoyii),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Atunes (del género Thunnus), listados o bonitos de vientre rayado (Euthynnus [Katsuwonus] pelamis), excepto los hígados, huevas y lechas › Atunes del sur (Thunnus maccoyii)"
 03023900,Other,C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Atunes (del género Thunnus), listados o bonitos de vientre rayado (Euthynnus [Katsuwonus] pelamis), excepto los hígados, huevas y lechas"
-03024000,"Herrings (Clupea harengus, Clupea pallasii), excluding livers and roes",C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04"
-03025000,"Cod (Gadus morhua, Gadus ogac, Gadus macrocephalus), excluding livers and roes",A,,,A,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04"
-03026100,"Sardines (Sardina pilchardus, Sardinops spp.), sardinella (Sardinella spp.), brisling or sprats (Sprattus sprattus):",C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas"
-03026200,Haddock (Melanogrammus aeglefinus),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas"
-03026300,Coalfish (Pollachius virens),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas"
-03026400,"Mackerel (Scomber scombrus, Scomber australasicus, Scomber japonicus)",C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas"
-03026500,Dogfish and other sharks,C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas"
-03026600,Eels (Anguilla spp.),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas"
+03024000,"Herrings (Clupea harengus, Clupea pallasii), excluding livers and roes",C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Arenques (Clupea harengus, Clupea pallasii), excepto los hígados, huevas y lechas"
+03025000,"Cod (Gadus morhua, Gadus ogac, Gadus macrocephalus), excluding livers and roes",A,,,A,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Bacalaos (Gadus morhua, Gadus ogac, Gadus macrocephalus), excepto los hígados, huevas y lechas"
+03026100,"Sardines (Sardina pilchardus, Sardinops spp.), sardinella (Sardinella spp.), brisling or sprats (Sprattus sprattus):",C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas › Sardinas (Sardina pilchardus, Sardinops spp.), sardinelas (Sardinella spp.) y espadines (Sprattus sprattus)"
+03026200,Haddock (Melanogrammus aeglefinus),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas › Eglefinos (Melanogrammus aeglefinus)"
+03026300,Coalfish (Pollachius virens),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas › Carboneros (Pollachius virens)"
+03026400,"Mackerel (Scomber scombrus, Scomber australasicus, Scomber japonicus)",C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas › Caballas (Scomber scombrus, Scomber australasicus, Scomber japonicus)"
+03026500,Dogfish and other sharks,C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas › Escualos"
+03026600,Eels (Anguilla spp.),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas › Anguilas (Anguilla spp.)"
 03026910,Hake (Merluccius spp.),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas"
 03026921,Swordfish (Xiphias gladius),C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas"
 03026922,"Sailfishes (Istiophorus spp., Tetrapturus spp., Makaira spp.)",C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas"
@@ -159,13 +159,13 @@
 03027000,Livers and roes,C,,,C,,"Pescado fresco o refrigerado, excepto los filetes y demás carne de pescado de la partida 03.04 › Hígados, huevas y lechas"
 03031100,Red salmon (Oncorhynchus nerka),C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Salmones del Pacífico (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorchynchus masou y Oncorhynchus rhodurus), excepto los… › Salmones rojos (Oncorhynchus nerka)"
 03031900,Other,C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Salmones del Pacífico (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorchynchus masou y Oncorhynchus rhodurus), excepto los…"
-03032100,"Trout (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache and Oncorhynchus chrysogaster)",C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás salmónidos, excepto los hígados, huevas y lechas"
+03032100,"Trout (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache and Oncorhynchus chrysogaster)",C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás salmónidos, excepto los hígados, huevas y lechas › Truchas (Salmo trutta, Oncorhynchus mykiss, Oncorhynchus clarki, Oncorhynchus aguabonita, Oncorhynchus gilae, Oncorhynchus apache y Oncorhynchus chrysogaster)"
 03032200,Atlantic salmon (Salmo salar) and Danube salmon (Hucho hucho),C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás salmónidos, excepto los hígados, huevas y lechas › Salmones del Atlántico (Salmo salar) y salmones del Danubio (Hucho hucho)"
 03032900,Other,C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás salmónidos, excepto los hígados, huevas y lechas"
-03033100,"Halibut (Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis)",C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04"
-03033200,Plaice (Pleuronectes platessa),C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04"
-03033300,Sole (Solea spp.),C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04"
-03033900,Other,C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04"
+03033100,"Halibut (Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis)",C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Pescados planos (Pleuronéctidos, Bótidos, Cynoglósidos, Soleidos, Escoftálmidos y Citáridos), excepto los hígados, huevas y lechas › Halibut (fletán) (Reinhardtius hippoglossoides, Hippoglossus hippoglossus, Hippoglossus stenolepis)"
+03033200,Plaice (Pleuronectes platessa),C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Pescados planos (Pleuronéctidos, Bótidos, Cynoglósidos, Soleidos, Escoftálmidos y Citáridos), excepto los hígados, huevas y lechas › Sollas (Pleuronectes platessa)"
+03033300,Sole (Solea spp.),C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Pescados planos (Pleuronéctidos, Bótidos, Cynoglósidos, Soleidos, Escoftálmidos y Citáridos), excepto los hígados, huevas y lechas › Lenguados (Solea spp.)"
+03033900,Other,C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Pescados planos (Pleuronéctidos, Bótidos, Cynoglósidos, Soleidos, Escoftálmidos y Citáridos), excepto los hígados, huevas y lechas"
 03034100,Albacore or longfinned tunas (Thunnus alalunga),C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Atunes (del género Thunnus), listados o bonitos de vientre rayado (Euthynnus [Katsuwonus] pelamis), excepto los hígados, huevas y lechas › Albacoras o atunes blancos (Thunnus alalunga)"
 03034200,Yellowfin tunas (Thunnus albacares),C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Atunes (del género Thunnus), listados o bonitos de vientre rayado (Euthynnus [Katsuwonus] pelamis), excepto los hígados, huevas y lechas › Atunes de aleta amarilla (rabiles) (Thunnus albacares)"
 03034300,Skipjack or stripe-bellied bonito,C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Atunes (del género Thunnus), listados o bonitos de vientre rayado (Euthynnus [Katsuwonus] pelamis), excepto los hígados, huevas y lechas › Listados o bonitos de vientre rayado"
@@ -181,7 +181,7 @@
 03037400,"Mackerel (Scomber scombrus, Scomber australasicus, Scomber japonicus)",C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas › Caballas (Scomber scombrus, Scomber australasicus, Scomber japonicus)"
 03037500,Dogfish and other sharks,C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas › Escualos"
 03037600,Eels (Anguilla spp.),C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas › Anguilas (Anguilla spp.)"
-03037700,"Sea bass (Dicentrarchus labrax, Dicentrarchus punctatus)",C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas"
+03037700,"Sea bass (Dicentrarchus labrax, Dicentrarchus punctatus)",C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas › Róbalos (Dicentrarchus labrax, Dicentrarchus punctatus)"
 03037800,"Hake (Merluccius spp., Urophycis spp.)",C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas › Merluzas (Merluccius spp., Urophycis spp.)"
 03037910,Croakers (Micropogonias furnieri),C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas"
 03037920,Weakfish Cynoscion spp.,C,,,C,,"Pescado congelado, excepto los filetes y demás carne de pescado de la partida 03.04 › Los demás pescados, excepto los hígados, huevas y lechas"
@@ -226,13 +226,13 @@
 03042070,Of Patagonian toothfish (Dissostichus eleginoides),C,,,C,,"Filetes y demás carne de pescado (incluso picada), frescos, refrigerados o congelados › Filetes congelados"
 03042090,Other,C,,,C,,"Filetes y demás carne de pescado (incluso picada), frescos, refrigerados o congelados › Filetes congelados"
 03049000,Other,C,,,C,,"Filetes y demás carne de pescado (incluso picada), frescos, refrigerados o congelados"
-03051000,"Flours, meals and pellets of fish, fit by human consumption",C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana"
+03051000,"Flours, meals and pellets of fish, fit by human consumption",C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana › Harina, polvo y «pellets» de pescado, aptos para la alimentación humana"
 03052000,"Livers and roes of fish, dried, smoked, salted or in brine",C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana › Hígados, huevas y lechas, de pescado, secos, ahumados, salados o en salmuera"
 03053000,"Fish fillets, dried, salted or in brine, but not smoked",C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana › Filetes de pescado, secos, salados o en salmuera, sin ahumar"
-03054100,"Pacific salmon (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou and Oncorhynchus rhodurus), Atlantic salmon (Salmo salar) and Danube salmon (Hucho hucho)",C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana"
-03054200,"Herrings (Clupea harengus, Clupea pallasii)",C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana"
-03054910,"Cod (Gadus morhua, Gadus ogac, Gadus macrocephalus)",C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana"
-03054990,Other,C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana"
+03054100,"Pacific salmon (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou and Oncorhynchus rhodurus), Atlantic salmon (Salmo salar) and Danube salmon (Hucho hucho)",C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana › Pescado ahumado, incluidos los filetes › Salmones del Pacífico (Oncorhynchus nerka, Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou y Oncorhynchus rhodurus), salmones del…"
+03054200,"Herrings (Clupea harengus, Clupea pallasii)",C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana › Pescado ahumado, incluidos los filetes › Arenques (Clupea harengus, Clupea pallasii)"
+03054910,"Cod (Gadus morhua, Gadus ogac, Gadus macrocephalus)",C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana › Pescado ahumado, incluidos los filetes"
+03054990,Other,C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana › Pescado ahumado, incluidos los filetes"
 03055100,"Cod (Gadus morhua, Gadus ogac, Gadus macrocephalus)",C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana › Pescado seco, incluso salado, sin ahumar › Bacalaos (Gadus morhua, Gadus ogac, Gadus macrocephalus)"
 03055910,Of the species included in Additional Note 1 to this Chapter,C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana › Pescado seco, incluso salado, sin ahumar"
 03055920,Shark fins,C,,,C,,"Pescado seco, salado o en salmuera; pescado ahumado, incluso cocido antes o durante el ahumado; harina, polvo y «pellets» de pescado, aptos para la alimentación humana › Pescado seco, incluso salado, sin ahumar"
@@ -251,7 +251,7 @@
 03061900,"Other, including flours, meals and pellets of crustaceans, fit by human consumption",C,,,C,,"Crustáceos, incluso pelados, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; crustáceos sin pelar, cocidos en agua o vapor, incluso refrigerados, congelados, secos, salados o… › Congelados › Los demás, incluidos la harina, polvo y «pellets» de crustáceos, aptos para la alimentación humana"
 03062100,"Rock lobster and other sea crawfish (Palinurus spp., Panulirus spp., Jasus spp.)",C,,,C,,"Crustáceos, incluso pelados, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; crustáceos sin pelar, cocidos en agua o vapor, incluso refrigerados, congelados, secos, salados o… › Sin congelar › Langostas (Palinurus spp., Panulirus spp., Jasus spp.)"
 03062200,Lobsters (Homarus spp.),C,,,C,,"Crustáceos, incluso pelados, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; crustáceos sin pelar, cocidos en agua o vapor, incluso refrigerados, congelados, secos, salados o… › Sin congelar › Bogavantes (Homarus spp.)"
-03062300,Shrimps and prawns,C,,,C,,"Crustáceos, incluso pelados, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; crustáceos sin pelar, cocidos en agua o vapor, incluso refrigerados, congelados, secos, salados o… › Sin congelar"
+03062300,Shrimps and prawns,C,,,C,,"Crustáceos, incluso pelados, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; crustáceos sin pelar, cocidos en agua o vapor, incluso refrigerados, congelados, secos, salados o… › Sin congelar › Camarones, langostinos y demás Decápodos natantia"
 03062400,Crabs,C,,,C,,"Crustáceos, incluso pelados, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; crustáceos sin pelar, cocidos en agua o vapor, incluso refrigerados, congelados, secos, salados o… › Sin congelar › Cangrejos (excepto macruros)"
 03062900,"Other, including flours, meals and pellets of crustaceans, fit by human consumption",C,,,C,,"Crustáceos, incluso pelados, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; crustáceos sin pelar, cocidos en agua o vapor, incluso refrigerados, congelados, secos, salados o… › Sin congelar › Los demás, incluidos la harina, polvo y «pellets» de crustáceos, aptos para la alimentación humana"
 03071000,Oysters,C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Ostras"
@@ -259,13 +259,13 @@
 03072900,Other,C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Veneras (vieiras), volandeiras y demás moluscos de los géneros Pecten, Chlamys o Placopecten"
 03073100,"Live, fresh or chilled",C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Mejillones (Mytilus spp., Perna spp.) › Vivos, frescos o refrigerados"
 03073900,Other,C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Mejillones (Mytilus spp., Perna spp.)"
-03074100,"Live, fresh or chilled",C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Jibias (Sepia officinalis, Rossia macrosoma) y globitos (Sepiola spp.); calamares y potas (Ommastrephes spp., Loligo spp., Nototodarus spp., Sepioteuthis spp.)"
+03074100,"Live, fresh or chilled",C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Jibias (Sepia officinalis, Rossia macrosoma) y globitos (Sepiola spp.); calamares y potas (Ommastrephes spp., Loligo spp., Nototodarus spp., Sepioteuthis spp.) › Vivos, frescos o refrigerados"
 03074911,"Squid (Ommastrephes spp., Loligo spp., Nototodarus spp., Sepioteuthis spp.)",C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Jibias (Sepia officinalis, Rossia macrosoma) y globitos (Sepiola spp.); calamares y potas (Ommastrephes spp., Loligo spp., Nototodarus spp., Sepioteuthis spp.)"
 03074919,Other,C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Jibias (Sepia officinalis, Rossia macrosoma) y globitos (Sepiola spp.); calamares y potas (Ommastrephes spp., Loligo spp., Nototodarus spp., Sepioteuthis spp.)"
 03074920,"Dried, salted or in brine",C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Jibias (Sepia officinalis, Rossia macrosoma) y globitos (Sepiola spp.); calamares y potas (Ommastrephes spp., Loligo spp., Nototodarus spp., Sepioteuthis spp.)"
-03075100,"Live, fresh or chilled",C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos…"
-03075910,Frozen,C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos…"
-03075920,"Dried, salted or in brine",C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos…"
+03075100,"Live, fresh or chilled",C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Pulpos (Octopus spp.) › Vivos, frescos o refrigerados"
+03075910,Frozen,C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Pulpos (Octopus spp.)"
+03075920,"Dried, salted or in brine",C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Pulpos (Octopus spp.)"
 03076000,"Snails, other than sea snails",C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Caracoles, excepto los de mar"
 03079100,"Live, fresh or chilled",C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Los demás, incluidos la harina, polvo y «pellets» de invertebrados acuáticos, excepto los crustáceos, aptos para la alimentación humana › Vivos, frescos o refrigerados"
 03079900,Other,C,,,C,,"Moluscos, incluso separados de sus valvas, vivos, frescos, refrigerados, congelados, secos, salados o en salmuera; invertebrados acuáticos, excepto los crustáceos y moluscos, vivos, frescos… › Los demás, incluidos la harina, polvo y «pellets» de invertebrados acuáticos, excepto los crustáceos, aptos para la alimentación humana"
@@ -278,12 +278,12 @@
 04013029,Other,C,,,C,,"Leche y nata (crema), sin concentrar, sin adición de azúcar ni otro edulcorante › Con un contenido de materias grasas superior al 6 % en peso"
 04021010,"Of an arsenic, lead or copper content, taken separately, of less than 5 ppm",B,,,B,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante › En polvo, gránulos o demás formas sólidas, con un contenido de materias grasas inferior o igual al 1,5 % en peso"
 04021090,Other,B,,,B,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante › En polvo, gránulos o demás formas sólidas, con un contenido de materias grasas inferior o igual al 1,5 % en peso"
-04022110,Full cream milk,B,,,B,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante"
-04022120,Semi-skimmed milk,B,,,B,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante"
-04022130,Cream,B,,,B,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante"
-04022910,Full cream milk,B,,,B,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante"
-04022920,Semi-skimmed milk,B,,,B,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante"
-04022930,Cream,B,,,B,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante"
+04022110,Full cream milk,B,,,B,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante › En polvo, gránulos o demás formas sólidas, con un contenido de materias grasas superior al 1,5 % en peso › Sin adición de azúcar ni otro edulcorante"
+04022120,Semi-skimmed milk,B,,,B,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante › En polvo, gránulos o demás formas sólidas, con un contenido de materias grasas superior al 1,5 % en peso › Sin adición de azúcar ni otro edulcorante"
+04022130,Cream,B,,,B,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante › En polvo, gránulos o demás formas sólidas, con un contenido de materias grasas superior al 1,5 % en peso › Sin adición de azúcar ni otro edulcorante"
+04022910,Full cream milk,B,,,B,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante › En polvo, gránulos o demás formas sólidas, con un contenido de materias grasas superior al 1,5 % en peso"
+04022920,Semi-skimmed milk,B,,,B,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante › En polvo, gránulos o demás formas sólidas, con un contenido de materias grasas superior al 1,5 % en peso"
+04022930,Cream,B,,,B,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante › En polvo, gránulos o demás formas sólidas, con un contenido de materias grasas superior al 1,5 % en peso"
 04029100,Not containing added sugar or other sweetening matter,C,,,C,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante › Sin adición de azúcar ni otro edulcorante"
 04029900,Other,C,,,C,,"Leche y nata (crema), concentradas o con adición de azúcar u otro edulcorante"
 04031000,Yogurt,B,,,B,,"Suero de manteca (de mantequilla), leche y nata (crema) cuajadas, yogur, kéfir y demás leches y natas (cremas), fermentadas o acidificadas, incluso concentrados, con adición de azúcar u otro… › Yogur"
@@ -291,14 +291,14 @@
 04041000,"Whey and modified whey, whether or not concentrated or containing added sugar or other sweetening matter",C,,,C,,"Lactosuero, incluso concentrado o con adición de azúcar u otro edulcorante; productos constituidos por los componentes naturales de la leche, incluso con adición de azúcar u otro edulcorante, no… › Lactosuero, aunque esté modificado, incluso concentrado o con adición de azúcar u otro edulcorante"
 04049000,Other,C,,,C,,"Lactosuero, incluso concentrado o con adición de azúcar u otro edulcorante; productos constituidos por los componentes naturales de la leche, incluso con adición de azúcar u otro edulcorante, no…"
 04051000,Butter,B,,,B,,Manteca (mantequilla) y demás materias grasas de la leche; pastas lácteas para untar › Manteca (mantequilla)
-04052000,Dairy spreads,B,,,B,,Manteca (mantequilla) y demás materias grasas de la leche; pastas lácteas para untar
+04052000,Dairy spreads,B,,,B,,Manteca (mantequilla) y demás materias grasas de la leche; pastas lácteas para untar › Pastas lácteas para untar
 04059010,Butter oil,B,,,B,,Manteca (mantequilla) y demás materias grasas de la leche; pastas lácteas para untar
 04059090,Other,B,,,B,,Manteca (mantequilla) y demás materias grasas de la leche; pastas lácteas para untar
 04061010,Mozzarella,C,,,C,,"Quesos y requesón › Queso fresco (sin madurar), incluido el del lactosuero, y requesón"
 04061090,Other,C,,,C,,"Quesos y requesón › Queso fresco (sin madurar), incluido el del lactosuero, y requesón"
 04062000,"Grated or powdered cheese, of all kinds",B,,,B,,"Quesos y requesón › Queso de cualquier tipo, rallado o en polvo"
 04063000,"Processed cheese, not grated or powdered",B,,,B,,"Quesos y requesón › Queso fundido, excepto el rallado o en polvo"
-04064000,Blue-veined cheese,B,,,B,,Quesos y requesón
+04064000,Blue-veined cheese,B,,,B,,Quesos y requesón › Queso de pasta azul
 04069010,"Of a moisture content, by weight, of less than 36.0% (hard cheese)",C,,,C,,Quesos y requesón › Los demás quesos
 04069020,"Of a moisture content, by weight, of 36.0% or more but less than 46.0% (semi-hard cheese)",C,,,C,,Quesos y requesón › Los demás quesos
 04069030,"Of a moisture content, by weight, of 46.0% or more but less than 55.0% (soft cheese)",C,,,C,,Quesos y requesón › Los demás quesos
@@ -306,10 +306,10 @@
 04070011,Hens’ eggs,A,,,A,,"Huevos de ave con cáscara (cascarón), frescos, conservados o cocidos"
 04070019,Other,A,,,A,,"Huevos de ave con cáscara (cascarón), frescos, conservados o cocidos"
 04070090,Other,B,,,B,,"Huevos de ave con cáscara (cascarón), frescos, conservados o cocidos"
-04081100,Dried,C,,,C,,
-04081900,Other,C,,,C,,
-04089100,Dried,C,,,C,,
-04089900,Other,C,,,C,,
+04081100,Dried,C,,,C,,"Huevos de ave sin cáscara (cascarón) y yemas de huevo, frescos, secos, cocidos en agua o vapor, moldeados, congelados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante › Yemas de huevo › Secas"
+04081900,Other,C,,,C,,"Huevos de ave sin cáscara (cascarón) y yemas de huevo, frescos, secos, cocidos en agua o vapor, moldeados, congelados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante › Yemas de huevo"
+04089100,Dried,C,,,C,,"Huevos de ave sin cáscara (cascarón) y yemas de huevo, frescos, secos, cocidos en agua o vapor, moldeados, congelados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante › Secos"
+04089900,Other,C,,,C,,"Huevos de ave sin cáscara (cascarón) y yemas de huevo, frescos, secos, cocidos en agua o vapor, moldeados, congelados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante"
 04090000,Natural honey,B,,,B,,Miel natural
 04100000,"Edible products of animal origin, not elsewhere specified or included",C,,,C,,Productos comestibles de origen animal no expresados ni comprendidos en otra parte
 05010000,"Human hair, unworked, whether or not washed or scoured; waste of human hair",B,,,B,,"Cabello en bruto, incluso lavado o desgrasado; desperdicios de cabello"
@@ -344,9 +344,9 @@
 06011000,"Bulbs, tubers, tuberous roots, corms, crowns and rhizomes, dormant",A,,,A,,"Bulbos, cebollas, tubérculos, raíces y bulbos tuberosos, turiones y rizomas, en reposo vegetativo, en vegetación o en flor; plantas y raíces de achicoria, excepto las raíces de la partida 12.12 › Bulbos, cebollas, tubérculos, raíces y bulbos tuberosos, turiones y rizomas, en reposo vegetativo"
 06012000,"Bulbs, tubers, tuberous roots, corms, crowns and rhizomes, in growth or in flower; chicory plants and roots",A,,,A,,"Bulbos, cebollas, tubérculos, raíces y bulbos tuberosos, turiones y rizomas, en reposo vegetativo, en vegetación o en flor; plantas y raíces de achicoria, excepto las raíces de la partida 12.12 › Bulbos, cebollas, tubérculos, raíces y bulbos tuberosos, turiones y rizomas, en vegetación o en flor; plantas y raíces de achicoria"
 06021000,Unrooted cuttings and slips,A,,,A,,"Las demás plantas vivas (incluidas sus raíces), esquejes e injertos; micelios › Esquejes sin enraizar e injertos"
-06022000,"Trees, shrubs and bushes, grafted or not, of kinds which bear edible fruit or nuts",A,,,A,,"Las demás plantas vivas (incluidas sus raíces), esquejes e injertos; micelios"
-06023000,"Rhododendrons and azaleas, grafted or not",A,,,A,,"Las demás plantas vivas (incluidas sus raíces), esquejes e injertos; micelios"
-06024000,"Roses, grafted or not",A,,,A,,"Las demás plantas vivas (incluidas sus raíces), esquejes e injertos; micelios"
+06022000,"Trees, shrubs and bushes, grafted or not, of kinds which bear edible fruit or nuts",A,,,A,,"Las demás plantas vivas (incluidas sus raíces), esquejes e injertos; micelios › Árboles, arbustos y matas, de frutas o de otros frutos comestibles, incluso injertados"
+06023000,"Rhododendrons and azaleas, grafted or not",A,,,A,,"Las demás plantas vivas (incluidas sus raíces), esquejes e injertos; micelios › Rododendros y azaleas, incluso injertados"
+06024000,"Roses, grafted or not",A,,,A,,"Las demás plantas vivas (incluidas sus raíces), esquejes e injertos; micelios › Rosales, incluso injertados"
 06029010,Mushroom spawn,A,,,A,,"Las demás plantas vivas (incluidas sus raíces), esquejes e injertos; micelios"
 06029021,Of orchids,A,,,A,,"Las demás plantas vivas (incluidas sus raíces), esquejes e injertos; micelios"
 06029029,Other,A,,,A,,"Las demás plantas vivas (incluidas sus raíces), esquejes e injertos; micelios"
@@ -357,66 +357,66 @@
 06029090,Other,A,,,A,,"Las demás plantas vivas (incluidas sus raíces), esquejes e injertos; micelios"
 06031000,Fresh,D,,,D,,"Flores y capullos, cortados para ramos o adornos, frescos, secos, blanqueados, teñidos, impregnados o preparados de otra forma › Frescos"
 06039000,Other,C,,,C,,"Flores y capullos, cortados para ramos o adornos, frescos, secos, blanqueados, teñidos, impregnados o preparados de otra forma"
-06041000,Mosses and lichens,B,,,B,,"Follaje, hojas, ramas y demás partes de plantas, sin flores ni capullos, y hierbas, musgos y líquenes, para ramos o adornos, frescos, secos, blanqueados, teñidos, impregnados o preparados de otra…"
+06041000,Mosses and lichens,B,,,B,,"Follaje, hojas, ramas y demás partes de plantas, sin flores ni capullos, y hierbas, musgos y líquenes, para ramos o adornos, frescos, secos, blanqueados, teñidos, impregnados o preparados de otra… › Musgos y líquenes"
 06049100,Fresh,B,,,B,,"Follaje, hojas, ramas y demás partes de plantas, sin flores ni capullos, y hierbas, musgos y líquenes, para ramos o adornos, frescos, secos, blanqueados, teñidos, impregnados o preparados de otra… › Frescos"
 06049900,Other,B,,,B,,"Follaje, hojas, ramas y demás partes de plantas, sin flores ni capullos, y hierbas, musgos y líquenes, para ramos o adornos, frescos, secos, blanqueados, teñidos, impregnados o preparados de otra…"
-07011000,Seed,A,,,A,,
-07019000,Other,D,,,D,,
-07020000,"Tomatoes, fresh or chilled",D,,,D,,
-07031011,Seed,A,,,A,,
-07031019,Other,C,,,C,,
-07031021,Seed,A,,,A,,
-07031029,Other,D,,,D,,
-07032010,Seed,A,,,A,,
-07032090,Other,D,,,D,,
-07039010,Seed,A,,,A,,
-07039090,Other,D,,,D,,
-07041000,Cauliflowers and headed broccoli,D,,,D,,
-07042000,Brussels sprouts,D,,,D,,
-07049000,Other,D,,,D,,
-07051100,Cabbage lettuce (head lettuce),D,,,D,,"Lechugas (Lactuca sativa) y achicorias, comprendidas la escarola y la endibia (Cichorium spp.), frescas o refrigeradas"
-07051900,Other,D,,,D,,"Lechugas (Lactuca sativa) y achicorias, comprendidas la escarola y la endibia (Cichorium spp.), frescas o refrigeradas"
+07011000,Seed,A,,,A,,Papas (patatas) frescas o refrigeradas › Para siembra
+07019000,Other,D,,,D,,Papas (patatas) frescas o refrigeradas
+07020000,"Tomatoes, fresh or chilled",D,,,D,,Tomates frescos o refrigerados
+07031011,Seed,A,,,A,,"Cebollas, chalotes, ajos, puerros y demás hortalizas (incluso «silvestres») aliáceas, frescos o refrigerados › Cebollas y chalotes"
+07031019,Other,C,,,C,,"Cebollas, chalotes, ajos, puerros y demás hortalizas (incluso «silvestres») aliáceas, frescos o refrigerados › Cebollas y chalotes"
+07031021,Seed,A,,,A,,"Cebollas, chalotes, ajos, puerros y demás hortalizas (incluso «silvestres») aliáceas, frescos o refrigerados › Cebollas y chalotes"
+07031029,Other,D,,,D,,"Cebollas, chalotes, ajos, puerros y demás hortalizas (incluso «silvestres») aliáceas, frescos o refrigerados › Cebollas y chalotes"
+07032010,Seed,A,,,A,,"Cebollas, chalotes, ajos, puerros y demás hortalizas (incluso «silvestres») aliáceas, frescos o refrigerados › Ajos"
+07032090,Other,D,,,D,,"Cebollas, chalotes, ajos, puerros y demás hortalizas (incluso «silvestres») aliáceas, frescos o refrigerados › Ajos"
+07039010,Seed,A,,,A,,"Cebollas, chalotes, ajos, puerros y demás hortalizas (incluso «silvestres») aliáceas, frescos o refrigerados › Puerros y demás hortalizas (incluso «silvestres») aliáceas"
+07039090,Other,D,,,D,,"Cebollas, chalotes, ajos, puerros y demás hortalizas (incluso «silvestres») aliáceas, frescos o refrigerados › Puerros y demás hortalizas (incluso «silvestres») aliáceas"
+07041000,Cauliflowers and headed broccoli,D,,,D,,"Coles, incluidos los repollos, coliflores, coles rizadas, colinabos y productos comestibles similares del género Brassica, frescos o refrigerados › Coliflores y brécoles («broccoli»)"
+07042000,Brussels sprouts,D,,,D,,"Coles, incluidos los repollos, coliflores, coles rizadas, colinabos y productos comestibles similares del género Brassica, frescos o refrigerados › Coles (repollitos) de Bruselas"
+07049000,Other,D,,,D,,"Coles, incluidos los repollos, coliflores, coles rizadas, colinabos y productos comestibles similares del género Brassica, frescos o refrigerados"
+07051100,Cabbage lettuce (head lettuce),D,,,D,,"Lechugas (Lactuca sativa) y achicorias, comprendidas la escarola y la endibia (Cichorium spp.), frescas o refrigeradas › Lechugas › Repolladas"
+07051900,Other,D,,,D,,"Lechugas (Lactuca sativa) y achicorias, comprendidas la escarola y la endibia (Cichorium spp.), frescas o refrigeradas › Lechugas"
 07052100,Witloof chicory (Cichorium intybus var. foliosum),D,,,D,,"Lechugas (Lactuca sativa) y achicorias, comprendidas la escarola y la endibia (Cichorium spp.), frescas o refrigeradas › Achicorias, comprendidas la escarola y la endibia › Endibia «witloof» (Cichorium intybus var. foliosum)"
 07052900,Other,D,,,D,,"Lechugas (Lactuca sativa) y achicorias, comprendidas la escarola y la endibia (Cichorium spp.), frescas o refrigeradas › Achicorias, comprendidas la escarola y la endibia"
-07061000,Carrots and turnips,D,,,D,,
-07069000,Other,D,,,D,,
-07070000,"Cucumbers and gherkins, fresh or chilled",D,,,D,,
-07081000,Peas (Pisum sativum),D,,,D,,
-07082000,"Beans (Vigna spp., Phaseolus spp.)",D,,,D,,
-07089000,Other,D,,,D,,
-07091000,Globe artichokes,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas"
-07092000,Asparagus,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas"
-07093000,Aubergines (egg-plants),D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas"
-07094000,Celery other than celeriac,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas"
-07095100,Mushrooms of the genus Agaricus,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas"
-07095200,Truffles,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas"
-07095900,Other,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas"
-07096000,Fruits of the genus Capsicum or of the genus Pimenta,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas"
-07097000,"Spinach, New Zealand spinach and orache spinach (garden spinach)",D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas"
+07061000,Carrots and turnips,D,,,D,,"Zanahorias, nabos, remolachas para ensalada, salsifíes, apionabos, rábanos y raíces comestibles similares, frescos o refrigerados › Zanahorias y nabos"
+07069000,Other,D,,,D,,"Zanahorias, nabos, remolachas para ensalada, salsifíes, apionabos, rábanos y raíces comestibles similares, frescos o refrigerados"
+07070000,"Cucumbers and gherkins, fresh or chilled",D,,,D,,"Pepinos y pepinillos, frescos o refrigerados"
+07081000,Peas (Pisum sativum),D,,,D,,"Hortalizas (incluso «silvestres») de vaina, aunque estén desvainadas, frescas o refrigeradas › Arvejas (chícharos, guisantes) (Pisum sativum)"
+07082000,"Beans (Vigna spp., Phaseolus spp.)",D,,,D,,"Hortalizas (incluso «silvestres») de vaina, aunque estén desvainadas, frescas o refrigeradas › Porotos (frijoles, fréjoles, alubias, judías) (Vigna spp., Phaseolus spp.)"
+07089000,Other,D,,,D,,"Hortalizas (incluso «silvestres») de vaina, aunque estén desvainadas, frescas o refrigeradas"
+07091000,Globe artichokes,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas › Alcachofas (alcauciles)"
+07092000,Asparagus,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas › Espárragos"
+07093000,Aubergines (egg-plants),D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas › Berenjenas"
+07094000,Celery other than celeriac,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas › Apio, excepto el apionabo"
+07095100,Mushrooms of the genus Agaricus,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas › Hongos y trufas › Hongos del género Agaricus"
+07095200,Truffles,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas › Hongos y trufas › Trufas"
+07095900,Other,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas › Hongos y trufas"
+07096000,Fruits of the genus Capsicum or of the genus Pimenta,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas › Frutos de los géneros Capsicum o Pimenta"
+07097000,"Spinach, New Zealand spinach and orache spinach (garden spinach)",D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas › Espinacas (incluida la de Nueva Zelanda) y armuelles"
 07099011,Seed,A,,,A,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas"
 07099019,Other,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas"
 07099090,Other,D,,,D,,"Las demás hortalizas (incluso «silvestres»), frescas o refrigeradas"
-07101000,Potatoes,D,,,D,,
-07102100,Peas (Pisum sativum),D,,,D,,
-07102200,"Beans (Vigna spp., Phaseolus spp.)",D,,,D,,
-07102900,Other,D,,,D,,
-07103000,"Spinach, New Zealand spinach and orache spinach (garden spinach)",D,,,D,,
-07104000,Sweet corn,D,,,D,,
-07108000,Other vegetables,D,,,D,,
-07109000,Mixtures of vegetables,D,,,D,,
-07112010,Preserved in brine,C,,,C,,
-07112020,Preserved in sulphur water or in other preservative solutions,C,,,C,,
-07112090,Other,C,,,C,,
-07113010,"Preserved in brine, sulphur water or in other preservative solutions",C,,,C,,
-07113090,Other,C,,,C,,
-07114000,Cucumbers and gherkins,C,,,C,,
-07115100,Mushrooms of the genus Agaricus,C,,,C,,
-07115900,Other,C,,,C,,
-07119000,Other vegetables; mixtures of vegetables,C,,,C,,
-07122000,Onions,C,,,C,,"Hortalizas (incluso «silvestres») secas, incluidas las cortadas en trozos o en rodajas o las trituradas o pulverizadas, pero sin otra preparación"
+07101000,Potatoes,D,,,D,,"Hortalizas (incluso «silvestres»), aunque estén cocidas en agua o vapor, congeladas › Papas (patatas)"
+07102100,Peas (Pisum sativum),D,,,D,,"Hortalizas (incluso «silvestres»), aunque estén cocidas en agua o vapor, congeladas › Hortalizas (incluso «silvestres») de vaina, incluso desvainadas › Arvejas (chícharos, guisantes) (Pisum sativum)"
+07102200,"Beans (Vigna spp., Phaseolus spp.)",D,,,D,,"Hortalizas (incluso «silvestres»), aunque estén cocidas en agua o vapor, congeladas › Hortalizas (incluso «silvestres») de vaina, incluso desvainadas › Porotos (frijoles, fréjoles, alubias, judías) (Vigna spp., Phaseolus spp.)"
+07102900,Other,D,,,D,,"Hortalizas (incluso «silvestres»), aunque estén cocidas en agua o vapor, congeladas › Hortalizas (incluso «silvestres») de vaina, incluso desvainadas"
+07103000,"Spinach, New Zealand spinach and orache spinach (garden spinach)",D,,,D,,"Hortalizas (incluso «silvestres»), aunque estén cocidas en agua o vapor, congeladas › Espinacas (incluida la de Nueva Zelanda) y armuelles"
+07104000,Sweet corn,D,,,D,,"Hortalizas (incluso «silvestres»), aunque estén cocidas en agua o vapor, congeladas › Maíz dulce"
+07108000,Other vegetables,D,,,D,,"Hortalizas (incluso «silvestres»), aunque estén cocidas en agua o vapor, congeladas › Las demás hortalizas (incluso «silvestres»)"
+07109000,Mixtures of vegetables,D,,,D,,"Hortalizas (incluso «silvestres»), aunque estén cocidas en agua o vapor, congeladas › Mezclas de hortalizas (incluso «silvestres»)"
+07112010,Preserved in brine,C,,,C,,"Hortalizas (incluso «silvestres») conservadas provisionalmente (por ejemplo: con gas sulfuroso o con agua salada, sulfurosa o adicionada de otras sustancias para asegurar dicha conservación), pero… › Aceitunas"
+07112020,Preserved in sulphur water or in other preservative solutions,C,,,C,,"Hortalizas (incluso «silvestres») conservadas provisionalmente (por ejemplo: con gas sulfuroso o con agua salada, sulfurosa o adicionada de otras sustancias para asegurar dicha conservación), pero… › Aceitunas"
+07112090,Other,C,,,C,,"Hortalizas (incluso «silvestres») conservadas provisionalmente (por ejemplo: con gas sulfuroso o con agua salada, sulfurosa o adicionada de otras sustancias para asegurar dicha conservación), pero… › Aceitunas"
+07113010,"Preserved in brine, sulphur water or in other preservative solutions",C,,,C,,"Hortalizas (incluso «silvestres») conservadas provisionalmente (por ejemplo: con gas sulfuroso o con agua salada, sulfurosa o adicionada de otras sustancias para asegurar dicha conservación), pero… › Alcaparras"
+07113090,Other,C,,,C,,"Hortalizas (incluso «silvestres») conservadas provisionalmente (por ejemplo: con gas sulfuroso o con agua salada, sulfurosa o adicionada de otras sustancias para asegurar dicha conservación), pero… › Alcaparras"
+07114000,Cucumbers and gherkins,C,,,C,,"Hortalizas (incluso «silvestres») conservadas provisionalmente (por ejemplo: con gas sulfuroso o con agua salada, sulfurosa o adicionada de otras sustancias para asegurar dicha conservación), pero… › Pepinos y pepinillos"
+07115100,Mushrooms of the genus Agaricus,C,,,C,,"Hortalizas (incluso «silvestres») conservadas provisionalmente (por ejemplo: con gas sulfuroso o con agua salada, sulfurosa o adicionada de otras sustancias para asegurar dicha conservación), pero… › Hongos y trufas › Hongos del género Agaricus"
+07115900,Other,C,,,C,,"Hortalizas (incluso «silvestres») conservadas provisionalmente (por ejemplo: con gas sulfuroso o con agua salada, sulfurosa o adicionada de otras sustancias para asegurar dicha conservación), pero… › Hongos y trufas"
+07119000,Other vegetables; mixtures of vegetables,C,,,C,,"Hortalizas (incluso «silvestres») conservadas provisionalmente (por ejemplo: con gas sulfuroso o con agua salada, sulfurosa o adicionada de otras sustancias para asegurar dicha conservación), pero… › Las demás hortalizas (incluso «silvestres»); mezclas de hortalizas (incluso «silvestres»)"
+07122000,Onions,C,,,C,,"Hortalizas (incluso «silvestres») secas, incluidas las cortadas en trozos o en rodajas o las trituradas o pulverizadas, pero sin otra preparación › Cebollas"
 07123100,Mushrooms of the genus Agaricus,B,,,B,,"Hortalizas (incluso «silvestres») secas, incluidas las cortadas en trozos o en rodajas o las trituradas o pulverizadas, pero sin otra preparación › Orejas de Judas (Auricularia spp.), hongos gelatinosos (Tremella spp.) y demás hongos; trufas › Hongos del género Agaricus"
-07123200,Wood ears (Auricularia spp.),C,,,C,,"Hortalizas (incluso «silvestres») secas, incluidas las cortadas en trozos o en rodajas o las trituradas o pulverizadas, pero sin otra preparación › Orejas de Judas (Auricularia spp.), hongos gelatinosos (Tremella spp.) y demás hongos; trufas"
-07123300,Jelly fungi (Tremella spp.),C,,,C,,"Hortalizas (incluso «silvestres») secas, incluidas las cortadas en trozos o en rodajas o las trituradas o pulverizadas, pero sin otra preparación › Orejas de Judas (Auricularia spp.), hongos gelatinosos (Tremella spp.) y demás hongos; trufas"
+07123200,Wood ears (Auricularia spp.),C,,,C,,"Hortalizas (incluso «silvestres») secas, incluidas las cortadas en trozos o en rodajas o las trituradas o pulverizadas, pero sin otra preparación › Orejas de Judas (Auricularia spp.), hongos gelatinosos (Tremella spp.) y demás hongos; trufas › Orejas de Judas (Auricularia spp.)"
+07123300,Jelly fungi (Tremella spp.),C,,,C,,"Hortalizas (incluso «silvestres») secas, incluidas las cortadas en trozos o en rodajas o las trituradas o pulverizadas, pero sin otra preparación › Orejas de Judas (Auricularia spp.), hongos gelatinosos (Tremella spp.) y demás hongos; trufas › Hongos gelatinosos (Tremella spp.)"
 07123900,Other,C,,,C,,"Hortalizas (incluso «silvestres») secas, incluidas las cortadas en trozos o en rodajas o las trituradas o pulverizadas, pero sin otra preparación › Orejas de Judas (Auricularia spp.), hongos gelatinosos (Tremella spp.) y demás hongos; trufas"
 07129010,Powdered garlic,C,,,C,,"Hortalizas (incluso «silvestres») secas, incluidas las cortadas en trozos o en rodajas o las trituradas o pulverizadas, pero sin otra preparación › Las demás hortalizas (incluso «silvestres»); mezclas de hortalizas (incluso «silvestres»)"
 07129090,Other,C,,,C,,"Hortalizas (incluso «silvestres») secas, incluidas las cortadas en trozos o en rodajas o las trituradas o pulverizadas, pero sin otra preparación › Las demás hortalizas (incluso «silvestres»); mezclas de hortalizas (incluso «silvestres»)"
@@ -443,7 +443,7 @@
 07139010,Seed,A,,,A,,"Hortalizas (incluso «silvestres») de vaina secas desvainadas, aunque estén mondadas o partidas"
 07139090,Other,C,,,C,,"Hortalizas (incluso «silvestres») de vaina secas desvainadas, aunque estén mondadas o partidas"
 07141000,Manioc (cassava),B,,,B,,"Raíces de mandioca (yuca), arrurruz o salep, aguaturmas (patacas), batatas (boniatos, camotes) y raíces y tubérculos similares ricos en fécula o inulina, frescos, refrigerados, congelados o secos… › Raíces de mandioca (yuca)"
-07142000,Sweet potatoes,D,,,D,,"Raíces de mandioca (yuca), arrurruz o salep, aguaturmas (patacas), batatas (boniatos, camotes) y raíces y tubérculos similares ricos en fécula o inulina, frescos, refrigerados, congelados o secos…"
+07142000,Sweet potatoes,D,,,D,,"Raíces de mandioca (yuca), arrurruz o salep, aguaturmas (patacas), batatas (boniatos, camotes) y raíces y tubérculos similares ricos en fécula o inulina, frescos, refrigerados, congelados o secos… › Batatas (camotes, boniatos)"
 07149000,Other,C,,,C,,"Raíces de mandioca (yuca), arrurruz o salep, aguaturmas (patacas), batatas (boniatos, camotes) y raíces y tubérculos similares ricos en fécula o inulina, frescos, refrigerados, congelados o secos…"
 08011110,"Shelled, whether or not shredded",C,,,C,,"Cocos, nueces del Brasil y nueces de «cajú» (merey, cajuil, anacardo, marañón), frescos o secos, incluso sin cáscara o mondados › Cocos › Secos"
 08011190,Other,C,,,C,,"Cocos, nueces del Brasil y nueces de «cajú» (merey, cajuil, anacardo, marañón), frescos o secos, incluso sin cáscara o mondados › Cocos › Secos"
@@ -452,63 +452,63 @@
 08012200,Shelled,C,,,C,,"Cocos, nueces del Brasil y nueces de «cajú» (merey, cajuil, anacardo, marañón), frescos o secos, incluso sin cáscara o mondados › Nueces del Brasil › Sin cáscara"
 08013100,In shell,C,,,C,,"Cocos, nueces del Brasil y nueces de «cajú» (merey, cajuil, anacardo, marañón), frescos o secos, incluso sin cáscara o mondados › Nueces de «cajú» (merey, cajuíl, anacardo, marañón) › Con cáscara"
 08013200,Shelled,C,,,C,,"Cocos, nueces del Brasil y nueces de «cajú» (merey, cajuil, anacardo, marañón), frescos o secos, incluso sin cáscara o mondados › Nueces de «cajú» (merey, cajuíl, anacardo, marañón) › Sin cáscara"
-08021100,In shell,C,,,C,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados"
-08021200,Shelled,C,,,C,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados"
-08022100,In shell,B,,,B,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados › Avellanas (Corylus spp.)"
+08021100,In shell,C,,,C,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados › Almendras › Con cáscara"
+08021200,Shelled,C,,,C,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados › Almendras › Sin cáscara"
+08022100,In shell,B,,,B,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados › Avellanas (Corylus spp.) › Con cáscara"
 08022200,Shelled,B,,,B,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados › Avellanas (Corylus spp.) › Sin cáscara"
-08023100,In shell,C,,,C,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados"
-08023200,Shelled,C,,,C,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados"
-08024000,Chestnuts (Castanea spp.),C,,,C,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados"
+08023100,In shell,C,,,C,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados › Nueces de nogal › Con cáscara"
+08023200,Shelled,C,,,C,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados › Nueces de nogal › Sin cáscara"
+08024000,Chestnuts (Castanea spp.),C,,,C,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados › Castañas (Castanea spp.)"
 08025000,Pistachios,C,,,C,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados › Pistachos"
 08029000,Other,C,,,C,,"Los demás frutos de cáscara frescos o secos, incluso sin cáscara o mondados"
 08030000,"Bananas, including plantains, fresh or dried",B,,,B,,"Bananas o plátanos, frescos o secos"
-08041010,Fresh,C,,,C,,"Dátiles, higos, piñas (ananás), aguacates (paltas), guayabas, mangos y mangostanes, frescos o secos"
-08041020,Dried,C,,,C,,"Dátiles, higos, piñas (ananás), aguacates (paltas), guayabas, mangos y mangostanes, frescos o secos"
-08042010,Fresh,C,,,C,,"Dátiles, higos, piñas (ananás), aguacates (paltas), guayabas, mangos y mangostanes, frescos o secos"
-08042020,Dried,C,,,C,,"Dátiles, higos, piñas (ananás), aguacates (paltas), guayabas, mangos y mangostanes, frescos o secos"
+08041010,Fresh,C,,,C,,"Dátiles, higos, piñas (ananás), aguacates (paltas), guayabas, mangos y mangostanes, frescos o secos › Dátiles"
+08041020,Dried,C,,,C,,"Dátiles, higos, piñas (ananás), aguacates (paltas), guayabas, mangos y mangostanes, frescos o secos › Dátiles"
+08042010,Fresh,C,,,C,,"Dátiles, higos, piñas (ananás), aguacates (paltas), guayabas, mangos y mangostanes, frescos o secos › Higos"
+08042020,Dried,C,,,C,,"Dátiles, higos, piñas (ananás), aguacates (paltas), guayabas, mangos y mangostanes, frescos o secos › Higos"
 08043000,Pineapples,C,,,C,,"Dátiles, higos, piñas (ananás), aguacates (paltas), guayabas, mangos y mangostanes, frescos o secos › Piñas(ananás)"
-08044000,Avocados,C,,,C,,"Dátiles, higos, piñas (ananás), aguacates (paltas), guayabas, mangos y mangostanes, frescos o secos"
+08044000,Avocados,C,,,C,,"Dátiles, higos, piñas (ananás), aguacates (paltas), guayabas, mangos y mangostanes, frescos o secos › Paltas (aguacates)"
 08045010,Guavas,C,,,C,,"Dátiles, higos, piñas (ananás), aguacates (paltas), guayabas, mangos y mangostanes, frescos o secos › Guayabas, mangos y mangostanes"
 08045020,Mangoes,C,,,C,,"Dátiles, higos, piñas (ananás), aguacates (paltas), guayabas, mangos y mangostanes, frescos o secos › Guayabas, mangos y mangostanes"
 08045030,Mangosteens,C,,,C,,"Dátiles, higos, piñas (ananás), aguacates (paltas), guayabas, mangos y mangostanes, frescos o secos › Guayabas, mangos y mangostanes"
 08051000,Oranges,D,,,D,,Agrios (cítricos) frescos o secos › Naranjas
 08052000,"Mandarins (including tangerines and satsumas); clementines, wilkings and similar citrus hybrids",D,,,D,,"Agrios (cítricos) frescos o secos › Mandarinas (incluidas las tangerinas y satsumas); clementinas, wilkings e híbridos similares de agrios (cítricos)"
-08054000,Grapefruit,D,,,D,,Agrios (cítricos) frescos o secos
+08054000,Grapefruit,D,,,D,,Agrios (cítricos) frescos o secos › Toronjas o pomelos
 08055000,"Lemons (Citrus limon, Citrus limonum) and limes (Citrus aurantifolia, Citrus Latifolia)",D,,,D,,"Agrios (cítricos) frescos o secos › Limones (Citrus limon, Citrus limonum) y limas (Citrus aurantifolia, Citrus latifolia)"
 08059000,Other,D,,,D,,Agrios (cítricos) frescos o secos
-08061000,Fresh,D,,,D,,
-08062000,Dried,D,,,D,,
+08061000,Fresh,D,,,D,,"Uvas, frescas o secas, incluidas las pasas › Frescas"
+08062000,Dried,D,,,D,,"Uvas, frescas o secas, incluidas las pasas › Secas, incluidas las pasas"
 08071100,Watermelons,D,,,D,,"Melones, sandías y papayas, frescos › Melones y sandías › Sandías"
 08071900,Other,D,,,D,,"Melones, sandías y papayas, frescos › Melones y sandías"
 08072000,Papaws (papayas),D,,,D,,"Melones, sandías y papayas, frescos › Papayas"
 08081000,Apples,D,,,D,,"Manzanas, peras y membrillos, frescos › Manzanas"
-08082010,Pears,D,,,D,,"Manzanas, peras y membrillos, frescos"
-08082020,Quinces,D,,,D,,"Manzanas, peras y membrillos, frescos"
-08091000,Apricots,D,,,D,,
-08092000,Cherries,D,,,D,,
-08093010,"Peaches, not including nectarines",D,,,D,,
-08093020,Nectarines,D,,,D,,
-08094000,Plums and sloes,D,,,D,,
-08101000,Strawberries,D,,,D,,
-08102000,"Raspberries, blackberries, mulberries and loganberries",D,,,D,,
-08103000,"Black, white or red currants and gooseberries",D,,,D,,
-08104000,"Cranberries, bilberries and other fruits of the genus Vaccinium",D,,,D,,
-08105000,Kiwifruit,D,,,D,,
-08106000,Durians,D,,,D,,
-08109000,Other,D,,,D,,
-08111000,Strawberries,D,,,D,,"Frutas y otros frutos, sin cocer o cocidos en agua o vapor, congelados, incluso con adición de azúcar u otro edulcorante"
+08082010,Pears,D,,,D,,"Manzanas, peras y membrillos, frescos › Peras y membrillos"
+08082020,Quinces,D,,,D,,"Manzanas, peras y membrillos, frescos › Peras y membrillos"
+08091000,Apricots,D,,,D,,"Damascos (chabacanos, albaricoques), cerezas, duraznos (melocotones) (incluidos los griñones y nectarinas), ciruelas y endrinas, frescos › Damascos (chabacanos, albaricoques)"
+08092000,Cherries,D,,,D,,"Damascos (chabacanos, albaricoques), cerezas, duraznos (melocotones) (incluidos los griñones y nectarinas), ciruelas y endrinas, frescos › Cerezas"
+08093010,"Peaches, not including nectarines",D,,,D,,"Damascos (chabacanos, albaricoques), cerezas, duraznos (melocotones) (incluidos los griñones y nectarinas), ciruelas y endrinas, frescos › Duraznos (melocotones), incluidos los griñones y nectarinas"
+08093020,Nectarines,D,,,D,,"Damascos (chabacanos, albaricoques), cerezas, duraznos (melocotones) (incluidos los griñones y nectarinas), ciruelas y endrinas, frescos › Duraznos (melocotones), incluidos los griñones y nectarinas"
+08094000,Plums and sloes,D,,,D,,"Damascos (chabacanos, albaricoques), cerezas, duraznos (melocotones) (incluidos los griñones y nectarinas), ciruelas y endrinas, frescos › Ciruelas y endrinas"
+08101000,Strawberries,D,,,D,,"Las demás frutas u otros frutos, frescos › Frutillas (fresas)"
+08102000,"Raspberries, blackberries, mulberries and loganberries",D,,,D,,"Las demás frutas u otros frutos, frescos › Frambuesas, zarzamoras, moras y moras-frambuesa"
+08103000,"Black, white or red currants and gooseberries",D,,,D,,"Las demás frutas u otros frutos, frescos › Grosellas, incluido el casis"
+08104000,"Cranberries, bilberries and other fruits of the genus Vaccinium",D,,,D,,"Las demás frutas u otros frutos, frescos › Arándanos rojos, mirtilos y demás frutos del género Vaccinium"
+08105000,Kiwifruit,D,,,D,,"Las demás frutas u otros frutos, frescos › Kiwis"
+08106000,Durians,D,,,D,,"Las demás frutas u otros frutos, frescos › Duriones"
+08109000,Other,D,,,D,,"Las demás frutas u otros frutos, frescos"
+08111000,Strawberries,D,,,D,,"Frutas y otros frutos, sin cocer o cocidos en agua o vapor, congelados, incluso con adición de azúcar u otro edulcorante › Frutillas (fresas)"
 08112000,"Raspberries, blackberries, mulberries, loganberries, black, white or red currants and gooseberries",D,,,D,,"Frutas y otros frutos, sin cocer o cocidos en agua o vapor, congelados, incluso con adición de azúcar u otro edulcorante › Frambuesas, zarzamoras, moras, moras-frambuesa y grosellas"
 08119000,Other,D,,,D,,"Frutas y otros frutos, sin cocer o cocidos en agua o vapor, congelados, incluso con adición de azúcar u otro edulcorante"
-08121000,Cherries,D,,,D,,
-08129000,Other,D,,,D,,
-08131000,Apricots,D,,,D,,
-08132010,Not stoned,D,,,D,,
-08132020,Stoned,D,,,D,,
-08133000,Apples,D,,,D,,
-08134010,Pears,D,,,D,,
-08134090,Other,D,,,D,,
-08135000,Mixtures of nuts or dried fruits of this Chapter,D,,,D,,
-08140000,"Peel of citrus fruit or melons (including watermelons), fresh, frozen, dried or provisionally preserved in brine, in sulphur water or in other preservative solutions",D,,,D,,
+08121000,Cherries,D,,,D,,"Frutas y otros frutos, conservados provisionalmente (por ejemplo: con gas sulfuroso o con agua salada, sulfurosa o adicionada de otras sustancias para dicha conservación), pero todavía impropios para… › Cerezas"
+08129000,Other,D,,,D,,"Frutas y otros frutos, conservados provisionalmente (por ejemplo: con gas sulfuroso o con agua salada, sulfurosa o adicionada de otras sustancias para dicha conservación), pero todavía impropios para…"
+08131000,Apricots,D,,,D,,"Frutas y otros frutos, secos, excepto los de las partidas 08.01 a 08.06; mezclas de frutas u otros frutos, secos, o de frutos de cáscara de este Capítulo › Damascos (chabacanos, albaricoques)"
+08132010,Not stoned,D,,,D,,"Frutas y otros frutos, secos, excepto los de las partidas 08.01 a 08.06; mezclas de frutas u otros frutos, secos, o de frutos de cáscara de este Capítulo › Ciruelas"
+08132020,Stoned,D,,,D,,"Frutas y otros frutos, secos, excepto los de las partidas 08.01 a 08.06; mezclas de frutas u otros frutos, secos, o de frutos de cáscara de este Capítulo › Ciruelas"
+08133000,Apples,D,,,D,,"Frutas y otros frutos, secos, excepto los de las partidas 08.01 a 08.06; mezclas de frutas u otros frutos, secos, o de frutos de cáscara de este Capítulo › Manzanas"
+08134010,Pears,D,,,D,,"Frutas y otros frutos, secos, excepto los de las partidas 08.01 a 08.06; mezclas de frutas u otros frutos, secos, o de frutos de cáscara de este Capítulo › Las demás frutas u otros frutos"
+08134090,Other,D,,,D,,"Frutas y otros frutos, secos, excepto los de las partidas 08.01 a 08.06; mezclas de frutas u otros frutos, secos, o de frutos de cáscara de este Capítulo › Las demás frutas u otros frutos"
+08135000,Mixtures of nuts or dried fruits of this Chapter,D,,,D,,"Frutas y otros frutos, secos, excepto los de las partidas 08.01 a 08.06; mezclas de frutas u otros frutos, secos, o de frutos de cáscara de este Capítulo › Mezclas de frutas u otros frutos, secos, o de frutos de cáscara de este Capítulo"
+08140000,"Peel of citrus fruit or melons (including watermelons), fresh, frozen, dried or provisionally preserved in brine, in sulphur water or in other preservative solutions",D,,,D,,"Cortezas de agrios (cítricos), melones o sandías, frescas, congeladas, secas o presentadas en agua salada, sulfurosa o adicionada de otras sustancias para su conservación provisional"
 09011110,In beans,C,,,C,,"Café, incluso tostado o descafeinado; cáscara y cascarilla de café; sucedáneos del café que contengan café en cualquier proporción › Café sin tostar › Sin descafeinar"
 09011190,Other,C,,,C,,"Café, incluso tostado o descafeinado; cáscara y cascarilla de café; sucedáneos del café que contengan café en cualquier proporción › Café sin tostar › Sin descafeinar"
 09011200,Decaffeinated,C,,,C,,"Café, incluso tostado o descafeinado; cáscara y cascarilla de café; sucedáneos del café que contengan café en cualquier proporción › Café sin tostar › Descafeinado"
@@ -522,27 +522,27 @@
 09030010,Not further prepared than roasted,C,,,C,,Yerba mate
 09030090,Other,C,,,C,,Yerba mate
 09041100,"Not crushed, not powdered",C,,,C,,"Pimienta del género Piper; frutos de los géneros Capsicum o Pimenta, secos, triturados o pulverizados › Pimienta › Sin triturar ni pulverizar"
-09041200,Crushed or ground,C,,,C,,"Pimienta del género Piper; frutos de los géneros Capsicum o Pimenta, secos, triturados o pulverizados › Pimienta"
-09042000,"Fruits of the genus Capsicum or of the genus Pimenta, dried or crushed or ground",C,,,C,,"Pimienta del género Piper; frutos de los géneros Capsicum o Pimenta, secos, triturados o pulverizados"
-09050000,Vanilla,C,,,C,,
+09041200,Crushed or ground,C,,,C,,"Pimienta del género Piper; frutos de los géneros Capsicum o Pimenta, secos, triturados o pulverizados › Pimienta › Triturada o pulverizada"
+09042000,"Fruits of the genus Capsicum or of the genus Pimenta, dried or crushed or ground",C,,,C,,"Pimienta del género Piper; frutos de los géneros Capsicum o Pimenta, secos, triturados o pulverizados › Frutos de los géneros Capsicum o Pimenta, secos, triturados o pulverizados"
+09050000,Vanilla,C,,,C,,Vainilla
 09061000,"Not crushed, not powdered",C,,,C,,Canela y flores de canelero › Sin triturar ni pulverizar
 09062000,Crushed or ground,C,,,C,,Canela y flores de canelero › Trituradas o pulverizadas
-09070000,"Cloves (whole fruit, cloves and stems)",C,,,C,,
-09081000,Nutmeg,C,,,C,,
-09082000,Mace,C,,,C,,
-09083000,Cardamoms,C,,,C,,
-09091010,Of green anise,C,,,C,,
-09091020,Of badiane (star anise),C,,,C,,
-09092000,Seeds of coriander,C,,,C,,
-09093000,Seeds of cumin,C,,,C,,
-09094000,Seeds of caraway,C,,,C,,
-09095000,Seeds of fennel; juniper berries,C,,,C,,
-09101000,Ginger,C,,,C,,"Jengibre, azafrán, cúrcuma, tomillo, hojas de laurel, «curry» y demás especias"
+09070000,"Cloves (whole fruit, cloves and stems)",C,,,C,,"Clavo (frutos, clavillos y pedúnculos)"
+09081000,Nutmeg,C,,,C,,"Nuez moscada, macis, amomos y cardamomos › Nuez moscada"
+09082000,Mace,C,,,C,,"Nuez moscada, macis, amomos y cardamomos › Macis"
+09083000,Cardamoms,C,,,C,,"Nuez moscada, macis, amomos y cardamomos › Amomos y cardamomos"
+09091010,Of green anise,C,,,C,,"Semillas de anís, badiana, hinojo, cilantro, comino o alcaravea; bayas de enebro › Semillas de anís o de badiana"
+09091020,Of badiane (star anise),C,,,C,,"Semillas de anís, badiana, hinojo, cilantro, comino o alcaravea; bayas de enebro › Semillas de anís o de badiana"
+09092000,Seeds of coriander,C,,,C,,"Semillas de anís, badiana, hinojo, cilantro, comino o alcaravea; bayas de enebro › Semillas de cilantro"
+09093000,Seeds of cumin,C,,,C,,"Semillas de anís, badiana, hinojo, cilantro, comino o alcaravea; bayas de enebro › Semillas de comino"
+09094000,Seeds of caraway,C,,,C,,"Semillas de anís, badiana, hinojo, cilantro, comino o alcaravea; bayas de enebro › Semillas de alcaravea"
+09095000,Seeds of fennel; juniper berries,C,,,C,,"Semillas de anís, badiana, hinojo, cilantro, comino o alcaravea; bayas de enebro › Semillas de hinojo; bayas de enebro"
+09101000,Ginger,C,,,C,,"Jengibre, azafrán, cúrcuma, tomillo, hojas de laurel, «curry» y demás especias › Jengibre"
 09102000,Saffron,B,,,B,,"Jengibre, azafrán, cúrcuma, tomillo, hojas de laurel, «curry» y demás especias › Azafrán"
-09103000,Turmeric (curcuma),C,,,C,,"Jengibre, azafrán, cúrcuma, tomillo, hojas de laurel, «curry» y demás especias"
-09104000,Thyme; bay leaves,C,,,C,,"Jengibre, azafrán, cúrcuma, tomillo, hojas de laurel, «curry» y demás especias"
-09105000,Curry,C,,,C,,"Jengibre, azafrán, cúrcuma, tomillo, hojas de laurel, «curry» y demás especias"
-09109100,Mixtures referred to in Note 1 b) to this Chapter,C,,,C,,"Jengibre, azafrán, cúrcuma, tomillo, hojas de laurel, «curry» y demás especias › Las demás especias"
+09103000,Turmeric (curcuma),C,,,C,,"Jengibre, azafrán, cúrcuma, tomillo, hojas de laurel, «curry» y demás especias › Cúrcuma"
+09104000,Thyme; bay leaves,C,,,C,,"Jengibre, azafrán, cúrcuma, tomillo, hojas de laurel, «curry» y demás especias › Tomillo; hojas de laurel"
+09105000,Curry,C,,,C,,"Jengibre, azafrán, cúrcuma, tomillo, hojas de laurel, «curry» y demás especias › «Curry»"
+09109100,Mixtures referred to in Note 1 b) to this Chapter,C,,,C,,"Jengibre, azafrán, cúrcuma, tomillo, hojas de laurel, «curry» y demás especias › Las demás especias › Mezclas previstas en la Nota 1 b) de este Capítulo"
 09109900,Other,C,,,C,,"Jengibre, azafrán, cúrcuma, tomillo, hojas de laurel, «curry» y demás especias › Las demás especias"
 10011010,Seed,A,,,A,,Trigo y morcajo (tranquillón) › Trigo duro
 10011090,Other,C,,,C,,Trigo y morcajo (tranquillón) › Trigo duro
@@ -573,15 +573,15 @@
 10070090,Other,B,,,B,,Sorgo de grano (granífero)
 10081010,Seed,A,,,A,,"Alforfón, mijo y alpiste; los demás cereales › Alforfón"
 10081090,Other,B,,,B,,"Alforfón, mijo y alpiste; los demás cereales › Alforfón"
-10082010,Seed,A,,,A,,"Alforfón, mijo y alpiste; los demás cereales"
-10082090,Other,B,,,B,,"Alforfón, mijo y alpiste; los demás cereales"
-10083010,Seed,A,,,A,,"Alforfón, mijo y alpiste; los demás cereales"
-10083090,Other,B,,,B,,"Alforfón, mijo y alpiste; los demás cereales"
+10082010,Seed,A,,,A,,"Alforfón, mijo y alpiste; los demás cereales › Mijo"
+10082090,Other,B,,,B,,"Alforfón, mijo y alpiste; los demás cereales › Mijo"
+10083010,Seed,A,,,A,,"Alforfón, mijo y alpiste; los demás cereales › Alpiste"
+10083090,Other,B,,,B,,"Alforfón, mijo y alpiste; los demás cereales › Alpiste"
 10089010,Seed,A,,,A,,"Alforfón, mijo y alpiste; los demás cereales › Los demás cereales"
 10089090,Other,B,,,B,,"Alforfón, mijo y alpiste; los demás cereales › Los demás cereales"
 11010010,Of wheat,B,,,B,,Harina de trigo o de morcajo (tranquillón)
 11010020,Of meslin,C,,,C,,Harina de trigo o de morcajo (tranquillón)
-11021000,Rye flour,C,,,C,,"Harina de cereales, excepto de trigo o de morcajo (tranquillón)"
+11021000,Rye flour,C,,,C,,"Harina de cereales, excepto de trigo o de morcajo (tranquillón) › Harina de centeno"
 11022000,Maize (corn) flour,C,,,C,,"Harina de cereales, excepto de trigo o de morcajo (tranquillón) › Harina de maíz"
 11023000,Rice flour,C,,,C,,"Harina de cereales, excepto de trigo o de morcajo (tranquillón) › Harina de arroz"
 11029000,Other,C,,,C,,"Harina de cereales, excepto de trigo o de morcajo (tranquillón)"
@@ -589,33 +589,33 @@
 11031300,Of maize (corn),C,,,C,,"Grañones, sémola y «pellets», de cereales › Grañones y sémola › De maíz"
 11031900,Of other cereals,C,,,C,,"Grañones, sémola y «pellets», de cereales › Grañones y sémola › De los demás cereales"
 11032000,Pellets,C,,,C,,"Grañones, sémola y «pellets», de cereales › «Pellets»"
-11041200,Of oats,C,,,C,,"Granos de cereales trabajados de otro modo (por ejemplo: mondados, aplastados, en copos, perlados, troceados o quebrantados), excepto el arroz de la partida 10.06; germen de cereales entero… › Granos aplastados o en copos"
+11041200,Of oats,C,,,C,,"Granos de cereales trabajados de otro modo (por ejemplo: mondados, aplastados, en copos, perlados, troceados o quebrantados), excepto el arroz de la partida 10.06; germen de cereales entero… › Granos aplastados o en copos › De avena"
 11041900,Of other cereals,C,,,C,,"Granos de cereales trabajados de otro modo (por ejemplo: mondados, aplastados, en copos, perlados, troceados o quebrantados), excepto el arroz de la partida 10.06; germen de cereales entero… › Granos aplastados o en copos › De los demás cereales"
-11042200,Of oats,C,,,C,,"Granos de cereales trabajados de otro modo (por ejemplo: mondados, aplastados, en copos, perlados, troceados o quebrantados), excepto el arroz de la partida 10.06; germen de cereales entero… › Los demás granos trabajados (por ejemplo: mondados, perlados, troceados o quebrantados)"
+11042200,Of oats,C,,,C,,"Granos de cereales trabajados de otro modo (por ejemplo: mondados, aplastados, en copos, perlados, troceados o quebrantados), excepto el arroz de la partida 10.06; germen de cereales entero… › Los demás granos trabajados (por ejemplo: mondados, perlados, troceados o quebrantados) › De avena"
 11042300,Of maize (corn),C,,,C,,"Granos de cereales trabajados de otro modo (por ejemplo: mondados, aplastados, en copos, perlados, troceados o quebrantados), excepto el arroz de la partida 10.06; germen de cereales entero… › Los demás granos trabajados (por ejemplo: mondados, perlados, troceados o quebrantados) › De maíz"
 11042900,Of other cereals,C,,,C,,"Granos de cereales trabajados de otro modo (por ejemplo: mondados, aplastados, en copos, perlados, troceados o quebrantados), excepto el arroz de la partida 10.06; germen de cereales entero… › Los demás granos trabajados (por ejemplo: mondados, perlados, troceados o quebrantados) › De los demás cereales"
 11043000,"Germ of cereals, whole, rolled, flaked or ground",C,,,C,,"Granos de cereales trabajados de otro modo (por ejemplo: mondados, aplastados, en copos, perlados, troceados o quebrantados), excepto el arroz de la partida 10.06; germen de cereales entero… › Germen de cereales entero, aplastado, en copos o molido"
 11051000,"Flour, meal and powder",C,,,C,,"Harina, sémola, polvo, copos, gránulos y «pellets» de papa (patata) › Harina, sémola y polvo"
-11052000,"Flakes, granules and pellets",C,,,C,,"Harina, sémola, polvo, copos, gránulos y «pellets» de papa (patata)"
-11061000,Of the dried leguminous vegetables of heading 0713,C,,,C,,
-11062000,Of sago or of roots or tubers of heading 0714:,C,,,C,,
-11063000,Of the products of Chapter 8,C,,,C,,
+11052000,"Flakes, granules and pellets",C,,,C,,"Harina, sémola, polvo, copos, gránulos y «pellets» de papa (patata) › Copos, gránulos y «pellets»"
+11061000,Of the dried leguminous vegetables of heading 0713,C,,,C,,"Harina, sémola y polvo de las hortalizas (incluso «silvestres») de la partida 07.13, de sagú o de las raíces o tubérculos de la partida 07.14 o de los productos del Capítulo 8 › De las hortalizas (incluso «silvestres») de la partida 07.13"
+11062000,Of sago or of roots or tubers of heading 0714:,C,,,C,,"Harina, sémola y polvo de las hortalizas (incluso «silvestres») de la partida 07.13, de sagú o de las raíces o tubérculos de la partida 07.14 o de los productos del Capítulo 8 › De sagú o de las raíces o tubérculos de la partida 07.14"
+11063000,Of the products of Chapter 8,C,,,C,,"Harina, sémola y polvo de las hortalizas (incluso «silvestres») de la partida 07.13, de sagú o de las raíces o tubérculos de la partida 07.14 o de los productos del Capítulo 8 › De los productos del Capítulo 8"
 11071010,Whole or broken,C,,,C,,"Malta (de cebada u otros cereales), incluso tostada › Sin tostar"
 11071020,Ground or milled,C,,,C,,"Malta (de cebada u otros cereales), incluso tostada › Sin tostar"
 11072010,Whole or broken,C,,,C,,"Malta (de cebada u otros cereales), incluso tostada › Tostada"
 11072020,Ground or milled,C,,,C,,"Malta (de cebada u otros cereales), incluso tostada › Tostada"
-11081100,Wheat starch,C,,,C,,Almidón y fécula; inulina › Almidón y fécula
-11081200,Maize (corn) starch,C,,,C,,Almidón y fécula; inulina › Almidón y fécula
-11081300,Potato starch,C,,,C,,Almidón y fécula; inulina › Almidón y fécula
+11081100,Wheat starch,C,,,C,,Almidón y fécula; inulina › Almidón y fécula › Almidón de trigo
+11081200,Maize (corn) starch,C,,,C,,Almidón y fécula; inulina › Almidón y fécula › Almidón de maíz
+11081300,Potato starch,C,,,C,,Almidón y fécula; inulina › Almidón y fécula › Fécula de papa (patata)
 11081400,Manioc (cassava) starch,B,,,B,,Almidón y fécula; inulina › Almidón y fécula › Fécula de mandioca (yuca)
-11081900,Other starches,C,,,C,,Almidón y fécula; inulina › Almidón y fécula
-11082000,Inulin,C,,,C,,Almidón y fécula; inulina
+11081900,Other starches,C,,,C,,Almidón y fécula; inulina › Almidón y fécula › Los demás almidones y féculas
+11082000,Inulin,C,,,C,,Almidón y fécula; inulina › Inulina
 11090000,"Wheat gluten, whether or not dried",C,,,C,,"Gluten de trigo, incluso seco"
 12010010,Seed,A,,,A,,"Habas (porotos, frijoles, fréjoles) de soja (soya), incluso quebrantadas"
 12010090,Other,B,,,B,,"Habas (porotos, frijoles, fréjoles) de soja (soya), incluso quebrantadas"
-12021000,In shell,B,,,B,,
-12022010,Seed,A,,,A,,
-12022090,Other,C,,,C,,
+12021000,In shell,B,,,B,,"Maníes (cacahuates, cacahuetes) sin tostar ni cocer de otro modo, incluso sin cáscara o quebrantados › Con cáscara"
+12022010,Seed,A,,,A,,"Maníes (cacahuates, cacahuetes) sin tostar ni cocer de otro modo, incluso sin cáscara o quebrantados › Sin cáscara, incluso quebrantados"
+12022090,Other,C,,,C,,"Maníes (cacahuates, cacahuetes) sin tostar ni cocer de otro modo, incluso sin cáscara o quebrantados › Sin cáscara, incluso quebrantados"
 12030000,Copra,B,,,B,,Copra
 12040010,Seed,A,,,A,,"Semilla de lino, incluso quebrantada"
 12040090,Other,B,,,B,,"Semilla de lino, incluso quebrantada"
@@ -635,10 +635,10 @@
 12074090,Other,B,,,B,,"Las demás semillas y frutos oleaginosos, incluso quebrantados › Semilla de sésamo (ajonjolí)"
 12075010,Seed,A,,,A,,"Las demás semillas y frutos oleaginosos, incluso quebrantados › Semilla de mostaza"
 12075090,Other,B,,,B,,"Las demás semillas y frutos oleaginosos, incluso quebrantados › Semilla de mostaza"
-12076010,Seed,A,,,A,,"Las demás semillas y frutos oleaginosos, incluso quebrantados"
-12076090,Other,B,,,B,,"Las demás semillas y frutos oleaginosos, incluso quebrantados"
-12079110,Seed,A,,,A,,"Las demás semillas y frutos oleaginosos, incluso quebrantados"
-12079190,Other,B,,,B,,"Las demás semillas y frutos oleaginosos, incluso quebrantados"
+12076010,Seed,A,,,A,,"Las demás semillas y frutos oleaginosos, incluso quebrantados › Semilla de cártamo"
+12076090,Other,B,,,B,,"Las demás semillas y frutos oleaginosos, incluso quebrantados › Semilla de cártamo"
+12079110,Seed,A,,,A,,"Las demás semillas y frutos oleaginosos, incluso quebrantados › Semilla de amapola (adormidera)"
+12079190,Other,B,,,B,,"Las demás semillas y frutos oleaginosos, incluso quebrantados › Semilla de amapola (adormidera)"
 12079910,Seed,A,,,A,,"Las demás semillas y frutos oleaginosos, incluso quebrantados"
 12079990,Other,B,,,B,,"Las demás semillas y frutos oleaginosos, incluso quebrantados"
 12081000,Of soya beans,C,,,C,,"Harina de semillas o de frutos oleaginosos, excepto la harina de mostaza › De habas (porotos, frijoles, fréjoles) de soja (soya)"
@@ -652,7 +652,7 @@
 12092600,Timothy grass seed,A,,,A,,"Semillas, frutos y esporas, para siembra › Semillas forrajeras › De fleo de los prados (Phleum pratensis)"
 12092900,Other,A,,,A,,"Semillas, frutos y esporas, para siembra › Semillas forrajeras"
 12093000,Seeds of herbaceous plants cultivated principally by their flowers,A,,,A,,"Semillas, frutos y esporas, para siembra › Semillas de plantas herbáceas utilizadas principalmente por sus flores"
-12099100,Vegetable seeds,A,,,A,,"Semillas, frutos y esporas, para siembra"
+12099100,Vegetable seeds,A,,,A,,"Semillas, frutos y esporas, para siembra › Semillas de hortalizas (incluso «silvestres»)"
 12099900,Other,A,,,A,,"Semillas, frutos y esporas, para siembra"
 12101000,"Hop cones, neither ground nor powdered nor in the bym of pellets",B,,,B,,"Conos de lúpulo frescos o secos, incluso triturados, molidos o en «pellets»; lupulino › Conos de lúpulo sin triturar ni moler ni en «pellets»"
 12102010,Hop cones,B,,,B,,"Conos de lúpulo frescos o secos, incluso triturados, molidos o en «pellets»; lupulino › Conos de lúpulo triturados, molidos o en «pellets»; lupulino"
@@ -665,15 +665,15 @@
 12119090,Other,B,,,B,,"Plantas, partes de plantas, semillas y frutos de las especies utilizadas principalmente en perfumería, medicina o para usos insecticidas, parasiticidas o similares, frescos o secos, incluso cortados…"
 12121000,"Locust beans, including locust bean seeds",B,,,B,,"Algarrobas, algas, remolacha azucarera y caña de azúcar, frescas, refrigeradas, congeladas o secas, incluso pulverizadas; carozos (huesos) y almendras de frutos y demás productos vegetales (incluidas… › Algarrobas y sus semillas"
 12122000,Seaweeds and other algae,B,,,B,,"Algarrobas, algas, remolacha azucarera y caña de azúcar, frescas, refrigeradas, congeladas o secas, incluso pulverizadas; carozos (huesos) y almendras de frutos y demás productos vegetales (incluidas… › Algas"
-12123000,"Apricot, peach (including nectarine) or plum stones and kernels",B,,,B,,"Algarrobas, algas, remolacha azucarera y caña de azúcar, frescas, refrigeradas, congeladas o secas, incluso pulverizadas; carozos (huesos) y almendras de frutos y demás productos vegetales (incluidas…"
-12129100,Sugar beet,B,,,B,,"Algarrobas, algas, remolacha azucarera y caña de azúcar, frescas, refrigeradas, congeladas o secas, incluso pulverizadas; carozos (huesos) y almendras de frutos y demás productos vegetales (incluidas…"
+12123000,"Apricot, peach (including nectarine) or plum stones and kernels",B,,,B,,"Algarrobas, algas, remolacha azucarera y caña de azúcar, frescas, refrigeradas, congeladas o secas, incluso pulverizadas; carozos (huesos) y almendras de frutos y demás productos vegetales (incluidas… › Huesos (carozos) y almendras de damasco (chabacano, albaricoque), de durazno (melocotón) (incluidos los griñones y nectarinas) o de ciruela"
+12129100,Sugar beet,B,,,B,,"Algarrobas, algas, remolacha azucarera y caña de azúcar, frescas, refrigeradas, congeladas o secas, incluso pulverizadas; carozos (huesos) y almendras de frutos y demás productos vegetales (incluidas… › Remolacha azucarera"
 12129900,- - Other,B,,,B,,"Algarrobas, algas, remolacha azucarera y caña de azúcar, frescas, refrigeradas, congeladas o secas, incluso pulverizadas; carozos (huesos) y almendras de frutos y demás productos vegetales (incluidas…"
 12130000,"Cereal straw and husks, unprepared, whether or not chopped, ground, pressed or in the bym of pellets",B,,,B,,"Paja y cascabillo de cereales, en bruto, incluso picados, molidos, prensados o en «pellets»"
 12141000,Lucerne (alfalfa) meal and pellets,B,,,B,,"Nabos forrajeros, remolachas forrajeras, raíces forrajeras, heno, alfalfa, trébol, esparceta, coles forrajeras, altramuces, vezas y productos forrajeros similares, incluso en «pellets» › Harina y «pellets» de alfalfa"
 12149000,Other,B,,,B,,"Nabos forrajeros, remolachas forrajeras, raíces forrajeras, heno, alfalfa, trébol, esparceta, coles forrajeras, altramuces, vezas y productos forrajeros similares, incluso en «pellets»"
-13011000,Lac,B,,,B,,
-13012000,Gum Arabic,B,,,B,,
-13019000,Other,D,,,D,,
+13011000,Lac,B,,,B,,"Goma laca; gomas, resinas, gomorresinas y oleorresinas (por ejemplo: bálsamos), naturales › Goma laca"
+13012000,Gum Arabic,B,,,B,,"Goma laca; gomas, resinas, gomorresinas y oleorresinas (por ejemplo: bálsamos), naturales › Goma arábiga"
+13019000,Other,D,,,D,,"Goma laca; gomas, resinas, gomorresinas y oleorresinas (por ejemplo: bálsamos), naturales"
 13021110,Poppy straw concentrate,B,,,B,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Jugos y extractos vegetales › Opio"
 13021190,Other,B,,,B,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Jugos y extractos vegetales › Opio"
 13021200,Of liquorice,B,,,B,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Jugos y extractos vegetales › De regaliz"
@@ -688,10 +688,10 @@
 13021990,Other,B,,,B,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Jugos y extractos vegetales"
 13022010,Pectins,B,,,B,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Materias pécticas, pectinatos y pectatos"
 13022090,Other,B,,,B,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Materias pécticas, pectinatos y pectatos"
-13023100,Agar-agar,C,,,C,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Mucílagos y espesativos derivados de los vegetales, incluso modificados"
-13023211,Endosperm flour,B,,,B,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Mucílagos y espesativos derivados de los vegetales, incluso modificados"
-13023219,Other,B,,,B,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Mucílagos y espesativos derivados de los vegetales, incluso modificados"
-13023220,Of guar seeds,B,,,B,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Mucílagos y espesativos derivados de los vegetales, incluso modificados"
+13023100,Agar-agar,C,,,C,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Mucílagos y espesativos derivados de los vegetales, incluso modificados › Agar-agar"
+13023211,Endosperm flour,B,,,B,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Mucílagos y espesativos derivados de los vegetales, incluso modificados › Mucílagos y espesativos de la algarroba o de su semilla o de las semillas de guar, incluso modificados"
+13023219,Other,B,,,B,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Mucílagos y espesativos derivados de los vegetales, incluso modificados › Mucílagos y espesativos de la algarroba o de su semilla o de las semillas de guar, incluso modificados"
+13023220,Of guar seeds,B,,,B,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Mucílagos y espesativos derivados de los vegetales, incluso modificados › Mucílagos y espesativos de la algarroba o de su semilla o de las semillas de guar, incluso modificados"
 13023910,Carrageenan,C,,,C,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Mucílagos y espesativos derivados de los vegetales, incluso modificados"
 13023990,Other,B,,,B,,"Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucílagos y espesativos derivados de los vegetales, incluso modificados › Mucílagos y espesativos derivados de los vegetales, incluso modificados"
 14011000,Bamboos,B,,,B,,"Materias vegetales de las especies utilizadas principalmente en cestería o espartería (por ejemplo: bambú, roten (ratán), caña, junco, mimbre, rafia, paja de cereales limpiada, blanqueada o teñida… › Bambú"
@@ -703,7 +703,7 @@
 14042010,Raw,B,,,B,,Productos vegetales no expresados ni comprendidos en otra parte › Línteres de algodón
 14042090,Other,B,,,B,,Productos vegetales no expresados ni comprendidos en otra parte › Línteres de algodón
 14049000,Other,B,,,B,,Productos vegetales no expresados ni comprendidos en otra parte
-15010000,"Pig fat (including lard) and poultry fat, other than that of heading 0209 or 1503",B,,,B,,
+15010000,"Pig fat (including lard) and poultry fat, other than that of heading 0209 or 1503",B,,,B,,"Grasa de cerdo (incluida la manteca de cerdo) y grasa de ave, excepto las de las partidas 02.09 ó 15.03"
 15020011,Raw,B,,,B,,"Grasa de animales de las especies bovina, ovina o caprina, excepto las de la partida 15.03"
 15020012,Rendered (including “premier jus”),B,,,B,,"Grasa de animales de las especies bovina, ovina o caprina, excepto las de la partida 15.03"
 15020019,Other,B,,,B,,"Grasa de animales de las especies bovina, ovina o caprina, excepto las de la partida 15.03"
@@ -723,10 +723,10 @@
 15079090,Other,C,,,C,,"Aceite de soja (soya) y sus fracciones, incluso refinado, pero sin modificar químicamente"
 15081000,Crude oil,B,,,B,,"Aceite de maní (cacahuate, cacahuete) y sus fracciones, incluso refinado, pero sin modificar químicamente › Aceite en bruto"
 15089000,Other,B,,,B,,"Aceite de maní (cacahuate, cacahuete) y sus fracciones, incluso refinado, pero sin modificar químicamente"
-15091000,Virgin,C,,,C,,
-15099010,Refined,C,,,C,,
-15099090,Other,C,,,C,,
-15100000,"Other oils and their fractions, obtained solely from olives, whether or not refined, but not chemically modified, including blends of these oils or fractions with oils or fractions of heading 15.09",C,,,C,,
+15091000,Virgin,C,,,C,,"Aceite de oliva y sus fracciones, incluso refinado, pero sin modificar químicamente › Virgen"
+15099010,Refined,C,,,C,,"Aceite de oliva y sus fracciones, incluso refinado, pero sin modificar químicamente"
+15099090,Other,C,,,C,,"Aceite de oliva y sus fracciones, incluso refinado, pero sin modificar químicamente"
+15100000,"Other oils and their fractions, obtained solely from olives, whether or not refined, but not chemically modified, including blends of these oils or fractions with oils or fractions of heading 15.09",C,,,C,,"Los demás aceites y sus fracciones obtenidos exclusivamente de aceituna, incluso refinados, pero sin modificar químicamente, y mezclas de estos aceites o fracciones con los aceites o fracciones de la… › Los demás aceites y sus fracciones obtenidos exclusivamente de aceituna, incluso refinados, pero sin modificar químicamente, y mezclas de estos aceites o fracciones con los aceites o fracciones de la…"
 15111000,Crude oil,C,,,C,,"Aceite de palma y sus fracciones, incluso refinado, pero sin modificar químicamente › Aceite en bruto"
 15119000,Other,C,,,C,,"Aceite de palma y sus fracciones, incluso refinado, pero sin modificar químicamente"
 15121110,Of sunflower seeds,C,,,C,,"Aceites de girasol, cártamo o algodón, y sus fracciones, incluso refinados, pero sin modificar químicamente › Aceites de girasol o cártamo, y sus fracciones › Aceites en bruto"
@@ -746,7 +746,7 @@
 15141100,Crude oil,B,,,B,,"Aceites de nabo (de nabina), colza o mostaza, y sus fracciones, incluso refinados, pero sin modificar químicamente › Aceites de nabo (de nabina) o de colza con bajo contenido de ácido erúcico y sus fracciones › Aceites en bruto"
 15141910,Refined,C,,,C,,"Aceites de nabo (de nabina), colza o mostaza, y sus fracciones, incluso refinados, pero sin modificar químicamente › Aceites de nabo (de nabina) o de colza con bajo contenido de ácido erúcico y sus fracciones"
 15141990,Other,C,,,C,,"Aceites de nabo (de nabina), colza o mostaza, y sus fracciones, incluso refinados, pero sin modificar químicamente › Aceites de nabo (de nabina) o de colza con bajo contenido de ácido erúcico y sus fracciones"
-15149100,Crude oil,C,,,C,,"Aceites de nabo (de nabina), colza o mostaza, y sus fracciones, incluso refinados, pero sin modificar químicamente"
+15149100,Crude oil,C,,,C,,"Aceites de nabo (de nabina), colza o mostaza, y sus fracciones, incluso refinados, pero sin modificar químicamente › Aceites en bruto"
 15149910,Refined,C,,,C,,"Aceites de nabo (de nabina), colza o mostaza, y sus fracciones, incluso refinados, pero sin modificar químicamente"
 15149990,Other,C,,,C,,"Aceites de nabo (de nabina), colza o mostaza, y sus fracciones, incluso refinados, pero sin modificar químicamente"
 15151100,Crude oil,C,,,C,,"Las demás grasas y aceites vegetales fijos (incluido el aceite de jojoba), y sus fracciones, incluso refinados, pero sin modificar químicamente › Aceite de lino (de linaza) y sus fracciones › Aceite en bruto"
@@ -763,9 +763,9 @@
 15159090,Other,C,,,C,,"Las demás grasas y aceites vegetales fijos (incluido el aceite de jojoba), y sus fracciones, incluso refinados, pero sin modificar químicamente"
 15161000,Animal fats and oils and their fractions,C,,,C,,"Grasas y aceites, animales o vegetales, y sus fracciones, parcial o totalmente hidrogenados, interesterificados, reesterificados o elaidinizados, incluso refinados, pero sin preparar de otro modo › Grasas y aceites, animales, y sus fracciones"
 15162000,Vegetable fats and oils and their fractions,C,,,C,,"Grasas y aceites, animales o vegetales, y sus fracciones, parcial o totalmente hidrogenados, interesterificados, reesterificados o elaidinizados, incluso refinados, pero sin preparar de otro modo › Grasas y aceites, vegetales, y sus fracciones"
-15171000,"Margarine, excluding liquid margarine",C,,,C,,
-15179010,"Mixtures of refined oils, in containers holding 5 litres or less",C,,,C,,
-15179090,Other,C,,,C,,
+15171000,"Margarine, excluding liquid margarine",C,,,C,,"Margarina; mezclas o preparaciones alimenticias de grasas o aceites, animales o vegetales, o de fracciones de diferentes grasas o aceites, de este Capítulo, excepto las grasas y aceites alimenticios… › Margarina, excepto la margarina líquida"
+15179010,"Mixtures of refined oils, in containers holding 5 litres or less",C,,,C,,"Margarina; mezclas o preparaciones alimenticias de grasas o aceites, animales o vegetales, o de fracciones de diferentes grasas o aceites, de este Capítulo, excepto las grasas y aceites alimenticios…"
+15179090,Other,C,,,C,,"Margarina; mezclas o preparaciones alimenticias de grasas o aceites, animales o vegetales, o de fracciones de diferentes grasas o aceites, de este Capítulo, excepto las grasas y aceites alimenticios…"
 15180000,"Animal or vegetable fats and oils and their fractions, boiled, oxidized, dehydrated, sulphurized, blown, polymerized by heat in vacuum or in inert gas or otherwise chemically modified, excluding those of heading 15.16; inedible mixtures or preparations of animal or vegetable fats or oils or of fractions of different fats or oils of this Chapter, not elsewhere specified or included",C,,,C,,"Grasas y aceites, animales o vegetales, y sus fracciones, cocidos, oxidados, deshidratados, sulfurados, soplados, polimerizados por calor en vacío o atmósfera inerte («estandolizados»), o modificados… › Grasas y aceites, animales o vegetales, y sus fracciones, cocidos, oxidados, deshidratados, sulfurados, soplados, polimerizados por calor en vacío o atmósfera inerte («estandolizados»), o modificados…"
 15200010,"Glycerol, crude",B,,,B,,Glicerol en bruto; aguas y lejías glicerinosas
 15200020,Glycerol water and glycerol lyes,C,,,C,,Glicerol en bruto; aguas y lejías glicerinosas
@@ -774,17 +774,17 @@
 15219019,Other,C,,,C,,"Ceras vegetales (excepto los triglicéridos), cera de abejas o de otros insectos y esperma de ballena o de otros cetáceos (espermaceti), incluso refinadas o coloreadas"
 15219090,Other,C,,,C,,"Ceras vegetales (excepto los triglicéridos), cera de abejas o de otros insectos y esperma de ballena o de otros cetáceos (espermaceti), incluso refinadas o coloreadas"
 15220000,Degras; residues resulting from the treatment of fatty substances or animal or vegetable waxes,C,,,C,,"Degrás; residuos procedentes del tratamiento de grasas o ceras, animales o vegetales"
-16010000,"Sausages and similar products, of meat, meat offal or blood; food preparations based on these products",D,,,D,,
-16021000,Homogenized preparations,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre"
-16022000,Of liver of any animal,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre"
-16023100,Of turkeys,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre"
-16023200,Of fowls of the species Gallus domesticus,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre"
-16023900,Other,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre"
-16024100,Hams and cuts thereof,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre"
-16024200,Shoulders and cuts thereof,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre"
-16024900,"Other, including mixtures",D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre"
+16010000,"Sausages and similar products, of meat, meat offal or blood; food preparations based on these products",D,,,D,,"Embutidos y productos similares de carne, despojos o sangre; preparaciones alimenticias a base de estos productos"
+16021000,Homogenized preparations,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre › Preparaciones homogeneizadas"
+16022000,Of liver of any animal,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre › De hígado de cualquier animal"
+16023100,Of turkeys,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre › De aves de la partida 01.05 › De pavo (gallipavo)"
+16023200,Of fowls of the species Gallus domesticus,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre › De aves de la partida 01.05 › De gallo o gallina"
+16023900,Other,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre › De aves de la partida 01.05"
+16024100,Hams and cuts thereof,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre › De la especie porcina › Jamones y trozos de jamón"
+16024200,Shoulders and cuts thereof,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre › De la especie porcina › Paletas y trozos de paleta"
+16024900,"Other, including mixtures",D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre › De la especie porcina › Las demás, incluidas las mezclas"
 16025000,Of bovine animals,D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre › De la especie bovina"
-16029000,"Other, including preparations of blood of any animal",D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre"
+16029000,"Other, including preparations of blood of any animal",D,,,D,,"Las demás preparaciones y conservas de carne, despojos o sangre › Las demás, incluidas las preparaciones de sangre de cualquier animal"
 16030000,"Extracts and juices of meat, fish or crustaceans, molluscs or other aquatic invertebrates",D,,,D,,"Extractos y jugos de carne, pescado o de crustáceos, moluscos o demás invertebrados acuáticos"
 16041100,Salmon,B,,,B,,"Preparaciones y conservas de pescado; caviar y sus sucedáneos preparados con huevas de pescado › Pescado entero o en trozos, excepto el pescado picado › Salmones"
 16041200,Herrings,B,,,B,,"Preparaciones y conservas de pescado; caviar y sus sucedáneos preparados con huevas de pescado › Pescado entero o en trozos, excepto el pescado picado › Arenques"
@@ -824,7 +824,7 @@
 17029000,"Other, including invert sugar and other sugar and sugar syrup blends containing in the dry state 50% by weight of fructose",B,,,B,,"Los demás azúcares, incluidas la lactosa, maltosa, glucosa y fructosa (levulosa) químicamente puras, en estado sólido; jarabe de azúcar sin adición de aromatizante ni colorante; sucedáneos de la… › Los demás, incluido el azúcar invertido y demás azúcares y jarabes de azúcar, con un contenido de fructosa sobre producto seco de 50 % en peso"
 17031000,Cane molasses,D,,,D,,Melaza procedente de la extracción o del refinado del azúcar › Melaza de caña
 17039000,Other,D,,,D,,Melaza procedente de la extracción o del refinado del azúcar
-17041000,"Chewing gum, whether or not sugar-coated",B,,,B,,Artículos de confitería sin cacao (incluido el chocolate blanco)
+17041000,"Chewing gum, whether or not sugar-coated",B,,,B,,"Artículos de confitería sin cacao (incluido el chocolate blanco) › Chicles y demás gomas de mascar, incluso recubiertos de azúcar"
 17049010,White chocolate,B,,,B,,Artículos de confitería sin cacao (incluido el chocolate blanco)
 17049020,"Boiled sweets, caramels, sugared almonds and pastilles",B,,,B,,Artículos de confitería sin cacao (incluido el chocolate blanco)
 17049090,Other,B,,,B,,Artículos de confitería sin cacao (incluido el chocolate blanco)
@@ -857,9 +857,9 @@
 19030000,"Tapioca and substitutes thereby prepared from starch, in the bym of flakes, grains, pearls, siftings or in similar byms",B,,,B,,"Tapioca y sus sucedáneos preparados con fécula, en copos, grumos, granos perlados, cerniduras o formas similares"
 19041000,Prepared foods obtained by the swelling or roasting of cereals or cereal products,C,,,C,,Productos a base de cereales obtenidos por inflado o tostado (por ejemplo: hojuelas o copos de maíz); cereales (excepto el maíz) en grano o en forma de copos u otro grano trabajado (excepto la… › Productos a base de cereales obtenidos por inflado o tostado
 19042000,Prepared foods obtained from unroasted cereal flakes or from mixtures of unroasted cereal flakes and roasted cereal flakes or swelled cereals,C,,,C,,Productos a base de cereales obtenidos por inflado o tostado (por ejemplo: hojuelas o copos de maíz); cereales (excepto el maíz) en grano o en forma de copos u otro grano trabajado (excepto la… › Preparaciones alimenticias obtenidas con copos de cereales sin tostar o con mezclas de copos de cereales sin tostar y copos de cereales tostados o cereales inflados
-19043000,Bulgur wheat,B (By Argentina: C),,,B,,Productos a base de cereales obtenidos por inflado o tostado (por ejemplo: hojuelas o copos de maíz); cereales (excepto el maíz) en grano o en forma de copos u otro grano trabajado (excepto la…
+19043000,Bulgur wheat,B (By Argentina: C),,,B,,Productos a base de cereales obtenidos por inflado o tostado (por ejemplo: hojuelas o copos de maíz); cereales (excepto el maíz) en grano o en forma de copos u otro grano trabajado (excepto la… › Trigo bulgur
 19049000,Other,B (By Argentina: C),,,B,,Productos a base de cereales obtenidos por inflado o tostado (por ejemplo: hojuelas o copos de maíz); cereales (excepto el maíz) en grano o en forma de copos u otro grano trabajado (excepto la…
-19051000,Crispbread,D,,,D,,"Productos de panadería, pastelería o galletería, incluso con adición de cacao; hostias, sellos vacíos de los tipos utilizados para medicamentos, obleas para sellar, pastas secas de harina, almidón o…"
+19051000,Crispbread,D,,,D,,"Productos de panadería, pastelería o galletería, incluso con adición de cacao; hostias, sellos vacíos de los tipos utilizados para medicamentos, obleas para sellar, pastas secas de harina, almidón o… › Pan crujiente llamado «Knäckebrot»"
 19052010,Panetone,D,,,D,,"Productos de panadería, pastelería o galletería, incluso con adición de cacao; hostias, sellos vacíos de los tipos utilizados para medicamentos, obleas para sellar, pastas secas de harina, almidón o… › Pan de especias"
 19052090,Other,D,,,D,,"Productos de panadería, pastelería o galletería, incluso con adición de cacao; hostias, sellos vacíos de los tipos utilizados para medicamentos, obleas para sellar, pastas secas de harina, almidón o… › Pan de especias"
 19053100,Sweet biscuits,D,,,D,,"Productos de panadería, pastelería o galletería, incluso con adición de cacao; hostias, sellos vacíos de los tipos utilizados para medicamentos, obleas para sellar, pastas secas de harina, almidón o… › Galletas dulces (con adición de edulcorante); barquillos y obleas, incluso rellenos («gaufrettes», «wafers») y «waffles» («gaufres») › Galletas dulces (con adición de edulcorante)"
@@ -868,63 +868,63 @@
 19059010,Pan loaf,D,,,D,,"Productos de panadería, pastelería o galletería, incluso con adición de cacao; hostias, sellos vacíos de los tipos utilizados para medicamentos, obleas para sellar, pastas secas de harina, almidón o…"
 19059020,Biscuits,D,,,D,,"Productos de panadería, pastelería o galletería, incluso con adición de cacao; hostias, sellos vacíos de los tipos utilizados para medicamentos, obleas para sellar, pastas secas de harina, almidón o…"
 19059090,Other,D,,,D,,"Productos de panadería, pastelería o galletería, incluso con adición de cacao; hostias, sellos vacíos de los tipos utilizados para medicamentos, obleas para sellar, pastas secas de harina, almidón o…"
-20011000,Cucumbers and gherkins,D,,,D,,
-20019000,Other,D,,,D,,
-20021000,"Tomatoes, whole or in pieces",D,,,D,,
-20029010,Juice,D,,,D,,
-20029090,Other,D,,,D,,
-20031000,Mushrooms of the genus Agaricus,D,,,D,,
-20032000,Truffles,D,,,D,,
-20039000,Other,D,,,D,,
-20041000,Potatoes,D,,,D,,
-20049000,Other vegetables; mixtures of vegetables,D,,,D,,
-20051000,Homogenized vegetables,D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06"
-20052000,Potatoes,D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06"
-20054000,Peas (Pisum sativum),D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06"
+20011000,Cucumbers and gherkins,D,,,D,,"Hortalizas (incluso «silvestres»), frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados en vinagre o en ácido acético › Pepinos y pepinillos"
+20019000,Other,D,,,D,,"Hortalizas (incluso «silvestres»), frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados en vinagre o en ácido acético"
+20021000,"Tomatoes, whole or in pieces",D,,,D,,Tomates preparados o conservados (excepto en vinagre o en ácido acético) › Tomates enteros o en trozos
+20029010,Juice,D,,,D,,Tomates preparados o conservados (excepto en vinagre o en ácido acético)
+20029090,Other,D,,,D,,Tomates preparados o conservados (excepto en vinagre o en ácido acético)
+20031000,Mushrooms of the genus Agaricus,D,,,D,,"Hongos y trufas, preparados o conservados (excepto en vinagre o en ácido acético) › Hongos del género Agaricus"
+20032000,Truffles,D,,,D,,"Hongos y trufas, preparados o conservados (excepto en vinagre o en ácido acético) › Trufas"
+20039000,Other,D,,,D,,"Hongos y trufas, preparados o conservados (excepto en vinagre o en ácido acético)"
+20041000,Potatoes,D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), congeladas, excepto los productos de la partida 20.06 › Papas (patatas)"
+20049000,Other vegetables; mixtures of vegetables,D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), congeladas, excepto los productos de la partida 20.06 › Las demás hortalizas y las mezclas de hortalizas"
+20051000,Homogenized vegetables,D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06 › Hortalizas homogeneizadas"
+20052000,Potatoes,D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06 › Papas (patatas)"
+20054000,Peas (Pisum sativum),D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06 › Arvejas (chícharos, guisantes) (Pisum sativum)"
 20055100,"Beans, shelled",D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06 › Porotos (frijoles, fréjoles, alubias, judías) (Vigna spp., Phaseolus spp.) › Desvainados"
 20055900,Other,D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06 › Porotos (frijoles, fréjoles, alubias, judías) (Vigna spp., Phaseolus spp.)"
-20056000,Asparagus,D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06"
-20057000,Olives,D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06"
-20058000,Sweet corn (Zea mays var. saccharata),D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06"
+20056000,Asparagus,D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06 › Espárragos"
+20057000,Olives,D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06 › Aceitunas"
+20058000,Sweet corn (Zea mays var. saccharata),D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06 › Maíz dulce (Zea mays var. saccharata)"
 20059000,Other vegetables; mixtures of vegetables,D,,,D,,"Las demás hortalizas (incluso «silvestres») preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06 › Las demás hortalizas (incluso «silvestres») y las mezclas de hortalizas (incluso «silvestres»)"
-20060000,"Vegetables, fruit, nuts, fruit-peel and other parts of plants, preserved by sugar (drained, glacé or crystallized)",D,,,D,,
-20071000,Homogenized preparations,D,,,D,,"Confituras, jaleas y mermeladas, purés y pastas de frutas u otros frutos, obtenidos por cocción, incluso con adición de azúcar u otro edulcorante"
-20079100,Citrus fruit,D,,,D,,"Confituras, jaleas y mermeladas, purés y pastas de frutas u otros frutos, obtenidos por cocción, incluso con adición de azúcar u otro edulcorante"
+20060000,"Vegetables, fruit, nuts, fruit-peel and other parts of plants, preserved by sugar (drained, glacé or crystallized)",D,,,D,,"Hortalizas (incluso «silvestres»), frutas u otros frutos o sus cortezas y demás partes de plantas, confitados con azúcar (almibarados, glaseados o escarchados)"
+20071000,Homogenized preparations,D,,,D,,"Confituras, jaleas y mermeladas, purés y pastas de frutas u otros frutos, obtenidos por cocción, incluso con adición de azúcar u otro edulcorante › Preparaciones homogeneizadas"
+20079100,Citrus fruit,D,,,D,,"Confituras, jaleas y mermeladas, purés y pastas de frutas u otros frutos, obtenidos por cocción, incluso con adición de azúcar u otro edulcorante › De agrios (cítricos)"
 20079910,Fruit jellies and jams,D,,,D,,"Confituras, jaleas y mermeladas, purés y pastas de frutas u otros frutos, obtenidos por cocción, incluso con adición de azúcar u otro edulcorante"
 20079990,Other,D,,,D,,"Confituras, jaleas y mermeladas, purés y pastas de frutas u otros frutos, obtenidos por cocción, incluso con adición de azúcar u otro edulcorante"
 20081100,Ground-nuts,D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Frutos de cáscara, maníes (cacahuates, cacahuetes) y demás semillas, incluso mezclados entre sí › Maníes (cacahuates, cacahuetes)"
 20081900,"Other, including mixtures",D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Frutos de cáscara, maníes (cacahuates, cacahuetes) y demás semillas, incluso mezclados entre sí › Los demás, incluidas las mezclas"
-20082010,"Preserved in water, containing added sweetening matter, including syrup",D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra…"
-20082090,Other,D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra…"
+20082010,"Preserved in water, containing added sweetening matter, including syrup",D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Piñas (ananás)"
+20082090,Other,D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Piñas (ananás)"
 20083000,Citrus fruit,D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Agrios (cítricos)"
 20084010,"Preserved in water, containing added sweetening matter, including syrup",D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Peras"
 20084090,Other,D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Peras"
-20085000,Apricots,D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra…"
+20085000,Apricots,D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Damascos (chabacanos, albaricoques)"
 20086010,"Preserved in water, containing added sweetening matter, including syrup",D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Cerezas"
 20086090,Other,D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Cerezas"
 20087010,"Preserved in water, containing added sweetening matter, including syrup",D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Duraznos (melocotones), incluidos los griñones y nectarinas"
 20087090,Other,D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Duraznos (melocotones), incluidos los griñones y nectarinas"
-20088000,Strawberries,D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra…"
+20088000,Strawberries,D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Frutillas (fresas)"
 20089100,Palm hearts,C,,,C,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Los demás, incluidas las mezclas, excepto las mezclas de la subpartida 2008.19 › Palmitos"
-20089210,"Preserved in water, containing added sweetening matter, including syrup",D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Los demás, incluidas las mezclas, excepto las mezclas de la subpartida 2008.19"
-20089290,Other,D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Los demás, incluidas las mezclas, excepto las mezclas de la subpartida 2008.19"
+20089210,"Preserved in water, containing added sweetening matter, including syrup",D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Los demás, incluidas las mezclas, excepto las mezclas de la subpartida 2008.19 › Mezclas"
+20089290,Other,D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Los demás, incluidas las mezclas, excepto las mezclas de la subpartida 2008.19 › Mezclas"
 20089900,Other,D,,,D,,"Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra… › Los demás, incluidas las mezclas, excepto las mezclas de la subpartida 2008.19"
 20091100,Frozen,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de naranja › Congelado"
-20091200,"Not frozen, of a Brix value not exceeding 20",D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de naranja"
+20091200,"Not frozen, of a Brix value not exceeding 20",D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de naranja › Sin congelar, de valor Brix inferior o igual a 20"
 20091900,Other,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de naranja"
-20092100,Of a Brix value not exceeding 20,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de toronja o pomelo"
+20092100,Of a Brix value not exceeding 20,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de toronja o pomelo › De valor Brix inferior o igual a 20"
 20092900,Other,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de toronja o pomelo"
-20093100,Of a Brix value not exceeding 20,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de cualquier otro agrio (cítrico)"
+20093100,Of a Brix value not exceeding 20,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de cualquier otro agrio (cítrico) › De valor Brix inferior o igual a 20"
 20093900,Other,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de cualquier otro agrio (cítrico)"
 20094100,Of a Brix value not exceeding 20,C,,,C,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de piña (ananá) › De valor Brix inferior o igual a 20"
 20094900,Other,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de piña (ananá)"
-20095000,Tomato juice,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante"
-20096100,Of a Brix value not exceeding 30,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante"
-20096900,Other,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante"
-20097100,Of a Brix value not exceeding 20,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de manzana"
+20095000,Tomato juice,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de tomate"
+20096100,Of a Brix value not exceeding 30,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de uva (incluido el mosto) › De valor Brix inferior o igual a 30"
+20096900,Other,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de uva (incluido el mosto)"
+20097100,Of a Brix value not exceeding 20,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de manzana › De valor Brix inferior o igual a 20"
 20097900,Other,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de manzana"
 20098000,Juice of any other single fruit or vegetable,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Jugo de cualquier otra fruta o fruto, u hortaliza (incluso «silvestre»)"
-20099000,Mixtures of juices,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante"
+20099000,Mixtures of juices,D,,,D,,"Jugos de frutas u otros frutos (incluido el mosto de uva) o de hortalizas (incluso «silvestres»), sin fermentar y sin adición de alcohol, incluso con adición de azúcar u otro edulcorante › Mezclas de jugos"
 21011110,"Instant coffee, whether or not decaffeinated",C,,,C,,"Extractos, esencias y concentrados de café, té o yerba mate y preparaciones a base de estos productos o a base de café, té o yerba mate; achicoria tostada y demás sucedáneos del café tostados y sus… › Extractos, esencias y concentrados de café y preparaciones a base de estos extractos, esencias o concentrados o a base de café › Extractos, esencias y concentrados"
 21011190,Other,B,,,B,,"Extractos, esencias y concentrados de café, té o yerba mate y preparaciones a base de estos productos o a base de café, té o yerba mate; achicoria tostada y demás sucedáneos del café tostados y sus… › Extractos, esencias y concentrados de café y preparaciones a base de estos extractos, esencias o concentrados o a base de café › Extractos, esencias y concentrados"
 21011200,"Preparations with a basis of extracts, essences or concentrates or with a basis of coffee",B,,,B,,"Extractos, esencias y concentrados de café, té o yerba mate y preparaciones a base de estos productos o a base de café, té o yerba mate; achicoria tostada y demás sucedáneos del café tostados y sus… › Extractos, esencias y concentrados de café y preparaciones a base de estos extractos, esencias o concentrados o a base de café › Preparaciones a base de extractos, esencias o concentrados o a base de café"
@@ -933,28 +933,28 @@
 21013000,"Roasted chicory and other roasted coffee substitutes, and extracts, essences and concentrates thereof",C,,,C,,"Extractos, esencias y concentrados de café, té o yerba mate y preparaciones a base de estos productos o a base de café, té o yerba mate; achicoria tostada y demás sucedáneos del café tostados y sus… › Achicoria tostada y demás sucedáneos del café tostados y sus extractos, esencias y concentrados"
 21021000,Active yeasts,C,,,C,,Levaduras (vivas o muertas); los demás microorganismos monocelulares muertos (excepto las vacunas de la partida 30.02); polvos para hornear preparados › Levaduras vivas
 21022000,"Inactive yeasts; other single-cell micro-organisms, dead",C,,,C,,Levaduras (vivas o muertas); los demás microorganismos monocelulares muertos (excepto las vacunas de la partida 30.02); polvos para hornear preparados › Levaduras muertas; los demás microorganismos monocelulares muertos
-21023000,Prepared baking powders,C,,,C,,Levaduras (vivas o muertas); los demás microorganismos monocelulares muertos (excepto las vacunas de la partida 30.02); polvos para hornear preparados
+21023000,Prepared baking powders,C,,,C,,Levaduras (vivas o muertas); los demás microorganismos monocelulares muertos (excepto las vacunas de la partida 30.02); polvos para hornear preparados › Polvos de levantar preparados
 21031010,In immediate containers holding not more than 1 kg,B,,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada › Salsa de soja (soya)"
 21031090,Other,B,,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada › Salsa de soja (soya)"
-21032010,In immediate containers holding not more than 1 kg,B,,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada"
-21032090,Other,B,,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada"
-21033010,Mustard flour and meal,B (By Argentina: C),,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada"
-21033021,In immediate containers holding not more than 1 kg,B (By Argentina: C),,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada"
-21033029,Other,B (By Argentina: C),,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada"
+21032010,In immediate containers holding not more than 1 kg,B,,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada › «Ketchup» y demás salsas de tomate"
+21032090,Other,B,,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada › «Ketchup» y demás salsas de tomate"
+21033010,Mustard flour and meal,B (By Argentina: C),,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada › Harina de mostaza y mostaza preparada"
+21033021,In immediate containers holding not more than 1 kg,B (By Argentina: C),,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada › Harina de mostaza y mostaza preparada"
+21033029,Other,B (By Argentina: C),,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada › Harina de mostaza y mostaza preparada"
 21039011,In immediate containers holding not more than 1 kg,B (By Argentina: C),,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada"
 21039019,Other,B (By Argentina: C),,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada"
 21039021,In immediate containers holding not more than 1 kg,B (By Argentina: C),,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada"
 21039029,Other,D,,,D,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada"
 21039091,In immediate containers holding not more than 1 kg,B,,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada"
 21039099,Other,B (By Argentina: C),,,B,,"Preparaciones para salsas y salsas preparadas; condimentos y sazonadores, compuestos; harina de mostaza y mostaza preparada"
-21041011,In immediate containers holding not more than 1 kg,B (By Argentina: C),,,B,,"Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados; preparaciones alimenticias compuestas homogeneizadas"
-21041019,Other,B (By Argentina: C),,,B,,"Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados; preparaciones alimenticias compuestas homogeneizadas"
-21041021,In immediate containers holding not more than 1 kg,B (By Argentina: C),,,B,,"Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados; preparaciones alimenticias compuestas homogeneizadas"
-21041029,Other,B (By Argentina: C),,,B,,"Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados; preparaciones alimenticias compuestas homogeneizadas"
+21041011,In immediate containers holding not more than 1 kg,B (By Argentina: C),,,B,,"Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados; preparaciones alimenticias compuestas homogeneizadas › Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados"
+21041019,Other,B (By Argentina: C),,,B,,"Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados; preparaciones alimenticias compuestas homogeneizadas › Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados"
+21041021,In immediate containers holding not more than 1 kg,B (By Argentina: C),,,B,,"Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados; preparaciones alimenticias compuestas homogeneizadas › Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados"
+21041029,Other,B (By Argentina: C),,,B,,"Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados; preparaciones alimenticias compuestas homogeneizadas › Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados"
 21042000,Homogenized composite food preparations,B,,,B,,"Preparaciones para sopas, potajes o caldos; sopas, potajes o caldos, preparados; preparaciones alimenticias compuestas homogeneizadas › Preparaciones alimenticias compuestas homogeneizadas"
-21050010,In immediate containers holding not more than 2 kg,C (By Brazil: A),,,C,,
-21050090,Other,C (By Brazil: A),,,C,,
-21061000,Protein concentrates and textured protein substances,D,,,D,,Preparaciones alimenticias no expresadas ni comprendidas en otra parte
+21050010,In immediate containers holding not more than 2 kg,C (By Brazil: A),,,C,,"Helados, incluso con cacao"
+21050090,Other,C (By Brazil: A),,,C,,"Helados, incluso con cacao"
+21061000,Protein concentrates and textured protein substances,D,,,D,,Preparaciones alimenticias no expresadas ni comprendidas en otra parte › Concentrados de proteínas y sustancias proteicas texturadas
 21069010,Preparations of a kind used in the manufacture of beverages,C,,,C,,Preparaciones alimenticias no expresadas ni comprendidas en otra parte
 21069021,"by the manufacture of table creams, in immediate containers holding not more than 1 kg",B,,,B,,Preparaciones alimenticias no expresadas ni comprendidas en otra parte
 21069029,Other,C,,,C,,Preparaciones alimenticias no expresadas ni comprendidas en otra parte
@@ -968,28 +968,28 @@
 22021000,"Waters, including mineral waters and aerated waters, containing added sugar or other sweetening matter or flavoured",B,,,B,,"Agua, incluidas el agua mineral y la gaseada, con adición de azúcar u otro edulcorante o aromatizada, y demás bebidas no alcohólicas, excepto los jugos de frutas u otros frutos o de hortalizas… › Agua, incluidas el agua mineral y la gaseada, con adición de azúcar u otro edulcorante o aromatizada"
 22029000,Other,B,,,B,,"Agua, incluidas el agua mineral y la gaseada, con adición de azúcar u otro edulcorante o aromatizada, y demás bebidas no alcohólicas, excepto los jugos de frutas u otros frutos o de hortalizas…"
 22030000,Beer made from malt,D,,,D,,Cerveza de malta
-22041010,Champagne,C,,,C,,
-22041090,Other,C,,,C,,
-22042100,In containers holding 2 litres or less,C,,,C,,
-22042900,Other,C (By Argentina: D),,,C,,
-22043000,Other grape must,C,,,C,,
-22051000,In containers holding 2 litres or less,B,,,B,,
-22059000,Other,B,,,B,,
-22060010,Cider,B,,,B,,
-22060090,Other,B,,,B,,
+22041010,Champagne,C,,,C,,"Vino de uvas frescas, incluso encabezado; mosto de uva, excepto el de la partida 20.09 › Vino espumoso"
+22041090,Other,C,,,C,,"Vino de uvas frescas, incluso encabezado; mosto de uva, excepto el de la partida 20.09 › Vino espumoso"
+22042100,In containers holding 2 litres or less,C,,,C,,"Vino de uvas frescas, incluso encabezado; mosto de uva, excepto el de la partida 20.09 › Los demás vinos; mosto de uva en el que la fermentación se ha impedido o cortado añadiendo alcohol › En recipientes con capacidad inferior o igual a 2 l"
+22042900,Other,C (By Argentina: D),,,C,,"Vino de uvas frescas, incluso encabezado; mosto de uva, excepto el de la partida 20.09 › Los demás vinos; mosto de uva en el que la fermentación se ha impedido o cortado añadiendo alcohol"
+22043000,Other grape must,C,,,C,,"Vino de uvas frescas, incluso encabezado; mosto de uva, excepto el de la partida 20.09 › Los demás mostos de uva"
+22051000,In containers holding 2 litres or less,B,,,B,,Vermut y demás vinos de uvas frescas preparados con plantas o sustancias aromáticas › En recipientes con capacidad inferior o igual a 2 l
+22059000,Other,B,,,B,,Vermut y demás vinos de uvas frescas preparados con plantas o sustancias aromáticas
+22060010,Cider,B,,,B,,"Las demás bebidas fermentadas (por ejemplo: sidra, perada, aguamiel); mezclas de bebidas fermentadas y mezclas de bebidas fermentadas y bebidas no alcohólicas, no expresadas ni comprendidas en otra…"
+22060090,Other,B,,,B,,"Las demás bebidas fermentadas (por ejemplo: sidra, perada, aguamiel); mezclas de bebidas fermentadas y mezclas de bebidas fermentadas y bebidas no alcohólicas, no expresadas ni comprendidas en otra…"
 22071000,Undenatured ethyl alcohol of an alcoholic strength by volume of 80% vol or higher,C,,,C,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico superior o igual al 80 % vol.; alcohol etílico y aguardiente desnaturalizados, de cualquier graduación › Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico superior o igual al 80 % vol"
 22072010,Ethyl alcohol,B,,,B,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico superior o igual al 80 % vol.; alcohol etílico y aguardiente desnaturalizados, de cualquier graduación › Alcohol etílico y aguardiente desnaturalizados, de cualquier graduación"
 22072020,Spirits,B,,,B,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico superior o igual al 80 % vol.; alcohol etílico y aguardiente desnaturalizados, de cualquier graduación › Alcohol etílico y aguardiente desnaturalizados, de cualquier graduación"
-22082000,Spirits obtained by distilling grape wine or grape marc,B,,,B,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas"
-22083010,"Of an alcoholic strength by volume exceeding 50% vol, in containers holding 50 litres or more",C,,,C,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas"
-22083020,In containers holding 2 litres or less,C,,,C,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas"
-22083090,Other,B,,,B,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas"
+22082000,Spirits obtained by distilling grape wine or grape marc,B,,,B,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas › Aguardiente de vino o de orujo de uvas"
+22083010,"Of an alcoholic strength by volume exceeding 50% vol, in containers holding 50 litres or more",C,,,C,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas › Whisky"
+22083020,In containers holding 2 litres or less,C,,,C,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas › Whisky"
+22083090,Other,B,,,B,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas › Whisky"
 22084000,Rum and tafia,B,,,B,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas › Ron y demás aguardientes de caña"
-22085000,Gin and Geneva,B,,,B,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas"
-22086000,Vodka,C,,,C,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas"
+22085000,Gin and Geneva,B,,,B,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas › «Gin» y ginebra"
+22086000,Vodka,C,,,C,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas › Vodka"
 22087000,Liqueurs and cordials,C,,,C,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas › Licores"
 22089000,Other,C,,,C,,"Alcohol etílico sin desnaturalizar con grado alcohólico volumétrico inferior al 80 % vol.; aguardientes, licores y demás bebidas espirituosas"
-22090000,Vinegar and substitutes by vinegar obtained from acetic acid,B,,,B,,
+22090000,Vinegar and substitutes by vinegar obtained from acetic acid,B,,,B,,Vinagre y sucedáneos del vinagre obtenidos a partir del ácido acético
 23011010,Of meat,B,,,B,,"Harina, polvo y «pellets», de carne, despojos, pescado o de crustáceos, moluscos o demás invertebrados acuáticos, impropios para la alimentación humana; chicharrones › Harina, polvo y «pellets», de carne o despojos; chicharrones"
 23011090,Other,B,,,B,,"Harina, polvo y «pellets», de carne, despojos, pescado o de crustáceos, moluscos o demás invertebrados acuáticos, impropios para la alimentación humana; chicharrones › Harina, polvo y «pellets», de carne o despojos; chicharrones"
 23012010,Of fish,B,,,B,,"Harina, polvo y «pellets», de carne, despojos, pescado o de crustáceos, moluscos o demás invertebrados acuáticos, impropios para la alimentación humana; chicharrones › Harina, polvo y «pellets», de pescado o de crustáceos, moluscos o demás invertebrados acuáticos"
@@ -1011,11 +1011,11 @@
 23062000,Of linseed,B,,,B,,"Tortas y demás residuos sólidos de la extracción de grasas o aceites vegetales, incluso molidos o en «pellets», excepto los de las partidas 23.04 ó 23.05 › De semillas de lino"
 23063010,"Oil-cake, flours and pellets",B,,,B,,"Tortas y demás residuos sólidos de la extracción de grasas o aceites vegetales, incluso molidos o en «pellets», excepto los de las partidas 23.04 ó 23.05 › De semillas de girasol"
 23063090,Other,B,,,B,,"Tortas y demás residuos sólidos de la extracción de grasas o aceites vegetales, incluso molidos o en «pellets», excepto los de las partidas 23.04 ó 23.05 › De semillas de girasol"
-23064100,Of low erucic acid rape or colza seeds,B,,,B,,"Tortas y demás residuos sólidos de la extracción de grasas o aceites vegetales, incluso molidos o en «pellets», excepto los de las partidas 23.04 ó 23.05 › De semillas de nabo (de nabina) o de colza"
+23064100,Of low erucic acid rape or colza seeds,B,,,B,,"Tortas y demás residuos sólidos de la extracción de grasas o aceites vegetales, incluso molidos o en «pellets», excepto los de las partidas 23.04 ó 23.05 › De semillas de nabo (de nabina) o de colza › Con bajo contenido de ácido erúcico"
 23064900,Other,B,,,B,,"Tortas y demás residuos sólidos de la extracción de grasas o aceites vegetales, incluso molidos o en «pellets», excepto los de las partidas 23.04 ó 23.05 › De semillas de nabo (de nabina) o de colza"
 23065000,Of coconut or copra,B,,,B,,"Tortas y demás residuos sólidos de la extracción de grasas o aceites vegetales, incluso molidos o en «pellets», excepto los de las partidas 23.04 ó 23.05 › De coco o de copra"
 23066000,Of palm nuts or kernels,B,,,B,,"Tortas y demás residuos sólidos de la extracción de grasas o aceites vegetales, incluso molidos o en «pellets», excepto los de las partidas 23.04 ó 23.05 › De nuez o de almendra de palma"
-23067000,Of maize (corn) germ,B,,,B,,"Tortas y demás residuos sólidos de la extracción de grasas o aceites vegetales, incluso molidos o en «pellets», excepto los de las partidas 23.04 ó 23.05"
+23067000,Of maize (corn) germ,B,,,B,,"Tortas y demás residuos sólidos de la extracción de grasas o aceites vegetales, incluso molidos o en «pellets», excepto los de las partidas 23.04 ó 23.05 › De germen de maíz"
 23069000,Other,B,,,B,,"Tortas y demás residuos sólidos de la extracción de grasas o aceites vegetales, incluso molidos o en «pellets», excepto los de las partidas 23.04 ó 23.05"
 23070000,Wine lees; argol,B,,,B,,Lías o heces de vino; tártaro bruto
 23080000,"Vegetable materials and vegetable waste, vegetable residues and by-products, whether or not in the bym of pellets, of a kind used in animal feeding, not elsewhere specified or included",B,,,B,,"Materias vegetales y desperdicios vegetales, residuos y subproductos vegetales, incluso en «pellets», de los tipos utilizados para la alimentación de los animales, no expresados ni comprendidos en… › Materias vegetales y desperdicios vegetales, residuos y subproductos vegetales, incluso en «pellets», de los tipos utilizados para la alimentación de los animales, no expresados ni comprendidos en…"
@@ -1256,7 +1256,7 @@
 27141000,Bituminous or oil shale and tar sands,A,,,A,,Betunes y asfaltos naturales; pizarras y arenas bituminosas; asfaltitas y rocas asfálticas › Pizarras y arenas bituminosas
 27149000,Other,A,,,A,,Betunes y asfaltos naturales; pizarras y arenas bituminosas; asfaltitas y rocas asfálticas
 27150000,"Bituminous mixtures based on natural asphalt, on natural bitumen, on petroleum bitumen, on mineral tar or on mineral tar pitch (by example, bituminous mastics, cut-backs)",A,,,A,,"Mezclas bituminosas a base de asfalto o de betún naturales, de betún de petróleo, de alquitrán mineral o de brea de alquitrán mineral (por ejemplo: mástiques bituminosos, «cut backs»)"
-27160000,Electrical energy,A,,,A,,
+27160000,Electrical energy,A,,,A,,Energía eléctrica (partida discrecional)
 28011000,Chlorine,D,,,D,,"Flúor, cloro, bromo y yodo › Cloro"
 28012010,Sublimed,A,,,A,,"Flúor, cloro, bromo y yodo › Yodo"
 28012090,Other,A,,,A,,"Flúor, cloro, bromo y yodo › Yodo"
@@ -1860,7 +1860,7 @@
 29071990,Other,A,,,A,,Fenoles; fenoles-alcoholes › Monofenoles
 29072100,Resorcinol and its salts,A,,,A,,Fenoles; fenoles-alcoholes › Polifenoles; fenoles-alcoholes › Resorcinol y sus sales
 29072200,Hydroquinone (quinol) and its salts,A,,,A,,Fenoles; fenoles-alcoholes › Polifenoles; fenoles-alcoholes › Hidroquinona y sus sales
-29072300,"4,4'-Isopropylidenediphenol (bisphenol A, diphenylolpropane) and its salts",C,,,C,,Fenoles; fenoles-alcoholes › Polifenoles; fenoles-alcoholes
+29072300,"4,4'-Isopropylidenediphenol (bisphenol A, diphenylolpropane) and its salts",C,,,C,,"Fenoles; fenoles-alcoholes › Polifenoles; fenoles-alcoholes › 4,4'-Isopropilidendifenol (bisfenol A, difenilolpropano) y sus sales"
 29072900,Other,A,,,A,,Fenoles; fenoles-alcoholes › Polifenoles; fenoles-alcoholes
 29081011,4-Chloro-m-cresol and its salts,A,,,A,,"Derivados halogenados, sulfonados, nitrados o nitrosados, de los fenoles o de los fenoles-alcoholes › Derivados solamente halogenados y sus sales"
 29081012,Dichorophenols and their salts,D,,,D,,"Derivados halogenados, sulfonados, nitrados o nitrosados, de los fenoles o de los fenoles-alcoholes › Derivados solamente halogenados y sus sales"
@@ -3843,11 +3843,11 @@
 35019011,Casein glues,C,,,C,,"Caseína, caseinatos y demás derivados de la caseína; colas de caseína"
 35019019,Other,C,,,C,,"Caseína, caseinatos y demás derivados de la caseína; colas de caseína"
 35019020,Casein glues,C,,,C,,"Caseína, caseinatos y demás derivados de la caseína; colas de caseína"
-35021100,Dried,C,,,C,,
-35021900,Other,C,,,C,,
-35022000,"Milk albumin, including concentrates of two or more whey proteins",C,,,C,,
-35029010,Serum albumin,A,,,A,,
-35029090,Other,C,,,C,,
+35021100,Dried,C,,,C,,"Albúminas (incluidos los concentrados de varias proteínas del lactosuero, con un contenido de proteínas del lactosuero superior al 80 % en peso, calculado sobre materia seca), albuminatos y demás… › Ovoalbúmina › Seca"
+35021900,Other,C,,,C,,"Albúminas (incluidos los concentrados de varias proteínas del lactosuero, con un contenido de proteínas del lactosuero superior al 80 % en peso, calculado sobre materia seca), albuminatos y demás… › Ovoalbúmina"
+35022000,"Milk albumin, including concentrates of two or more whey proteins",C,,,C,,"Albúminas (incluidos los concentrados de varias proteínas del lactosuero, con un contenido de proteínas del lactosuero superior al 80 % en peso, calculado sobre materia seca), albuminatos y demás… › Lactoalbúmina, incluidos los concentrados de dos o más proteínas del lactosuero"
+35029010,Serum albumin,A,,,A,,"Albúminas (incluidos los concentrados de varias proteínas del lactosuero, con un contenido de proteínas del lactosuero superior al 80 % en peso, calculado sobre materia seca), albuminatos y demás…"
+35029090,Other,C,,,C,,"Albúminas (incluidos los concentrados de varias proteínas del lactosuero, con un contenido de proteínas del lactosuero superior al 80 % en peso, calculado sobre materia seca), albuminatos y demás…"
 35030011,"Derived from ossein, of a purity of 99.98% or more by weight",A,,,A,,"Gelatinas (aunque se presenten en hojas cuadradas o rectangulares, incluso trabajadas en la superficie o coloreadas) y sus derivados; ictiocola; las demás colas de origen animal, excepto las colas de… › Gelatinas (aunque se presenten en hojas cuadradas o rectangulares, incluso trabajadas en la superficie o coloreadas) y sus derivados; ictiocola; las demás colas de origen animal, excepto las colas de…"
 35030012,"Of ossein, of a purity of less than 99.98% by weight",C,,,C,,"Gelatinas (aunque se presenten en hojas cuadradas o rectangulares, incluso trabajadas en la superficie o coloreadas) y sus derivados; ictiocola; las demás colas de origen animal, excepto las colas de… › Gelatinas (aunque se presenten en hojas cuadradas o rectangulares, incluso trabajadas en la superficie o coloreadas) y sus derivados; ictiocola; las demás colas de origen animal, excepto las colas de…"
 35030019,Other,C,,,C,,"Gelatinas (aunque se presenten en hojas cuadradas o rectangulares, incluso trabajadas en la superficie o coloreadas) y sus derivados; ictiocola; las demás colas de origen animal, excepto las colas de… › Gelatinas (aunque se presenten en hojas cuadradas o rectangulares, incluso trabajadas en la superficie o coloreadas) y sus derivados; ictiocola; las demás colas de origen animal, excepto las colas de…"
@@ -5574,11 +5574,11 @@
 60069000,Other,D,,,D,,Los demás tejidos de punto
 61011000,Of wool or fine animal hair,D,,,D,,"Abrigos, chaquetones, capas, anoraks, cazadoras y artículos similares, de punto, para hombres o niños, excepto los artículos de la partida 61.03 › De lana o pelo fino"
 61012000,Of cotton,D,,,D,,"Abrigos, chaquetones, capas, anoraks, cazadoras y artículos similares, de punto, para hombres o niños, excepto los artículos de la partida 61.03 › De algodón"
-61013000,Of man-made fibres,D,,,D,,"Abrigos, chaquetones, capas, anoraks, cazadoras y artículos similares, de punto, para hombres o niños, excepto los artículos de la partida 61.03"
+61013000,Of man-made fibres,D,,,D,,"Abrigos, chaquetones, capas, anoraks, cazadoras y artículos similares, de punto, para hombres o niños, excepto los artículos de la partida 61.03 › De fibras sintéticas o artificiales"
 61019000,Of other textile materials,D,,,D,,"Abrigos, chaquetones, capas, anoraks, cazadoras y artículos similares, de punto, para hombres o niños, excepto los artículos de la partida 61.03 › De las demás materias textiles"
 61021000,Of wool or fine animal hair,D,,,D,,"Abrigos, chaquetones, capas, anoraks, cazadoras y artículos similares, de punto, para mujeres o niñas, excepto los artículos de la partida 61.04 › De lana o pelo fino"
 61022000,Of cotton,D,,,D,,"Abrigos, chaquetones, capas, anoraks, cazadoras y artículos similares, de punto, para mujeres o niñas, excepto los artículos de la partida 61.04 › De algodón"
-61023000,Of man-made fibres,D,,,D,,"Abrigos, chaquetones, capas, anoraks, cazadoras y artículos similares, de punto, para mujeres o niñas, excepto los artículos de la partida 61.04"
+61023000,Of man-made fibres,D,,,D,,"Abrigos, chaquetones, capas, anoraks, cazadoras y artículos similares, de punto, para mujeres o niñas, excepto los artículos de la partida 61.04 › De fibras sintéticas o artificiales"
 61031200,Of synthetic fibres,D,,,D,,"Trajes (ambos o ternos), conjuntos, chaquetas (sacos), pantalones largos, pantalones con peto, pantalones cortos (calzones) y shorts (excepto de baño), de punto, para hombres o niños › Trajes (ambos o ternos) › De fibras sintéticas"
 61031900,Of other textile materials,D,,,D,,"Trajes (ambos o ternos), conjuntos, chaquetas (sacos), pantalones largos, pantalones con peto, pantalones cortos (calzones) y shorts (excepto de baño), de punto, para hombres o niños › Trajes (ambos o ternos) › De las demás materias textiles"
 61032100,Of wool or fine animal hair,D,,,D,,"Trajes (ambos o ternos), conjuntos, chaquetas (sacos), pantalones largos, pantalones con peto, pantalones cortos (calzones) y shorts (excepto de baño), de punto, para hombres o niños › Conjuntos › De lana o pelo fino"
@@ -6603,8 +6603,8 @@
 76071990,Other,C,,,C,,"HOJAS Y TIRAS, DELGADAS, DE ALUMINIO (INCLUSO IMPRESAS O FIJADAS SOBRE PAPEL, CARTÓN, PLÁSTICO O SOPORTES SIMILARES), DE ESPESOR INFERIOR O IGUAL A 0,2 mm (SIN INCLUIR EL SOPORTE) › Sin soporte"
 76072000,Backed,D,,,D,,"HOJAS Y TIRAS, DELGADAS, DE ALUMINIO (INCLUSO IMPRESAS O FIJADAS SOBRE PAPEL, CARTÓN, PLÁSTICO O SOPORTES SIMILARES), DE ESPESOR INFERIOR O IGUAL A 0,2 mm (SIN INCLUIR EL SOPORTE) › Con soporte"
 76081000,"Of aluminium, not alloyed",D,,,D,,Tubos de aluminio › De aluminio sin alear
-76082010,"Seamless, cold-drawn, high resistance, in sizes suitable by the manufacture of cardan shafts",A,,,A,,Tubos de aluminio
-76082090,Other,C,,,C,,Tubos de aluminio
+76082010,"Seamless, cold-drawn, high resistance, in sizes suitable by the manufacture of cardan shafts",A,,,A,,Tubos de aluminio › De aleaciones de aluminio
+76082090,Other,C,,,C,,Tubos de aluminio › De aleaciones de aluminio
 76090000,"Aluminium tube or pipe fittings (by example, couplings, elbows, sleeves)",D,,,D,,"Accesorios para tubería (por ejemplo: empalmes [racores], codos, manguitos) de aluminio"
 76101000,"Doors, windows and their frames and thresholds by doors",D,,,D,,"Construcciones y sus partes (por ejemplo: puentes y sus partes, torres, castilletes, pilares, columnas, armazones para techumbre, techados, puertas y ventanas, y sus marcos, contramarcos y umbrales… › Puertas, ventanas, y sus marcos, contramarcos y umbrales"
 76109000,Other,C,,,C,,"Construcciones y sus partes (por ejemplo: puentes y sus partes, torres, castilletes, pilares, columnas, armazones para techumbre, techados, puertas y ventanas, y sus marcos, contramarcos y umbrales…"
@@ -7802,29 +7802,29 @@
 84732910,"Printed circuits with mounted electric or electronic components, by cash registers",C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.70"
 84732920,by machines of subheading 8470.30 or 8470.40,C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.70"
 84732990,Othe,B,,,B,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.70"
-84733011,"Incorporating a power supply, including those with digital displays",C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733019,Other,C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733021,"Complete mechanisms by dot-matrix printers or by ink-jet printers or plotters, mounted",C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733022,"Complete mechanisms by laser, LED or LCD printers, mounte",A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733023,Printing hammers and mounts therefo,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733024,"Printing heads, other than heat or ink-jet printing heads",C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733025,"Heat or ink-jet printing heads, including those incorporating ink reservoir",A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733026,Type ribbon,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733027,Ink cartridge,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733029,Othe,D,,,D,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733031,Head disk assemblies (HDA) by fixed disk unit,B,,,B,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733032,Positioning arms by magnetic head,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733033,Magnetic head,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733034,Magnetic tape transporter,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733039,Othe,B,,,B,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733041,Mother boards,C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733042,Storage modules of a surface area not exceeding 50 cm²,C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733043,"Microprocessor modules with cooling devices, whether or not in cartridge",A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733049,Other,C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733050,Memory card,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733091,Monochrome displays by portable micro-computer,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733092,Colour displays by portable micro-computer,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
-84733099,Othe,B,,,B,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72"
+84733011,"Incorporating a power supply, including those with digital displays",C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733019,Other,C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733021,"Complete mechanisms by dot-matrix printers or by ink-jet printers or plotters, mounted",C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733022,"Complete mechanisms by laser, LED or LCD printers, mounte",A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733023,Printing hammers and mounts therefo,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733024,"Printing heads, other than heat or ink-jet printing heads",C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733025,"Heat or ink-jet printing heads, including those incorporating ink reservoir",A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733026,Type ribbon,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733027,Ink cartridge,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733029,Othe,D,,,D,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733031,Head disk assemblies (HDA) by fixed disk unit,B,,,B,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733032,Positioning arms by magnetic head,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733033,Magnetic head,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733034,Magnetic tape transporter,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733039,Othe,B,,,B,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733041,Mother boards,C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733042,Storage modules of a surface area not exceeding 50 cm²,C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733043,"Microprocessor modules with cooling devices, whether or not in cartridge",A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733049,Other,C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733050,Memory card,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733091,Monochrome displays by portable micro-computer,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733092,Colour displays by portable micro-computer,A,,,A,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
+84733099,Othe,B,,,B,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.71"
 84734010,Printed circuits with mounted electric or electronic components,C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.72"
 84734070,"Other parts and accessories of the machines of subdivision 8472.90.10, 8472.90.21 or 8472.90.29",C,,,C,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.72"
 84734090,Othe,B,,,B,,"Partes y accesorios (excepto los estuches, fundas y similares) identificables como destinados, exclusiva o principalmente, a las máquinas o aparatos de las partidas 84.69 a 84.72 › Partes y accesorios de máquinas de la partida 84.72"

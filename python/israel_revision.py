@@ -1,6 +1,7 @@
 """Revisión del tratado MERCOSUR–Israel: enlaces, controles y buscador de productos. Los datos están en python/datos/israel/revision.csv
 (ver revision_comun.py). A las dos listas les agrega la categoría que rige para Paraguay y su condición, en español, y la partida y la
-subpartida en español (datos/israel/partidas_es_sa2002.csv, de la NCM de julio de 2004, que sigue el mismo Sistema Armonizado de 2002).
+subpartida en español (datos/israel/partidas_es_sa2002.csv, de la NCM de julio de 2004, completada con
+datos/palestina/partidas_es_sa2002.csv, de la NALADISA 2002: las dos siguen el Sistema Armonizado de 2002).
 
 Lo llama israel_armar.py al final; también se puede correr solo, sobre lo ya publicado:
     python python/israel_revision.py
@@ -132,13 +133,14 @@ def lista_2019(anexo):
 
 def revisar():
     filas = []
-    partidas = {r.CODIGO: r.DESCRIPCION for r in leer(RAIZ / "python" / "datos" / "israel" / "partidas_es_sa2002.csv").itertuples()}
+    partidas = {r.CODIGO: r.DESCRIPCION for pais in ("israel", "palestina") for r in leer(RAIZ / "python" / "datos" / pais / "partidas_es_sa2002.csv").itertuples()}
     for sentido, nombre in ((0, "anexo_II_concesiones_de_israel"), (1, "anexo_I_concesiones_del_mercosur")):
         d = leer(TABLAS / f"{nombre}.csv")
         d["CATEGORIA_PARAGUAY"] = d.TARIFF_REDUCTION_CATEGORY.map(categoria)
         assert set(d.CATEGORIA_PARAGUAY) <= set("ABCDE")
         d["CONDICION_PARAGUAY_ES"] = [condicion(s, r) for s, r in zip(d.SPECIFIED_CONDITIONS, d.REMARKS)]
         d["RUBRO_ES"] = [rubro(partidas, c) for c in d.CUSTOMS_HEADING]
+        assert d.RUBRO_ES.ne("").all()
         notas = d.CUSTOMS_HEADING.map(NOTAS.get(sentido, {})).fillna("")
         if notas.any():
             d["NOTA"] = notas
