@@ -314,7 +314,7 @@ BUSCA = """<h2>Buscá un producto</h2>
 <div class="tw"><table id="t-prod"></table></div>"""
 
 OTROS_ACUERDOS = {"Argentina": [("ACE 18", "ace18"), ("ACE 13", "ace13")], "Bolivia": [("ACE 36", "ace36")], "Brasil": [("ACE 18", "ace18"), ("ACE 74", "ace74")], "Chile": [("ACE 35", "ace35")],
-                  "Colombia": [("ACE 72", "ace72")], "Cuba": [("ACE 62", "ace62")], "Ecuador": [("ACE 59", "ace59")], "México": [("AAP.R N° 38", "aapr38")], "Panamá": [("ACE 76", "ace76")],
+                  "Colombia": [("ACE 72", "ace72"), ("ACE 59", "ace59")], "Cuba": [("ACE 62", "ace62")], "Ecuador": [("ACE 59", "ace59")], "México": [("AAP.R N° 38", "aapr38")], "Panamá": [("ACE 76", "ace76")],
                   "Perú": [("ACE 58", "ace58")], "Uruguay": [("ACE 18", "ace18")], "Venezuela": [("ACE 64", "ace64"), ("ACE 59", "ace59")]}
 
 
@@ -1794,11 +1794,11 @@ window.PRODUCTOS = {archivo: "preferencias.json",
 
 
 def portada():
-    tarjetas = [("ace72", "ACE 72", "MERCOSUR–Colombia", "Texto, preferencias producto por producto, contingentes y uso del acuerdo.", "Completo"),
+    tarjetas = [("ace72", "ACE 72", "MERCOSUR–Colombia", "Texto, preferencias producto por producto, contingentes y uso del acuerdo.", "Texto y preferencias"),
                 ("ace35", "ACE 35", "MERCOSUR–Chile", "Texto, 69 protocolos y el régimen de origen con la lista especial de Paraguay.", "Texto y origen"),
                 ("ace58", "ACE 58", "MERCOSUR–Perú", "Texto y cronograma de cada producto entre Paraguay y Perú.", "Texto y preferencias"),
                 ("ace36", "ACE 36", "MERCOSUR–Bolivia", "Texto, anexos y 34 protocolos, con la vigencia de cada uno para Paraguay.", "Texto"),
-                ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto"),
+                ("ace59", "ACE 59", "MERCOSUR–Colombia, Ecuador y Venezuela", "Texto y las listas en las que participa Paraguay.", "Texto y preferencias"),
                 ("ace62", "ACE 62", "MERCOSUR–Cuba", "Texto, anexos y la preferencia de cada producto entre Paraguay y Cuba.", "Texto y preferencias"),
                 ("ace54", "ACE 54", "MERCOSUR–México", "Acuerdo marco vigente desde 2006: objetivos y reglas para negociar, sin listas de productos.", "Texto"),
                 ("ace55", "ACE 55", "MERCOSUR–México, sector automotor", "Texto y origen. Vigente para Paraguay desde 2011; su apéndice con México está reservado para uso futuro, sin lista de productos.", "Texto"),
@@ -1814,7 +1814,7 @@ def portada():
                 ("israel", "Israel", "MERCOSUR–Israel", "Texto completo en español, las listas de concesiones y los cupos propios de Paraguay.", "Texto y listas"),
                 ("palestina", "Palestina", "MERCOSUR–Palestina", "Texto completo en español y listas de concesiones, con los cupos previstos para Paraguay (firmado en 2011, sin vigencia para Paraguay).", "Texto y listas"),
                 ("egipto", "Egipto", "MERCOSUR–Egipto", "Texto del Tratado en español y las listas de desgravación con la categoría de Paraguay.", "Texto y listas"),
-                ("taiwan", "Taiwán", "Paraguay–Taiwán", "Texto, las ocho Decisiones del Comité Conjunto y el arancel de cada producto.", "Completo"),
+                ("taiwan", "Taiwán", "Paraguay–Taiwán", "Texto, las ocho Decisiones del Comité Conjunto y el arancel de cada producto.", "Texto y listas"),
                 ("sacu", "SACU", "MERCOSUR–Unión Aduanera de África del Sur", "Texto, 7 anexos y la preferencia de cada producto entre Paraguay y la SACU.", "Texto y preferencias"),
                 ("aapr38", "AAP.R N° 38", "Paraguay–México", "Texto, régimen de origen, prórrogas y la preferencia de cada producto entre Paraguay y México.", "Texto y preferencias"),
                 ("arpar4", "AR.PAR N° 4", "Preferencia Arancelaria Regional", "Los 13 países de la ALADI: textos, porcentajes que Paraguay recibe y da, y los productos que cada país dejó afuera.", "Texto y excepciones"),
@@ -1856,18 +1856,18 @@ def portada():
 <div class="acuerdos">{cards}</div>
 <h2>Preferencias sin acuerdo</h2>
 <div class="acuerdos"><a class="card" href="sgp/"><div class="n">SGP</div><h3>Sistema Generalizado de Preferencias</h3><p>Qué países le bajan aranceles a Paraguay por decisión propia, cuáles dejaron de hacerlo y cuánto se usó.</p><span class="est">Situación y uso</span></a></div>
-<h2>Cuánto vale de verdad cada acuerdo</h2>
-<p>Una preferencia solo le da ventaja a Paraguay si el socio cobra arancel a los demás países, y llega de a poco, según el cronograma de cada acuerdo.</p>
+<h2>Cuánto de lo que vende Paraguay entraría sin arancel aunque no hubiera acuerdo</h2>
+<p>Una preferencia le da ventaja a Paraguay cuando el socio cobra arancel a los demás países. En algunos acuerdos la rebaja avanza por etapas y en otros es fija. El gráfico compara cinco socios de la ALADI: Perú, Ecuador, Colombia, Bolivia y Chile (en Perú, con el arancel de 2025; en los demás, con el de 2026).</p>
 {dw("6bAo8", "Ventaja real del acuerdo por socio", 420, 'Datos: <a href="tablas/ventaja_real_por_socio.csv" download>CSV</a> · <a href="tablas/ventaja_real_por_socio.xlsx" download>Excel</a>. La tabla cuenta envíos que el gráfico no incluye; la diferencia es de hasta 1 punto.')}
 <p class="note">Más gráficos en <a href="https://silvia-mov.github.io/graficos/">El comercio exterior de Paraguay en gráficos</a>.</p>
 <h2>Cómo se arma cada acuerdo</h2>
-<div class="card"><p>Se reúnen los archivos oficiales de la <b>ALADI</b> (el depositario de los acuerdos), se quitan las copias repetidas y se pasan a texto: con <code>pdftotext</code> los que tienen texto y con OCR (<code>tesseract</code>) los escaneados. Las listas de productos se leen como tablas cuando hace falta para Paraguay. Los PDF originales no se publican aquí; cada página indica la fuente.</p>
+<div class="card"><p>Se reúnen los archivos oficiales: los de la <b>ALADI</b> para los acuerdos que se registran allí y, para los demás, los de la Gaceta Oficial, el Congreso y los ministerios de Paraguay y de los socios. Se quitan las copias repetidas y se pasan a texto: con <code>pdftotext</code> los que tienen texto y con OCR (<code>tesseract</code>) los escaneados. Las listas de productos se leen como tablas cuando hace falta para Paraguay. Los PDF originales no se publican aquí; cada página indica la fuente.</p>
 <p class="note">Código en <a href="https://github.com/silvia-mov/textos-acuerdos-paraguay">GitHub</a>. Datos de comercio y uso de los acuerdos: <a href="https://silvia-mov.github.io/comercio-exterior-paraguay-acuerdos/">Comercio exterior de Paraguay y acuerdos comerciales</a>.</p></div>
 </main>
 <footer>
   <div class="wrap">
 <p class="opinar">¿Te sirvió? <a href="https://docs.google.com/forms/d/e/1FAIpQLScvZS0MEjtm4eZQuG5_QPY3cTsFqNsOM29HmYQn4VNWbOGXxw/viewform?usp=pp_url&amp;entry.462514542=Textos%20de%20acuerdos" target="_blank" rel="noopener">Calificá esta página</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLScvZS0MEjtm4eZQuG5_QPY3cTsFqNsOM29HmYQn4VNWbOGXxw/viewform?usp=pp_url&amp;entry.462514542=Textos%20de%20acuerdos&amp;entry.2133594474=Reportar%20un%20error" target="_blank" rel="noopener">Reportá un error</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLScvZS0MEjtm4eZQuG5_QPY3cTsFqNsOM29HmYQn4VNWbOGXxw/viewform?usp=pp_url&amp;entry.462514542=Textos%20de%20acuerdos&amp;entry.2133594474=Dejar%20un%20comentario" target="_blank" rel="noopener">Dejá un comentario</a> (anónimo).</p>
-Fuente: ALADI (textos oficiales). Código con licencia MIT en <a href="https://github.com/silvia-mov/textos-acuerdos-paraguay">GitHub</a>. Proyecto independiente: no representa ni cuenta con el respaldo de la ALADI, del MERCOSUR ni de ningún gobierno. Más proyectos en <a href="https://silvia-mov.github.io/">silvia-mov.github.io</a>.</div>
+Fuentes: textos oficiales de la ALADI, la Gaceta Oficial y otros organismos; cada página indica la suya. Código con licencia MIT en <a href="https://github.com/silvia-mov/textos-acuerdos-paraguay">GitHub</a>. Proyecto independiente: no representa ni cuenta con el respaldo de la ALADI, del MERCOSUR ni de ningún gobierno. Más proyectos en <a href="https://silvia-mov.github.io/">silvia-mov.github.io</a>.</div>
   <div class="wrap cita" style="margin-top:8px">Cómo citar: Ortiz Valenzano, S. M. (2026). <i>Textos de los acuerdos comerciales de Paraguay</i>. Zenodo. <a href="https://doi.org/10.5281/zenodo.24783044">https://doi.org/10.5281/zenodo.24783044</a></div>
   <div class="flag" style="margin-top:14px;text-align:center"><a href="https://info.flagcounter.com/E3Xa"><picture><source media="(prefers-color-scheme: dark)" srcset="https://s05.flagcounter.com/count2/E3Xa/bg_1D1A1B/txt_F6F1F1/border_3D3738/columns_3/maxflags_15/viewers_0/labels_1/pageviews_1/flags_0/percent_0/"><img src="https://s05.flagcounter.com/count2/E3Xa/bg_FCF9F9/txt_3A3536/border_E8DFE0/columns_3/maxflags_15/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Visitas por país (Flag Counter)" loading="lazy" style="max-width:100%;height:auto;border:0"></picture></a></div>
 </footer>

@@ -8,7 +8,7 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
 
 - Responder **en español, simple y en pasos pequeños**: un paso por mensaje y esperar su «listo» antes del siguiente.
 - Manejarse **solo en español** cuando sea posible: no agregar versiones en inglés o portugués si hay texto en español.
-  Excepciones conocidas: listas de concesiones del TLC MERCOSUR–Israel (Anexos I y II, Dec. CMC 50/07) y listas de
+  Excepciones conocidas: lista de concesiones de Israel (Anexo II, Dec. CMC 50/07; la del MERCOSUR está en español, NCM 2019) y listas de
   India (Anexos I y II), que solo se encontraron en inglés.
 - Nunca afirmar que algo «no existe»: decir «no lo encontré en <fuente>» y nombrar las fuentes revisadas.
 - No empezar ideas nuevas hasta que ella lo pida; proponerlas en una lista y esperar.
@@ -48,8 +48,8 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   Ecuador, Venezuela), ACE 62 (Cuba), ACE 72 (Colombia), ACE 13 (Argentina, automotor), ACE 18 (MERCOSUR),
   ACE 54 y ACE 55 (México), ACE 64 (Venezuela), ACE 74 (Brasil, automotor), ACE 76 (Panamá), Palestina (sin vigencia para PY),
   SACU (Ley 4.560/2012), Singapur (Ley 7.522/2025, vigente para PY desde 01/02/2026), Taiwán (Ley 5.932/2017 + Decisiones 1 a 8 del Comité Conjunto), Egipto
-  (Ley 5.563/2016 + listas Dec. CMC 26/10), Israel (Ley 3.857/2010; listas en inglés), India (Ley 3.317/2007),
-  EFTA (traducción oficial argentina; sin vigencia para PY), Unión Europea (Acuerdo Interino, Ley 7.634/2026),
+  (Ley 5.563/2016 + listas Dec. CMC 26/10), Israel (Ley 3.857/2010; la lista del MERCOSUR en español, NCM 2019, y la de Israel en inglés), India (Ley 3.317/2007),
+  EFTA (texto y listas en español del expediente S-2603906 del Senado paraguayo; sin vigencia para PY), Unión Europea (Acuerdo Interino, Ley 7.634/2026),
   SGPC (Ley 2.323/2003 + Ronda de São Paulo, sin vigencia; `python/sgpc_armar.py` y `python/sgpc_revision.py`),
   AAP.R N° 38 (México–Paraguay, `python/aapr38_revision.py`; las preferencias no están en el ACE 54).
   AR.PAR N° 4 (Preferencia Arancelaria Regional, `python/arpar4_revision.py`; códigos NALADI/NCCA, sin convertir; Perú figura con 15% en la ALADI).
@@ -95,7 +95,7 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   mostrarle las opciones a la usuaria, sin elegir una sola.
 - Si `confirmado_otra_ruta` dice «no» o hay una nota de dudoso, avisarle. No inventar correspondencias. Las tablas no tienen valor legal.
 
-## Pendientes conocidos (al 25/12/2026)
+## Pendientes conocidos (al 01/01/2027)
 
 - **Consulta a la ALADI (sgaladi@aladi.org)**: ya se compararon los ACE 35, 36, 58, 59, 62 y 72. El correo está listo, con 7
   puntos (ACE 35, 36, 58, 62 y 72), y lo envía la usuaria. Cuando respondan, actualizar las páginas. No sumar puntos sin que ella lo pida.
@@ -103,7 +103,7 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
 - **ACE 36**: no se encontró el texto de los Decretos 17.339, 17.492 y 17.493 de 2002 en una fuente de Paraguay.
 - Singapur: las listas ya están en tabla y la de Singapur, en español. Los documentos 3702 y 3703 del MRE (tratados/1341) siguen sin
   abrir (no urgente: comparado con la Gaceta N.º 212 no falta ninguna sección).
-- EFTA: seguir el trámite en el Senado hasta que salga la ley (al 18/12/2026 con dictámenes favorables, sin votar).
+- EFTA: seguir el trámite en el Senado hasta que salga la ley (al 27/12/2026 seguía en trámite, sin votar).
 - AAP.R N° 38: los apéndices 1 y 2 del régimen de origen y las listas de 1983, 1986 y 1988 (escaneados) quedan como enlace. En www2.aladi.org usar http, no https.
 - SGPC: seguir en el Senado el expediente S-2603152 (al 30/12/2026 con dos dictámenes favorables, sin votar). No se encontró la Decisión Ministerial que
   acompaña al Acta Final (unctad.org bloqueado). Las listas de 1988 de los demás países están enlazadas (Naciones Unidas), sin pasar a tabla.
