@@ -54,13 +54,16 @@ def punto(c):
 
 def codigos_2026(origen, salida, lista, col, base):
     """Tabla que une los códigos de 2026 (datos/ue/nc_2026.csv y ncm_2026.csv, planillas de Siscomex) con los del cronograma.
-    Devuelve, para cada código del cronograma, los de 2026 que salen de él y no son el mismo."""
+    Devuelve, para cada código del cronograma, los de 2026 que salen de él y no son el mismo, y las filas de aviso del buscador para los
+    códigos de 2026 que no se pueden unir con un producto: los que reúnen más de 20 códigos y los que tienen una referencia ilegible o ausente."""
     c = lista.set_index(col)
     c.index = c.index.str[:8]
     d = leer(RAIZ / "python" / "datos" / "ue" / f"{origen}.csv")
     unico = lambda refs, k: " / ".join(dict.fromkeys(c.loc[r, k] for r in refs)) if refs else ""
     nuevos, filas, otras = defaultdict(list), [], defaultdict(list)
     junto = lambda s: s.replace(" ", "")
+    avisos, lado = [], 0 if col == "NC" else 1
+    lista_en = "la descarga del cronograma " + ("de la Unión Europea" if col == "NC" else "del MERCOSUR") + " con los códigos de 2026"
     for r in d.itertuples():
         refs = [x for x in r.CODIGOS_ANTERIORES.split() if x != "?"]
         falta = [x for x in refs if x not in c.index]
@@ -70,8 +73,24 @@ def codigos_2026(origen, salida, lista, col, base):
         filas.append([r.CODIGO_2026, r.EN_VARIAS_LINEAS, r.CATEGORIA, ", ".join(map(punto, refs)),
                       c.loc[refs[0], base[0]] if len(refs) == 1 else f"(reúne {len(refs)} códigos)" if refs else "",
                       unico(refs, "CATEGORIA"), unico(refs, base[1]) if len(refs) <= 20 else "varios", nota])
+        if len(refs) > 20:
+            cats = {c.loc[x, "CATEGORIA"] for x in refs}
+            assert len(cats) == 1, (r.CODIGO_2026, cats)
+            del_cronograma = categoria(cats.pop())
+            q = f"en el cronograma, los {len(refs)} códigos anteriores dicen: {del_cronograma}"
+            if categoria(r.CATEGORIA) != del_cronograma:
+                q += f". La planilla de Brasil pone otra categoría para este código: {categoria(r.CATEGORIA)}. Por eso no se puede dar un solo resultado"
+            avisos.append([r.CODIGO_2026, f"Código de 2026 que, según la planilla de Brasil, reúne {len(refs)} códigos del cronograma", lado, "según el código anterior",
+                           f"{q}. La lista de códigos está en {lista_en}", []])
+        elif not refs:
+            avisos.append([r.CODIGO_2026, "Otra fila de este código de 2026 en la planilla de Brasil, sin código anterior legible", lado, "sin dato",
+                           f"no se sabe a qué producto del cronograma corresponde ni qué prevé para Paraguay. La planilla de Brasil pone: {categoria(r.CATEGORIA)}. "
+                           f"La fila está en {lista_en}", []])
+        elif falta:
+            avisos.append([r.CODIGO_2026, f"Otro código anterior que cita la planilla de Brasil: {', '.join(map(punto, falta))}", lado, "sin dato",
+                           "ese código no está en el cronograma, así que no se sabe qué prevé", []])
         for x in refs:
-            if len(refs) > 20 or r.CATEGORIA.endswith("*"):         # los que reúnen más códigos (desechos, módulos de pantalla) quedan solo en la tabla;
+            if len(refs) > 20 or r.CATEGORIA.endswith("*"):         # los que reúnen más códigos (desechos, módulos de pantalla) llevan una fila de aviso;
                 continue                                            # los vehículos con asterisco van aparte (VEHICULOS)
             if r.CODIGO_2026 != punto(x):
                 nuevos[x].append(r.CODIGO_2026)
@@ -84,29 +103,34 @@ def codigos_2026(origen, salida, lista, col, base):
     print(salida, len(t), t.CODIGO_2026.nunique())
     print("  con otra categoría en la planilla:", len({x.split(" ")[0] for v in otras.values() for x in v}), "códigos de 2026")
     return ({k: list(dict.fromkeys(v)) for k, v in nuevos.items()},
-            {k: ". En la planilla de Brasil, con otra categoría: " + "; ".join(dict.fromkeys(v)) for k, v in otras.items()})
+            {k: ". En la planilla de Brasil, con otra categoría: " + "; ".join(dict.fromkeys(v)) for k, v in otras.items()}, avisos)
 
 
 def revisar():
     aplicar("ue")
     pct = lambda v: f"{v}%" if v.replace(",", "").replace(".", "").isdigit() else v
     d = leer(TABLAS / "apendice_2_A_1_cronograma_ue.csv")
-    n, o = codigos_2026("nc_2026", "cronograma_ue_codigos_2026", d, "NC", ("DESIGNACION", "TIPO_BASICO"))
+    n, o, avisos_ue = codigos_2026("nc_2026", "cronograma_ue_codigos_2026", d, "NC", ("DESIGNACION", "TIPO_BASICO"))
     f = [[punto(r.NC), r.DESIGNACION, 0, pct(r.TIPO_BASICO), categoria(r.CATEGORIA) + (f". Nota: {r.NOTAS}" if r.NOTAS else "") + (BIODIESEL if r.NC.startswith("3826") else "") + o.get(r.NC, ""),
           n.get(r.NC, [])]
          for r in d.itertuples()]
     d = leer(TABLAS / "apendice_2_A_2_cronograma_mercosur.csv")
-    n, o = codigos_2026("ncm_2026", "cronograma_mercosur_codigos_2026", d, "NCM", ("DESCRIPCION", "TIPO_BASICO_PARAGUAY"))
+    n, o, avisos_ms = codigos_2026("ncm_2026", "cronograma_mercosur_codigos_2026", d, "NCM", ("DESCRIPCION", "TIPO_BASICO_PARAGUAY"))
+    ex = d[d.NCM.str.startswith("Ex ")]                                      # productos con línea propia dentro de un código (adalimumab)
+    propia = {x.NCM.removeprefix("Ex "): f". Excepción: {x.DESCRIPCION.lower()} tiene su propia línea (Ex {punto(x.NCM.removeprefix('Ex '))}): {categoria(x.CATEGORIA)}" for x in ex.itertuples()}
+    assert ex.NCM.str.removeprefix("Ex ").is_unique and set(propia) <= set(d.NCM)
+
     def da(r):
         c = categoria(r.CATEGORIA)
         if r.TIPO_BASICO_PARAGUAY == "0" and r.CATEGORIA not in ("0", "E"):
             c += ". Paraguay ya parte de 0%"
-        return c + "".join(f". {x}" for x in (r.OBSERVACIONES, r.NOTA_DE_ESTA_PAGINA.rstrip(".")) if x) + o.get(r.NCM[:8], "")
+        return c + "".join(f". {x}" for x in (r.OBSERVACIONES, r.NOTA_DE_ESTA_PAGINA.rstrip(".")) if x) + propia.get(r.NCM, "") + o.get(r.NCM[:8], "")
     f += [[punto(r.NCM), r.DESCRIPCION, 1, pct(r.TIPO_BASICO_PARAGUAY), da(r), n.get(r.NCM[:8], [])] for r in d.itertuples() if r.NCM != "87039000"]
     v = {x: list(d.TIPO_BASICO_PARAGUAY[d.NCM.str.startswith(x)].unique()) for x in ("87032", "87033", "87039")}
     assert v == {"87032": ["10", "15", "20"], "87033": ["10", "15", "20"], "87039": ["20"]}, v
     f += [[c, x, 1, b, t, []] for c, x, b, t in VEHICULOS]
-    guardar_preferencias("ue", f)
+    print("  avisos en el buscador:", len(avisos_ue), len(avisos_ms))
+    guardar_preferencias("ue", f + avisos_ue + avisos_ms)
 
 
 if __name__ == "__main__":
