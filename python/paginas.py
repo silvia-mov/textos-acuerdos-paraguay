@@ -1124,11 +1124,11 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
                ("01/09/2017", "Entra en vigor: los productos de categoría A quedan libres y empiezan a bajar los de B, C y D.", False),
                ("01/09/2020", "Categoría B al 100% (4.ª etapa).", False),
                ("01/09/2024", "Categoría C al 100% (8.ª etapa).", False),
-               ("01/09/2026", "Categoría D al 100% (10.ª etapa). Quedan sin rebaja los productos de categoría E.", False)],
+               ("01/09/2026", "Categoría D al 100% (10.ª etapa). La rebaja de la categoría E depende de lo que determine el Comité Conjunto.", False)],
         disposiciones=[
             ("A a E", "cinco categorías de desgravación", "A: libre al entrar en vigor; B, C y D: en 4, 8 y 10 etapas anuales iguales; E: lo que decida el Comité Conjunto.", "Capítulo I, Artículo 11"),
             ("55%", "regla de origen más flexible para Paraguay", "Si el producto no cambia de partida, los materiales no originarios pueden llegar al 55% del precio ex-fábrica en Paraguay (45% para los demás). No se aplica a los productos del Anexo II.4: cada uno sigue su propio requisito, que prevalece.", "Capítulo II, Artículo 5, inciso 1 a) ii) e inciso 1 b)"),
-            ("500 t", "cupo de pollo entero para Paraguay", "Egipto da a Paraguay un cupo de 500 toneladas de pollo entero, fresco o congelado. La copia en español dice «con una reducción de 30% del arancel NMF» (el arancel general); la versión en inglés, «with a 30% of the MFN tariff rate». Según el Tratado, en caso de divergencia prevalece el inglés.", "Anexo I.2, subpartidas 0207.11 y 0207.12; Capítulo V, cláusula final"),
+            ("500 t", "cupo de pollo entero para Paraguay", "La lista de Egipto pone un cupo de 500 toneladas para Paraguay en cada una de las dos líneas de pollo entero, fresco y congelado, y no aclara si es uno solo para las dos. La copia en español dice «con una reducción de 30% del arancel NMF» (el arancel general); la versión en inglés, «with a 30% of the MFN tariff rate». Según el Tratado, en caso de divergencia prevalece el inglés.", "Anexo I.2, subpartidas 0207.11 y 0207.12; Capítulo V, cláusula final"),
             ("Depósito", "Paraguay guarda el Tratado", "El Gobierno de Paraguay es el depositario: recibe las ratificaciones y comunica la entrada en vigor y los retiros.", "Capítulo V, Artículo 6")],
         productos=BUSCA.format(texto="La categoría dice en cuántas etapas se eliminó el arancel. La última, la D, terminó el 1/9/2026: hoy A, B, C y D están libres de arancel. La E depende de lo que decida el Comité Conjunto. "
                                "Lo que da Egipto usa el Sistema Armonizado de 2007; lo que da Paraguay, la NCM 2019, según la última consolidación que encontré.", ej="0903, yerba, soja, 1502"),
@@ -1147,7 +1147,8 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "En el Anexo II.4, los 1.135 requisitos coinciden uno por uno con el texto oficial en inglés. El Tratado no tiene Anexo III.</p>"
              "<p>Las <b>listas</b> (Anexos I.1 y I.2) salen de los anexos oficiales en inglés de la <b>Decisión CMC N° 26/10</b>, porque el Tratado dice que, en caso de divergencia, prevalece el inglés. "
              "Las categorías se comprobaron con la copia en español y con la planilla que publica Brasil. En 12 líneas del Anexo I.2 la versión en inglés no trae categoría para Paraguay y la española sí: "
-             "se tomó de la española y la columna <code>NOTA</code> lo dice.</p>"
+             "se tomó de la española, y el buscador y la columna <code>NOTA</code> lo dicen. "
+             "En el código 2815.12.00 del Anexo I.1, la columna de Brasil dice 4 en el anexo que se usó y D en las otras copias; la de Paraguay es D en todas.</p>"
              "<p>Las <b>descripciones en español</b> de las listas salen de la misma copia escaneada. Se leyeron con OCR dos veces y se compararon con la NCM de octubre de 2009, que es la que usa el Anexo I.1; las que no coincidían se miraron en la imagen. "
              "La copia trae celdas cortadas, vacías o con texto de otro producto: se dejó lo que dice y la columna <code>NOTA</code> agrega el texto de la nomenclatura. "
              "Le faltan además 141 líneas del Anexo I.1 (de 3808.50.21 a 3824.50.00), que tampoco están en la ley sancionada: sus códigos y categorías salen de la versión en inglés y su descripción, de la NCM de octubre de 2009.</p>"
@@ -1174,7 +1175,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
                ("23/12/2009", "Entra en vigor entre Uruguay e Israel.", False),
                ("05/01/2010", "Se promulga la Ley N° 3.857 (publicada en la Gaceta Oficial N° 5 del 08/01/2010).", True),
                ("24/03/2010", "Entra en vigor entre Paraguay e Israel.", True),
-               ("03/04/2010", "Entra en vigor entre Brasil e Israel.", False),
+               ("03/04/2010", "Entra en vigor entre Brasil e Israel, según el SICE. El sitio Siscomex de Brasil da otra fecha: 28/04/2010.", False),
                ("09/09/2011", "Entra en vigor entre Argentina e Israel.", False)],
         disposiciones=[
             ("60%", "regla de origen más flexible para Paraguay", "Si el producto no cambia de partida, los materiales no originarios pueden llegar al 60% del precio ex-fábrica en Paraguay (50% para los demás).", "Capítulo IV, Artículo 5, párrafo 1 b)"),
@@ -1203,6 +1204,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "<p>Las listas de concesiones (Anexos I y II del Capítulo III) no están en la ley. Se usó la versión en inglés, porque el Tratado dice que, en caso de divergencia, prevalece. "
              "Los 17.424 códigos y sus categorías son iguales en las copias que publican Uruguay y <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-israel\">Brasil</a>. "
              "Brasil publica además las dos listas <a href=\"https://www.gov.br/siscomex/pt-br/arquivos-e-imagens/2021/07/AcordodeLivreComercioMercosulIsrael.pdf\">en portugués</a>: las categorías coinciden, salvo la del caviar (1604.30.00) en la lista de Israel, que en inglés es E y en portugués C. "
+             "Esa copia en portugués tiene dos erratas de código: en la página 275 quedó en blanco el de 4416.00.00 y en la 358 el de 7615.19.91 figura como 7616.10.20. Esas dos filas se compararon por la descripción. "
              "La categoría y las condiciones de Paraguay en español son una lectura de esta página; vale el texto en inglés de las columnas originales. "
              "La partida y la subpartida en español salen de la NCM de julio de 2004 y, en las que esa copia no trae completas, de la NALADISA 2002: las dos siguen la misma nomenclatura de 2002. Están para ubicar el producto y no son parte de la lista.</p>"
              "<p>Lo que otorga el MERCOSUR se muestra en el buscador con la <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-israel\">planilla que publica Brasil</a>, pasada a la NCM 2019 y en español. "
@@ -1210,7 +1212,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "La planilla no trae las excepciones de Paraguay y en algunos códigos pone la categoría de la Argentina: la de Paraguay se tomó del Anexo I, y si el código cambió, por la correlación entre la NCM de 2004 y la de 2019. "
              "En 13 códigos sigue sin indicar, porque sus códigos de origen tienen categorías distintas o una parte no está incluida.</p>"
              "<p>Hay 365 códigos sin preferencia, porque la planilla dice que no están incluidos en la lista del MERCOSUR. En 19 de ellos, una parte del código viene de códigos que el Anexo I sí incluye: el buscador muestra los dos datos.</p>"
-             "<p>Las fechas de entrada en vigor de cada país son las del SICE.</p>"),
+             "<p>Las fechas de entrada en vigor de cada país son las del SICE. Para Brasil, <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-israel\">Siscomex</a> indica el 28/04/2010 y cita el Decreto N° 7.159, del 27/04/2010.</p>"),
     dict(
         carpeta="palestina", sigla="Firmado en 2011", nombre="MERCOSUR–Palestina", socio="Palestina",
         titulo_linea="De la firma a la entrada en vigor",

@@ -18,6 +18,9 @@ TABLAS = RAIZ / "docs" / "egipto" / "tablas"
 DATOS = RAIZ / "python" / "datos" / "egipto"
 CUPO = ("500 t. La versión en español dice «con una reducción de 30% del arancel NMF»; la versión en inglés, que es la que prevalece según el "
         "Tratado, dice «with a 30% of the MFN tariff rate»")
+# Anexo I.1: la columna de otro país, donde el anexo de la Decisión no coincide con las demás copias. Se deja lo que dice el anexo.
+NOTAS_1_1 = {"28151200": "en la columna de Brasil, el anexo de la Decisión CMC N° 26/10 que se usó dice 4; la planilla que publica Brasil, la copia en español "
+                         "(pág. 97) y la lista de la CCM en NCM 2019 dicen D"}
 
 
 def lista(nombre, clave, anexo):
@@ -69,6 +72,10 @@ def revisar():
     m = lista("anexo_1_1_mercosur_otorga_a_egipto", "NCM", "anexo_1_1")
     m["CATEGORIA_PARAGUAY"] = m.CATEGORIA_PARAGUAY.str.replace(" (**)", "", regex=False)   # la llamada es de Argentina (azúcar)
     assert set(m.CATEGORIA_PARAGUAY) == set("ABCDE")
+    for c, x in NOTAS_1_1.items():
+        i = m.index[m.NCM == c]
+        assert len(i) == 1 and (m.NOTA[i] == "").all(), c
+        m.loc[i, "NOTA"] = x
     guardar(m, "anexo_1_1_mercosur_otorga_a_egipto")
 
     g = lista("anexo_1_2_egipto_otorga_al_mercosur", "HS_CODE", "anexo_1_2")
@@ -86,8 +93,9 @@ def revisar():
 
     aplicar("egipto")
     titulos = {re.sub(r"\D", "", c): x for c, x in zip(g.HS_CODE, g.DESCRIPCION_ES) if c and x}
-    filas = [[c, con_rubro(titulos, c, x or y), 0, "Cupo" if k.startswith("Quota") else k, CUPO if k.startswith("Quota") else ""]
-             for c, x, y, k in zip(g.HS_CODE, g.DESCRIPCION_ES, g.DESCRIPCION_EN, g.CATEGORIA_PARAGUAY) if c and k]
+    filas = [[c, con_rubro(titulos, c, x or y), 0, "Cupo" if k.startswith("Quota") else k,
+              CUPO if k.startswith("Quota") else n if n.startswith("categoría tomada") else ""]
+             for c, x, y, k, n in zip(g.HS_CODE, g.DESCRIPCION_ES, g.DESCRIPCION_EN, g.CATEGORIA_PARAGUAY, g.NOTA) if c and k]
     n = leer(TABLAS / "anexo_1_1_mercosur_otorga_a_egipto_ncm_2019.csv")
     n["NOTA"] = notas_2019(n, m)
     guardar(n, "anexo_1_1_mercosur_otorga_a_egipto_ncm_2019")

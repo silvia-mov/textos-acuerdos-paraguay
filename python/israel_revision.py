@@ -14,8 +14,10 @@ from revision_comun import RAIZ, aplicar, guardar_preferencias, leer
 TABLAS = RAIZ / "docs" / "israel" / "tablas"
 
 
-# Donde las versiones oficiales no coinciden se muestran las dos (0 = lista de Israel).
-NOTAS = {0: {"16043000": "la versión en portugués dice C; la inglesa dice E y es la que prevalece, según el Tratado"}}
+# Avisos por código (0 = lista de Israel): donde las versiones oficiales no coinciden se muestran las dos, y donde la lista repite en una fila
+# la condición de otros códigos se aclara cuáles son.
+NOTAS = {0: {"16043000": "la versión en portugués dice C; la inglesa dice E y es la que prevalece, según el Tratado",
+             "16041420": "la nota que la lista repite en esta fila solo nombra 1604.13.20, 1604.13.90 y 1604.14.90 para el cupo conjunto de 300 t"}}
 
 
 def categoria(c):
@@ -44,12 +46,15 @@ def parte(s):
     return f"arancel de {m[1].replace('.', ',')} séqueles por kg"
 
 
-def condicion(s, obs):
-    """Lo que la condición significa para Paraguay."""
+def condicion(s, obs, codigo=""):
+    """Lo que la condición significa para Paraguay. Si la condición enumera códigos y el de la fila no está, no se le atribuye."""
     out = ""
     if s:
         m = re.match(r"For tariff lines ([\d, ]+?)\s*:\s*(.*)", s)
         lineas, s = (m[1].split(","), m[2]) if m else ([], s)
+        if lineas and codigo and codigo not in [x.strip() for x in lineas]:
+            assert codigo in NOTAS[0], codigo
+            return ""
         s = s.strip(" .")
         if re.search(r"for Paraguay 400 tons", s):
             out = parte("combined quota of 600 tons duty free")
@@ -138,7 +143,7 @@ def revisar():
         d = leer(TABLAS / f"{nombre}.csv")
         d["CATEGORIA_PARAGUAY"] = d.TARIFF_REDUCTION_CATEGORY.map(categoria)
         assert set(d.CATEGORIA_PARAGUAY) <= set("ABCDE")
-        d["CONDICION_PARAGUAY_ES"] = [condicion(s, r) for s, r in zip(d.SPECIFIED_CONDITIONS, d.REMARKS)]
+        d["CONDICION_PARAGUAY_ES"] = [condicion(s, r, c) for s, r, c in zip(d.SPECIFIED_CONDITIONS, d.REMARKS, d.CUSTOMS_HEADING)]
         d["RUBRO_ES"] = [rubro(partidas, c) for c in d.CUSTOMS_HEADING]
         assert d.RUBRO_ES.ne("").all()
         notas = d.CUSTOMS_HEADING.map(NOTAS.get(sentido, {})).fillna("")
