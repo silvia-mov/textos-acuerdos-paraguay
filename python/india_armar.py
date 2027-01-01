@@ -12,6 +12,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ace35_armar import limpiar  # noqa: E402
+from csv_a_excel import convertir  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 REF = "Ley N° 3.317/2007 (BACN)"
@@ -79,6 +80,8 @@ def main():
     m, i = listas()
     m.to_csv(sal / "tablas" / "anexo_1_mercosur_otorga_a_india.csv", index=False, encoding="utf-8-sig")
     i.to_csv(sal / "tablas" / "anexo_2_india_otorga_al_mercosur.csv", index=False, encoding="utf-8-sig")
+    for arch in ("anexo_1_mercosur_otorga_a_india", "anexo_2_india_otorga_al_mercosur"):   # la revisión comprueba que estén los Excel
+        convertir(sal / "tablas" / f"{arch}.csv")
     for id_, tit, n, arch in [("anexo_1", "Anexo I – Lista de concesiones del MERCOSUR a India (en inglés, tabla en Excel)", len(m), "anexo_1_mercosur_otorga_a_india"),
                               ("anexo_2", "Anexo II – Lista de concesiones de India al MERCOSUR (en inglés, tabla en Excel)", len(i), "anexo_2_india_otorga_al_mercosur")]:
         filas.append(dict(ID=id_, TITULO=tit, SINTESIS="", GRUPO="Listas de concesiones", FECHA="", ARCHIVO_ALADI="Anexos I y II firmados el 19/03/2005, en inglés",
