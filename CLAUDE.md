@@ -27,6 +27,9 @@ https://silvia-mov.github.io/textos-acuerdos-paraguay/ (textos de los acuerdos c
   negociaciones abiertas, sin mencionar ninguna institución ni empleador propio. Solo fuentes públicas.
 - **No modificar el texto de los acuerdos**: se publica tal como está en la fuente oficial. Las tablas salen de leer
   los PDF con un programa; ante cualquier duda, vale el texto original (la página lo dice).
+  Excepción: las erratas evidentes del original (tildes, puntuación, una letra o palabra mal escrita) se pueden corregir
+  solo con permiso de la usuaria y avisándolo en la nota del documento (`python/datos/<acuerdo>/avisos.csv`).
+  Ya corregido así: el texto del Acuerdo del ACE 36; no deshacerlo.
 - Los PDF originales **no** se publican en el repositorio (solo el texto). Los releases los sube ella desde su PC
   (el proxy de la nube no deja subir binarios).
 - Sin emojis. Tablas y gráficos con fuente y nota. No saltear protecciones anti-bots de ningún sitio.
