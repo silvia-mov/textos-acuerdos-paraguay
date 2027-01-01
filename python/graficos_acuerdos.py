@@ -100,7 +100,7 @@ def singapur():
     sg, py = ([ano[c] for c in leer(f"singapur/tablas/{f}.csv").CATEGORIA] for f in ("apendice_2_A_2_singapur_otorga_al_mercosur", "apendice_2_A_1_mercosur_otorga_a_singapur"))
     t = acumulado({"Lo que Singapur le abre a Paraguay": sg, "Lo que Paraguay le abre a Singapur": py}, 2026, 2042)
     return dict(tabla=t, titulo=f"Singapur abrió todo el primer día; Paraguay abre {pt(t.iloc[0, 2])} de los productos en 2026 y llega a {pt(t.iloc[-1, 2])} en 2041",
-                intro=f"% de los productos de cada lista libres de arancel cada año, según el calendario del Tratado ({n(len(sg))} en la lista de Singapur y {n(len(py))} en la del MERCOSUR).",
+                intro=f"Porcentaje de líneas con desgravación completa según el cronograma ({n(len(sg))} en la lista de Singapur y {n(len(py))} en la del MERCOSUR).",
                 fuente="TLC MERCOSUR–Singapur, Anexo 2-A y sus apéndices",
                 notas=f"El año 0 de Paraguay es 2026: el Tratado rige para el país desde el 01/02/2026. {n(sum(x == NUNCA for x in py))} productos de la lista del MERCOSUR están excluidos.")
 
