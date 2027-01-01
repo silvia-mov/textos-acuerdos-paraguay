@@ -1,4 +1,4 @@
-[Nota de esta página: no forma parte del documento. Es el texto original de 1996. Lo modificaron protocolos posteriores: el Artículo 19 (drawback) rige hoy con el texto del Protocolo 34 y el Artículo 42 cambió con el Protocolo 4. Fuente: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace36/web/ACE_036_Acuerdo.pdf]
+[Nota de esta página: no forma parte del documento. Es el texto original de 1996. Lo modificaron protocolos posteriores: el Artículo 19 (drawback) rige hoy con el texto del Protocolo 34 y el Artículo 42 cambió con el Protocolo 4. Se corrigieron erratas evidentes del original. Fuente: https://www2.aladi.org/biblioteca/publicaciones/aladi/acuerdos/ace/es/ace36/web/ACE_036_Acuerdo.pdf]
 [Fin de la nota. Desde aquí, el texto del documento.]
 
 ALADI/AAP.CE/36
@@ -14,7 +14,7 @@ ACUERDO DE COMPLEMENTACION ECONOMICA CELEBRADO ENTRE LOS GOBIERNOS DE LOS ESTADO
 
 Protocolo
 
-Los Plenipotenciarios de la República Argentina, de la República Federativa del Brasil, de la República del Paraguay y de la República Oriental del Uruguay, en su condición de Estados Partes del Mercado Común del Sur (MERCOSUR) por una parte, y de la República de Bolivia por la otra, acreditados por sus respectivos Gobiernos según poderes que fueron otorgados en buena de debida forma, depositados oportunamente en la Secretaría General de la Asociación,
+Los Plenipotenciarios de la República Argentina, de la República Federativa del Brasil, de la República del Paraguay y de la República Oriental del Uruguay, en su condición de Estados Partes del Mercado Común del Sur (MERCOSUR) por una parte, y de la República de Bolivia por la otra, acreditados por sus respectivos Gobiernos según poderes que fueron otorgados en buena y debida forma, depositados oportunamente en la Secretaría General de la Asociación,
 
 CONVIENEN:
 
@@ -126,7 +126,7 @@ d) Los productos incluidos en el Anexo 3 estarán sujetos a un ritmo de desgrava
       % |      % |      % |        % |        % |        % |        % |        % |        % |        %
      15 |     15 |     15 |       20 |       25 |       30 |       40 |       60 |       80 |      100
 
-e) Los productos incluidos en el Anexo 4. estarán sujetos al siguiente ritmo de desgravación, y tendrán un margen de preferencia inicial del 10%, concluyendo la desgravación al décimo año .
+e) Los productos incluidos en el Anexo 4 estarán sujetos al siguiente ritmo de desgravación, y tendrán un margen de preferencia inicial del 10%, concluyendo la desgravación al décimo año .
 
 28-2-97 | 1-1-98 | 1-1-99 | 1-1-2000 | 1-1-2001 | 1-1-2002 | 1-1-2003 | 1-1-2004 | 1-1-2005 | 1-1-2006
       % |      % |      % |        % |        % |        % |        % |        % |        % |        %
@@ -148,7 +148,7 @@ h) Los productos incluidos en el Anexo 7 tendrán un margen de preferencia inici
 
 Artículo 3.- La Comisión Administradora podrá acelerar el Programa de Liberación Comercial previsto en este Título, para cualquier producto o grupo de productos, que de común acuerdo las Partes Contratantes convengan.
 
-Articulo 4.- Aquellos productos exportados por la República de Bolivia, cuya desgravación resultante del Programa de Liberación Comercial implique la aplicación de un arancel menor al indicado en la lista correspondiente del Anexo 8 (Régimen de Adecuación), para el acceso al mercado del que se trate, se les aplicará este último.
+Artículo 4.- Aquellos productos exportados por la República de Bolivia, cuya desgravación resultante del Programa de Liberación Comercial implique la aplicación de un arancel menor al indicado en la lista correspondiente del Anexo 8 (Régimen de Adecuación), para el acceso al mercado del que se trate, se les aplicará este último.
 
 El MERCOSUR podría considerar, para algunos casos particulares, mantener en favor de Bolivia la preferencia del Patrimonio Histórico para productos incluidos en el Régimen de Adecuación.
 
@@ -166,7 +166,7 @@ No obstante el párrafo anterior, se podrán mantener las medidas existentes que
 
 Artículo 8.- La Comisión Administradora adoptará las medidas necesarias para velar por la eliminación de las Notas Complementarias al presente Acuerdo.
 
-Artículo 9.- Las Partes Contratantes intercambiarán, en el momento de la entrada en vigor del presente Acuerdo, los aranceles vigentes y se mantendrán informadas, a través de los organismos nacionales competentes, sobre las eventuales modificaciones subsiguientes y remitirán copia de las mismas a la Secretaria General de la ALADI para su información.
+Artículo 9.- Las Partes Contratantes intercambiarán, en el momento de la entrada en vigor del presente Acuerdo, los aranceles vigentes y se mantendrán informadas, a través de los organismos nacionales competentes, sobre las eventuales modificaciones subsiguientes y remitirán copia de las mismas a la Secretaría General de la ALADI para su información.
 
 Artículo 10.- Ninguna disposición del presente Acuerdo será interpretada en el sentido de impedir que una Parte Contratante adopte o aplique medida de conformidad con el Artículo 50 del Tratado de Montevideo 1980 y/o con los Artículos XX y XXI del Acuerdo General sobre Aranceles Aduaneros y Comercio (GATT).
 
@@ -196,7 +196,7 @@ PRÁCTICAS DESLEALES DEL COMERCIO INTERNACIONAL
 
 Artículo 14.- En la aplicación de medidas destinadas a contrarrestar las distorsiones en la competencia generadas por prácticas de dumping y subsidios, las Partes Contratantes se basarán en los Acuerdos de la Organización Mundial del Comercio en estas materias.
 
-Artículo 15.-: En el caso de que una de las Partes Signatarias de una Parte Contratante aplique medidas anti--dumping o compensatorias sobre las importaciones procedentes de terceros países, dará conocimiento de ellas a la otra Parte Contratante, para la evaluación y seguimiento de las importaciones en su mercado de los productos objeto de la medida, a través de los organismos nacionales competentes.
+Artículo 15.-: En el caso de que una de las Partes Signatarias de una Parte Contratante aplique medidas anti-dumping o compensatorias sobre las importaciones procedentes de terceros países, dará conocimiento de ellas a la otra Parte Contratante, para la evaluación y seguimiento de las importaciones en su mercado de los productos objeto de la medida, a través de los organismos nacionales competentes.
 
 Artículo 16.- Si una de las Partes Contratantes considera que la otra Parte Contratante está realizando importaciones de terceros mercados en condiciones de dumping o subsidios, podrá solicitar la realización de consultas con el objeto de conocer las reales condiciones de ingreso de esos productos.
 
@@ -218,7 +218,7 @@ TITULO VII
 
 SALVAGUARDIAS
 
-Artículo 20.- Las Partes Contratantes adoptarán el Régimen de Salvaguardias contenido en el Anexo 10
+Artículo 20.- Las Partes Contratantes adoptarán el Régimen de Salvaguardias contenido en el Anexo 10.
 
 TITULO VIII
 
@@ -254,7 +254,7 @@ Artículo 27.- Las Partes Contratantes estimularán las inversiones conjuntas qu
 
 Artículo 28.- Las acciones para promover una progresiva complementación económica entre las Partes Contratantes serán llevadas a cabo a través de Acuerdos empresariales entre empresas tanto públicas como privadas, de producción de bienes y de prestación de servicios.
 
-Los Acuerdos empresariales estarán orientados al desarrollo de nuevas actividades específicas en los territorios de la Partes Contratantes, así como a la complementación, integración y/o racionalización de actividades existentes y abarcarán el intercambio de bienes, servicios, tecnología y la asociación de capitales.
+Los Acuerdos empresariales estarán orientados al desarrollo de nuevas actividades específicas en los territorios de las Partes Contratantes, así como a la complementación, integración y/o racionalización de actividades existentes y abarcarán el intercambio de bienes, servicios, tecnología y la asociación de capitales.
 
 Los Acuerdos empresariales deben estar referidos preferentemente a aquellas actividades de producción de bienes y servicios que reúnan todas o algunas de las siguientes características:
 
@@ -272,7 +272,7 @@ PROMOCIÓN E INTERCAMBIO DE INFORMACIÓN COMERCIAL
 
 Artículo 30.- Las Partes Contratantes se apoyarán en los programas y tareas de difusión y promoción comercial, facilitando la actividad de misiones oficiales y privadas, la organización de ferias y exposiciones, la realización de seminarios informativos, los estudios de mercado y otras acciones tendientes al mejor aprovechamiento del Programa de Liberación Comercial y de las oportunidades que brinden los procedimientos que acuerden en materia comercial.
 
-Artículo 31.- A los efectos previstos en el artículo anterior, las Partes Contratantes programarán actividades que faciliten la promoción recíproca por parte de las entidades públicas y privadas en ambas Partes Contratantes, para los productos de su interés, comprendidos en el Programa de Liberación Comercial del presente Acuerdo.
+Artículo 31.- A los efectos previstos en el Artículo anterior, las Partes Contratantes programarán actividades que faciliten la promoción recíproca por parte de las entidades públicas y privadas en ambas Partes Contratantes, para los productos de su interés, comprendidos en el Programa de Liberación Comercial del presente Acuerdo.
 
 Artículo 32.- Las Partes Signatarias intercambiarán información acerca de las ofertas y demandas regionales y mundiales de sus productos de exportación.
 
@@ -352,7 +352,7 @@ k. Convocar a las Partes Contratantes para cumplir con los objetivos establecido
 
 l. Establecer las modalidades de coordinación y participación del Comité Asesor Empresarial a que se refiere el Artículo 41.
 
-m. Revisar el Programa de Liberación Comercial en los casos en que una de las Partes Contratantes modifique substancialmente. en forma selectiva y/o generalizada, sus aranceles generales afectando significativamente a la otra Parte Contratante.
+m. Revisar el Programa de Liberación Comercial en los casos en que una de las Partes Contratantes modifique substancialmente, en forma selectiva y/o generalizada, sus aranceles generales afectando significativamente a la otra Parte Contratante.
 
 n. Intercambiar información sobre las negociaciones que las Partes Contratantes realicen con terceros países para formalizar Acuerdos no previstos en el Tratado de Montevideo de 1980.
 
@@ -376,7 +376,7 @@ DISPOSICIONES GENERALES
 
 Artículo 42.- Se mantendrán en vigor, debido a su naturaleza estrictamente bilateral, las disposiciones del Acuerdo de Alcance Parcial de Promoción del Comercio Nº 6 y de los Acuerdos de Alcance Parcial de Complementación Económica Nos. 15, 19, 26 y 29 suscritos en el ámbito de la ALADI, no referidas al Programa de Liberación Comercial y que no hayan sido tratadas en el presente Acuerdo.
 
-Artículo 43.- La Parte Contratante, que celebre un Acuerdo no previsto en el Tratado de Montevideo 1980, deberá:
+Artículo 43.- La Parte Contratante, que celebre un Acuerdo no previsto en el Tratado de Montevideo de 1980, deberá:
 
 a) Informar a la otra Parte Contratante, dentro de un plazo de quince (15) días de suscrito el Acuerdo, acompañando el texto del mismo y sus instrumentos complementarios.
 
@@ -392,9 +392,7 @@ TITULO XX
 
 CONVERGENCIA
 
-Artículo 45.- En ocasión de la Conferencia de Evaluación y Convergencia, a que se refiere el
-
-Artículo 33 del Tratado de Montevideo 1980, las Partes Contratantes examinarán la posibilidad de proceder a la multilateralización progresiva de los tratamientos previstos en el presente Acuerdo.
+Artículo 45.- En ocasión de la Conferencia de Evaluación y Convergencia, a que se refiere el Artículo 33 del Tratado de Montevideo 1980, las Partes Contratantes examinarán la posibilidad de proceder a la multilateralización progresiva de los tratamientos previstos en el presente Acuerdo.
 
 TITULO XXI
 
@@ -442,4 +440,4 @@ Por la República del Paraguay: Ruben Melgarejo Lanzoni
 
 Por la República Oriental del Uruguay: Carlos Pérez del Castillo
 
-Por la República de Bolivia: Antonio Araníbar Quiroga.
+Por la República de Bolivia: Antonio Araníbar Quiroga
