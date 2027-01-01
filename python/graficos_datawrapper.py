@@ -1,7 +1,7 @@
 """Dos gráficos de Datawrapper para la portada de los textos de los acuerdos:
 
 1. Ventaja real: en cuántos productos el acuerdo no le da ninguna ventaja a Paraguay porque el socio ya cobra 0% a todos
-   (arancel NMF aplicado 2026, OMC), contando el arancel completo y contando solo lo que Paraguay le vende (2023–2025).
+   (arancel NMF aplicado 2026, OMC; el de Perú, 2025), contando el arancel completo y contando solo lo que Paraguay le vende (2023–2025).
 2. Reloj de la desgravación con Perú (ACE 58): qué parte de los productos tenía 100% de preferencia cada año.
 
 Uso: python python/graficos_datawrapper.py <carpeta con DNIT_<año>_exportacion.xlsx>
@@ -112,19 +112,17 @@ def ventaja_real(carpeta_dnit):
     w = d.rename(columns={"SOCIO": "Socio", "PCT_ARANCEL_SIN_VENTAJA": "En todo su arancel",
                           "PCT_EXPORTADO_SIN_VENTAJA": "En lo que le vende Paraguay"})[["Socio", "En todo su arancel", "En lo que le vende Paraguay"]]
     col = d.set_index("SOCIO")
+    pct = lambda p: f"{col.loc[p, 'PCT_EXPORTADO_SIN_VENTAJA']:.1f}%".replace(".", ",")
     grafico("ventaja_real", "d3-arrow-plot",
-            f"Paraguay le vende a sus socios justo lo que ellos protegen: en Colombia, solo el "
-            f"{col.loc['Colombia', 'PCT_EXPORTADO_SIN_VENTAJA']:.0f}% ya entraba libre sin el acuerdo", w,
-            {"intro": "% de productos que el socio ya deja entrar con 0% a todos los países, así que el acuerdo no le da a Paraguay "
-                      "ninguna ventaja. La flecha va de <b>todo el arancel del socio</b> a <b>lo que Paraguay le vende de verdad</b>. "
-                      "Cuanto más a la izquierda termina, más vale el acuerdo.",
-             "source-name": "OMC (arancel NMF aplicado 2026) y DNIT (exportaciones 2023–2025), cálculo propio",
+            f"De lo que Paraguay le vende a Colombia, {pct('Colombia')} entraría sin arancel aunque no hubiera acuerdo; a Perú, {pct('Perú')}", w,
+            {"intro": "% de productos que el socio ya deja entrar con 0% a todos los países, así que ahí el acuerdo no agrega "
+                      "rebaja. La flecha va de <b>todo el arancel del socio</b> a <b>lo que Paraguay le vende</b>.",
+             "source-name": "OMC (arancel NMF aplicado 2026; el de Perú, 2025) y DNIT (exportaciones 2023–2025), cálculo propio",
              "source-url": "https://silvia-mov.github.io/textos-acuerdos-paraguay/", "number-format": "0.[0]", "number-append": "%"},
             {"range-extent": "custom", "custom-range": ["0", "100"], "x-grid-format": "0%", "show-color-key": True,
              "range-value-labels": "both", "label-first-range": True, "base-color": "#a4546b", "thick": True},
             "Productos a 6 dígitos del Sistema Armonizado. Lo que vende Paraguay: exportaciones de origen paraguayo, ponderadas por "
-            "su valor FOB. Con Chile casi todo paga 6%, así que el acuerdo vale en todo. Con Perú, más de la mitad de lo que vende "
-            "Paraguay entraría libre igual.")
+            "su valor FOB. En Chile casi todo el arancel es de 6%.")
     return d
 
 
@@ -150,9 +148,9 @@ def desgravacion_peru():
                           "PARAGUAY_A_PERU_PCT_100": "Lo que Paraguay le abrió a Perú"})
     w["Año"] = w["Año"].astype(str)
     fin = t.iloc[-1]
+    llega = t.loc[t["PERU_A_PARAGUAY_PCT_100"] == fin["PERU_A_PARAGUAY_PCT_100"], "AÑO"].min()
     grafico("desgravacion_peru", "d3-lines",
-            f"Con Perú, el libre comercio tardó once años y todavía no llegó: el {100 - fin['PERU_A_PARAGUAY_PCT_100']:.0f}% "
-            "de los productos no llega a 100% según los cronogramas", w,
+            f"Con Perú, {fin['PERU_A_PARAGUAY_PCT_100']:.0f}% de los productos llegó a 100% de preferencia en {llega}; el resto es sobre todo textil", w,
             {"intro": f"% de los {n:,} productos del ACE 58 (NALADISA 1996) con 100% de preferencia cada año. ".replace(",", ".")
                       + "La línea sube de golpe en 2006, 2012 y 2017, cuando vencían los cronogramas.",
              "source-name": "ACE 58, Anexo II-B y Protocolo 4 (ALADI); cálculo propio",

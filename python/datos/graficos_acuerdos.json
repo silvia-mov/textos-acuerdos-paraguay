@@ -58,8 +58,8 @@
  "arpar4": {
   "id": "ACByN",
   "seccion": "Cuánto recibe y cuánto da Paraguay",
-  "titulo": "En la Preferencia Arancelaria Regional, Paraguay recibe más de lo que da con todos los países menos Bolivia",
-  "alternativo": "En la Preferencia Arancelaria Regional, Paraguay recibe más de lo que da con todos los países menos Bolivia. Rebaja del arancel en %, por país, para los productos que cada país no exceptúa.",
+  "titulo": "En la Preferencia Arancelaria Regional, Paraguay recibe más de lo que da en los nueve países con los que se aplica, según la ficha de la ALADI",
+  "alternativo": "En la Preferencia Arancelaria Regional, Paraguay recibe más de lo que da en los nueve países con los que se aplica, según la ficha de la ALADI. Rebaja del arancel en %, por país, para los productos que cada país no exceptúa.",
   "alto": 470
  },
  "efta": {
@@ -114,8 +114,8 @@
  "taiwan": {
   "id": "ILN5o",
   "seccion": "Cómo creció la lista de productos",
-  "titulo": "Con Taiwán, la lista creció con cada decisión: Taiwán ya incluyó 121 productos y Paraguay, 32",
-  "alternativo": "Con Taiwán, la lista creció con cada decisión: Taiwán ya incluyó 121 productos y Paraguay, 32. Cantidad acumulada de productos incluidos en el acuerdo, por año.",
+  "titulo": "Taiwán incluyó 121 productos en el acuerdo; Paraguay fijó el arancel de 13 y mantiene el general en otros 19",
+  "alternativo": "Taiwán incluyó 121 productos en el acuerdo; Paraguay fijó el arancel de 13 y mantiene el general en otros 19. Cantidad acumulada de productos incluidos en el acuerdo, por año, según quién aplica el arancel.",
   "alto": 440
  },
  "ue": {

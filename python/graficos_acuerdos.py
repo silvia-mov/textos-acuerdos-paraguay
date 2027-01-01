@@ -112,7 +112,7 @@ def efta():
     t = acumulado({"Lo que el MERCOSUR abriría": py}, 0, 16, "AÑO_DESDE_LA_VIGENCIA")
     return dict(tabla=t, titulo=f"Con la EFTA, el MERCOSUR abriría {pt(t.iloc[0, 1])} de los productos el primer día y {pt(t.iloc[-1, 1])} al cabo de 15 años",
                 intro=f"% de los {n(len(py))} productos de la lista del MERCOSUR libres de arancel, según los años desde que el Tratado entra en vigor en cada país (año 0).",
-                fuente="TLC MERCOSUR–EFTA, Anexo II, Tabla 1 y lista de compromisos (traducción oficial argentina)",
+                fuente="TLC MERCOSUR–EFTA, Anexo II, Tabla 1 y lista de compromisos (expediente S-2603906 del Senado de Paraguay)",
                 notas="El Tratado todavía no rige para Paraguay. No se cuentan los productos excluidos, con cupo o con rebaja parcial. Islandia, Noruega y Suiza aplican lo que dan desde el primer día, sin calendario por año: por eso no están en el gráfico.")
 
 
@@ -312,9 +312,11 @@ def arpar4():
     d = leer("arpar4/tablas/porcentajes_paraguay.csv")
     t = pd.DataFrame({"PAÍS": d.PAIS, "Paraguay recibe": pd.to_numeric(d.PARAGUAY_RECIBE_PCT), "Paraguay da": pd.to_numeric(d.PARAGUAY_OTORGA_PCT)})
     t = t.sort_values(["Paraguay recibe", "PAÍS"], ascending=[False, True])
-    return dict(tabla=t, clase="dobles", titulo="En la Preferencia Arancelaria Regional, Paraguay recibe más de lo que da con todos los países menos Bolivia",
+    rige = t[~t["PAÍS"].isin(["Bolivia", "Chile", "Perú"])]          # con esos tres no se aplica, según la ficha descriptiva de la ALADI
+    assert len(rige) == 9 and (rige["Paraguay recibe"] > rige["Paraguay da"]).all()
+    return dict(tabla=t, clase="dobles", titulo="En la Preferencia Arancelaria Regional, Paraguay recibe más de lo que da en los nueve países con los que se aplica, según la ficha de la ALADI",
                 intro="Rebaja del arancel en %, por país, para los productos que cada país no exceptúa.", fuente="AR.PAR N° 4 y Segundo Protocolo (ALADI)",
-                notas="Con Bolivia es 24% de los dos lados. Según las fichas de la ALADI, la PAR no se aplica con Bolivia, Chile ni Perú; con Colombia, Ecuador y Venezuela se usa solo si es mayor que la de los otros acuerdos.")
+                notas="Según la ficha de la ALADI, la PAR no se aplica entre Paraguay y Bolivia, Chile ni Perú; están en el gráfico porque el consolidado de la ALADI de 2023 los muestra; con Colombia, Ecuador y Venezuela se usa solo si es mayor que la de los otros acuerdos.")
 
 
 def aram3():
@@ -330,12 +332,18 @@ def taiwan():
     d = leer("taiwan/tablas/productos_del_acuerdo.csv")
     f = d.VIGENCIA.str.extract(r"(\d{4})$")[0]
     x = d[f.notna()].assign(A=pd.to_numeric(f))
-    t = pd.DataFrame([{"AÑO": a, "Productos que incluyó Taiwán": int(((x.QUIEN_APLICA_EL_ARANCEL == "Taiwán") & (x.A <= a)).sum()),
-                       "Productos que incluyó Paraguay": int(((x.QUIEN_APLICA_EL_ARANCEL == "Paraguay") & (x.A <= a)).sum())} for a in range(2018, 2027)])
+    tw, general = x.QUIEN_APLICA_EL_ARANCEL == "Taiwán", x.ARANCEL_SEGUN_EL_TEXTO.str.contains("NMF")
+    t = pd.DataFrame([{"AÑO": a, "Taiwán": int((tw & (x.A <= a)).sum()),
+                       "Paraguay, con el arancel general": int((~tw & general & (x.A <= a)).sum()),
+                       "Paraguay, con arancel fijado en el acuerdo": int((~tw & ~general & (x.A <= a)).sum())} for a in range(2018, 2027)])
     u = t.iloc[-1]
-    return dict(tabla=t, clase="cuenta", titulo=f"Con Taiwán, la lista creció con cada decisión: Taiwán ya incluyó {u.iloc[1]} productos y Paraguay, {u.iloc[2]}",
-                intro="Cantidad acumulada de productos incluidos en el acuerdo, por año.", fuente="Ley 5.932/2017 y decisiones del Comité Conjunto",
-                notas=f"Falta {len(d) - len(x)} producto, de una decisión sin fecha de vigencia publicada. Las listas usan distintas nomenclaturas, así que las cantidades son una referencia.")
+    falta = d[f.isna()]
+    assert list(falta.QUIEN_APLICA_EL_ARANCEL) == ["Paraguay"] and not (tw & general).any()
+    repetidos = int(d[d.QUIEN_APLICA_EL_ARANCEL == "Taiwán"].CODIGO.duplicated().sum())
+    assert repetidos == 1
+    return dict(tabla=t, clase="cuenta", titulo=f"Taiwán incluyó {u.iloc[1]} productos en el acuerdo; Paraguay fijó el arancel de {u.iloc[3]} y mantiene el general en otros {u.iloc[2]}",
+                intro="Cantidad acumulada de productos incluidos en el acuerdo, por año, según quién aplica el arancel.", fuente="Ley 5.932/2017 y decisiones del Comité Conjunto",
+                notas=f"Con el arancel general (NMF) no hay rebaja. Falta {len(falta)} producto con arancel fijado por Paraguay, de la Decisión N° 5: el MIC no publica su fecha de vigencia. Un código de Taiwán está dos veces. Las listas usan distintas nomenclaturas, así que las cantidades son una referencia.")
 
 
 TODOS = dict(ace35=ace35, ace36=ace36, ace59=ace59, ace62=ace62, ace72=ace72, ace74=ace74, aapr38=aapr38, aram3=aram3, arpar4=arpar4, efta=efta, egipto=egipto,
