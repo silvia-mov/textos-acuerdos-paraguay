@@ -1628,9 +1628,9 @@ window.PRODUCTOS = {archivo: "preferencias.json",
                     "firmado en 2025, en español: 16 capítulos, anexos y listas.",
         h1="El acuerdo del MERCOSUR con la <em>EFTA</em>, completo y en un solo lugar",
         lead="El texto del Acuerdo de Libre Comercio con Islandia, Liechtenstein, Noruega y Suiza, en la traducción al español que el Poder Ejecutivo envió al Congreso de Paraguay. "
-             "Para Paraguay todavía no está vigente: el proyecto de ley que lo aprueba sigue en el Senado (consulta del 27/12/2026).",
+             "Para Paraguay todavía no está vigente: el proyecto de ley que lo aprueba sigue en el Senado (consulta del 01/01/2027).",
         kpis=[("65", "documentos: 16 capítulos, 19 anexos con sus apéndices y 2 actas de entendimiento"),
-              ("34", "indicaciones geográficas de Paraguay protegidas en Suiza y Liechtenstein"),
+              ("34", "indicaciones geográficas de Paraguay cuya protección en Suiza y Liechtenstein prevé el Acuerdo"),
               ("Pendiente", "la entrada en vigor para Paraguay")],
         linea=[("02/07/2025", "Terminan las negociaciones.", False),
                ("16/09/2025", "Firma del Acuerdo en Río de Janeiro.", False),
@@ -1641,17 +1641,32 @@ window.PRODUCTOS = {archivo: "preferencias.json",
         disposiciones=[
             ("Paraguay", "guarda un original y coordina al MERCOSUR", "Noruega es el depositario. El otro ejemplar original se archiva en Paraguay, que coordina las acciones de los Estados del MERCOSUR.", "Capítulo 16, Artículo 16.6"),
             ("País por país", "cómo entra en vigor", "Rige desde el primer día del tercer mes después de que al menos un Estado de la AELC y uno del MERCOSUR depositen su ratificación; para los demás, desde el tercer mes después de su propio depósito. También se puede aplicar de forma provisional.", "Capítulo 16, Artículo 16.5"),
-            ("34", "indicaciones geográficas de Paraguay", "Suiza y Liechtenstein protegen 34 nombres paraguayos, entre ellos Ñanduti de Itaugua, Caña Paraguaya, Chipa de Coronel Bogado, Carne del Paraguay y Melaza de Caña Paraguaya.", "Anexo XVII, Apéndice, Adjunto I, sección C"),
+            ("34", "indicaciones geográficas de Paraguay", "El Acuerdo prevé que Suiza y Liechtenstein protejan 34 nombres paraguayos cuando rija entre ellos y Paraguay. Entre otros, Ñanduti de Itaugua, Caña Paraguaya, Chipa de Coronel Bogado, Carne del Paraguay y Melaza de Caña Paraguaya.", "Anexo XVII, Apéndice, Adjunto I, sección C"),
             ("Maní y azúcar", "trato de Suiza solo para Paraguay", "Suiza libera de arancel el maní para siembra (1202.3000) únicamente a Paraguay. En azúcar de caña (1701.1300 y 1701.1400) le da un trato no menos favorable que el de su Sistema Generalizado de Preferencias, mientras Paraguay sea beneficiario.", "Anexo V, lista de compromisos de Suiza"),
             ("El más bajo", "arancel que se cobra", "Al importar, el MERCOSUR aplica el más bajo entre el arancel de nación más favorecida y el de la lista del Acuerdo.", "Anexo II, Artículo 1, párrafo 4"),
-            ("3 años", "para activar las compras públicas", "La cobertura en contratación pública entre Paraguay y la AELC se aplica solo si Paraguay notifica su consentimiento dentro de los 3 años desde la entrada en vigor. Paraguay se reserva un margen de preferencia de 20% en el precio para bienes y servicios nacionales durante 20 años.", "Anexo XVIII, notas de Paraguay"),
+            ("3 años", "para activar las compras públicas", "La cobertura en contratación pública entre Paraguay y la AELC se aplica solo si los Estados de la AELC reciben el consentimiento escrito de Paraguay dentro de los 3 años desde la entrada en vigor. En las licitaciones públicas nacionales de las entidades incluidas, Paraguay podrá dar un margen de preferencia de 20% en el precio, durante 20 años desde la entrada en vigor: a los bienes, si la mano de obra, la materia prima y los insumos de Paraguay suman 40% o más; a las obras y los servicios, si más del 70% del personal del proveedor es de nacionalidad paraguaya.", "Anexo XVIII, Apéndice 10, Sección I-C"),
             ("Aduanas", "dos excepciones para Paraguay", "No se aplica a Paraguay ni a Uruguay la regla que impide exigir agentes de aduanas. La que impide exigir la legalización de facturas y certificados tampoco se aplica a Paraguay, siempre que use sus normas sin discriminar.", "Anexo VI, Artículos 10 y 13, notas 4 y 5")],
         productos=BUSCA.format(texto="Lo que prevé el Acuerdo para cada producto cuando rija para Paraguay. El año cero es el de la entrada en vigor. Los códigos son los de cada país: MERCOSUR (NCM 2025), Islandia, Noruega y Suiza. "
-                               "Islandia, Noruega y Suiza anotan casi todos los productos industriales por capítulo o partida, no por código. "
+                               "Islandia, Noruega y Suiza anotan casi todos los productos industriales por capítulo o partida, no por código: al buscar un código completo también aparece el capítulo o la partida que lo abarca. "
+                               "Las dos últimas cifras cambian de un país a otro: para ver todas las líneas, conviene buscar las seis primeras. "
                                "Si el Acuerdo entra en vigor a mitad de año, el primer cupo se reduce en proporción (Anexos II, IV y V).", ej="1201, maní, azúcar, 0202"),
         script="""<script>
+/* Códigos de la EFTA: capítulos enteros («Capítulo 84»), líneas partidas («2304.001x») y partes de una línea («ex2204.2139»). */
+const clave = c => c.toLowerCase().replace(/^cap[ií]tulo/, "").replace(/[.\\s]/g, "");
+const nivel = c => { const n = clave(c); return n.startsWith("ex") ? "ex: solo la parte de la línea que cumple lo que se indica" :
+  n.length === 2 ? "vale para todo el capítulo" : n.length === 4 ? "vale para toda la partida" : n.length === 6 ? "vale para toda la subpartida" : ""; };
 window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Producto", "Quién da la preferencia", "Qué prevé el Acuerdo"],
-  fila: r => [r[0], esc(r[1]), esc(r[3]), esc(r[4])]};
+  corto: /^\\d\\d$/,
+  porCodigo: (v, filas) => {
+    const k = v.replace(/[.\\s]/g, "").replace(/^capitulo(\\d{1,2})$/, (x, n) => n.padStart(2, "0"));
+    if (!/^(ex)?\\d+[xy]?$/.test(k)) return null;
+    if (/^ex|[xy]$/.test(k)) return filas.filter(r => clave(r[0]).startsWith(k));
+    const num = r => clave(r[0]).replace(/\\D/g, ""), abarca = r => k.startsWith(num(r)), res = filas.filter(r => abarca(r) || num(r).startsWith(k));
+    // Si un país tiene el código completo, no se agregan sus líneas más cortas. Primero va lo que abarca todo lo buscado.
+    const exacto = new Set(res.filter(r => num(r) === k).map(r => r[3]));
+    return res.filter(r => num(r).length >= k.length || !exacto.has(r[3])).sort((a, b) => abarca(b) - abarca(a));
+  },
+  fila: r => [r[0] + (nivel(r[0]) ? `<br><span class="chica">${nivel(r[0])}</span>` : ""), esc(r[1]), esc(r[3]), esc(r[4])]};
 </script>""",
         ejemplo="Por ejemplo: certificado de origen, acumulación, indicaciones geográficas, contratación pública",
         grupos=["Acuerdo", "Reglas de origen", "Listas arancelarias", "Otros anexos", "Servicios", "Inversiones", "Actas de entendimiento"],
@@ -1669,7 +1684,8 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "Los textos salen del Word, sin OCR, y coinciden palabra por palabra con los PDF. Las cifras se compararon además con el original en inglés.</p>"
              "<p>Las <b>listas arancelarias</b> (Anexos II a V) salen de las planillas Excel del mismo expediente y se compararon línea por línea con las del original en inglés que publica Brasil en <b>Siscomex</b>. "
              "La planilla de Noruega había perdido el cero inicial de los códigos y tenía cuatro porcentajes guardados como fracción; la de Islandia, un código mal escrito, y la de Suiza, dos aranceles sin la coma decimal: "
-             "se corrigieron según el original. Las tablas guardan las líneas con categoría de desgravación (sin los títulos de capítulo y partida) y dos de residuos de soja de Noruega (2304.001x y 2304.001y), que en el original traen el arancel con la categoría en blanco.</p>"
+             "se corrigieron según el original. Las tablas guardan las líneas con categoría de desgravación (sin los títulos de capítulo y partida) y dos de residuos de soja de Noruega (2304.001x y 2304.001y), que en el original traen el arancel con la categoría en blanco. "
+             "La planilla en español no trae la descripción de dos líneas de Suiza (ex0806.1029 y 1517.9067): en el original en inglés dicen «other».</p>"
              "<p>En los cuadros de servicios e inversiones, cada fila va en un renglón, con las columnas separadas por una barra vertical. "
              "Las fechas de la línea de tiempo y el estado de vigencia son los que publica la AELC (EFTA).</p>"),
     dict(

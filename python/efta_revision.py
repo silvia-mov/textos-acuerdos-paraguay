@@ -11,7 +11,12 @@ from csv_a_excel import convertir
 from revision_comun import RAIZ, aplicar, guardar_preferencias, leer
 
 TABLAS = RAIZ / "docs" / "efta" / "tablas"
-UNIDAD = {"Por 100 kg de peso bruto": "por 100 kg", "Cada uno": "por unidad"}
+UNIDAD = {"Por 100 kg de peso bruto": "por 100 kg de peso bruto", "Cada uno": "por unidad"}
+# Artículo 2, letra (f), del Anexo V: se aplica al cupo conjunto de vino tinto de cuatro líneas.
+VINO = {"ex2204.2139", "ex2204.2149", "ex2204.2239", "ex2204.2938"}
+SUBE_VINO = ("El cupo sube a 55.000 hL por un año calendario si el promedio anual exportado por el MERCOSUR dentro de él en los tres años anteriores "
+             "supera 45.000 hL (Anexo V, Artículo 2, letra f)")
+SIN_DESCRIPCION = {"ex0806.1029", "1517.9067"}   # celdas con error de fórmula en la planilla en español; «other» en el original en inglés
 
 
 CHOCOLATE = "rebaja dentro de un cupo de {} toneladas el año 0, que sube cada año hasta {} desde el año 9; la rebaja va de 40% el año 0 a 100% desde el año 9"
@@ -46,7 +51,7 @@ def mercosur(cod, c, base, nota):
     return t + base + (f". Nota de la lista: {nota}" if nota else "")
 
 
-def suiza(u, a, menos, esp):
+def suiza(cod, u, a, menos, esp):
     if esp.startswith("Suiza le otorga"):       # dos tratos propios de Paraguay: maní para siembra y azúcar de caña
         return esp
     if a == "0":
@@ -59,6 +64,9 @@ def suiza(u, a, menos, esp):
         t = f"{a} francos suizos {UNIDAD.get(u, u.lower())}"
     else:
         t = f"arancel general menos {menos} francos suizos {UNIDAD.get(u, u.lower())}" if menos else "ver la tabla"
+    if cod in VINO:
+        assert "50.000 hL" in esp
+        esp = f"{esp.rstrip('.')}. {SUBE_VINO}"
     return t + (f". {esp}" if esp else "")
 
 
@@ -67,20 +75,28 @@ def noruega(a, e):
         return {"Exención": "libre de arancel", "Excluidos": "excluido: sin rebaja"}[a]
     if "*" in (a, e):
         return "producto agrícola procesado: el arancel lo publica Noruega (Anexo IV, Artículo 2)"
+    if (a, e) == ("", "Exención"):                # cervezas 2203.0040 y 2203.0090: la otra columna está vacía también en el original
+        return "libre del arancel específico; el Anexo deja vacía la columna del arancel en porcentaje"
     if len(a) > 30:
-        return a if a == e else f"{a} {e}"
+        return a if a == e else f"{a} {e}" if a.startswith(("Arancel", "Exclui")) else f"{a.rstrip('.')}; o {e}"
     e = re.sub(r"^([\d,]+)( S$)?", lambda m: f"{m[1]} coronas por {'pieza' if m[2] else 'kg'}", e)      # S: por pieza (encabezado del Anexo IV)
     return " o ".join(x for x in (a, e) if x and x != "-") or "ver la tabla"
 
 
-def islandia(a, e):
+def islandia(cod, a, e):
     if "(*)" in (a, e):
         return "mitad del arancel que rige dentro del cupo mundial de carne vacuna de Islandia en la OMC (95 toneladas al año)"
     if "NC" in (a, e):
         return "sin compromiso"
     if a in ("", "0") and e in ("", "0"):
         return "libre de arancel"
-    return " más ".join(x for x in (f"{a}%" if a not in ("", "0") else "", f"{e} coronas por kg o pieza" if e not in ("", "0") else "") if x)
+    return " más ".join(x for x in (f"{a}%" if a not in ("", "0") else "", f"{e} coronas por {'unidad' if cod[:2] == '06' else 'kg'}" if e not in ("", "0") else "") if x)
+
+
+def capitulo(c):
+    """«Capítulo 3» (Islandia y Noruega) y «03» (Suiza) se muestran igual en el buscador."""
+    m = re.fullmatch(r"(?:Capítulo )?(\d{1,2})", c)
+    return f"Capítulo {int(m[1]):02d}" if m else c
 
 
 def revisar():
@@ -94,12 +110,13 @@ def revisar():
     f += [[c, limpio(x), 1, "Paraguay a los países de la EFTA", mercosur(c, k, b, n)]
           for c, x, k, b, n in zip(d.NCM_2025, d.DESCRIPCION, d.CATEGORIA, d.BASE_PARAGUAY, d.COMENTARIOS)]
     d = leer(TABLAS / "anexo_iii_islandia_otorga_al_mercosur.csv")
-    f += [[c, limpio(x), 0, "Islandia a Paraguay", islandia(a, b)] for c, x, a, b in zip(d.iloc[:, 0], d.DESCRIPCION, d.AD_VALOREM_PCT, d.ESPECIFICO_ISK)]
+    f += [[capitulo(c), limpio(x), 0, "Islandia a Paraguay", islandia(c, a, b)] for c, x, a, b in zip(d.iloc[:, 0], d.DESCRIPCION, d.AD_VALOREM_PCT, d.ESPECIFICO_ISK)]
     d = leer(TABLAS / "anexo_iv_noruega_otorga_al_mercosur.csv")
-    f += [[re.sub(r"^(\d{4})(\d{3,4}[xy]?)$", r"\1.\2", c), SOJA.get(c, limpio(x)), 0, "Noruega a Paraguay", noruega(a, b)]
+    f += [[capitulo(re.sub(r"^(\d{4})(\d{3,4}[xy]?)$", r"\1.\2", c)), SOJA.get(c, limpio(x)), 0, "Noruega a Paraguay", noruega(a, b)]
           for c, x, a, b in zip(d.iloc[:, 0], d.DESCRIPCION, d.ARANCEL_AD_VALOREM, d.ARANCEL_ESPECIFICO)]
     d = leer(TABLAS / "anexo_v_suiza_otorga_al_mercosur.csv")
-    f += [[c, limpio(x), 0, "Suiza y Liechtenstein a Paraguay", suiza(u, a, m, s)]
+    assert set(d.iloc[:, 0][d.DESCRIPCION == ""]) == SIN_DESCRIPCION
+    f += [[capitulo(c), limpio(x) or "Sin descripción en la planilla en español (en el original en inglés, «other»)", 0, "Suiza y Liechtenstein a Paraguay", suiza(c, u, a, m, s)]
           for c, x, u, a, m, s in zip(d.iloc[:, 0], d.DESCRIPCION, d.UNIDAD, d.ARANCEL_PREFERENCIAL, d.NMF_MENOS, d.DISPOSICIONES_ESPECIALES)]
     guardar_preferencias("efta", f)
 

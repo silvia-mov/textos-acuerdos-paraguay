@@ -8,7 +8,7 @@ const junta = s => sinT(s).replace(/\s+/g, " ").trim();
 
 /* Lo común a los dos buscadores: carga con aviso y reintento, total anunciado (role=status) y botón «Ver más».
    buscar(texto) devuelve la lista de resultados; pintar(resultados visibles) los muestra. */
-function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada, errorCarga, espera, filtro, extra, revisar}) {
+function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada, errorCarga, espera, filtro, extra, revisar, corto}) {
   const aviso = document.createElement("div"), pie = document.createElement("div");
   aviso.className = pie.className = "chica";
   aviso.setAttribute("role", "status");
@@ -35,7 +35,7 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
     res = []; ver = paso; salida.innerHTML = ""; pie.replaceChildren(); aviso.textContent = ""; mas.innerHTML = "";
     const solo = filtro && filtro.checked;
     if (!v && !solo) return;
-    if (v && v.length < 3) { aviso.textContent = "Escribí al menos 3 letras o números."; return; }
+    if (v && v.length < 3 && !(corto && corto.test(v))) { aviso.textContent = "Escribí al menos 3 letras o números."; return; }
     const mal = v && revisar && revisar(v);
     if (mal) { aviso.textContent = mal; return; }
     if (extra) extra(v, mas);
@@ -123,7 +123,9 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
    filtro (opcional): {texto, prueba: r => sí o no}, una casilla que se combina con lo escrito,
    preparar (opcional): lo leído => las filas, si el archivo viene resumido,
    digitos (opcional): {de, a, aviso}, largo que acepta un código,
-   codigos (opcional): r => [todos los códigos con los que se encuentra]}; código en r[0], descripción en r[1]. */
+   codigos (opcional): r => [todos los códigos con los que se encuentra],
+   corto (opcional): búsquedas de menos de 3 letras que se aceptan, por ejemplo un capítulo,
+   porCodigo (opcional): (lo escrito, las filas) => las filas de ese código, o null si no es un código}; código en r[0], descripción en r[1]. */
 (function () {
   const cfg = window.PRODUCTOS, q = document.getElementById("q-prod");
   if (!cfg || !q) return;
@@ -136,10 +138,12 @@ function buscador({q, salida, archivo, listo, buscar, pintar, paso, total, nada,
     q.after(l);
   }
   buscador({
-    q, filtro, salida: t.closest(".tw") || t, archivo: cfg.archivo, paso: 80, espera: 150,
+    q, filtro, corto: cfg.corto, salida: t.closest(".tw") || t, archivo: cfg.archivo, paso: 80, espera: 150,
     listo: d => { P = cfg.preparar ? cfg.preparar(d) : d; if (cfg.listo) cfg.listo(P); P.forEach(r => { r.busca = junta(r[1]); }); },
     buscar: v => {
       const crudo = v; v = sinPrefijo(v);
+      const propio = cfg.porCodigo && cfg.porCodigo(v, P);
+      if (propio) return propio;
       const dig = v.replace(/\D/g, ""), conNcm = /^ncm/.test(crudo) && crudo !== v && P.some(r => r.busca.includes(" ncm ")), esCod = /^\d[\d.\s]*$/.test(v);
       return P.filter(r => (!filtro || !filtro.checked || cfg.filtro.prueba(r)) && (conNcm ? r.busca.includes(" ncm " + dig) : esCod ? (cfg.codigos ? cfg.codigos(r) : [r[0]]).some(c => { const x = c.replace(/\D/g, ""); return x.startsWith(dig) || (x.length >= 4 && dig.startsWith(x)); }) : r.busca.includes(v)));
     },
