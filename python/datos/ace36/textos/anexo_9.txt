@@ -32,7 +32,7 @@ a) las mercancías que sean elaboradas íntegramente en territorio de una o más
 
 b) las mercancías de los reinos mineral, vegetal y animal, incluyendo los de caza y pesca, extraídos, cosechados o recolectados, nacidos y criados en los territorios de las Partes Signatarias o dentro de sus aguas territoriales, patrimoniales y zonas económicas exclusivas;
 
-c) los productos del mar extraidos fuera de sus aguas territoriales, patrimoniales o zonas económicas exclusivas por barcos de sus banderas o arrendados por empresas establecidas en sus territorios, y procesados en sus zonas económicas, aún cuando hayan sido sometidos a procesos primarios de embalaje y conservación, necesarios para su comercialización;
+c) los productos del mar extraídos fuera de sus aguas territoriales, patrimoniales o zonas económicas exclusivas por barcos de sus banderas o arrendados por empresas establecidas en sus territorios, y procesados en sus zonas económicas, aún cuando hayan sido sometidos a procesos primarios de embalaje y conservación, necesarios para su comercialización;
 
 d) las mercancías procesadas a bordo de barcos fábrica registrados o matriculados por una de las Partes Signatarias a partir de peces, crustáceos y otras especies marinas, obtenidos del mar por barcos registrados o matriculados por una de las Partes Signatarias y que lleven su bandera;
 
@@ -66,7 +66,7 @@ g) la aplicación de marcas, etiquetas o signos distintivos similares;
 
 h) mezclas de productos, siempre que las características del producto obtenido no sean esencialmente diferentes de las características de los productos que han sido mezclados;
 
-i) la dilución o filtración en agua o en otra sustancia que no altere la composición fisico-química del producto;
+i) la dilución o filtración en agua o en otra sustancia que no altere la composición físico-química del producto;
 
 j) la simple reunión, ensamblaje, o montaje de partes o piezas para constituir un producto completo;
 
@@ -74,9 +74,7 @@ k) el sacrificio de animales; y
 
 l) la acumulación de dos o más de estas operaciones.
 
-3) Para efectos de la determinación del valor CIF en la ponderación de los materiales no originarios que integren o se incorporen a mercancías exportadas a que se refieren los literales
-
-h) e i) del inciso 1) de este Artículo, será considerado para Bolivia y Paraguay como puerto de destino, cualquier puerto marítimo o fluvial localizado en el territorio de las Partes Signatarias o en el de países limítrofes, incluidos los depósitos y zonas francas o CIF Frontera cuando el transporte se realice por vía terrestre.
+3) Para efectos de la determinación del valor CIF en la ponderación de los materiales no originarios que integren o se incorporen a mercancías exportadas a que se refieren los literales h) e i) del inciso 1) de este Artículo, será considerado para Bolivia y Paraguay como puerto de destino, cualquier puerto marítimo o fluvial localizado en el territorio de las Partes Signatarias o en el de países limítrofes, incluidos los depósitos y zonas francas o CIF Frontera cuando el transporte se realice por vía terrestre.
 
 Requisitos específicos de origen
 
@@ -106,7 +104,11 @@ ii) Partes o piezas principales; y
 
 iii) Porcentaje que representan las partes o piezas respecto al valor total
 
-c) Otros insumos II. Proceso de transformación o elaboración utilizado III. Proporción del valor de los materiales importados no originarios en relación al valor total de la mercancía.
+c) Otros insumos
+
+II. Proceso de transformación o elaboración utilizado
+
+III. Proporción del valor de los materiales importados no originarios en relación al valor total de la mercancía.
 
 Artículo 6
 
@@ -160,7 +162,9 @@ Cada Parte Signataria comunicará a la Comisión Administradora el nombre de la 
 
 En un plazo no mayor de sesenta (60) días, las Partes Signatarias comunicarán a la Comisión Administradora y a la Secretaría General de la ALADI el nombre de las reparticiones oficiales y entidades privadas habilitadas para emitir certificados de origen, con el registro de los nombres y facsímil de las firmas de los funcionarios acreditados para tal fin.
 
-Los registros de los nombres y facsímil de firmas a que se refiere el párrafo precedente entrarán en vigor dentro del plazo de sesenta (60) días corridos, contado desde que fueren comunicados. Hasta entonces, permanecerán vigentes los registros y facsimil en actual vigor ante la ALADI.- En el plazo de treinta (30) días corridos desde la comunicación, entrarán en vigor las modificaciones que se operen en el registro de firmas y facsimil y en las reparticiones oficiales o en los organismos delegados. Hasta entonces permanecerán vigentes los registros y facsimil anteriores a la modificación.-
+Los registros de los nombres y facsímil de firmas a que se refiere el párrafo precedente entrarán en vigor dentro del plazo de sesenta (60) días corridos, contado desde que fueren comunicados. Hasta entonces, permanecerán vigentes los registros y facsímil en actual vigor ante la ALADI.-
+
+En el plazo de treinta (30) días corridos desde la comunicación, entrarán en vigor las modificaciones que se operen en el registro de firmas y facsímil y en las reparticiones oficiales o en los organismos delegados. Hasta entonces permanecerán vigentes los registros y facsímil anteriores a la modificación.-
 
 Artículo 13
 
@@ -238,7 +242,7 @@ Artículo 17
 
 No obstante la presentación del certificado de origen en las condiciones establecidas por este Anexo y las que pueda establecer la Comisión Administradora del Acuerdo, las autoridades aduaneras podrán, en el caso de dudas fundadas en relación a la autenticidad o veracidad del certificado, requerir de la repartición oficial de la Parte Signataria exportadora responsable de la verificación y control de los certificados de origen, informaciones adicionales con la finalidad de dilucidar la cuestión.
 
-Si en un plazo de veinte (20) días, contados a partir de la fecha del requirimiento, no se ha recibido la información requerida o ésta no permitiera dilucidar la cuestión, podrán iniciarse las investigaciones del caso, con conocimiento a la repartición oficial de control de la Parte Signataria exportadora.
+Si en un plazo de veinte (20) días, contados a partir de la fecha del requerimiento, no se ha recibido la información requerida o ésta no permitiera dilucidar la cuestión, podrán iniciarse las investigaciones del caso, con conocimiento a la repartición oficial de control de la Parte Signataria exportadora.
 
 Artículo 18
 
@@ -268,9 +272,7 @@ La autoridad aduanera, deberá notificar la iniciación de la investigación al 
 
 Artículo 21
 
-La repartición oficial responsable por la verificación y control de los Certificados de Origen en la Parte Signataria exportadora, deberá proveer las informaciones solicitadas por aplicación de lo dispuesto en el Artículo 17º, en un plazo no superior a 30 días hábiles,
-
-contado a partir de la fecha de recepción del respectivo pedido. Las informaciones tendrán carácter confidencial y serán utilizadas, exclusivamente, para esclarecer tales casos.
+La repartición oficial responsable por la verificación y control de los Certificados de Origen en la Parte Signataria exportadora, deberá proveer las informaciones solicitadas por aplicación de lo dispuesto en el Artículo 17º, en un plazo no superior a 30 días hábiles, contado a partir de la fecha de recepción del respectivo pedido. Las informaciones tendrán carácter confidencial y serán utilizadas, exclusivamente, para esclarecer tales casos.
 
 En los casos en que la información solicitada no fuera provista o fuera insatisfactoria, la autoridad aduanera de la Parte Signataria importadora de tales mercancías podrá disponer, en forma preventiva, la suspensión del tratamiento preferencial de nuevas operaciones referidas a la misma mercancía del mismo operador.
 
@@ -298,7 +300,7 @@ b) NALADISA: identifica a la Nomenclatura Arancelaria de la Asociación Latinoam
 
 c) Partida: se refiere a los primeros cuatro dígitos del Sistema Armonizado para la Designación y Codificación de Mercancías o de la Nomenclatura NALADISA,
 
-d) Salto de Partida: cambio de la clasificación arancelaria a nivel de cuatro dígitos del Sistema Armonizado para la Designación. y Codificación de Mercancías o de la Nomenclatura NALADISA,
+d) Salto de Partida: cambio de la clasificación arancelaria a nivel de cuatro dígitos del Sistema Armonizado para la Designación y Codificación de Mercancías o de la Nomenclatura NALADISA,
 
 e) Contenido Regional: valor agregado resultante de operaciones o procesos efectuados en alguno o algunos de los Países Signatarios.
 
@@ -310,7 +312,7 @@ Con carácter de excepción, hasta el 1º de Enero del 2002, los productos origi
 
 Asimismo, se establece un tratamiento especial hasta el 1º de enero del 2000, para las mercancías que se incluyen en el Apéndice 2 literal b) de este Anexo.
 
-En los casos expresamente señalados en el Apéndice 2 liberal b), el tratamiento especial establecido regirá hasta el 1º de enero del 2002.
+En los casos expresamente señalados en el Apéndice 2 literal b), el tratamiento especial establecido regirá hasta el 1º de enero del 2002.
 
 La Comisión Administradora podrá considerar, con carácter excepcional, la prórroga de dicho régimen para algunos productos hasta el 1º de enero del 2001.
 
