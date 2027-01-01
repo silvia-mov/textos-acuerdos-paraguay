@@ -1,5 +1,9 @@
 ANEXO 10
 
+REGIMEN DE SALVAGUARDIAS
+
+ANEXO 10
+
 APLICACION DE MEDIDAS DE SALVAGUARDIA
 
 Artículo 1º
@@ -26,7 +30,7 @@ Las Partes Contratantes sólo aplicarán una medida de salvaguardia a un product
 
 Artículo 4º
 
-Cuando el Mercosur aplique una medida de salvaguardia podrá hacerlo:
+Cuando el MERCOSUR aplique una medida de salvaguardia podrá hacerlo:
 
 a) como entidad única, en cuyo caso, los requisitos para la determinación de la existencia de daño grave o amenaza de daño grave se basarán en las condiciones existentes en el MERCOSUR considerado en su conjunto;
 
@@ -34,7 +38,7 @@ b) En nombre de uno de sus Estados Parte, en cuyo caso, los requisitos para la d
 
 Artículo 5º
 
-Para los fines del presente Anexo se entenderá por :
+Para los fines del presente Anexo se entenderá por:
 
 a) ‘Daño grave’: un menoscabo general significativo de las condiciones de una determinada producción doméstica.
 
@@ -52,7 +56,7 @@ b) la relación entre las importaciones preferenciales y no preferenciales, así
 
 c) la parte del mercado doméstico absorbida por las importaciones en aumento;
 
-d) los cambios en el nivel de ventas, la producción, la productividad , la utilización de la capacidad, las ganancias y pérdidas y el empleo.
+d) los cambios en el nivel de ventas, la producción, la productividad, la utilización de la capacidad, las ganancias y pérdidas y el empleo.
 
 La determinación de la existencia de daño grave o de amenaza de daño grave a que se refiere este Artículo estará basada en elementos de prueba objetivos que demuestren la existencia de una relación de causalidad entre el aumento de las importaciones preferenciales del producto de que se trate y el daño grave o la amenaza de daño grave. Cuando haya otros factores, distintos del aumento de las importaciones preferenciales, que al mismo tiempo causen daño a la producción doméstica en cuestión, este daño no se atribuirá al aumento de las importaciones preferenciales.
 
@@ -60,7 +64,7 @@ Artículo 7º
 
 En circunstancias críticas, en las que cualquier demora entrañe un perjuicio difícilmente reparable, las Partes Contratantes podrán adoptar una medida de salvaguardia provisional en virtud de una determinación preliminar de la existencia de pruebas claras de que el aumento de las importaciones preferenciales ha causado o amenaza causar un daño grave a la producción doméstica de la Parte Contratante o de alguna de las Partes Signatarias. Inmediatamente después de adoptada la medida de salvaguardia provisional, se procederá a su notificación y consultas de conformidad con lo dispuesto por los Artículos 10º y 11º de este Anexo.
 
-La duración de la medida de salvaguardia provisional no excederá de 180 días y adoptará la forma de incremento de aranceles que resulten aplicables por la suspensión o inaplicabilidad de las preferencias. Si en la investigación posterior se determina que el aumento de las importaciones preferenciales no han causado o amenazado causar daño a la producción doméstica en cuestión, se reembolsará con prontitud lo percibido en concepto de medidas provisionales.
+La duración de la medida de salvaguardia provisional no excederá de 180 días y adoptará la forma de incremento de aranceles que resulten aplicables por la suspensión o inaplicabilidad de las preferencias. Si en la investigación posterior se determina que el aumento de las importaciones preferenciales no ha causado o amenazado causar daño a la producción doméstica en cuestión, se reembolsará con prontitud lo percibido en concepto de medidas provisionales.
 
 Artículo 8º
 
@@ -86,9 +90,9 @@ c) la decisión de aplicar o prorrogar una medida de salvaguardia. Se informará
 
 Artículo 11º
 
-Efectuadas las notificaciones a que se refieren los literales (b) o (c) del Artículo 10º, el Mercosur y Bolivia se reunirán en un plazo no superior a treinta días a partir de la expedición de la notificación para la realización de consultas. Dichas consultas tendrán como objetivo principal el conocimiento mutuo de los hechos, el intercambio de opiniones y eventualmente la aclaración del problema planteado y llegar a un entendimiento para mantener un nivel de concesiones substancialmente equivalentes a las existentes en virtud del Acuerdo.
+Efectuadas las notificaciones a que se refieren los literales (b) o (c) del Artículo 10º, el MERCOSUR y Bolivia se reunirán en un plazo no superior a treinta días a partir de la expedición de la notificación para la realización de consultas. Dichas consultas tendrán como objetivo principal el conocimiento mutuo de los hechos, el intercambio de opiniones y eventualmente la aclaración del problema planteado y llegar a un entendimiento para mantener un nivel de concesiones substancialmente equivalentes a las existentes en virtud del Acuerdo.
 
-La aplicación de la medida indicada en el literal c) del Artículo 10º solo podrá aplicarse una vez realizadas las consultas.-Sin embargo, podrán aplicarse medidas de salvaguardia cuando las consultas no puedan concretarse por impedimento de la Parte Contratante a quien se hubiera notificado debidamente.
+La aplicación de la medida indicada en el literal c) del Artículo 10º solo podrá aplicarse una vez realizadas las consultas.- Sin embargo, podrán aplicarse medidas de salvaguardia cuando las consultas no puedan concretarse por impedimento de la Parte Contratante a quien se hubiera notificado debidamente.
 
 Artículo 12º
 
