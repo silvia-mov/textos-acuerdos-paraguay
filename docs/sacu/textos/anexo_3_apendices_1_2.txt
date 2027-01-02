@@ -1,4 +1,4 @@
-[Nota de esta página: no forma parte del documento. El Apéndice II es un cuadro: aquí cada fila va en un párrafo, con sus columnas separadas por «|». Está también en CSV y Excel, con las diferencias anotadas. Fuente: https://www.impo.com.uy/diariooficial/2012/03/12/separata.pdf]
+[Nota de esta página: no forma parte del documento. El Apéndice II es un cuadro: aquí cada fila va en un párrafo, con sus columnas separadas por «|». Se tomó de la publicación de Uruguay y, donde la ley de Paraguay dice otra cosa, se siguió la ley. La partida 2931 va en dos filas, porque la ley da una regla distinta a cada grupo de productos. Está también en CSV y Excel, con las diferencias anotadas. Fuente: https://www.impo.com.uy/diariooficial/2012/03/12/separata.pdf]
 [Fin de la nota. Desde aquí, el texto del documento.]
 
 APÉNDICE I AL ANEXO III
@@ -137,7 +137,7 @@ Capítulo 1 | Animales vivos | Todos los animales del Capítulo 1 deberán ser t
 
 Capítulo 2 | Carne y despojos comestibles. | Manufactura en la cual los materiales utilizados de los Capitulos 1 and 2 sean totalmente obtenidos
 
-Capítulo 3 | Pascados y crustáceos, moluscos y demás invertebrados acuáticos. | Manufactura en la cual todos los materiales utilizados del Capítulo 3 sean totalmente obtenidos (1)
+Capítulo 3 | Pescados y crustáceos, moluscos y demás invertebrados acuáticos. | Manufactura en la cual todos los materiales utilizados del Capítulo 3 sean totalmente obtenidos (1)
 
 Capítulo 4 | Leche y productos lácteos: huevos de ave; miel natural; productos comestibles de origen animal, no expresados ni comprendidos en otra parte. | Manufactura en la cual todos los materiales utilizados del Capítulo 4 sean totalmente obtenidos
 
@@ -145,7 +145,7 @@ ex Capítulo 5 | Los demás productos de origen animal no expresados ni comprend
 
 ex 0502.10 | Cerdas de cerdo o jabalí y sus desperdicios. | Limpieza, desinfección, clasificación y enderezamiento de cerdas o de pelo
 
-Capítulo 6 | Plantas vivas y productos de la floricultura. | Manufactura en la cual todos los materiales utilizados del Capítulo 5 sean totalmente obtenidos, y en la que el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
+Capítulo 6 | Plantas vivas y productos de la floricultura. | Manufactura en la cual todos los materiales utilizados del Capítulo 6 sean totalmente obtenidos, y en la que el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
 Capítulo 7 | Hortalizas, plantas, raíces y tubérculos alimenticios. | Manufactura en la cual todos los materiales utilizados del Capítulo 7 sean totalmente obtenidos
 
@@ -171,7 +171,7 @@ Capítulo 12 | Semillas y frutos oleaginosos; semillas y frutos diversos; planta
 
 1301 | Goma laca; gomas, resinas, gomoresinas y oleoresinas (por ejemplo: bálsamos), naturales. | Manufactura en la cual el valor de todos los materiales utilizados de la partida 1301 no exceda el 50% del precio del producto final.
 
-1302 | Jugos y extratos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucilagos y espesativos derivativos de los vegetales, incluso modificados. | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
+1302 | Jugos y extractos vegetales; materias pécticas, pectinatos y pectatos; agar-agar y demás mucilagos y espesativos derivativos de los vegetales, incluso modificados. | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
 
 Capítulo 14 | Materiales trenzables y demás productos de origen vegetal, no expresados ni comprendidos en otra parte. | Manufactura en la cual todos los materiales utilizados del Capítulo 14 sean totalmente obtenidos.
 
@@ -209,7 +209,7 @@ ex 1513 | Aceites de coco (copra), almendra de palma o babasú, y sus fracciones
 
 1521 | Ceras vegetales (excepto los triglicéridos), cera de abejas o de otros insectos, y esperma de ballena o de otros cetáceos (spermaceti), incluso refinadas o coloreadas. | Manufactura a partir de materiales de cualquier capítulo, excepto el del producto.
 
-1601 | Embutidos y productos similares de carne, ddespojos o sangre; preparaciones alimenticias a base de estos productos. | Manufactura en la cual todos los materiales utilizados del Capítulo 2 sean totalmente obtenidos.
+1601 | Embutidos y productos similares de carne, despojos o sangre; preparaciones alimenticias a base de estos productos. | Manufactura en la cual todos los materiales utilizados del Capítulo 2 sean totalmente obtenidos.
 
 1602 | Las demás preparaciones y conservas de carne, despojos o sangre. | Manufactura en la cual todos los materiales utilizados del Capítulo 2 sean totalmente obtenidos.
 
@@ -227,7 +227,7 @@ ex 1513 | Aceites de coco (copra), almendra de palma o babasú, y sus fracciones
 
 2005.99 | Las demás hortalizas y mezclas de hortalizas preparadas o conservadas (excepto en vinagre o en ácido acético), sin congelar, excepto los productos de la partida 20.06: -Las demás. | Manufactura en la cual todos los materiales utilizados de los Capítulos 7 y 8 sean totalmente obtenidos.
 
-2008 | Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservadods de otro modooo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra parte. | Manufactura en la cual todos los materiales de los capítulos 7 y 8 sean totalmente obtenidos y en la cual el valor de los materiales utilizados del Capítulo 17 no excedan el 30% del precio del producto final.
+2008 | Frutas u otros frutos y demás partes comestibles de plantas, preparados o conservados de otro modo, incluso con adición de azúcar u otro edulcorante o alcohol, no expresados ni comprendidos en otra parte. | Manufactura en la cual todos los materiales de los capítulos 7 y 8 sean totalmente obtenidos y en la cual el valor de los materiales utilizados del Capítulo 17 no excedan el 30% del precio del producto final.
 
 2009.90 | Mezclas de jugos | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
 
@@ -317,9 +317,9 @@ ex 2914 | Cetonas y quinonas, incluso con otras funciones oxigenadas, y sus deri
 
 2914.69 | Quinonas: Las demás. | Manufactura a partir de materiales de cualquier subpartida, excepto de la del producto. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
-ex 2915 | Ácidos monocarboxílicos acíclicos saturados y sus anhidridos, halogenuros, peróxidos y perioxiácidos; sus derivados halogenados, sufonados, nitrados o nitrosados. | Manufactura a partir de materiales de cualquier partida. No obstante, el valor de los materiales utilizados de las partidas 2915 y 2916 no podrá exceder el 20% del precio del producto final. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
+ex 2915 | Ácidos monocarboxílicos acíclicos saturados y sus anhidridos, halogenuros, peróxidos y perioxiácidos; sus derivados halogenados, sulfonados, nitrados o nitrosados. | Manufactura a partir de materiales de cualquier partida. No obstante, el valor de los materiales utilizados de las partidas 2915 y 2916 no podrá exceder el 20% del precio del producto final. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
-2915.24 | Anhídrido acelico. | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
+2915.24 | Anhídrido acetico. | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
 
 2915.39 | Esteres del ácido acético. | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
 
@@ -329,13 +329,13 @@ ex 2915 | Ácidos monocarboxílicos acíclicos saturados y sus anhidridos, halog
 
 2916.15 | Ácidos Oleico, linoleico o linolenico, sus sales y ésteres. | Manufactura a partir de materiales de cualquier partida excepto de la del producto. No obstante, podrán ser utilizados materiales de la misma partida que la del producto, siempre que el valor total de los mismos no exceda el 20% del precio del producto final. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
-2916.19 | Ácidos monocarboxílicos acíclicos no saturados, sus ahidridos, halogenorus, peroxidos, peroxiacidos y sus derivados; Los demás. | Manufactura a partir de materiales de cualquier partida excepto de la del producto. No obstante, podrán ser utilizados materiales de la misma partida que la del producto, siempre que el valor total de los mismos no exceda el 20% del precio del producto final. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
+2916.19 | Ácidos monocarboxílicos acíclicos no saturados, sus anhídridos, halogenuros, peroxidos, peroxiacidos y sus derivados; Los demás. | Manufactura a partir de materiales de cualquier partida excepto de la del producto. No obstante, podrán ser utilizados materiales de la misma partida que la del producto, siempre que el valor total de los mismos no exceda el 20% del precio del producto final. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
 ex 2917.19 | acido fumarico | Reacción química, Regla 1 | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
 ex 2918 | Ácido Carboxílico con funciones oxigenadas suplementarias y sus anhídridos, halogenuros, peroxidos y peroxiacidos; sus derivados halogenados, sulfonados, nitrados o nitrosados. | Manufactura a partir de materiales de cualquier partida excepto de la del producto. No obstante, podrán ser utilizados materiales de la misma partida que la del producto, siempre que el valor total de los mismos no exceda el 20% del precio del producto final. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
-2918.13 | Sales y ésteres del ácido tartárico. | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
+2918.13 | Sales y ésteres del ácido tartárico. | Manufactura a partir de materiales de cualquier subpartida excepto de la del producto.
 
 2918.22 | Ácido O-Acetilsalicílico, sus sales y ésteres. | Reacción química, Regla 1 | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
@@ -347,7 +347,7 @@ ex 2918 | Ácido Carboxílico con funciones oxigenadas suplementarias y sus anh�
 
 ex 2921 | Compuestos con función amina | Manufactura a partir de materiales de cualquier partida excepto de la del producto. No obstante, podrán ser utilizados materiales de la misma partida que la del producto, siempre que el valor total de los mismos no exceda el 20% del precio del producto final. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
-ex 2921.11 | Mono-, di-, o trimetilamina y sus sales. | Manufactura a partir de materiales de cualquier subpartida, excepto de la del producto.
+ex 2921.11 | Mono-, di-, o trimetilamina y sus sales. | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
 
 2921.19 | Monoaminas Aciclicas y sus derivados; sales de estos productos; Las demás. | Reacción química, Regla 1 | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
@@ -359,7 +359,9 @@ ex 2924 | Compuestos con función carboxiamida; Compuestos con función amida de
 
 2924.29 | Las demás amidas ciclicas (incluidos los carbamatos cíclicos) y sus derivados; sales de estos productos.- Las demás | Reacción química, Regla 1 | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
-2931 | Los demás compuestos órgano-inorgánicos. - Glifosato y su sal de monoisopropilamina y Ácido fosfonometiliminodiacético; ácido trimetilfosfórico Otros compuestos órgano-inorgánicos | Manufactura a partir de materiales de cualquier partida excepto de la del producto. Reacción química, Regla 1 | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
+2931 | Los demás compuestos órgano-inorgánicos. - Glifosato y su sal de monoisopropilamina y Ácido fosfonometiliminodiacético; ácido trimetilfosfónico | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
+
+2931 | Otros compuestos órgano-inorgánicos | Reacción química, Regla 1 | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
 ex 2933 | Compuestos heterocíclicos con heteroátomos de nitrógeno exclusivamente. | Reacción química, Regla 1 | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
@@ -371,7 +373,7 @@ ex 2934 | Ácidos Nucleicos y sus sales, aunque no sean de constitución químic
 
 2934.20 | Compuestos cuya estructura contenga ciclos de benzotiazol (incluso hidrogenados), sin otras condensaciones. | Manufactura a partir de materiales de cualquier subpartida, excepto de la del producto.
 
-2934.30 | Compuestos cuya estructura contenga ciclos fenoliazina (incluso hidrogenados), sin otras condensaciones. | Manufactura a partir de materiales de cualquier subpartida, excepto de la del producto.
+2934.30 | Compuestos cuya estructura contenga ciclos fenotiazina (incluso hidrogenados), sin otras condensaciones. | Manufactura a partir de materiales de cualquier subpartida, excepto de la del producto.
 
 3003 y 3004 | Medicamentos (excepto los productos de las partidas 3002, 3005 or 3006): - Obtenidos de antibióticos de la partida 2941. | Manufactura a partir de materiales de cualquier partida excepto de la del producto. No obstante, podrán ser utilizados materiales de las partidas 3003 y 3004, siempre que el valor total de los mismos no exceda el 20% del precio del producto final.
 
@@ -409,11 +411,11 @@ ex Capítulo 33 | Aceites esenciales y resinoides; preparaciones de perfumería,
 
 3404 | Las demás | Fabricación a partir de materiales de cualquier partida, con excepción de: aceites hidrogenados que tengan el carácter de ceras de la partida 1516, ácidos grasos no definidos químicamente o alcoholes grasos industriales que tengan el carácter de ceras de la partida 3823, y materiales de la partida 3404. Sin embargo, estos materiales pueden ser utilizados siempre que su valor total no exceda del 20% del precio del producto final. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
-Capítulo 35 | Materias albuminoideas: productos a base de almidón o fécula modificados; cotas; enzimas | Manufactura a partir de materiales de cualquier partida excepto de la del producto. No obstante, podrán ser utilizados materiales de la misma partida que la del producto, siempre que el valor total de los mismos no exceda el 20% del precio del producto final. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
+Capítulo 35 | Materias albuminoideas: productos a base de almidón o fécula modificados; colas; enzimas | Manufactura a partir de materiales de cualquier partida excepto de la del producto. No obstante, podrán ser utilizados materiales de la misma partida que la del producto, siempre que el valor total de los mismos no exceda el 20% del precio del producto final. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
 3701.10 y 3701.30 | Placas y peliculas planas, fotográficas, sensibilizadas, sin impresionar, excepto las de papel, cartón o textiles; peliculas fotográficas planas autorevelables, sensibilizadas sin impresionar, incluso en cargadores. - Para rayos X y las demás placas y películas planas en las que por lo menos un lado sea superior a 255 mm | Manufactura a partir de materiales de cualquier partida, excepto de las partidas 3701 y 3702. No obstante, los materiales de las partidas 3701 y 3702 podrán ser utilizados siempre que su valor total no exceda el 20% del precio del producto final. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
-3702 | Peliculas fotográficas en rollos, sinsibilizadas, sin impresionar, excepto las de papel, cartón o textiles; películas fotográficas autorevelables en rollos, sensibilizadas, sin impresionar. | Manufactura a partir de materiales de cualquier partida, excepto de las partidas 3701 and 3702 | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
+3702 | Peliculas fotográficas en rollos, sensibilizadas, sin impresionar, excepto las de papel, cartón o textiles; películas fotográficas autorevelables en rollos, sensibilizadas, sin impresionar. | Manufactura a partir de materiales de cualquier partida, excepto de las partidas 3701 and 3702 | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
 3703.20 | Papel, cartón y textiles fotográficos, sensibilizados, sin impresionar. -Los demás, para fotografía en colores (policroma) | Manufactura a partir de materiales de cualquier partida excepto de la del producto. No obstante, podrán ser utilizados materiales de la misma partida que la del producto, siempre que el valor total de los mismos no exceda el 20% del precio del producto final. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
@@ -447,7 +449,7 @@ ex 3901 a 3913 | Plásticos en formas primarias, excepto para: | Manufactura a p
 
 3907.60 | Poli(tereftalato de etileno) | Manufactura a partir de materiales de cualquier capítulo excepto el del producto y de los materiales de la partida 3915.
 
-3907.70 | Poli(ácido táetico) | Manufactura a partir de materiales de cualquier partida excepto de la del producto y de la partida 3915 | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final. No obstante los materiales de la partida 3915 no podrán ser utilizados.
+3907.70 | Poli(ácido láctico) | Manufactura a partir de materiales de cualquier partida excepto de la del producto y de la partida 3915 | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final. No obstante los materiales de la partida 3915 no podrán ser utilizados.
 
 3907.99 | Los demás políesteres: Poli(tereftalato de butileno) con carga de fibra de vidrio: | Manufactura a partir de materiales de cualquier partida excepto de la del producto y de la partida 3915 | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final. No obstante los materiales de la partida 3915 no podrán ser utilizados.
 
@@ -477,7 +479,7 @@ ex 3901 a 3913 | Plásticos en formas primarias, excepto para: | Manufactura a p
 
 4420 | Marquetería y taracea; cofrecillos y estuches para joyería u orfebrería y manufacturas similares, de madera; estatuillas y demás objetos de adorno, de madera; artículos de mobiliario, de madera, no comprendidos en el capítulo 94 | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
 
-4703 | Pasta química de madera a la sosa (soda) o el sulfato, excepto la pasta para disolver | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
+4703 | Pasta química de madera a la sosa (soda) o al sulfato, excepto la pasta para disolver | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
 
 4802 | Papel y cartón, sin estucar ni recubrir, de los tipos utilizados para escribir, imprimir u otros fines gráficos y papel y cartón para tarjetas o cintas para perforar (sin perforar), en bobinas (rollos) o en hojas de forma cuadrada o rectangular, de cualquier tamaño, excepto el papel de las partidas 4801 ó 4803; papel y cartón hechos a mano (hoja a hoja) | Manufactura a partir de materiales de cualquier capítulo excepto el del producto.
 
@@ -485,7 +487,7 @@ ex 3901 a 3913 | Plásticos en formas primarias, excepto para: | Manufactura a p
 
 4804.39 | Papel y cartón Kraft, sin estucar ni recubrir, en bobinas (rollos) o en hojas, excepto de las partidas 4801 ó 4803: - Los demás: | Manufactura a partir de materiales de cualquier capítulo excepto el del producto.
 
-4805.40 | Los demás papeles y cartones sin estucar ni recubrir, en bobinas (rollos) o en hojas, que no hallan sido sometidos a trabajos complementarios o tratamientos distintos de los especificados en la nota 3 de este capítulo: - Papel y cartón filtro | Manufactura a partir de materiales de cualquier capítulo excepto el del producto.
+4805.40 | Los demás papeles y cartones sin estucar ni recubrir, en bobinas (rollos) o en hojas, que no hayan sido sometidos a trabajos complementarios o tratamientos distintos de los especificados en la nota 3 de este capítulo: - Papel y cartón filtro | Manufactura a partir de materiales de cualquier capítulo excepto el del producto.
 
 4810 | Papel y cartón estucados por una o las dos caras con caolín u otras sustancias inorgánicas, con aglutinante o sin el, con exclusión de cualquier otro estucado o recubrimiento, incluso coloreados o decorados en la superficie o impresos, en bobinas (rollos) o en hojas de forma cuadrada o rectangular, de cualquier tamaño | Manufactura a partir de materiales del papel del Capítulo 47
 
@@ -493,7 +495,7 @@ ex 3901 a 3913 | Plásticos en formas primarias, excepto para: | Manufactura a p
 
 5003 | Los demás desperdicios de seda (incluidos los capullos no aptos para el devanado, desperdicios de hilados e hilachas) | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
 
-5007.90 | Los demás tejidos de seda o desperdicios de seda | Manufactura a parir de materiales de cualquier partida excepto de la del producto.
+5007.90 | Los demás tejidos de seda o desperdicios de seda | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
 
 5101 | Lana sin cardar ni peinar | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
 
@@ -521,9 +523,9 @@ ex 3901 a 3913 | Plásticos en formas primarias, excepto para: | Manufactura a p
 
 Capítulo 61 | Prendas y complementos accesorios) de vestir, de punto | Manufactura a partir de materiales de cualquier partida excepto de la del producto. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 40% del precio del producto final.
 
-6203 | Trajes (ambos o ternos), conjuntos, chaquetas (sacos), pantalones largos, pantalones con pelo, pantalones cortos (calzones) y shorts (excepto de baño), para hombres o niños: - Trajes (ambos o ternos) | Manufactura a partir de materiales de cualquier partida excepto de la del producto. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 40% del precio del producto final.
+6203 | Trajes (ambos o ternos), conjuntos, chaquetas (sacos), pantalones largos, pantalones con peto, pantalones cortos (calzones) y shorts (excepto de baño), para hombres o niños: - Trajes (ambos o ternos) | Manufactura a partir de materiales de cualquier partida excepto de la del producto. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 40% del precio del producto final.
 
-6204 | Trajes sastre, conjuntos, chaquetas (sacos), vestidos, faldas, faldas pantalón, pantalones largos, pantalones con pelo, pantalones cortos (calzones) y shorts (excepto de baño), para mujeres o niñas | Manufactura a partir de materiales de cualquier partida excepto de la del producto. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 40% del precio del producto final.
+6204 | Trajes sastre, conjuntos, chaquetas (sacos), vestidos, faldas, faldas pantalón, pantalones largos, pantalones con peto, pantalones cortos (calzones) y shorts (excepto de baño), para mujeres o niñas | Manufactura a partir de materiales de cualquier partida excepto de la del producto. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 40% del precio del producto final.
 
 Capítulo 68 | Manufacturas de piedra, yeso fraguable, cemento, amianto (asbesto), mica o materias análogas | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
 
@@ -531,7 +533,7 @@ Capítulo 69 | Productos cerámicos | Manufactura a partir de materiales de cual
 
 7115.90 | Las demás manufacturas de metal precioso o de chapado de metal precioso (plaqué) | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
 
-7220.20 | Productos laminados planos de acero inoxidable, de anchura inferior a 600mm. De anchura inferior o igual a 23 mm y espesor inferior o igual a 0,1 mm | Manufactura a partir de lingotes y otras formas primarias de la posición 7218
+7220.20 | Productos laminados planos de acero inoxidable, de anchura inferior a 600mm. De anchura inferior o igual a 23 mm y espesor inferior o igual a 0,1 mm | Manufactura a partir de lingotes u otras formas primarias de la posición 7218
 
 7222.40 | Barras y perfiles de acero inoxidable: Perfiles | Manufactura a partir de lingotes u otras formas primarias de la posición 7218
 
@@ -549,7 +551,7 @@ ex 7308 | Construcciones y sus partes (por ejemplo: puentes y sus partes, compue
 
 7308.20 | Torres y castilletes | Manufactura a partir de materiales de cualquier partida, excepto de la del producto, en la cual el valor de todos los materiales utilizados no exceda el 40% del precio del producto final.
 
-7309 | Depósitos, cisternas, cubas y recipientes similares para cualquier materia (excepto gas comprimido o licuado), de fundición, hierro o acero, de capacidad superior a 300 L, sin dispositivos mecanicos ni térmicos, incluso con revestimientos interior o calorífugo | Manufactura a partir de materiales de cualquier partida, excepto de la del producto, en la cual el valor de todos los materiales utilizados no exceda el 40% del precio del producto final.
+7309 | Depósitos, cisternas, cubas y recipientes similares para cualquier materia (excepto gas comprimido o licuado), de fundición, hierro o acero, de capacidad superior a 300 L, sin dispositivos mecanicos ni térmicos, incluso con revestimiento interior o calorífugo | Manufactura a partir de materiales de cualquier partida, excepto de la del producto, en la cual el valor de todos los materiales utilizados no exceda el 40% del precio del producto final.
 
 7310.21 y 7310.29 | Depósitos, barriles, tambores, bidones, latas o botes, cajas y recipientes similares, para cualquier materia (excepto gas comprimido o licuado), de fundición, hierro o acero, de capacidad inferior o igual a 300 L, sin dispositivos mecánicos ni térmicos, incluso con revestimiento interior o calorífugo -Latas o botes para ser cerrados por soldadura o rebordeado, -los demás | Manufactura a partir de materiales de cualquier partida, excepto de la del producto, en la cual el valor de todos los materiales utilizados no exceda el 40% del precio del producto final.
 
@@ -627,7 +629,7 @@ Capítulo 90 | Instrumentos y aparatos de óptica, fotografía o cinematografía
 
 9306.30 | Cartuchos para armas largas con cañón de ánima lisa y sus partes; balines para armas de aire comprimido: Cartuchos y sus partes | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
-ex Capítulo 94 | Muebles; mobiliario medicoquirúrgico; artículos de cama y similares; aparatos de alumbrado no expresados ni comprendidos en otra parte; anuncios, letreros y placas indicadores, luminosos y artículos similares; construcciones prefabricadas |  | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 40% del precio del producto final.
+ex Capítulo 94 | Muebles; mobiliario medicoquirúrgico; artículos de cama y similares; aparatos de alumbrado no expresados ni comprendidos en otra parte; anuncios, letreros y placas indicadores, luminosos y artículos similares; construcciones prefabricadas | Manufactura a partir de materiales de cualquier partida excepto de la del producto. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 40% del precio del producto final.
 
 ex 9401 y ex 9403 | Asientos (excepto de la partida 9402), incluso los transformables en cama, y sus partes | Manufactura a partir de materiales de cualquier partida excepto de la del producto ó manufactura a partir de tejidos de algodón obtenidos de forma ya lista para su uso a partir de materiales de las partidas 9401 o 9403, siempre que: el valor de los tejidos de algodón no exceda del 25% del precio del producto final, y todos los demás materiales utilizados sean originarios y clasifiquen en una partida diferente de las partidas 9401 o 9403. | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 40% del precio del producto final.
 
@@ -645,7 +647,7 @@ ex 9401 y ex 9403 | Asientos (excepto de la partida 9402), incluso los transform
 
 9506 | Artículos y material para cultura física, gimnasia, atletismo, demás deportes (incluso el tenis de mesa) o para juegos al aire libre, no expresados ni comprendidos en otra parte de este capítulo; piscinas, incluso infantiles. -Esquis para nieve y demás artículos para la práctica del esquí de nieve: | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
 
-9507.30 | Carretas de pesca | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
+9507.30 | Carretes de pesca | Manufactura a partir de materiales de cualquier partida excepto de la del producto.
 
 9603 | Escobas y escobillas, cepillos, brochas y pinceles (incluso si son partes de máquinas, aparatos o vehículos), escobas mecánicas, sin motor, de uso manual, fregonas o mopas y plumeros, cabezas preparadas para artículos de cepillería; almohadillas o muñequillas y rodillos, para pintar; rasquetas de caucho o materia flexible análoga | Manufactura en la cual el valor de todos los materiales utilizados no exceda el 50% del precio del producto final.
 
