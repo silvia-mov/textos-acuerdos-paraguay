@@ -1231,8 +1231,8 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
                ("20/12/2011", "Firma del Tratado en Montevideo.", False),
                ("06/12/2017", "El Congreso paraguayo sanciona la ley que aprueba el Acuerdo Marco de 2010.", True),
                ("05/01/2018", "Se promulga la Ley N° 6.021 (publicada el 16/01/2018), que aprueba el Acuerdo Marco, no el Tratado de Libre Comercio.", True),
-               ("30/04/2024", "Palestina deposita su ratificación en Paraguay, el depositario.", False),
-               ("03/07/2024", "Brasil deposita su ratificación en Paraguay.", False),
+               ("30/04/2024", "Palestina deposita su ratificación en Paraguay, el depositario, según la Cancillería de Brasil.", False),
+               ("03/07/2024", "Brasil deposita su ratificación en Paraguay, según la Cancillería de Brasil.", False),
                ("09/08/2024", "Entra en vigor entre Brasil y Palestina.", False),
                ("11/04/2025", "Brasil lo incorpora a sus normas (Decreto N° 12.432).", False)],
         disposiciones=[
@@ -1245,7 +1245,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
             ("Inglés", "el texto que prevalece", "El Tratado se firmó en inglés. Si hay dudas con las traducciones al árabe, español o portugués, prevalece el inglés.", "Capítulo XIII, Artículo 9")],
         productos=BUSCA.format(texto="Lo que prevé el Tratado para cada producto cuando rija para Paraguay. La categoría dice en cuántas etapas se elimina el arancel: la primera, al entrar en vigor, y las demás, cada 1 de enero. La E tiene una condición propia. "
                                "Las listas siguen la nomenclatura de 2002 y están en inglés: se muestra la partida y la subpartida en español y, al final, la descripción original.", ej="0201, 1507, 2304, miel, soja"),
-        script=(CATEGORIAS % ("Condición propia", "Palestina", "Palestina")).replace("Se eliminó", "Se elimina"),
+        script=(CATEGORIAS % ("Condición propia", "Palestina", "Palestina")).replace("Se eliminó", "Se elimina").replace('archivo: "preferencias.json",', 'archivo: "preferencias.json", digitos: {de: 1, a: 8, aviso: "Las listas de este tratado usan códigos de hasta 8 dígitos. Escribí los primeros 8 o menos."},'),
         ejemplo="Por ejemplo: certificado de origen, salvaguardia, ratificación, arbitraje",
         grupos=["Tratado", "Listas de concesiones"],
         descargas=[("Condiciones y cupos que Palestina prevé para Paraguay (20 líneas)", "tablas/palestina_condiciones_para_paraguay"),
@@ -1258,7 +1258,8 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "<a href=\"https://www.gub.uy/ministerio-economia-finanzas/politicas-y-gestion/convenios/tlc-mercosur-palestina\">Ministerio de Economía y Finanzas de Uruguay</a>. "
              "Una nota de los traductores quedó dentro del texto: el Capítulo III dice «no se encuentra en la versión en portugués».</p>"
              "<p><b>Control:</b> las 112 páginas escaneadas se leyeron dos veces con OCR. Donde las lecturas no coincidían se miró la imagen, y la numeración, los plazos y los porcentajes se compararon, capítulo por capítulo, con el original en inglés que publica Brasil.</p>"
-             "<p>Las <b>listas de concesiones</b> (Anexos I y II del Capítulo III) solo las encontré en inglés, en las <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-palestina\">planillas de Siscomex</a>. "
+             "<p>Las <b>listas de concesiones</b> (Anexos I y II del Capítulo III) salen de las <a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-palestina\">planillas en inglés de Siscomex</a>. "
+             "En español están en el Ministerio de Relaciones Exteriores de Paraguay, escaneadas y con algunas celdas cortadas: Anexo I (<a href=\"https://www.mre.gov.py/tratados/tratados/1143?proc=4157&doc=2732\">parte 1</a> y <a href=\"https://www.mre.gov.py/tratados/tratados/1143?proc=4157&doc=2733\">parte 2</a>) y Anexo II (<a href=\"https://www.mre.gov.py/tratados/tratados/1143?proc=4157&doc=2734\">parte 1</a> y <a href=\"https://www.mre.gov.py/tratados/tratados/1143?proc=4157&doc=2735\">parte 2</a>). "
              "La categoría y las condiciones de Paraguay en español son una lectura de esta página; vale el texto en inglés de las columnas originales. "
              "La lista de Palestina es igual, código por código, a la de Israel en su tratado con el MERCOSUR. "
              "La partida y la subpartida en español (columna <code>RUBRO_ES</code>) salen de la NCM de julio de 2004 y, en las que esa copia no trae, de la NALADISA 2002: las dos siguen la misma nomenclatura de 2002. Están para ubicar el producto y no son parte de la lista.</p>"
@@ -1266,7 +1267,7 @@ window.PRODUCTOS = {archivo: "preferencias.json", columnas: ["Código", "Product
              "y la de entrada en vigor, del <a href=\"https://www2.camara.leg.br/legin/fed/decret/2025/decreto-12432-11-abril-2025-797319-acordo-pe.pdf\">Decreto N° 12.432</a>. "
              "<a href=\"https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-palestina\">Siscomex</a> pone otra fecha, 11/04/2025, que es la del decreto, y lo da como pendiente en los demás socios del MERCOSUR.</p>"
              "<p><b>En Paraguay:</b> en el sistema del Congreso (SILpy), el único proyecto de ley sobre Palestina que encontré el 30/12/2026 es el del <a href=\"https://silpy.congreso.gov.py/web/expediente/4956\">Acuerdo Marco de 2010</a>, que terminó en la "
-             "<a href=\"https://silpy.congreso.gov.py/web/descarga/ley-138934\">Ley N° 6.021</a>. No encontré allí el Tratado de Libre Comercio. No pude revisar la BACN ni la lista de tratados de la Cancillería.</p>"),
+             "<a href=\"https://silpy.congreso.gov.py/web/descarga/ley-138934\">Ley N° 6.021</a>. No encontré allí el Tratado de Libre Comercio. No pude revisar la BACN. El depositario, el Ministerio de Relaciones Exteriores de Paraguay, tiene la <a href=\"https://www.mre.gov.py/tratados/tratados/1143\">ficha del Tratado</a>: sus fechas todavía no se compararon con las de esta página.</p>"),
     dict(
         carpeta="india", sigla="Ley N° 3.317/2007", nombre="MERCOSUR–India", socio="India", titulo_linea="Del Acuerdo Marco al Protocolo Adicional",
         uso=uso.seccion("IN", "India", 2011, texto_extra=" El Acuerdo rige desde el 1/6/2009; la serie empieza en 2011."),
